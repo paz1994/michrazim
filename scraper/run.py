@@ -145,8 +145,15 @@ def main():
             t0 = time.time()
             try:
                 rows = fn(page)
-                status.append({"key": key, "name": name, "ok": True, "found": len(rows),
-                               "seconds": round(time.time() - t0, 1)})
+                st = {"key": key, "name": name, "ok": True, "found": len(rows),
+                      "seconds": round(time.time() - t0, 1)}
+                if not rows:  # keep a text sample so a broken parser can be fixed
+                    try:
+                        st["url"] = page.url
+                        st["sample"] = page.inner_text("body")[:4000]
+                    except Exception:
+                        pass
+                status.append(st)
                 all_items.extend(rows)
             except Exception as e:  # keep going; the site shows which source failed
                 status.append({"key": key, "name": name, "ok": False, "found": 0,
