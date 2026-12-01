@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T16:34+02:00",
- "count": 217,
+ "updated": "2026-12-01T16:38+02:00",
+ "count": 219,
  "tenders": [
   {
    "source": "gov",
@@ -2099,6 +2099,40 @@
    "area": "ארצי / לא צוין",
    "in_area": null,
    "first_seen": "2026-12-01T16:31+02:00"
+  },
+  {
+   "source": "generic",
+   "source_name": "לאומית – מכרזים",
+   "publisher": "לאומית שירותי בריאות",
+   "title": "מכרז באוויר מכרז מס' 7504/26 למתן שירותי אחזקת מערכות מיזוג אויר מספר מכרז 7504/26 מועד אחרון להגשת הצעות 20/12/2026 תאריך עדכון 05/11/2026 סוג מכרז רכש כללי",
+   "number": "7504/26",
+   "url": "https://www.leumit.co.il/bids/publictenders/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9E%D7%A1-750426-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%90%D7%97%D7%96%D7%A7%D7%AA-%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%9E%D7%99%D7%96%D7%95%D7%92-%D7%90%D7%95%D7%99%D7%A8/",
+   "deadline": "2026-12-20",
+   "deadline_time": "",
+   "published": null,
+   "note": "חולץ אוטומטית – כדאי לוודא באתר המקור",
+   "id": "8b5e1bed8aa4",
+   "kind": "אחר",
+   "area": "ארצי / לא צוין",
+   "in_area": null,
+   "first_seen": "2026-12-01T16:38+02:00"
+  },
+  {
+   "source": "generic",
+   "source_name": "לאומית – מכרזים",
+   "publisher": "לאומית שירותי בריאות",
+   "title": "מכרז מס' 7504/26 למתן שירותי אחזקת מערכות מיזוג אויר",
+   "number": "7504/26",
+   "url": "https://www.leumit.co.il/bids/publictenders/",
+   "deadline": "2026-12-20",
+   "deadline_time": "",
+   "published": null,
+   "note": "חולץ אוטומטית – כדאי לוודא באתר המקור",
+   "id": "d67d512bf512",
+   "kind": "אחר",
+   "area": "ארצי / לא צוין",
+   "in_area": null,
+   "first_seen": "2026-12-01T16:38+02:00"
   },
   {
    "source": "gov",
