@@ -60,9 +60,17 @@ def src_gov(page):
 
 
 def src_clalit(page):
-    page.goto(CLALIT_URL, wait_until="domcontentloaded", timeout=90000)
-    page.wait_for_timeout(2500)
-    text = page.inner_text("body")
+    text = ""
+    for attempt in range(3):  # the site sometimes serves a blank/challenge page first
+        page.goto(CLALIT_URL, wait_until="domcontentloaded", timeout=90000)
+        try:
+            page.wait_for_function("document.body && document.body.innerText.includes('מועד אחרון')", timeout=30000)
+        except Exception:
+            pass
+        text = page.inner_text("body")
+        if "מועד אחרון" in text:
+            break
+        page.wait_for_timeout(5000)
     out = []
     for r in parse_clalit(text):
         r.update({"source": "clalit", "source_name": "כללית – בינוי, תשתיות ונכסים",
@@ -99,6 +107,16 @@ def src_generic(url, name, publisher):
         page.goto(url, wait_until="domcontentloaded", timeout=90000)
         page.wait_for_timeout(4000)
         rows = page.evaluate(js("generic.js"))
+        if not rows:  # wrong page? follow the site's own "מכרזים" link once
+            link = page.locator("a", has_text="מכרזים").first
+            if link.count():
+                href = link.get_attribute("href")
+                if href:
+                    page.goto(page.url if href.startswith("#") else href if href.startswith("http")
+                              else page.url.split("/", 3)[0] + "//" + page.url.split("/", 3)[2] + "/" + href.lstrip("/"),
+                              wait_until="domcontentloaded", timeout=90000)
+                    page.wait_for_timeout(4000)
+                    rows = page.evaluate(js("generic.js"))
         out = []
         for r in rows:
             if not r.get("deadline") or len(r["title"]) < 15 or "לחצו כאן" in r["title"]:
@@ -150,6 +168,8 @@ def main():
                 if not rows:  # keep a text sample so a broken parser can be fixed
                     try:
                         st["url"] = page.url
+                        st["title"] = page.title()
+                        st["html_len"] = len(page.content())
                         st["sample"] = page.inner_text("body")[:4000]
                     except Exception:
                         pass
