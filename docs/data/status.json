@@ -1,44 +1,45 @@
 {
- "updated": "2026-12-01T16:38+02:00",
+ "updated": "2026-12-01T16:42+02:00",
  "sources": [
   {
    "key": "gov",
    "name": "מערכת המכרזים הממשלתית (משרדים ובתי חולים ממשלתיים)",
    "ok": true,
    "found": 470,
-   "seconds": 39.2
+   "seconds": 39.0
   },
   {
    "key": "clalit",
    "name": "כללית – בינוי, תשתיות ונכסים",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "seconds": 105.5,
+   "seconds": 105.4,
    "url": "https://www.clalit.co.il/he/info/tenders/Pages/public_binui.aspx",
    "title": "",
-   "html_len": 791,
-   "sample": ""
+   "html_len": 788,
+   "sample": "",
+   "error": "האתר חוסם גישה אוטומטית – לבדוק ידנית בקישור"
   },
   {
    "key": "maccabi",
    "name": "מכבי – מכרזים ורכש",
    "ok": true,
    "found": 10,
-   "seconds": 5.8
+   "seconds": 5.6
   },
   {
    "key": "leumit",
    "name": "לאומית – מכרזים",
    "ok": true,
    "found": 10,
-   "seconds": 14.4
+   "seconds": 13.4
   },
   {
    "key": "btl",
    "name": "ביטוח לאומי – מכרזים",
    "ok": true,
    "found": 7,
-   "seconds": 8.0
+   "seconds": 7.7
   }
  ]
 }
