@@ -166,7 +166,7 @@ function render(){
 function renderSources(st){
   const ok=st.sources.filter(s=>s.ok).length;
   $("srcSummary").textContent=`מקורות: ${ok} מתוך ${st.sources.length} עובדים`;
-  $("srcList").innerHTML=st.sources.map(s=>`<div class="srcrow"><div><div>${esc(s.name)}</div>${s.ok?"":`<div class="err">${esc(s.error||"")}</div>`}</div><div class="${s.ok?"ok":"bad"}">${s.ok?`✓ ${s.found} נמצאו`:"✗ נכשל"}</div></div>`).join("");
+  $("srcList").innerHTML=st.sources.map(s=>`<div class="srcrow"><div><div>${s.url&&!s.ok?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:esc(s.name)}</div>${s.ok?"":`<div class="err">${esc(s.error||"")}</div>`}</div><div class="${s.ok?"ok":"bad"}">${s.ok?`✓ ${s.found} נמצאו`:"✗ נכשל"}</div></div>`).join("");
 }
 async function load(){
   try{

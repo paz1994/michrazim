@@ -131,7 +131,7 @@ def src_generic(url, name, publisher):
 
 SOURCES = [
     ("gov", "מערכת המכרזים הממשלתית (משרדים ובתי חולים ממשלתיים)", src_gov),
-    ("clalit", "כללית – בינוי, תשתיות ונכסים", src_clalit),
+    ("clalit", "כללית – בינוי, תשתיות ונכסים", src_clalit),  # url kept for the manual link below
     ("maccabi", "מכבי – מכרזים ורכש", src_maccabi),
 ]
 # Extra sites get added here as dedicated parsers are written (see sources_todo.md).
@@ -171,6 +171,9 @@ def main():
                         st["title"] = page.title()
                         st["html_len"] = len(page.content())
                         st["sample"] = page.inner_text("body")[:4000]
+                        if st["html_len"] < 3000:
+                            st["ok"] = False
+                            st["error"] = "האתר חוסם גישה אוטומטית – לבדוק ידנית בקישור"
                     except Exception:
                         pass
                 status.append(st)
