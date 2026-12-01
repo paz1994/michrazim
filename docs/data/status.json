@@ -1,0 +1,40 @@
+{
+ "updated": "2026-12-01T16:31+02:00",
+ "sources": [
+  {
+   "key": "gov",
+   "name": "מערכת המכרזים הממשלתית (משרדים ובתי חולים ממשלתיים)",
+   "ok": true,
+   "found": 470,
+   "seconds": 37.9
+  },
+  {
+   "key": "clalit",
+   "name": "כללית – בינוי, תשתיות ונכסים",
+   "ok": true,
+   "found": 0,
+   "seconds": 3.2
+  },
+  {
+   "key": "maccabi",
+   "name": "מכבי – מכרזים ורכש",
+   "ok": true,
+   "found": 10,
+   "seconds": 7.4
+  },
+  {
+   "key": "leumit",
+   "name": "לאומית – מכרזים",
+   "ok": true,
+   "found": 0,
+   "seconds": 7.2
+  },
+  {
+   "key": "btl",
+   "name": "ביטוח לאומי – מכרזים",
+   "ok": true,
+   "found": 7,
+   "seconds": 8.2
+  }
+ ]
+}
