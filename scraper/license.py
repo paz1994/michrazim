@@ -53,6 +53,19 @@ def find_requirements(text: str):
                     snippet = t[a:min(b if b != -1 else len(t), m.end() + 60)].strip()
         if reqs:
             break
+    if not reqs:  # PDFs with scrambled bidi order, e.g. ".1 בסיווג כספי ג100- בענף ראשי"
+        for line in t.splitlines():
+            if not re.search(r"סיווג", line) or not re.search(r"ענף|קבלן|פנקס", line + t[t.find(line) - 200:t.find(line)]):
+                continue
+            m = re.search(r"([אבג])\s*['׳]?\s*[-–]?\s*(\d{3})\s*[-–]", line) or re.search(r"(\d{3})\s*[-–]?\s*([אבג])(?!\s*['׳]?\s*[-–]?\s*\d)", line)
+            if not m:
+                continue
+            letter, branch = (m.group(1), m.group(2)) if m.group(1).isalpha() else (m.group(2), m.group(1))
+            d = re.search(r"^\s*\.?([1-5])(?!\d)", line) or re.search(r"[-–]\s*([1-5])(?!\d)", line[m.end():]) or re.search(r"(?<!\d)([1-5])\s*$", line)
+            if d and 100 <= int(branch) <= 499 and (letter + d.group(1)) in GRADES:
+                reqs.append({"branch": branch, "grade": letter + d.group(1)})
+                snippet = line.strip()[:200]
+                break
     none = bool(RX_NONE.search(t)) and not reqs
     if not reqs and not none:
         return {"reqs": [], "none": False, "registry": bool(RX_REGISTRY.search(t)), "snippet": ""}

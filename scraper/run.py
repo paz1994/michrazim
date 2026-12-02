@@ -214,10 +214,7 @@ def doc_info(ctx, t):
                     continue
                 txt = pdf_text(body)
                 dbg["text_len"] = len(txt)
-                i = txt.find("סיווג")
-                if i < 0:
-                    i = txt.find("גוויס")
-                dbg["ctx"] = txt[max(0, i - 150): i + 150] if i >= 0 else txt[:300]
+                dbg["ctx"] = [txt[max(0, m.start() - 120): m.start() + 160] for m in re.finditer(r"סיווג|גוויס|ענף", txt)][:5]
                 if not info["license"]:
                     lic = find_requirements(txt)
                     if _good(lic):

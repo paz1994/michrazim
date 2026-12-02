@@ -29,7 +29,7 @@ def deadline_in(text: str):
 def parse_items(rows, src_url):
     out = []
     for r in rows:
-        title = re.split(r"\s(?:תאריך פרסום|מספר מכרז|ניתן להגיש|מועד אחרון|סטטוס המכרז|לפרטים נוספים)", r["title"])[0].strip()
+        title = re.split(r"\s(?:תאריך פרסום|תאריך עדכון|מספר מכרז|ניתן להגיש|מועד אחרון|סטטוס המכרז|לפרטים נוספים)", r["title"])[0].strip()
         if not TITLE_OK.search(title):
             continue
         dl, tm = (to_iso(r["deadline_hint"]), time_of(r["deadline_hint"])) if r.get("deadline_hint") else deadline_in(r["text"])
@@ -86,6 +86,13 @@ def scrape_city(page, key, name, urls, max_follow=15):
                     it["tour_mandatory"] = tour.get("mandatory")
         except Exception:
             continue
+    # same tender listed twice (card + link): keep the copy that has a deadline
+    best = {}
+    for it in items:
+        k = it["number"] or it["title"]
+        if k not in best or (not best[k]["deadline"] and it["deadline"]):
+            best[k] = it
+    items = list(best.values())
     out = []
     for it in items:
         it.pop("_text", None)
