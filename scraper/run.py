@@ -141,6 +141,8 @@ MUNI_CFG = load_config()
 for _k, _n, _urls in MUNI_CFG["auto"]:
     SOURCES.append(("muni-" + _k, ("עיריית " if not _n.startswith(("החברה", "מועצה")) else "") + _n,
                     (lambda k, n, u: (lambda page: scrape_city(page, k, n, u)))(_k, _n, _urls)))
+for _k, _n, _urls, _city in MUNI_CFG.get("bodies", []):
+    SOURCES.append((_k, _n, (lambda k, n, u, c: (lambda page: scrape_city(page, k, n, u, city=c, kind="גוף")))(_k, _n, _urls, _city)))
 # Extra sites get added here as dedicated parsers are written.
 for key, name, url, pub in json.loads((pathlib.Path(__file__).parent / "generic_sources.json").read_text(encoding="utf-8")):
     SOURCES.append((key, name, src_generic(url, name, pub)))

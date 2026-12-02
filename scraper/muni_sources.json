@@ -193,6 +193,34 @@
   [
    "תל מונד",
    "https://www.tel-mond.muni.il/"
+  ],
+  [
+   "נתיבי ישראל",
+   "https://www.iroads.co.il/"
+  ],
+  [
+   "רכבת ישראל",
+   "https://www.rail.co.il/"
+  ],
+  [
+   "נת\"ע",
+   "https://www.nta.co.il/"
+  ],
+  [
+   "מקורות",
+   "https://www.mekorot.co.il/"
+  ],
+  [
+   "עמידר",
+   "https://www.amidar.co.il/"
+  ],
+  [
+   "חלמיש",
+   "https://www.halamish.co.il/"
+  ],
+  [
+   "כללית – בינוי",
+   "https://www.clalit.co.il/he/info/tenders/Pages/public_binui.aspx"
   ]
  ],
  "local": [],
@@ -230,6 +258,87 @@
   "raanana",
   "shoham",
   "tel-mond",
-  "rosh-haayin"
+  "rosh-haayin",
+  "b-iroads",
+  "b-rail",
+  "b-nta",
+  "b-mekorot",
+  "b-post",
+  "b-amidar",
+  "b-halamish"
+ ],
+ "bodies": [
+  [
+   "b-iaa",
+   "רשות שדות התעופה",
+   [
+    "https://www.iaa.gov.il/tenders-and-contracts/active-tenders/"
+   ],
+   "נתב\"ג"
+  ],
+  [
+   "b-ahuzot",
+   "אחוזות החוף",
+   [
+    "https://www.ahuzot.co.il/Tenders/"
+   ],
+   "תל אביב"
+  ],
+  [
+   "b-tau",
+   "אוניברסיטת תל אביב",
+   [
+    "https://tenders.tau.ac.il/"
+   ],
+   "תל אביב"
+  ],
+  [
+   "b-biu",
+   "אוניברסיטת בר-אילן",
+   [
+    "https://tiful.biu.ac.il/michrazim"
+   ],
+   "רמת גן"
+  ],
+  [
+   "b-weizmann",
+   "מכון ויצמן",
+   [
+    "https://www.weizmann.ac.il/michrazim/"
+   ],
+   "רחובות"
+  ],
+  [
+   "b-iaa-antiq",
+   "רשות העתיקות",
+   [
+    "https://www.iaa.org.il/page/bidding"
+   ],
+   null
+  ],
+  [
+   "b-parks",
+   "רשות הטבע והגנים",
+   [
+    "https://www.parks.org.il/tenders/"
+   ],
+   null
+  ],
+  [
+   "b-mei-netanya",
+   "מי נתניה",
+   [
+    "https://www.mei-netanya.co.il/template/default.aspx?PageId=54&CatId=7"
+   ],
+   "נתניה"
+  ],
+  [
+   "b-mei-raanana",
+   "מי רעננה",
+   [
+    "https://mei-raanana.co.il/info/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+   ],
+   "רעננה"
+  ]
  ]
 }

@@ -2,9 +2,10 @@
 import json
 import pathlib
 import re
+from datetime import datetime
 
 from parsers import to_iso, time_of
-from license import find_tour
+from license import find_tour, pdf_text
 
 HERE = pathlib.Path(__file__).parent
 MUNI_JS = (HERE / "js" / "muni.js").read_text(encoding="utf-8")
@@ -48,7 +49,7 @@ def parse_items(rows, src_url):
     return out
 
 
-def scrape_city(page, key, name, urls, max_follow=15):
+def scrape_city(page, key, name, urls, max_follow=15, city=None, kind="עירייה"):
     """Collects open tenders for one city. Follows item links when the list itself has no deadline."""
     items, seen = [], set()
     for u in urls:
@@ -63,18 +64,50 @@ def scrape_city(page, key, name, urls, max_follow=15):
                 continue
             seen.add(it["title"])
             items.append(it)
+    # landing page with no list? follow its "רשימת המכרזים" / "מכרזים פומביים" link (up to 2 hops)
+    hops = 0
+    while not items and hops < 2:
+        hops += 1
+        link = page.evaluate("""() => {
+            const ok = /רשימת (?:ה)?מכרזים|מכרזים פומביים|מכרזים פתוחים|מכרזים פעילים|^מכרזים\\|?$|^פומביים$/;
+            const bad = /דרוש|כוח אדם|כ"א|ארכיון|סגורים|תוצאות|פטור/;
+            for (const a of document.querySelectorAll('main a[href], article a[href], #content a[href], .content a[href], a[href]')) {
+                const t = (a.innerText || '').replace(/[>»\\s]+/g, ' ').trim();
+                if (ok.test(t) && !bad.test(t) && a.href.startsWith('http') && a.href.split('#')[0] !== location.href.split('#')[0]) return a.href;
+            }
+            return null;
+        }""")
+        if not link:
+            break
+        page.goto(link, wait_until="domcontentloaded", timeout=60000)
+        try:
+            page.wait_for_load_state("networkidle", timeout=12000)
+        except Exception:
+            pass
+        page.wait_for_timeout(1500)
+        for it in parse_items(page.evaluate(MUNI_JS), page.url):
+            if it["title"] not in seen:
+                seen.add(it["title"])
+                items.append(it)
     followed = 0
     for it in items:
         if it["deadline"] or followed >= max_follow:
             continue
         href = it["url"]
-        if not href or href.lower().split("?")[0].endswith((".pdf", ".doc", ".docx")) or href.split("#")[0] in [u.split("#")[0] for u in urls]:
+        if not href or href.split("#")[0] in [u.split("#")[0] for u in urls]:
             continue
         try:
             followed += 1
-            page.goto(href, wait_until="domcontentloaded", timeout=45000)
-            page.wait_for_timeout(1200)
-            txt = page.inner_text("body")
+            if href.lower().split("?")[0].endswith((".doc", ".docx")):
+                continue
+            r = page.context.request.get(href, timeout=45000)
+            body = r.body() if r.ok else b""
+            if body.startswith(b"%PDF"):
+                txt = pdf_text(body, max_pages=6)
+            else:
+                page.goto(href, wait_until="domcontentloaded", timeout=45000)
+                page.wait_for_timeout(1200)
+                txt = page.inner_text("body")
             dl, tm = deadline_in(txt)
             if dl:
                 it["deadline"], it["deadline_time"] = dl, tm
@@ -96,9 +129,14 @@ def scrape_city(page, key, name, urls, max_follow=15):
     out = []
     for it in items:
         it.pop("_text", None)
-        it.update({"source": "muni-" + key, "source_name": f"עיריית {name}" if not name.startswith(("מועצה", "החברה")) else name,
-                   "publisher": name, "location": name})
+        label = (f"עיריית {name}" if kind == "עירייה" and not name.startswith(("מועצה", "החברה")) else name)
+        it.update({"source": "muni-" + key, "source_name": label, "publisher": name, "location": city or name})
         if not it["deadline"]:
+            # old tenders without a date stay off the list: keep only ones numbered this year / last year's end
+            yrs = [int(y) for y in re.findall(r"(?<!\d)(20\d\d)(?!\d)", it["title"] + " " + (it.get("number") or ""))]
+            yrs += [2000 + int(y) for y in re.findall(r"/(\d\d)(?!\d)", it.get("number") or "")]
+            if yrs and max(yrs) < datetime.now().year:
+                continue
             it["note"] = "לא נמצא מועד הגשה – לבדוק באתר"
         out.append(it)
     return out
