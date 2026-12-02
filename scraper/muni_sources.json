@@ -1,48 +1,235 @@
 {
  "auto": [
-  ["azor", "אזור", ["https://www.azor.muni.il/bids/"]],
-  ["yehud", "יהוד-מונוסון", ["https://yehud-monosson.muni.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%95%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d/"]],
-  ["modiin", "מודיעין-מכבים-רעות", ["https://www.modiin.muni.il/ModiinWebSite/ChannelArticle.aspx?PageID=487_468"]],
-  ["kadima-zoran", "קדימה-צורן", ["https://www.kadima-zoran.muni.il/tender-category/%d7%9e%d7%9b%d7%a8%d7%96%d7%99-%d7%a8%d7%9b%d7%a9/"]],
-  ["kiryat-ekron", "קריית עקרון", ["https://kiryat-ekron.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"]],
-  ["rosh-haayin-ec", "החברה הכלכלית ראש העין", ["https://www.rosh-haayin.com/auctions/?status=%D7%A4%D7%A2%D7%99%D7%9C"]],
-  ["ramat-hasharon", "רמת השרון", ["https://ramat-hasharon.muni.il/all-tenders/"]],
-  ["tel-aviv", "תל אביב-יפו", ["https://www.tel-aviv.gov.il/AuctionAndCareers/Pages/Service.aspx"]]
+  [
+   "azor",
+   "אזור",
+   [
+    "https://www.azor.muni.il/bids/"
+   ]
+  ],
+  [
+   "yehud",
+   "יהוד-מונוסון",
+   [
+    "https://yehud-monosson.muni.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%95%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d/"
+   ]
+  ],
+  [
+   "modiin",
+   "מודיעין-מכבים-רעות",
+   [
+    "https://www.modiin.muni.il/ModiinWebSite/ChannelArticle.aspx?PageID=487_468"
+   ]
+  ],
+  [
+   "kadima-zoran",
+   "קדימה-צורן",
+   [
+    "https://www.kadima-zoran.muni.il/tender-category/%d7%9e%d7%9b%d7%a8%d7%96%d7%99-%d7%a8%d7%9b%d7%a9/"
+   ]
+  ],
+  [
+   "kiryat-ekron",
+   "קריית עקרון",
+   [
+    "https://kiryat-ekron.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ]
+  ],
+  [
+   "rosh-haayin-ec",
+   "החברה הכלכלית ראש העין",
+   [
+    "https://www.rosh-haayin.com/auctions/?status=%D7%A4%D7%A2%D7%99%D7%9C"
+   ]
+  ],
+  [
+   "ramat-hasharon",
+   "רמת השרון",
+   [
+    "https://ramat-hasharon.muni.il/all-tenders/"
+   ]
+  ],
+  [
+   "tel-aviv",
+   "תל אביב-יפו",
+   [
+    "https://www.tel-aviv.gov.il/AuctionAndCareers/Pages/Service.aspx"
+   ]
+  ]
  ],
  "manual": [
-  ["אבן יהודה", "https://www.even-yehuda.muni.il/"],
-  ["אור יהודה", "https://www.oryehuda.muni.il/"],
-  ["אור עקיבא", "https://www.oraqiva.muni.il/"],
-  ["אלעד", "https://www.elad.muni.il/"],
-  ["באר יעקב", "https://www.google.com/search?q=%D7%9E%D7%95%D7%A2%D7%A6%D7%94+%D7%91%D7%90%D7%A8+%D7%99%D7%A2%D7%A7%D7%91+%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"],
-  ["בני ברק", "https://www.bnei-brak.muni.il/"],
-  ["בת ים", "https://www.bat-yam.muni.il/"],
-  ["גבעת שמואל", "https://www.givat-shmuel.muni.il/"],
-  ["גבעתיים", "https://www.givatayim.muni.il/"],
-  ["גדרה", "https://www.gedera.muni.il/"],
-  ["גן יבנה", "https://www.ganyavne.muni.il/"],
-  ["הוד השרון", "https://www.hod-hasharon.muni.il/"],
-  ["הרצליה", "https://www.herzliya.muni.il/"],
-  ["חדרה", "https://www.hadera.muni.il/"],
-  ["חולון", "https://www.holon.muni.il/"],
-  ["יבנה", "https://www.yavne.muni.il/"],
-  ["כוכב יאיר-צור יגאל", "https://www.google.com/search?q=%D7%9B%D7%95%D7%9B%D7%91+%D7%99%D7%90%D7%99%D7%A8+%D7%A6%D7%95%D7%A8+%D7%99%D7%92%D7%90%D7%9C+%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"],
-  ["כפר יונה", "https://www.kfar-yona.muni.il/"],
-  ["כפר סבא", "https://www.kfar-saba.muni.il/"],
-  ["לוד", "https://www.lod.muni.il/"],
-  ["מזכרת בתיה", "https://www.mazkeret-batya.muni.il/"],
-  ["נס ציונה", "https://www.ness-ziona.muni.il/"],
-  ["נתניה", "https://www.netanya.muni.il/"],
-  ["פרדס חנה-כרכור", "https://www.google.com/search?q=%D7%A4%D7%A8%D7%93%D7%A1+%D7%97%D7%A0%D7%94+%D7%9B%D7%A8%D7%9B%D7%95%D7%A8+%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"],
-  ["פתח תקווה", "https://www.petah-tikva.muni.il/"],
-  ["קריית אונו", "https://www.kiryatono.muni.il/"],
-  ["ראש העין (עירייה)", "https://www.rosh-haayin.muni.il/"],
-  ["ראשון לציון", "https://www.rishonlezion.muni.il/"],
-  ["רחובות", "https://www.rehovot.muni.il/"],
-  ["רמלה", "https://www.ramle.org.il/"],
-  ["רמת גן", "https://www.ramat-gan.muni.il/"],
-  ["רעננה", "https://www.raanana.muni.il/"],
-  ["שוהם", "https://www.shoham.muni.il/"],
-  ["תל מונד", "https://www.tel-mond.muni.il/"]
+  [
+   "אבן יהודה",
+   "https://www.even-yehuda.muni.il/"
+  ],
+  [
+   "אור יהודה",
+   "https://www.oryehuda.muni.il/"
+  ],
+  [
+   "אור עקיבא",
+   "https://www.oraqiva.muni.il/"
+  ],
+  [
+   "אלעד",
+   "https://www.elad.muni.il/"
+  ],
+  [
+   "באר יעקב",
+   "https://www.google.com/search?q=%D7%9E%D7%95%D7%A2%D7%A6%D7%94+%D7%91%D7%90%D7%A8+%D7%99%D7%A2%D7%A7%D7%91+%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
+  ],
+  [
+   "בני ברק",
+   "https://www.bnei-brak.muni.il/"
+  ],
+  [
+   "בת ים",
+   "https://www.bat-yam.muni.il/"
+  ],
+  [
+   "גבעת שמואל",
+   "https://www.givat-shmuel.muni.il/"
+  ],
+  [
+   "גבעתיים",
+   "https://www.givatayim.muni.il/"
+  ],
+  [
+   "גדרה",
+   "https://www.gedera.muni.il/"
+  ],
+  [
+   "גן יבנה",
+   "https://www.ganyavne.muni.il/"
+  ],
+  [
+   "הוד השרון",
+   "https://www.hod-hasharon.muni.il/"
+  ],
+  [
+   "הרצליה",
+   "https://www.herzliya.muni.il/"
+  ],
+  [
+   "חדרה",
+   "https://www.hadera.muni.il/"
+  ],
+  [
+   "חולון",
+   "https://www.holon.muni.il/"
+  ],
+  [
+   "יבנה",
+   "https://www.yavne.muni.il/"
+  ],
+  [
+   "כוכב יאיר-צור יגאל",
+   "https://www.google.com/search?q=%D7%9B%D7%95%D7%9B%D7%91+%D7%99%D7%90%D7%99%D7%A8+%D7%A6%D7%95%D7%A8+%D7%99%D7%92%D7%90%D7%9C+%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
+  ],
+  [
+   "כפר יונה",
+   "https://www.kfar-yona.muni.il/"
+  ],
+  [
+   "כפר סבא",
+   "https://www.kfar-saba.muni.il/"
+  ],
+  [
+   "לוד",
+   "https://www.lod.muni.il/"
+  ],
+  [
+   "מזכרת בתיה",
+   "https://www.mazkeret-batya.muni.il/"
+  ],
+  [
+   "נס ציונה",
+   "https://www.ness-ziona.muni.il/"
+  ],
+  [
+   "נתניה",
+   "https://www.netanya.muni.il/"
+  ],
+  [
+   "פרדס חנה-כרכור",
+   "https://www.google.com/search?q=%D7%A4%D7%A8%D7%93%D7%A1+%D7%97%D7%A0%D7%94+%D7%9B%D7%A8%D7%9B%D7%95%D7%A8+%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
+  ],
+  [
+   "פתח תקווה",
+   "https://www.petah-tikva.muni.il/"
+  ],
+  [
+   "קריית אונו",
+   "https://www.kiryatono.muni.il/"
+  ],
+  [
+   "ראש העין (עירייה)",
+   "https://www.rosh-haayin.muni.il/"
+  ],
+  [
+   "ראשון לציון",
+   "https://www.rishonlezion.muni.il/"
+  ],
+  [
+   "רחובות",
+   "https://www.rehovot.muni.il/"
+  ],
+  [
+   "רמלה",
+   "https://www.ramle.org.il/"
+  ],
+  [
+   "רמת גן",
+   "https://www.ramat-gan.muni.il/"
+  ],
+  [
+   "רעננה",
+   "https://www.raanana.muni.il/"
+  ],
+  [
+   "שוהם",
+   "https://www.shoham.muni.il/"
+  ],
+  [
+   "תל מונד",
+   "https://www.tel-mond.muni.il/"
+  ]
+ ],
+ "local": [],
+ "probe_local": [
+  "even-yehuda",
+  "or-yehuda",
+  "or-akiva",
+  "elad",
+  "beer-yaakov",
+  "bnei-brak",
+  "bat-yam",
+  "givat-shmuel",
+  "givatayim",
+  "gedera",
+  "gan-yavne",
+  "hod-hasharon",
+  "herzliya",
+  "hadera",
+  "holon",
+  "yavne",
+  "kochav-yair",
+  "kfar-yona",
+  "kfar-saba",
+  "lod",
+  "mazkeret-batya",
+  "ness-ziona",
+  "netanya",
+  "pardes-hanna",
+  "petah-tikva",
+  "kiryat-ono",
+  "rishon",
+  "rehovot",
+  "ramla",
+  "ramat-gan",
+  "raanana",
+  "shoham",
+  "tel-mond",
+  "rosh-haayin"
  ]
 }

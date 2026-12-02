@@ -1,0 +1,37 @@
+name: עיריות מהמחשב
+
+# Runs on the self-hosted runner (Israeli IP) for municipal sites that block GitHub's servers.
+# If the machine is off, the run waits in the queue and starts when it comes back online.
+on:
+  schedule:
+    - cron: "47 2 * * *"      # every day ~04:47 Israel time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scraper/muni_sources.json", ".github/workflows/local.yml", "scraper/local.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: local
+  cancel-in-progress: false
+
+jobs:
+  local:
+    runs-on: [self-hosted, Windows]
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m pip install --quiet playwright==1.48.0 pypdf==5.1.0
+          python -m playwright install chromium
+      - name: Collect blocked municipalities
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONIOENCODING: utf-8
+        run: python scraper/local.py

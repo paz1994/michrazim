@@ -330,6 +330,20 @@ def main():
             finally:
                 page.close()
 
+        # municipalities collected on the self-hosted runner in Israel (see local.yml)
+        try:
+            loc = json.loads((OUT / "muni_local.json").read_text(encoding="utf-8"))
+            age = datetime.now(IL) - datetime.fromisoformat(loc["updated"])
+            if age.days <= 3:
+                all_items.extend(loc.get("tenders", []))
+            for st in loc.get("status", []):
+                st["name"] += f" (מהמחשב, {loc['updated'][:10]})"
+                status.append(st)
+        except FileNotFoundError:
+            pass
+        except Exception as e:
+            print("muni_local:", e, file=sys.stderr)
+
         now = datetime.now(IL).isoformat(timespec="minutes")
         tenders = tag(all_items, prev, now)
         enrich_licenses(ctx, tenders, status)
