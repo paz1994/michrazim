@@ -71,6 +71,9 @@ details.sources summary{cursor:pointer;font-weight:600}
 .srcrow:last-child{border:0}
 .ok{color:var(--ok)} .bad{color:var(--warn)}
 .err{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.manual{display:flex;flex-wrap:wrap;gap:8px;padding-top:8px}
+.manual a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--accent);text-decoration:none;font-size:14px}
+.manual a:hover{border-color:var(--accent)}
 fieldset.lic{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:10px 14px 12px;margin:0;display:flex;gap:10px;flex-wrap:wrap;align-items:end}
 fieldset.lic legend{font-weight:600;padding:0 6px}
 fieldset.lic label{flex:1 1 140px;min-width:0}
@@ -152,6 +155,9 @@ fieldset.lic label{flex:1 1 140px;min-width:0}
   <p class="summary" id="summary"></p>
   <div class="list" id="list"></div>
   <details class="sources" id="sources"><summary id="srcSummary">מקורות</summary><div id="srcList"></div></details>
+  <details class="sources" id="manualBox" hidden><summary id="manualSummary">עיריות לבדיקה ידנית</summary>
+    <p class="hint">האתרים של העיריות האלה חוסמים סריקה אוטומטית מחוץ לישראל. קליק פותח את אתר העירייה.</p>
+    <div class="manual" id="manualList"></div></details>
 </div></main>
 
 <script>
@@ -256,6 +262,7 @@ async function load(){
     [...new Set(DATA.flatMap(x=>(x.license&&x.license.reqs||[]).map(r=>r.branch)))].sort().forEach(b=>{if(!known.has(b)){known.add(b);$("branch").insertAdjacentHTML("beforeend",`<option value="${b}">${b}</option>`)}});
     [...new Set(DATA.map(x=>x.source_name))].forEach(n=>$("source").insertAdjacentHTML("beforeend",`<option>${esc(n)}</option>`));
     if(s) renderSources(s);
+    if(s&&s.manual&&s.manual.length){$("manualBox").hidden=false;$("manualSummary").textContent=`עיריות לבדיקה ידנית (${s.manual.length})`;$("manualList").innerHTML=s.manual.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}
   }catch(e){$("updated").textContent="הנתונים עוד לא נאספו"}
   render();
 }

@@ -20,6 +20,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from classify import area_of, kind_of  # noqa: E402
 from parsers import parse_clalit, parse_maccabi, time_of, to_iso  # noqa: E402
 from license import find_requirements, find_tour, pdf_text  # noqa: E402
+from muni import load_config, scrape_city  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 JS = pathlib.Path(__file__).parent / "js"
@@ -136,7 +137,11 @@ SOURCES = [
     ("clalit", "כללית – בינוי, תשתיות ונכסים", src_clalit),  # url kept for the manual link below
     ("maccabi", "מכבי – מכרזים ורכש", src_maccabi),
 ]
-# Extra sites get added here as dedicated parsers are written (see sources_todo.md).
+MUNI_CFG = load_config()
+for _k, _n, _urls in MUNI_CFG["auto"]:
+    SOURCES.append(("muni-" + _k, ("עיריית " if not _n.startswith(("החברה", "מועצה")) else "") + _n,
+                    (lambda k, n, u: (lambda page: scrape_city(page, k, n, u)))(_k, _n, _urls)))
+# Extra sites get added here as dedicated parsers are written.
 for key, name, url, pub in json.loads((pathlib.Path(__file__).parent / "generic_sources.json").read_text(encoding="utf-8")):
     SOURCES.append((key, name, src_generic(url, name, pub)))
 
@@ -340,7 +345,7 @@ def main():
     (OUT / "tenders.json").write_text(json.dumps(
         {"updated": now, "count": len(tenders), "tenders": tenders}, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "status.json").write_text(json.dumps(
-        {"updated": now, "sources": status}, ensure_ascii=False, indent=1), encoding="utf-8")
+        {"updated": now, "sources": status, "manual": MUNI_CFG["manual"]}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False, indent=1))
 
 
