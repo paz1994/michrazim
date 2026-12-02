@@ -17,7 +17,7 @@ from datetime import date, datetime, timezone, timedelta
 from playwright.sync_api import sync_playwright
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from classify import area_of, kind_of  # noqa: E402
+from classify import area_of, is_job, kind_of  # noqa: E402
 from parsers import parse_clalit, parse_maccabi, time_of, to_iso  # noqa: E402
 from license import find_requirements, find_tour, pdf_text  # noqa: E402
 from muni import load_config, scrape_city  # noqa: E402
@@ -156,6 +156,10 @@ def tag(all_items, prev, now):
             continue
         if r.get("status") in ("סגור", "מבוטל", "חלף מועד הגשה"):
             continue
+        if is_job(r.get("title")):
+            continue
+        if r.get("deadline") and r["deadline"] > (TODAY + timedelta(days=1100)).isoformat():
+            r["deadline"], r["deadline_time"] = None, ""   # placeholder dates like 01/01/2099
         r["id"] = uid(r["source"], r.get("number"), r["title"])
         r["kind"] = kind_of(r["title"])
         r["area"], r["in_area"] = area_of(r["title"], r.get("publisher", ""), r.get("location", ""))

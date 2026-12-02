@@ -84,3 +84,17 @@ def area_of(*texts: str):
     if m:
         return m.group("place"), False
     return "ארצי / לא צוין", None
+
+
+# ---- job postings (מכרזי כוח אדם) – not tenders for contractors, dropped entirely
+JOB = re.compile(
+    r"(?<![א-ת])[א-ת]{2,}[/.]\s?(?:ת|ית|ה)(?![א-ת])"   # רכז/ת, מנהל.ת, סגן/ית, מזכיר/ה
+    r"|[א-ת]{2,}/ה(?![א-ת])\s*(?:ל|ב|$)"            # מזכיר/ה
+    r"|מכרז\s*(?:פנימי|חיצוני)|פנימי\s*/\s*פומבי|פומבי\s*/\s*פנימי"
+    r"|(?<![א-ת])(?:משרה|משרות|כוח\s*אדם|כח\s*אדם|כ\"א|גיוס\s*עובד)(?![א-ת])"
+    r"|(?<![א-ת])(?:דרושים|דרושות|דרוש/ה|דרוש)\s+(?!שותפים)"
+)
+
+
+def is_job(title: str) -> bool:
+    return bool(JOB.search(title or ""))

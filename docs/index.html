@@ -35,13 +35,15 @@ header .wrap{display:flex;align-items:center;gap:16px;padding-block:12px;flex-wr
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav button{background:transparent;border:0;color:inherit;padding:6px 12px;border-radius:6px;cursor:pointer;opacity:.85}
 nav button[aria-current="true"]{background:rgba(255,255,255,.18);opacity:1;font-weight:600}
-main .wrap{padding-block:20px 40px;display:grid;gap:14px}
+main .wrap{padding-block:20px 40px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+main .wrap>*,.list,.card,.side{min-width:0}
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
 .toolbar>label{flex:1 1 140px;min-width:0}
 .toolbar .grow{flex:3 1 260px}
 label.f{display:grid;gap:5px;font-size:13px;color:var(--muted);font-weight:500}
 input[type=search],select{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:9px 10px;color:var(--fg)}
 .summary{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;color:var(--muted);font-size:14px;margin:0}
+.summary button{background:none;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:2px 12px;cursor:pointer;font-size:13px}
 .summary b{font-family:var(--mono);color:var(--fg);font-size:18px;font-weight:500}
 .list{display:grid;gap:10px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start}
@@ -52,7 +54,8 @@ input[type=search],select{width:100%;background:var(--surface);border:1px solid 
 .ttl a{color:inherit;text-decoration:none}
 .ttl a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13px;color:var(--muted)}
-.tag{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 7px;white-space:nowrap}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 7px;white-space:nowrap;max-width:100%}
+@media (max-width:560px){.tag{white-space:normal}.due{white-space:normal}}
 .tag.area{border-color:var(--accent);color:var(--accent)}
 .tag.prof{border-style:dashed}
 .tag.new{background:var(--mark);color:var(--mark-fg);border-color:var(--mark);font-weight:600}
@@ -168,7 +171,8 @@ const today=new Date(); today.setHours(12,0,0,0);
 const days=iso=>iso?Math.round((new Date(iso+"T12:00:00")-today)/864e5):null;
 const dmy=iso=>{if(!iso)return"";const[y,m,d]=iso.split("-");return `${+d}.${+m}.${y.slice(2)}`};
 const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const isNew=t=>t.first_seen && (today-new Date(t.first_seen))/864e5<=7;
+let BASE=null;
+const isNew=t=>t.first_seen && BASE && new Date(t.first_seen)-BASE>12*36e5 && (today-new Date(t.first_seen))/864e5<=7;
 const GR=["א1","א2","ב1","ב2","ג1","ג2","ג3","ג4","ג5"];
 const BRN={"100":"בנייה","200":"כבישים ותשתיות"};
 // "yes" = I meet it, "no" = I don't, "free" = no classification needed, null = unknown
@@ -225,7 +229,15 @@ function rows(){
 function render(){
   $("savedCount").textContent=saved.size?`(${saved.size})`:"";
   const r=rows();
-  $("summary").innerHTML=`<span><b>${r.length}</b> מכרזים</span><span>מתוך ${DATA.length} פתוחים בכל המקורות</span>`;
+  const hidden=DATA.length-r.length;
+  $("summary").innerHTML=`<span><b>${r.length}</b> מכרזים מוצגים</span><span>מתוך ${DATA.length} פתוחים בכל המקורות${hidden&&view==="all"?` · ${hidden} מוסתרים בגלל הסינון`:""}</span>${hidden&&view==="all"?'<button type="button" id="showAll">הצג את כל המכרזים</button>':""}`;
+  const sa=$("showAll"); if(sa) sa.onclick=()=>{["kind","area","source","branch","licmode","tourf"].forEach(id=>$(id).value="");$("q").value="";["branch","licmode"].forEach(id=>store.set("mk_"+id,""));render()};
+  // counts next to the main choices, so it is clear what each filter hides
+  const cnt=(f)=>DATA.filter(f).length;
+  const lab={"ביצוע":`ביצוע עבודות (${cnt(t=>t.kind==="ביצוע")})`,"ביצוע+תכנון":`ביצוע + תכנון ופיקוח (${cnt(t=>t.kind!=="אחר")})`,"":`כל המכרזים (${DATA.length})`};
+  [...$("kind").options].forEach(o=>o.textContent=lab[o.value]);
+  const alab={"mine":`חדרה–גדרה + ארצי (${cnt(t=>t.in_area!==false)})`,"only":`רק חדרה–גדרה (${cnt(t=>t.in_area===true)})`,"":`כל הארץ (${DATA.length})`};
+  [...$("area").options].forEach(o=>o.textContent=alab[o.value]);
   $("list").innerHTML=r.length?r.map(t=>{
     const d=days(t.deadline);
     return `<article class="card">
@@ -245,7 +257,7 @@ function render(){
         <span class="due ${d!==null&&d<=7?"soon":""}">${t.deadline?(d===0?"הגשה היום":`עוד ${d} ימים`)+` · ${dmy(t.deadline)}${t.deadline_time?" "+t.deadline_time:""}`:"ללא מועד"}</span>
         <button class="star" data-s="${t.id}" aria-pressed="${saved.has(t.id)}" aria-label="שמור">${saved.has(t.id)?"★":"☆"}</button>
         <a class="open" href="${esc(t.url)}" target="_blank" rel="noopener">למסמכי המכרז ←</a>
-      </div></article>`}).join(""):`<div class="empty">${view==="saved"?"עוד לא שמרת מכרזים. לחץ על הכוכב כדי לשמור.":"אין מכרזים שמתאימים לסינון. נסה לשנות סוג עבודה או אזור."}</div>`;
+      </div></article>`}).join(""):`<div class="empty">${view==="saved"?"עוד לא שמרת מכרזים. לחץ על הכוכב כדי לשמור.":view==="new"?"אין מכרזים חדשים מהשבוע האחרון.":"אין מכרזים שמתאימים לסינון. לחץ על \"הצג את כל המכרזים\" למעלה."}</div>`;
 }
 function renderSources(st){
   const ok=st.sources.filter(s=>s.ok).length;
@@ -256,11 +268,14 @@ async function load(){
   try{
     const [t,s]=await Promise.all([fetch("data/tenders.json",{cache:"no-store"}).then(r=>r.json()),fetch("data/status.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>null)]);
     DATA=t.tenders||[];
+    BASE=DATA.reduce((m,x)=>x.first_seen&&(!m||new Date(x.first_seen)<m)?new Date(x.first_seen):m,null);
     const u=new Date(t.updated);
     $("updated").textContent="עודכן "+u.toLocaleString("he-IL",{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"});
     const known=new Set(["100","200"]);
     [...new Set(DATA.flatMap(x=>(x.license&&x.license.reqs||[]).map(r=>r.branch)))].sort().forEach(b=>{if(!known.has(b)){known.add(b);$("branch").insertAdjacentHTML("beforeend",`<option value="${b}">${b}</option>`)}});
-    [...new Set(DATA.map(x=>x.source_name))].forEach(n=>$("source").insertAdjacentHTML("beforeend",`<option>${esc(n)}</option>`));
+    const sc={};DATA.forEach(x=>sc[x.source_name]=(sc[x.source_name]||0)+1);
+    Object.keys(sc).sort((a,b)=>sc[b]-sc[a]).forEach(n=>$("source").insertAdjacentHTML("beforeend",`<option value="${esc(n)}">${esc(n)} (${sc[n]})</option>`));
+    const sb=store.get("mk_branch",null); if(sb) $("branch").value=sb;
     if(s) renderSources(s);
     if(s&&s.manual&&s.manual.length){$("manualBox").hidden=false;$("manualSummary").textContent=`עיריות לבדיקה ידנית (${s.manual.length})`;$("manualList").innerHTML=s.manual.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}
   }catch(e){$("updated").textContent="הנתונים עוד לא נאספו"}
