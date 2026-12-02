@@ -1,0 +1,61 @@
+{
+ "5609fc05b0fb": {
+  "reqs": [],
+  "none": false,
+  "registry": true,
+  "snippet": ""
+ },
+ "880068fc5a1e": {
+  "reqs": [],
+  "none": false,
+  "registry": false,
+  "snippet": ""
+ },
+ "6a7d20476438": {
+  "reqs": [],
+  "none": false,
+  "registry": true,
+  "snippet": ""
+ },
+ "e41a3a674afe": {
+  "reqs": [],
+  "none": false,
+  "registry": false,
+  "snippet": ""
+ },
+ "3c7682997740": {
+  "reqs": [
+   {
+    "branch": "100",
+    "grade": "ג1"
+   }
+  ],
+  "none": false,
+  "snippet": "ענף 100 (ענף בנייה ראשי) קבוצת סיווג ג, סוג 1 לפחות",
+  "from": "23/11/2026 08:57"
+ },
+ "1991f354530d": {
+  "reqs": [],
+  "none": false,
+  "registry": false,
+  "snippet": ""
+ },
+ "a920360352e0": {
+  "reqs": [],
+  "none": false,
+  "registry": false,
+  "snippet": ""
+ },
+ "1369f7e26f83": {
+  "reqs": [],
+  "none": false,
+  "registry": false,
+  "snippet": ""
+ },
+ "567af830f57f": {
+  "reqs": [],
+  "none": false,
+  "registry": true,
+  "snippet": ""
+ }
+}

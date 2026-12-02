@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:30+02:00",
+ "updated": "2026-12-02T13:38+02:00",
  "count": 214,
  "tenders": [
   {
@@ -72,7 +72,13 @@
    "kind": "ביצוע",
    "area": "מזור",
    "in_area": false,
-   "first_seen": "2026-12-01T16:31+02:00"
+   "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [],
+    "none": false,
+    "registry": true,
+    "snippet": ""
+   }
   },
   {
    "title": "בקשה להצעת מחיר לרכישת מכשירי ביופידבק למכוני הפיזיותרפיה",
@@ -1255,7 +1261,13 @@
    "kind": "ביצוע",
    "area": "חדרה",
    "in_area": true,
-   "first_seen": "2026-12-01T16:31+02:00"
+   "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [],
+    "none": false,
+    "registry": true,
+    "snippet": ""
+   }
   },
   {
    "source": "gov",
@@ -1794,7 +1806,13 @@
    "kind": "ביצוע",
    "area": "אשדוד",
    "in_area": false,
-   "first_seen": "2026-12-01T16:31+02:00"
+   "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [],
+    "none": false,
+    "registry": true,
+    "snippet": ""
+   }
   },
   {
    "source": "gov",
@@ -1812,7 +1830,13 @@
    "kind": "ביצוע",
    "area": "באר יעקב",
    "in_area": true,
-   "first_seen": "2026-12-01T16:31+02:00"
+   "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [],
+    "none": false,
+    "registry": false,
+    "snippet": ""
+   }
   },
   {
    "source": "gov",
@@ -1830,7 +1854,18 @@
    "kind": "ביצוע",
    "area": "תל אביב-יפו",
    "in_area": true,
-   "first_seen": "2026-12-01T16:31+02:00"
+   "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [
+     {
+      "branch": "100",
+      "grade": "ג1"
+     }
+    ],
+    "none": false,
+    "snippet": "ענף 100 (ענף בנייה ראשי) קבוצת סיווג ג, סוג 1 לפחות",
+    "from": "23/11/2026 08:57"
+   }
   },
   {
    "source": "gov",
@@ -1920,7 +1955,13 @@
    "kind": "ביצוע",
    "area": "זיו",
    "in_area": false,
-   "first_seen": "2026-12-01T16:31+02:00"
+   "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [],
+    "none": false,
+    "registry": false,
+    "snippet": ""
+   }
   },
   {
    "source": "gov",
@@ -2170,7 +2211,13 @@
    "kind": "ביצוע",
    "area": "חולון",
    "in_area": true,
-   "first_seen": "2026-12-01T16:31+02:00"
+   "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [],
+    "none": false,
+    "registry": false,
+    "snippet": ""
+   }
   },
   {
    "source": "gov",
@@ -2386,7 +2433,13 @@
    "kind": "ביצוע",
    "area": "באר שבע",
    "in_area": false,
-   "first_seen": "2026-12-01T16:31+02:00"
+   "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [],
+    "none": false,
+    "registry": false,
+    "snippet": ""
+   }
   },
   {
    "source": "gov",
@@ -2494,7 +2547,13 @@
    "kind": "ביצוע",
    "area": "רמת גן",
    "in_area": true,
-   "first_seen": "2026-12-01T16:31+02:00"
+   "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [],
+    "none": false,
+    "registry": false,
+    "snippet": ""
+   }
   },
   {
    "source": "gov",
