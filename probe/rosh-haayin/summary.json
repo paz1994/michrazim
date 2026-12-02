@@ -1,0 +1,65 @@
+{
+ "key": "rosh-haayin",
+ "name": "ראש העין",
+ "tried": [
+  {
+   "url": "https://www.rosh-haayin.muni.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.rosh-haayin.muni.il/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "url": "https://www.rosh-haayin.com/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.rosh-haayin.com/",
+   "title": "ראשי - החברה הכלכלית ראש העין",
+   "text_len": 1383,
+   "html_len": 313501,
+   "date_count": 1,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.rosh-haayin.com/auctions/?status=%D7%A4%D7%A2%D7%99%D7%9C",
+   "title": "מכרזים - החברה הכלכלית ראש העין",
+   "text_len": 814,
+   "html_len": 253794,
+   "date_count": 1,
+   "michraz_count": 6,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.rosh-haayin.com/%d7%9e%d7%9b%d7%a8%d7%96-%d7%9c%d7%a7%d7%91%d7%9c%d7%a0%d7%99-%d7%9e%d7%a1%d7%92%d7%a8%d7%aa-%d7%91%d7%aa%d7%97%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%91%d7%99%d7%a0%d7%95%d7%99-%d7%91/",
+   "title": "מכרז לקבלני מסגרת בתחום תשתיות / בינוי בסיווגים שונים - החברה הכלכלית ראש העין",
+   "text_len": 1399,
+   "html_len": 237581,
+   "date_count": 9,
+   "michraz_count": 21,
+   "from_link": "מכרז לקבלני מסגרת בתחום תשתיות / בינוי בסיווגים שונים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.rosh-haayin.com/auctions/?status=%D7%A4%D7%A2%D7%99%D7%9C"
+  },
+  {
+   "text": "מכרז לקבלני מסגרת בתחום תשתיות / בינוי בסיווגים שונים",
+   "href": "https://www.rosh-haayin.com/%d7%9e%d7%9b%d7%a8%d7%96-%d7%9c%d7%a7%d7%91%d7%9c%d7%a0%d7%99-%d7%9e%d7%a1%d7%92%d7%a8%d7%aa-%d7%91%d7%aa%d7%97%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%91%d7%99%d7%a0%d7%95%d7%99-%d7%91/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "רכש ובינוי",
+   "href": "https://www.rosh-haayin.com/auctions/?category=%D7%A8%D7%9B%D7%A9%20%D7%95%D7%91%D7%99%D7%A0%D7%95%D7%99"
+  },
+  {
+   "text": "למידע נוסף",
+   "href": "https://www.rosh-haayin.com/tenders_for_contract/%d7%9e%d7%9b%d7%a8%d7%96-%d7%a4%d7%95%d7%9e%d7%91%d7%99-%d7%9e%d7%a1-09-26-%d7%9c%d7%94%d7%a4%d7%a2%d7%9c%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98-%d7%a8%d7%9b%d7%91-%d7%a9%d7%99%d7%aa%d7%95%d7%a4/"
+  }
+ ]
+}

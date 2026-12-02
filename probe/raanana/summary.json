@@ -1,0 +1,12 @@
+{
+ "key": "raanana",
+ "name": "רעננה",
+ "tried": [
+  {
+   "url": "https://www.raanana.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

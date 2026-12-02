@@ -1,0 +1,12 @@
+{
+ "key": "netanya",
+ "name": "נתניה",
+ "tried": [
+  {
+   "url": "https://www.netanya.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

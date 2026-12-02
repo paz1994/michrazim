@@ -1,0 +1,78 @@
+{
+ "key": "ramat-hasharon",
+ "name": "רמת השרון",
+ "tried": [
+  {
+   "url": "https://ramat-hasharon.muni.il/all-tenders/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://ramat-hasharon.muni.il/all-tenders/",
+   "title": "דרושים, מכרזים וקולות קוראים | Tenders - אתר עיריית רמת השרון",
+   "text_len": 2645,
+   "html_len": 430450,
+   "date_count": 0,
+   "michraz_count": 9
+  },
+  {
+   "n": 1,
+   "url": "https://www.paykal.co.il/ramat-hasharon/product/tender_rhasharon/",
+   "title": "Attention Required! | Cloudflare",
+   "text_len": 693,
+   "html_len": 5505,
+   "date_count": 0,
+   "michraz_count": 0,
+   "from_link": ""
+  },
+  {
+   "n": 2,
+   "url": "https://ramat-hasharon.muni.il/tenders/%d7%9e%d7%aa%d7%9f-%d7%a9%d7%a8%d7%95%d7%aa%d7%99-%d7%99%d7%a2%d7%95%d7%a5-%d7%91%d7%aa%d7%97%d7%95%d7%9d-%d7%94%d7%a0%d7%93%d7%a1%d7%aa-%d7%aa%d7%a0%d7%95%d7%a2%d7%94-%d7%95%d7%aa%d7%97%d7%91%d7%95/",
+   "title": "מתן שרותי יעוץ בתחום הנדסת תנועה ותחבורה עבור עירית רמה\"ש - אתר עיריית רמת השרון",
+   "text_len": 2012,
+   "html_len": 384579,
+   "date_count": 4,
+   "michraz_count": 8,
+   "from_link": "קרא עוד"
+  },
+  {
+   "n": 3,
+   "url": "https://ramat-hasharon.muni.il/tenders/%d7%9e%d7%aa%d7%9f-%d7%a9%d7%a8%d7%95%d7%aa%d7%99-%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%aa%d7%9b%d7%a0%d7%95%d7%9f-%d7%95%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%9b%d7%a0%d7%95%d7%9f-%d7%a9%d7%9c/",
+   "title": "מתן שרותי ניהול , תכנון וקידום תכנון של תב\"ע של מתחמים 2+3 בתוכנית רש/760 - אתר עיריית רמת השרון",
+   "text_len": 2046,
+   "html_len": 384366,
+   "date_count": 4,
+   "michraz_count": 9,
+   "from_link": "קרא עוד"
+  }
+ ],
+ "links": [
+  {
+   "text": "",
+   "href": "https://www.paykal.co.il/ramat-hasharon/product/tender_rhasharon/"
+  },
+  {
+   "text": "קרא עוד",
+   "href": "https://ramat-hasharon.muni.il/tenders/%d7%9e%d7%aa%d7%9f-%d7%a9%d7%a8%d7%95%d7%aa%d7%99-%d7%99%d7%a2%d7%95%d7%a5-%d7%91%d7%aa%d7%97%d7%95%d7%9d-%d7%94%d7%a0%d7%93%d7%a1%d7%aa-%d7%aa%d7%a0%d7%95%d7%a2%d7%94-%d7%95%d7%aa%d7%97%d7%91%d7%95/"
+  },
+  {
+   "text": "קרא עוד",
+   "href": "https://ramat-hasharon.muni.il/tenders/%d7%9e%d7%aa%d7%9f-%d7%a9%d7%a8%d7%95%d7%aa%d7%99-%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%aa%d7%9b%d7%a0%d7%95%d7%9f-%d7%95%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%9b%d7%a0%d7%95%d7%9f-%d7%a9%d7%9c/"
+  },
+  {
+   "text": "קרא עוד",
+   "href": "https://ramat-hasharon.muni.il/tenders/%d7%94%d7%95%d7%93%d7%a2%d7%94-%d7%a2%d7%9c-%d7%9b%d7%95%d7%95%d7%a0%d7%94-%d7%9c%d7%94%d7%aa%d7%a7%d7%a9%d7%a8-%d7%a2%d7%9d-%d7%97%d7%91-%d7%aa%d7%99%d7%9d-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-%d7%91/"
+  },
+  {
+   "text": "קרא עוד",
+   "href": "https://ramat-hasharon.muni.il/tenders/%d7%91%d7%99%d7%a6%d7%95%d7%a2-%d7%a2%d7%91%d7%95%d7%93%d7%95%d7%aa-%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%a2%d7%99%d7%a8%d7%95%d7%a0%d7%99%d7%95%d7%aa-%d7%95%d7%a4/"
+  },
+  {
+   "text": "קרא עוד",
+   "href": "https://ramat-hasharon.muni.il/tenders/%d7%a7%d7%95%d7%9c-%d7%a7%d7%95%d7%a8%d7%90-%d7%9c%d7%9e%d7%99%d7%96%d7%9e%d7%99%d7%9d-%d7%99%d7%a8%d7%95%d7%a7%d7%99%d7%9d/"
+  }
+ ],
+ "deeper_links": []
+}

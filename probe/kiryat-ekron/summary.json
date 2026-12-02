@@ -1,0 +1,43 @@
+{
+ "key": "kiryat-ekron",
+ "name": "קריית עקרון",
+ "tried": [
+  {
+   "url": "https://www.kiryat-ekron.muni.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://kiryat-ekron.muni.il/",
+   "title": "ראשי - המועצה המקומית קריית עקרון",
+   "text_len": 2615,
+   "html_len": 144646,
+   "date_count": 11,
+   "michraz_count": 2
+  },
+  {
+   "n": 1,
+   "url": "https://kiryat-ekron.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/",
+   "title": "מכרזים ודרושים - המועצה המקומית קריית עקרון",
+   "text_len": 1087,
+   "html_len": 94443,
+   "date_count": 2,
+   "michraz_count": 7,
+   "from_link": "מכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://kiryat-ekron.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרז למתן שירותי איסוף ופינוי אשפה ופסולת ביתית מעורבת תאריך פרסום: 26.10.2026 מספר מכרז/מודעה: 26/ 11 ניתן להגיש הצעות עד: 02.12.2026 לפרטים נוספים",
+   "href": "https://kiryat-ekron.muni.il/%d7%9e%d7%9b%d7%a8%d7%96-%d7%9c%d7%9e%d7%aa%d7%9f-%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%90%d7%99%d7%a1%d7%95%d7%a3-%d7%95%d7%a4%d7%99%d7%a0%d7%95%d7%99-%d7%90%d7%a9%d7%a4%d7%94-%d7%95%d7%a4%d7%a1/"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "key": "kfar-saba",
+ "name": "כפר סבא",
+ "tried": [
+  {
+   "url": "https://www.kfar-saba.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

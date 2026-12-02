@@ -1,0 +1,16 @@
+{
+ "key": "ness-ziona",
+ "name": "נס ציונה",
+ "tried": [
+  {
+   "url": "https://www.ness-ziona.muni.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.ness-ziona.muni.il/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "url": "https://www.nz.co.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.nz.co.il/\nCall log:\nnavigating to \"https://www.nz.co.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

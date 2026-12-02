@@ -1,0 +1,330 @@
+[
+ {
+  "key": "even-yehuda",
+  "name": "אבן יהודה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "or-yehuda",
+  "name": "אור יהודה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "or-akiva",
+  "name": "אור עקיבא",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "azor",
+  "name": "אזור",
+  "home_ok": true,
+  "best_url": "https://www.azor.muni.il/bids/",
+  "best_michraz": 6,
+  "best_dates": 1
+ },
+ {
+  "key": "elad",
+  "name": "אלעד",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "beer-yaakov",
+  "name": "באר יעקב",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "bnei-brak",
+  "name": "בני ברק",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "bat-yam",
+  "name": "בת ים",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "givat-shmuel",
+  "name": "גבעת שמואל",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "givatayim",
+  "name": "גבעתיים",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "gedera",
+  "name": "גדרה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "gan-yavne",
+  "name": "גן יבנה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "hod-hasharon",
+  "name": "הוד השרון",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "herzliya",
+  "name": "הרצליה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "hadera",
+  "name": "חדרה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "holon",
+  "name": "חולון",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "yavne",
+  "name": "יבנה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "yehud",
+  "name": "יהוד-מונוסון",
+  "home_ok": true,
+  "best_url": "https://yehud-monosson.muni.il/",
+  "best_michraz": 2,
+  "best_dates": 3
+ },
+ {
+  "key": "kochav-yair",
+  "name": "כוכב יאיר-צור יגאל",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "kfar-yona",
+  "name": "כפר יונה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "kfar-saba",
+  "name": "כפר סבא",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "lod",
+  "name": "לוד",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "modiin",
+  "name": "מודיעין",
+  "home_ok": true,
+  "best_url": "https://www.modiin.muni.il/ModiinWebSite/ChannelArticle.aspx?PageID=487_468",
+  "best_michraz": 19,
+  "best_dates": 6
+ },
+ {
+  "key": "mazkeret-batya",
+  "name": "מזכרת בתיה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "ness-ziona",
+  "name": "נס ציונה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "netanya",
+  "name": "נתניה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "pardes-hanna",
+  "name": "פרדס חנה-כרכור",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "petah-tikva",
+  "name": "פתח תקווה",
+  "home_ok": true,
+  "best_url": "https://www.petah-tikva.muni.il/",
+  "best_michraz": 0,
+  "best_dates": 10
+ },
+ {
+  "key": "kadima-zoran",
+  "name": "קדימה-צורן",
+  "home_ok": true,
+  "best_url": "https://www.kadima-zoran.muni.il/?post_type=tender",
+  "best_michraz": 7,
+  "best_dates": 0
+ },
+ {
+  "key": "kiryat-ono",
+  "name": "קריית אונו",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "kiryat-ekron",
+  "name": "קריית עקרון",
+  "home_ok": true,
+  "best_url": "https://kiryat-ekron.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/",
+  "best_michraz": 7,
+  "best_dates": 2
+ },
+ {
+  "key": "rosh-haayin",
+  "name": "ראש העין",
+  "home_ok": true,
+  "best_url": "https://www.rosh-haayin.com/%d7%9e%d7%9b%d7%a8%d7%96-%d7%9c%d7%a7%d7%91%d7%9c%d7%a0%d7%99-%d7%9e%d7%a1%d7%92%d7%a8%d7%aa-%d7%91%d7%aa%d7%97%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%91%d7%99%d7%a0%d7%95%d7%99-%d7%91/",
+  "best_michraz": 21,
+  "best_dates": 9
+ },
+ {
+  "key": "rishon",
+  "name": "ראשון לציון",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "rehovot",
+  "name": "רחובות",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "ramla",
+  "name": "רמלה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "ramat-gan",
+  "name": "רמת גן",
+  "home_ok": true,
+  "best_url": "https://www.ramat-gan.muni.il/",
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "ramat-hasharon",
+  "name": "רמת השרון",
+  "home_ok": true,
+  "best_url": "https://ramat-hasharon.muni.il/all-tenders/",
+  "best_michraz": 9,
+  "best_dates": 0
+ },
+ {
+  "key": "raanana",
+  "name": "רעננה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "shoham",
+  "name": "שוהם",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "tel-aviv",
+  "name": "תל אביב-יפו",
+  "home_ok": true,
+  "best_url": "https://www.tel-aviv.gov.il/AuctionAndCareers/Pages/Service.aspx",
+  "best_michraz": 36,
+  "best_dates": 13
+ },
+ {
+  "key": "tel-mond",
+  "name": "תל מונד",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ }
+]

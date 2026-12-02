@@ -1,0 +1,16 @@
+{
+ "key": "kochav-yair",
+ "name": "כוכב יאיר-צור יגאל",
+ "tried": [
+  {
+   "url": "https://www.kochav-yair.muni.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kochav-yair.muni.il/\nCall log:\nnavigating to \"https://www.kochav-yair.muni.il/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "url": "https://www.kyz.org.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kyz.org.il/\nCall log:\nnavigating to \"https://www.kyz.org.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

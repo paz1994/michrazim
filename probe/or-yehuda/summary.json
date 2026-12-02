@@ -1,0 +1,12 @@
+{
+ "key": "or-yehuda",
+ "name": "אור יהודה",
+ "tried": [
+  {
+   "url": "https://www.oryehuda.muni.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.oryehuda.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

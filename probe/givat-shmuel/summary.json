@@ -1,0 +1,16 @@
+{
+ "key": "givat-shmuel",
+ "name": "גבעת שמואל",
+ "tried": [
+  {
+   "url": "https://www.givat-shmuel.muni.il/",
+   "status": 403
+  },
+  {
+   "url": "https://www.givatshmuel.muni.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.givatshmuel.muni.il/\nCall log:\nnavigating to \"https://www.givatshmuel.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

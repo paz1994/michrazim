@@ -1,0 +1,16 @@
+{
+ "key": "kiryat-ono",
+ "name": "קריית אונו",
+ "tried": [
+  {
+   "url": "https://www.kiryatono.muni.il/",
+   "status": 403
+  },
+  {
+   "url": "https://www.kiryat-ono.muni.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kiryat-ono.muni.il/\nCall log:\nnavigating to \"https://www.kiryat-ono.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

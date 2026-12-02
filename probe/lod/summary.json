@@ -1,0 +1,12 @@
+{
+ "key": "lod",
+ "name": "לוד",
+ "tried": [
+  {
+   "url": "https://www.lod.muni.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.lod.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

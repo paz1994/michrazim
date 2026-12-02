@@ -1,0 +1,56 @@
+{
+ "key": "tel-aviv",
+ "name": "תל אביב-יפו",
+ "tried": [
+  {
+   "url": "https://www.tel-aviv.gov.il/AuctionAndCareers/Pages/Auctions.aspx",
+   "status": 404
+  },
+  {
+   "url": "https://www.tel-aviv.gov.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.tel-aviv.gov.il/Pages/HomePage.aspx",
+   "title": "עיריית תל-אביב-יפו | עיריית תל אביב-יפו",
+   "text_len": 3039,
+   "html_len": 1401025,
+   "date_count": 47,
+   "michraz_count": 0
+  },
+  {
+   "n": 1,
+   "url": "https://www.tel-aviv.gov.il/Transparency/Pages/Bids.aspx#k=",
+   "title": "ועדת מכרזים | עיריית תל אביב-יפו",
+   "text_len": 3514,
+   "html_len": 1459010,
+   "date_count": 40,
+   "michraz_count": 27,
+   "from_link": "ועדת מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.tel-aviv.gov.il/AuctionAndCareers/Pages/Service.aspx",
+   "title": "מתן שירותים",
+   "text_len": 4189,
+   "html_len": 1699018,
+   "date_count": 13,
+   "michraz_count": 36,
+   "from_link": "מתן שירותים, עבודה קבלנית ורכש"
+  }
+ ],
+ "links": [
+  {
+   "text": "ועדת מכרזים",
+   "href": "https://www.tel-aviv.gov.il/Transparency/Pages/Bids.aspx"
+  },
+  {
+   "text": "מתן שירותים, עבודה קבלנית ורכש",
+   "href": "https://www.tel-aviv.gov.il/AuctionAndCareers/Pages/Service.aspx"
+  }
+ ],
+ "deeper_links": []
+}

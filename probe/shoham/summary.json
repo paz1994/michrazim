@@ -1,0 +1,12 @@
+{
+ "key": "shoham",
+ "name": "שוהם",
+ "tried": [
+  {
+   "url": "https://www.shoham.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

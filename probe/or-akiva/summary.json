@@ -1,0 +1,12 @@
+{
+ "key": "or-akiva",
+ "name": "אור עקיבא",
+ "tried": [
+  {
+   "url": "https://www.oraqiva.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

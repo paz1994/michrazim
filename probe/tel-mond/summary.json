@@ -1,0 +1,16 @@
+{
+ "key": "tel-mond",
+ "name": "תל מונד",
+ "tried": [
+  {
+   "url": "https://www.tel-mond.muni.il/",
+   "status": 403
+  },
+  {
+   "url": "https://www.telmond.org.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.telmond.org.il/\nCall log:\nnavigating to \"https://www.telmond.org.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

@@ -1,0 +1,12 @@
+{
+ "key": "ramla",
+ "name": "רמלה",
+ "tried": [
+  {
+   "url": "https://www.ramla.muni.il/",
+   "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ramla.muni.il/\nCall log:\nnavigating to \"https://www.ramla.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

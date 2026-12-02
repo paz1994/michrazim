@@ -1,0 +1,57 @@
+{
+ "key": "modiin",
+ "name": "מודיעין",
+ "tried": [
+  {
+   "url": "https://www.modiin.muni.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.modiin.muni.il/ModiinWebSite/MainPage.aspx",
+   "title": "עיריית מודיעין מכבים רעות",
+   "text_len": 5642,
+   "html_len": 332864,
+   "date_count": 40,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.modiin.muni.il/ModiinWebSite/ChannelArticle.aspx?PageID=487_468",
+   "title": "עיריית מודיעין מכבים רעות, מכרזים",
+   "text_len": 5430,
+   "html_len": 274415,
+   "date_count": 6,
+   "michraz_count": 19,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.modiin.muni.il/ModiinWebSite/ArticlePage.aspx?PageID=1568_11443",
+   "title": "עיריית מודיעין מכבים רעות, קולות קוראים",
+   "text_len": 5874,
+   "html_len": 282927,
+   "date_count": 3,
+   "michraz_count": 2,
+   "from_link": "קולות קוראים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.modiin.muni.il/ModiinWebSite/ChannelArticle.aspx?PageID=487_468"
+  },
+  {
+   "text": "קולות קוראים",
+   "href": "https://www.modiin.muni.il/ModiinWebSite/ArticlePage.aspx?PageID=1568_11443"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "המכרזים הסגורים – לחצו כאן",
+   "href": "https://ofekmodiin.com/tenders/closed-tenders/"
+  }
+ ]
+}

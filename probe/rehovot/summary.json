@@ -1,0 +1,12 @@
+{
+ "key": "rehovot",
+ "name": "רחובות",
+ "tried": [
+  {
+   "url": "https://www.rehovot.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

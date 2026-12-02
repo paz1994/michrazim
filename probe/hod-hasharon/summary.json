@@ -1,0 +1,12 @@
+{
+ "key": "hod-hasharon",
+ "name": "הוד השרון",
+ "tried": [
+  {
+   "url": "https://www.hod-hasharon.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

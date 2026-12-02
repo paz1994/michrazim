@@ -1,0 +1,16 @@
+{
+ "key": "mazkeret-batya",
+ "name": "מזכרת בתיה",
+ "tried": [
+  {
+   "url": "https://www.mazkeret-batya.muni.il/",
+   "status": 403
+  },
+  {
+   "url": "https://www.mazkeret.muni.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.mazkeret.muni.il/\nCall log:\nnavigating to \"https://www.mazkeret.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

@@ -1,0 +1,12 @@
+{
+ "key": "herzliya",
+ "name": "הרצליה",
+ "tried": [
+  {
+   "url": "https://www.herzliya.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

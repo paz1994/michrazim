@@ -1,0 +1,12 @@
+{
+ "key": "even-yehuda",
+ "name": "אבן יהודה",
+ "tried": [
+  {
+   "url": "https://www.even-yehuda.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

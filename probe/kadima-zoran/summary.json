@@ -1,0 +1,78 @@
+{
+ "key": "kadima-zoran",
+ "name": "קדימה-צורן",
+ "tried": [
+  {
+   "url": "https://www.kadima-zoran.muni.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.kadima-zoran.muni.il/",
+   "title": "המועצה המקומית קדימה צורן",
+   "text_len": 4016,
+   "html_len": 703373,
+   "date_count": 12,
+   "michraz_count": 2
+  },
+  {
+   "n": 1,
+   "url": "https://www.kadima-zoran.muni.il/?post_type=tender",
+   "title": "ארכיון מכרזים - קדימה צורן",
+   "text_len": 1412,
+   "html_len": 506661,
+   "date_count": 0,
+   "michraz_count": 7,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.kadima-zoran.muni.il/tender/",
+   "title": "ארכיון מכרזים - קדימה צורן",
+   "text_len": 1428,
+   "html_len": 506699,
+   "date_count": 0,
+   "michraz_count": 7,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.kadima-zoran.muni.il/tender-category/%d7%a7%d7%95%d7%9c%d7%95%d7%aa-%d7%a7%d7%95%d7%a8%d7%90%d7%99%d7%9d/",
+   "title": "ארכיון קולות קוראים - קדימה צורן",
+   "text_len": 1983,
+   "html_len": 530886,
+   "date_count": 8,
+   "michraz_count": 2,
+   "from_link": ""
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.kadima-zoran.muni.il/?post_type=tender"
+  },
+  {
+   "text": "מכרזים",
+   "href": "https://www.kadima-zoran.muni.il/tender/"
+  },
+  {
+   "text": "",
+   "href": "https://www.kadima-zoran.muni.il/?tender_category=%d7%a7%d7%95%d7%9c%d7%95%d7%aa-%d7%a7%d7%95%d7%a8%d7%90%d7%99%d7%9d"
+  },
+  {
+   "text": "",
+   "href": "https://www.kadima-zoran.muni.il/?tender_category=%d7%a4%d7%a0%d7%99%d7%99%d7%94-%d7%9c%d7%a7%d7%91%d7%9c%d7%aa-%d7%94%d7%a6%d7%a2%d7%95%d7%aa-%d7%95%d7%a2%d7%93%d7%95%d7%aa"
+  },
+  {
+   "text": "",
+   "href": "https://www.kadima-zoran.muni.il/?tender_category=%d7%9e%d7%9b%d7%a8%d7%96%d7%99-%d7%9b%d7%90-%d7%95%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d"
+  },
+  {
+   "text": "מכרזי רכש",
+   "href": "https://www.kadima-zoran.muni.il/tender-category/%d7%9e%d7%9b%d7%a8%d7%96%d7%99-%d7%a8%d7%9b%d7%a9/"
+  }
+ ],
+ "deeper_links": []
+}

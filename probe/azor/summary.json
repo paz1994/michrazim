@@ -1,0 +1,61 @@
+{
+ "key": "azor",
+ "name": "אזור",
+ "tried": [
+  {
+   "url": "https://www.azor.muni.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.azor.muni.il/",
+   "title": "מועצה מקומית אזור",
+   "text_len": 962,
+   "html_len": 100517,
+   "date_count": 5,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.azor.muni.il/bids/",
+   "title": "מכרזים",
+   "text_len": 632,
+   "html_len": 97937,
+   "date_count": 1,
+   "michraz_count": 6,
+   "from_link": "מכרזים – מועצה דתית"
+  },
+  {
+   "n": 2,
+   "url": "https://www.azor.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9-%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94/",
+   "title": "מחלקת רכש ולוגיסטיקה",
+   "text_len": 1336,
+   "html_len": 171259,
+   "date_count": 0,
+   "michraz_count": 1,
+   "from_link": "מחלקת רכש ולוגיסטיקה"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים – מועצה דתית",
+   "href": "https://www.azor.muni.il/bids/"
+  },
+  {
+   "text": "מחלקת רכש ולוגיסטיקה",
+   "href": "https://www.azor.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9-%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרז פנימי/פומבי מס' 25/26 - מנהל.ת ספריה",
+   "href": "https://www.azor.muni.il/bids/?id=196"
+  },
+  {
+   "text": "מכרז פנימי/פומבי מס' 24/26 - רכז/ת הסעים אגף החינוך",
+   "href": "https://www.azor.muni.il/bids/?id=195"
+  }
+ ]
+}

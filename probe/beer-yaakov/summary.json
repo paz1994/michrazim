@@ -1,0 +1,20 @@
+{
+ "key": "beer-yaakov",
+ "name": "באר יעקב",
+ "tried": [
+  {
+   "url": "https://www.beer-yaakov.muni.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.beer-yaakov.muni.il/\nCall log:\nnavigating to \"https://www.beer-yaakov.muni.il/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "url": "https://www.b-y.org.il/",
+   "error": "Page.goto: Navigation to \"https://www.b-y.org.il/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\nnavigating to \"https://www.b-y.org.il/\", waiting until \"domcontentl"
+  },
+  {
+   "url": "https://www.beeryaacov.muni.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.beeryaacov.muni.il/\nCall log:\nnavigating to \"https://www.beeryaacov.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

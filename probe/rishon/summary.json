@@ -1,0 +1,12 @@
+{
+ "key": "rishon",
+ "name": "ראשון לציון",
+ "tried": [
+  {
+   "url": "https://www.rishonlezion.muni.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.rishonlezion.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

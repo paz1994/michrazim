@@ -1,0 +1,22 @@
+{
+ "key": "yehud",
+ "name": "יהוד-מונוסון",
+ "tried": [
+  {
+   "url": "https://www.yehud-monosson.muni.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://yehud-monosson.muni.il/",
+   "title": "בית - Yahud : Yahud",
+   "text_len": 1344,
+   "html_len": 133896,
+   "date_count": 3,
+   "michraz_count": 2
+  }
+ ],
+ "links": []
+}

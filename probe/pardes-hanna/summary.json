@@ -1,0 +1,16 @@
+{
+ "key": "pardes-hanna",
+ "name": "פרדס חנה-כרכור",
+ "tried": [
+  {
+   "url": "https://www.pardes-hanna.muni.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.pardes-hanna.muni.il/\nCall log:\nnavigating to \"https://www.pardes-hanna.muni.il/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "url": "https://www.pardes-hanna.org.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.pardes-hanna.org.il/\nCall log:\nnavigating to \"https://www.pardes-hanna.org.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

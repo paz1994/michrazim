@@ -1,0 +1,16 @@
+{
+ "key": "gan-yavne",
+ "name": "גן יבנה",
+ "tried": [
+  {
+   "url": "https://www.ganyavne.muni.il/",
+   "status": 403
+  },
+  {
+   "url": "https://www.gan-yavne.muni.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.gan-yavne.muni.il/\nCall log:\nnavigating to \"https://www.gan-yavne.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

@@ -1,0 +1,12 @@
+{
+ "key": "hadera",
+ "name": "חדרה",
+ "tried": [
+  {
+   "url": "https://www.hadera.muni.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.hadera.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

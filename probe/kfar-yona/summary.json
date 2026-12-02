@@ -1,0 +1,16 @@
+{
+ "key": "kfar-yona",
+ "name": "כפר יונה",
+ "tried": [
+  {
+   "url": "https://www.kfar-yona.muni.il/",
+   "status": 403
+  },
+  {
+   "url": "https://www.kfaryona.muni.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kfaryona.muni.il/\nCall log:\nnavigating to \"https://www.kfaryona.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

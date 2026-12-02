@@ -1,0 +1,16 @@
+{
+ "key": "elad",
+ "name": "אלעד",
+ "tried": [
+  {
+   "url": "https://www.elad.muni.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.elad.muni.il/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "url": "https://elad.org.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://elad.org.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

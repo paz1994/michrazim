@@ -1,0 +1,22 @@
+{
+ "key": "ramat-gan",
+ "name": "רמת גן",
+ "tried": [
+  {
+   "url": "https://www.ramat-gan.muni.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.ramat-gan.muni.il/",
+   "title": "עיריית רמת גן",
+   "text_len": 0,
+   "html_len": 58020,
+   "date_count": 0,
+   "michraz_count": 0
+  }
+ ],
+ "links": []
+}

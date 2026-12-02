@@ -1,0 +1,12 @@
+{
+ "key": "yavne",
+ "name": "יבנה",
+ "tried": [
+  {
+   "url": "https://www.yavne.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

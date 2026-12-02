@@ -1,0 +1,16 @@
+{
+ "key": "bnei-brak",
+ "name": "בני ברק",
+ "tried": [
+  {
+   "url": "https://www.bnei-brak.muni.il/",
+   "status": 403
+  },
+  {
+   "url": "https://www.bbm.org.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.bbm.org.il/\nCall log:\nnavigating to \"https://www.bbm.org.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

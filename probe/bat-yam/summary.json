@@ -1,0 +1,12 @@
+{
+ "key": "bat-yam",
+ "name": "בת ים",
+ "tried": [
+  {
+   "url": "https://www.bat-yam.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

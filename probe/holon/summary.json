@@ -1,0 +1,12 @@
+{
+ "key": "holon",
+ "name": "חולון",
+ "tried": [
+  {
+   "url": "https://www.holon.muni.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.holon.muni.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

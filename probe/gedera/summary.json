@@ -1,0 +1,12 @@
+{
+ "key": "gedera",
+ "name": "גדרה",
+ "tried": [
+  {
+   "url": "https://www.gedera.muni.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}
