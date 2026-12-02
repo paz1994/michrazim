@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:04+02:00",
+ "updated": "2026-12-02T14:11+02:00",
  "count": 233,
  "tenders": [
   {
@@ -73,6 +73,17 @@
    "area": "מזור",
    "in_area": false,
    "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [
+     {
+      "branch": "100",
+      "grade": "ג3"
+     }
+    ],
+    "none": false,
+    "snippet": "התקנות, הצווים והכללים שעל פיו קבלןבעל סיווג 100 ג3 לפחות",
+    "from": "01/11/2026 17:32"
+   },
    "tour": "2026-11-02",
    "tour_note": "חובה",
    "tour_mandatory": true
@@ -1390,6 +1401,21 @@
    "area": "חדרה",
    "in_area": true,
    "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [
+     {
+      "branch": "200",
+      "grade": "ג1"
+     },
+     {
+      "branch": "260",
+      "grade": "ב1"
+     }
+    ],
+    "none": false,
+    "snippet": "190 או ענף1 קבוצה ג200 או ענף1 קבוצה ב260קבלן מורשה בענף",
+    "from": "25/11/2026 08:43"
+   },
    "tour": "2026-11-30",
    "tour_note": "חובה 08:00",
    "tour_mandatory": true
@@ -2062,6 +2088,17 @@
    "area": "באר יעקב",
    "in_area": true,
    "first_seen": "2026-12-01T16:31+02:00",
+   "license": {
+    "reqs": [
+     {
+      "branch": "100",
+      "grade": "ג2"
+     }
+    ],
+    "none": false,
+    "snippet": "התקנות, הצווים והכללים שעל פיו. בעל סיווג 100 ג2 לפחות",
+    "from": "25/11/2026 11:05"
+   },
    "tour": "2026-12-01",
    "tour_note": "חובה 14:00",
    "tour_mandatory": true
@@ -3073,24 +3110,6 @@
   {
    "source": "gov",
    "source_name": "מערכת המכרזים הממשלתית",
-   "publisher": "משרד הבינוי והשיכון",
-   "title": "מכרז פומבי למתן שירותי בקרה על פעילות מינהל סיוע בדיור",
-   "number": "81/2026",
-   "url": "https://mr.gov.il/ilgstorefront/he/p/4000625315",
-   "published": "2026-12-01",
-   "deadline": "2027-01-03",
-   "deadline_time": "16:00",
-   "status": "פורסם",
-   "type": "מכרז פומבי",
-   "id": "bc3db2a5e5af",
-   "kind": "אחר",
-   "area": "ארצי / לא צוין",
-   "in_area": null,
-   "first_seen": "2026-12-01T16:31+02:00"
-  },
-  {
-   "source": "gov",
-   "source_name": "מערכת המכרזים הממשלתית",
    "publisher": "משרד התחבורה והבטיחות בדרכים",
    "title": "לרכש ציוד מטאורולוגי",
    "number": "16/2026",
@@ -3389,6 +3408,24 @@
    "status": "פורסם",
    "type": "מכרז פומבי",
    "id": "0884ce383943",
+   "kind": "אחר",
+   "area": "ארצי / לא צוין",
+   "in_area": null,
+   "first_seen": "2026-12-01T16:31+02:00"
+  },
+  {
+   "source": "gov",
+   "source_name": "מערכת המכרזים הממשלתית",
+   "publisher": "משרד הבינוי והשיכון",
+   "title": "מכרז פומבי למתן שירותי בקרה על פעילות מינהל סיוע בדיור",
+   "number": "81/2026",
+   "url": "https://mr.gov.il/ilgstorefront/he/p/4000625315",
+   "published": "2026-12-01",
+   "deadline": "2027-01-13",
+   "deadline_time": "16:00",
+   "status": "עודכן",
+   "type": "מכרז פומבי",
+   "id": "bc3db2a5e5af",
    "kind": "אחר",
    "area": "ארצי / לא צוין",
    "in_area": null,

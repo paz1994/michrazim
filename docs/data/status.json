@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-02T14:04+02:00",
+ "updated": "2026-12-02T14:11+02:00",
  "sources": [
   {
    "key": "gov",
    "name": "מערכת המכרזים הממשלתית (משרדים ובתי חולים ממשלתיים)",
    "ok": true,
    "found": 469,
-   "seconds": 35.2
+   "seconds": 32.9
   },
   {
    "key": "clalit",
    "name": "כללית – בינוי, תשתיות ונכסים",
    "ok": false,
    "found": 0,
-   "seconds": 105.5,
+   "seconds": 105.6,
    "url": "https://www.clalit.co.il/he/info/tenders/Pages/public_binui.aspx",
    "title": "",
-   "html_len": 789,
+   "html_len": 788,
    "sample": "",
    "error": "האתר חוסם גישה אוטומטית – לבדוק ידנית בקישור"
   },
@@ -25,21 +25,21 @@
    "name": "מכבי – מכרזים ורכש",
    "ok": true,
    "found": 10,
-   "seconds": 5.4
+   "seconds": 5.9
   },
   {
    "key": "muni-azor",
    "name": "עיריית אזור",
    "ok": true,
    "found": 4,
-   "seconds": 7.2
+   "seconds": 9.2
   },
   {
    "key": "muni-yehud",
    "name": "עיריית יהוד-מונוסון",
    "ok": true,
    "found": 0,
-   "seconds": 9.7,
+   "seconds": 8.2,
    "url": "https://yehud-monosson.muni.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%95%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d/",
    "title": "מכרזים ודרושים - Yahud : Yahud",
    "html_len": 120400,
@@ -50,66 +50,66 @@
    "name": "עיריית מודיעין-מכבים-רעות",
    "ok": true,
    "found": 1,
-   "seconds": 5.9
+   "seconds": 5.6
   },
   {
    "key": "muni-kadima-zoran",
    "name": "עיריית קדימה-צורן",
    "ok": true,
    "found": 1,
-   "seconds": 9.6
+   "seconds": 9.5
   },
   {
    "key": "muni-kiryat-ekron",
    "name": "עיריית קריית עקרון",
    "ok": true,
    "found": 1,
-   "seconds": 3.8
+   "seconds": 4.1
   },
   {
    "key": "muni-rosh-haayin-ec",
    "name": "החברה הכלכלית ראש העין",
    "ok": true,
    "found": 1,
-   "seconds": 6.6
+   "seconds": 5.3
   },
   {
    "key": "muni-ramat-hasharon",
    "name": "עיריית רמת השרון",
    "ok": true,
    "found": 7,
-   "seconds": 5.7
+   "seconds": 6.0
   },
   {
    "key": "muni-tel-aviv",
    "name": "עיריית תל אביב-יפו",
    "ok": true,
    "found": 13,
-   "seconds": 11.3
+   "seconds": 11.4
   },
   {
    "key": "leumit",
    "name": "לאומית – מכרזים",
    "ok": true,
    "found": 10,
-   "seconds": 12.8
+   "seconds": 13.0
   },
   {
    "key": "btl",
    "name": "ביטוח לאומי – מכרזים",
    "ok": true,
    "found": 7,
-   "seconds": 7.5
+   "seconds": 7.2
   },
   {
    "key": "docs",
    "name": "קריאת תנאי סף וסיור קבלנים ממסמכי המכרז",
    "ok": true,
-   "found": 2,
+   "found": 5,
    "tours": 7,
    "checked_now": 10,
    "pending": 0,
-   "seconds": 119.7
+   "seconds": 122.5
   }
  ],
  "manual": [
