@@ -512,5 +512,57 @@
    "links": 0,
    "docs": []
   }
+ },
+ "2a0075632aec": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 20646,
+   "links": 4,
+   "docs": [
+    {
+     "name": "מסמכי המכרז",
+     "status": 200,
+     "size": 750928,
+     "pdf": true,
+     "text_len": 38011,
+     "ctx": []
+    },
+    {
+     "name": "הודעה על פרסום מכרז",
+     "status": 200,
+     "size": 304171,
+     "pdf": true,
+     "text_len": 10172,
+     "ctx": []
+    },
+    {
+     "name": "מודעה בעיתונות בעברית",
+     "status": 200,
+     "size": 1956867,
+     "pdf": true,
+     "text_len": 4327,
+     "ctx": []
+    },
+    {
+     "name": "מודעה בעיתונות בערבית",
+     "status": 200,
+     "size": 1634563,
+     "pdf": true,
+     "text_len": 14499,
+     "ctx": []
+    }
+   ]
+  }
+ },
+ "91d04a69ca68": {
+  "license": null,
+  "tour": null,
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://dropsecure-mei-netanya.o0o0.co/?download&weblink=21699d7d2cec49efa0dcf8fbb1dc243"
+ },
+ "d74a6eb4fdc3": {
+  "license": null,
+  "tour": null,
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://mt-link.o0o0.co/cl/IcdXa4b3Q73t2zvSq5TK1Cja1jCWAOU9fZCYVH0Y_7YOEJ0eoiJ.qXtgemyVQ"
  }
 }
