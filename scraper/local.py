@@ -1,3 +1,4 @@
+# first run on the Windows runner: 2026-12-02
 """Runs on the self-hosted Windows runner (an Israeli IP), for municipal sites that block foreign IPs.
 
 1. Municipalities in muni_sources.json "local" -> scraped -> docs/data/muni_local.json
