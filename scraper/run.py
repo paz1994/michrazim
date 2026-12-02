@@ -198,13 +198,21 @@ def doc_info(ctx, t):
             return info
         links = [l for l in _doc_links(page) if not DOC_SKIP.search(l[0] + " " + l[1])]
         links.sort(key=lambda l: 0 if DOC_GOOD.search(l[0] + " " + l[1]) else 1)
+        info["debug"] = {"page_len": len(text), "links": len(links), "docs": []}
         for name, href in links[:4]:
             try:
                 r = ctx.request.get(href, timeout=60000)
                 body = r.body() if r.ok else b""
+                dbg = {"name": name[:60], "status": r.status, "size": len(body), "pdf": body.startswith(b"%PDF")}
+                info["debug"]["docs"].append(dbg)
                 if not body.startswith(b"%PDF") or len(body) > 15_000_000:
                     continue
                 txt = pdf_text(body)
+                dbg["text_len"] = len(txt)
+                i = txt.find("סיווג")
+                if i < 0:
+                    i = txt.find("גוויס")
+                dbg["ctx"] = txt[max(0, i - 150): i + 150] if i >= 0 else txt[:300]
                 if not info["license"]:
                     lic = find_requirements(txt)
                     if _good(lic):
