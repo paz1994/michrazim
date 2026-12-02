@@ -1,43 +1,519 @@
 [
- ["even-yehuda", "אבן יהודה", ["https://www.even-yehuda.muni.il/"]],
- ["or-yehuda", "אור יהודה", ["https://www.oryehuda.muni.il/"]],
- ["or-akiva", "אור עקיבא", ["https://www.oraqiva.muni.il/"]],
- ["azor", "אזור", ["https://www.azor.muni.il/", "https://azor.org.il/"]],
- ["elad", "אלעד", ["https://www.elad.muni.il/", "https://elad.org.il/"]],
- ["beer-yaakov", "באר יעקב", ["https://www.beer-yaakov.muni.il/", "https://www.b-y.org.il/", "https://www.beeryaacov.muni.il/"]],
- ["bnei-brak", "בני ברק", ["https://www.bnei-brak.muni.il/", "https://www.bbm.org.il/"]],
- ["bat-yam", "בת ים", ["https://www.bat-yam.muni.il/"]],
- ["givat-shmuel", "גבעת שמואל", ["https://www.givat-shmuel.muni.il/", "https://www.givatshmuel.muni.il/"]],
- ["givatayim", "גבעתיים", ["https://www.givatayim.muni.il/"]],
- ["gedera", "גדרה", ["https://www.gedera.muni.il/"]],
- ["gan-yavne", "גן יבנה", ["https://www.ganyavne.muni.il/", "https://www.gan-yavne.muni.il/"]],
- ["hod-hasharon", "הוד השרון", ["https://www.hod-hasharon.muni.il/"]],
- ["herzliya", "הרצליה", ["https://www.herzliya.muni.il/"]],
- ["hadera", "חדרה", ["https://www.hadera.muni.il/"]],
- ["holon", "חולון", ["https://www.holon.muni.il/"]],
- ["yavne", "יבנה", ["https://www.yavne.muni.il/"]],
- ["yehud", "יהוד-מונוסון", ["https://www.yehud-monosson.muni.il/", "https://www.yehud.muni.il/"]],
- ["kochav-yair", "כוכב יאיר-צור יגאל", ["https://www.kochav-yair.muni.il/", "https://www.kyz.org.il/"]],
- ["kfar-yona", "כפר יונה", ["https://www.kfar-yona.muni.il/", "https://www.kfaryona.muni.il/"]],
- ["kfar-saba", "כפר סבא", ["https://www.kfar-saba.muni.il/"]],
- ["lod", "לוד", ["https://www.lod.muni.il/"]],
- ["modiin", "מודיעין", ["https://www.modiin.muni.il/"]],
- ["mazkeret-batya", "מזכרת בתיה", ["https://www.mazkeret-batya.muni.il/", "https://www.mazkeret.muni.il/"]],
- ["ness-ziona", "נס ציונה", ["https://www.ness-ziona.muni.il/", "https://www.nz.co.il/"]],
- ["netanya", "נתניה", ["https://www.netanya.muni.il/"]],
- ["pardes-hanna", "פרדס חנה-כרכור", ["https://www.pardes-hanna.muni.il/", "https://www.pardes-hanna.org.il/"]],
- ["petah-tikva", "פתח תקווה", ["https://www.petah-tikva.muni.il/"]],
- ["kadima-zoran", "קדימה-צורן", ["https://www.kadima-zoran.muni.il/", "https://www.kzoran.muni.il/"]],
- ["kiryat-ono", "קריית אונו", ["https://www.kiryatono.muni.il/", "https://www.kiryat-ono.muni.il/"]],
- ["kiryat-ekron", "קריית עקרון", ["https://www.kiryat-ekron.muni.il/", "https://www.ekron.muni.il/"]],
- ["rosh-haayin", "ראש העין", ["https://www.rosh-haayin.muni.il/", "https://www.rosh-haayin.com/"]],
- ["rishon", "ראשון לציון", ["https://www.rishonlezion.muni.il/"]],
- ["rehovot", "רחובות", ["https://www.rehovot.muni.il/"]],
- ["ramla", "רמלה", ["https://www.ramla.muni.il/"]],
- ["ramat-gan", "רמת גן", ["https://www.ramat-gan.muni.il/"]],
- ["ramat-hasharon", "רמת השרון", ["https://ramat-hasharon.muni.il/all-tenders/"]],
- ["raanana", "רעננה", ["https://www.raanana.muni.il/"]],
- ["shoham", "שוהם", ["https://www.shoham.muni.il/"]],
- ["tel-aviv", "תל אביב-יפו", ["https://www.tel-aviv.gov.il/AuctionAndCareers/Pages/Auctions.aspx", "https://www.tel-aviv.gov.il/"]],
- ["tel-mond", "תל מונד", ["https://www.tel-mond.muni.il/", "https://www.telmond.org.il/"]]
+ [
+  "even-yehuda",
+  "אבן יהודה",
+  [
+   "https://www.even-yehuda.muni.il/"
+  ]
+ ],
+ [
+  "or-yehuda",
+  "אור יהודה",
+  [
+   "https://www.oryehuda.muni.il/"
+  ]
+ ],
+ [
+  "or-akiva",
+  "אור עקיבא",
+  [
+   "https://www.oraqiva.muni.il/"
+  ]
+ ],
+ [
+  "azor",
+  "אזור",
+  [
+   "https://www.azor.muni.il/",
+   "https://azor.org.il/"
+  ]
+ ],
+ [
+  "elad",
+  "אלעד",
+  [
+   "https://www.elad.muni.il/",
+   "https://elad.org.il/"
+  ]
+ ],
+ [
+  "beer-yaakov",
+  "באר יעקב",
+  [
+   "https://www.beer-yaakov.muni.il/",
+   "https://www.b-y.org.il/",
+   "https://www.beeryaacov.muni.il/"
+  ]
+ ],
+ [
+  "bnei-brak",
+  "בני ברק",
+  [
+   "https://www.bnei-brak.muni.il/",
+   "https://www.bbm.org.il/"
+  ]
+ ],
+ [
+  "bat-yam",
+  "בת ים",
+  [
+   "https://www.bat-yam.muni.il/"
+  ]
+ ],
+ [
+  "givat-shmuel",
+  "גבעת שמואל",
+  [
+   "https://www.givat-shmuel.muni.il/",
+   "https://www.givatshmuel.muni.il/"
+  ]
+ ],
+ [
+  "givatayim",
+  "גבעתיים",
+  [
+   "https://www.givatayim.muni.il/"
+  ]
+ ],
+ [
+  "gedera",
+  "גדרה",
+  [
+   "https://www.gedera.muni.il/"
+  ]
+ ],
+ [
+  "gan-yavne",
+  "גן יבנה",
+  [
+   "https://www.ganyavne.muni.il/",
+   "https://www.gan-yavne.muni.il/"
+  ]
+ ],
+ [
+  "hod-hasharon",
+  "הוד השרון",
+  [
+   "https://www.hod-hasharon.muni.il/"
+  ]
+ ],
+ [
+  "herzliya",
+  "הרצליה",
+  [
+   "https://www.herzliya.muni.il/"
+  ]
+ ],
+ [
+  "hadera",
+  "חדרה",
+  [
+   "https://www.hadera.muni.il/"
+  ]
+ ],
+ [
+  "holon",
+  "חולון",
+  [
+   "https://www.holon.muni.il/"
+  ]
+ ],
+ [
+  "yavne",
+  "יבנה",
+  [
+   "https://www.yavne.muni.il/"
+  ]
+ ],
+ [
+  "yehud",
+  "יהוד-מונוסון",
+  [
+   "https://www.yehud-monosson.muni.il/",
+   "https://www.yehud.muni.il/"
+  ]
+ ],
+ [
+  "kochav-yair",
+  "כוכב יאיר-צור יגאל",
+  [
+   "https://www.kochav-yair.muni.il/",
+   "https://www.kyz.org.il/"
+  ]
+ ],
+ [
+  "kfar-yona",
+  "כפר יונה",
+  [
+   "https://www.kfar-yona.muni.il/",
+   "https://www.kfaryona.muni.il/"
+  ]
+ ],
+ [
+  "kfar-saba",
+  "כפר סבא",
+  [
+   "https://www.kfar-saba.muni.il/"
+  ]
+ ],
+ [
+  "lod",
+  "לוד",
+  [
+   "https://www.lod.muni.il/"
+  ]
+ ],
+ [
+  "modiin",
+  "מודיעין",
+  [
+   "https://www.modiin.muni.il/"
+  ]
+ ],
+ [
+  "mazkeret-batya",
+  "מזכרת בתיה",
+  [
+   "https://www.mazkeret-batya.muni.il/",
+   "https://www.mazkeret.muni.il/"
+  ]
+ ],
+ [
+  "ness-ziona",
+  "נס ציונה",
+  [
+   "https://www.ness-ziona.muni.il/",
+   "https://www.nz.co.il/"
+  ]
+ ],
+ [
+  "netanya",
+  "נתניה",
+  [
+   "https://www.netanya.muni.il/"
+  ]
+ ],
+ [
+  "pardes-hanna",
+  "פרדס חנה-כרכור",
+  [
+   "https://www.pardes-hanna.muni.il/",
+   "https://www.pardes-hanna.org.il/"
+  ]
+ ],
+ [
+  "petah-tikva",
+  "פתח תקווה",
+  [
+   "https://www.petah-tikva.muni.il/"
+  ]
+ ],
+ [
+  "kadima-zoran",
+  "קדימה-צורן",
+  [
+   "https://www.kadima-zoran.muni.il/",
+   "https://www.kzoran.muni.il/"
+  ]
+ ],
+ [
+  "kiryat-ono",
+  "קריית אונו",
+  [
+   "https://www.kiryatono.muni.il/",
+   "https://www.kiryat-ono.muni.il/"
+  ]
+ ],
+ [
+  "kiryat-ekron",
+  "קריית עקרון",
+  [
+   "https://www.kiryat-ekron.muni.il/",
+   "https://www.ekron.muni.il/"
+  ]
+ ],
+ [
+  "rosh-haayin",
+  "ראש העין",
+  [
+   "https://www.rosh-haayin.muni.il/",
+   "https://www.rosh-haayin.com/"
+  ]
+ ],
+ [
+  "rishon",
+  "ראשון לציון",
+  [
+   "https://www.rishonlezion.muni.il/"
+  ]
+ ],
+ [
+  "rehovot",
+  "רחובות",
+  [
+   "https://www.rehovot.muni.il/"
+  ]
+ ],
+ [
+  "ramla",
+  "רמלה",
+  [
+   "https://www.ramla.muni.il/"
+  ]
+ ],
+ [
+  "ramat-gan",
+  "רמת גן",
+  [
+   "https://www.ramat-gan.muni.il/"
+  ]
+ ],
+ [
+  "ramat-hasharon",
+  "רמת השרון",
+  [
+   "https://ramat-hasharon.muni.il/all-tenders/"
+  ]
+ ],
+ [
+  "raanana",
+  "רעננה",
+  [
+   "https://www.raanana.muni.il/"
+  ]
+ ],
+ [
+  "shoham",
+  "שוהם",
+  [
+   "https://www.shoham.muni.il/"
+  ]
+ ],
+ [
+  "tel-aviv",
+  "תל אביב-יפו",
+  [
+   "https://www.tel-aviv.gov.il/AuctionAndCareers/Pages/Auctions.aspx",
+   "https://www.tel-aviv.gov.il/"
+  ]
+ ],
+ [
+  "tel-mond",
+  "תל מונד",
+  [
+   "https://www.tel-mond.muni.il/",
+   "https://www.telmond.org.il/"
+  ]
+ ],
+ [
+  "b-iroads",
+  "נתיבי ישראל",
+  [
+   "https://www.iroads.co.il/"
+  ]
+ ],
+ [
+  "b-rail",
+  "רכבת ישראל",
+  [
+   "https://www.rail.co.il/"
+  ]
+ ],
+ [
+  "b-nta",
+  "נת\"ע – נתיבי תחבורה עירוניים",
+  [
+   "https://www.nta.co.il/"
+  ]
+ ],
+ [
+  "b-mekorot",
+  "מקורות",
+  [
+   "https://www.mekorot.co.il/"
+  ]
+ ],
+ [
+  "b-iec",
+  "חברת החשמל",
+  [
+   "https://www.iec.co.il/"
+  ]
+ ],
+ [
+  "b-iaa",
+  "רשות שדות התעופה",
+  [
+   "https://www.iaa.gov.il/"
+  ]
+ ],
+ [
+  "b-mod",
+  "משרד הביטחון",
+  [
+   "https://www.online.mod.gov.il/",
+   "https://www.mod.gov.il/"
+  ]
+ ],
+ [
+  "b-amidar",
+  "עמידר",
+  [
+   "https://www.amidar.co.il/"
+  ]
+ ],
+ [
+  "b-halamish",
+  "חלמיש",
+  [
+   "https://www.halamish.co.il/"
+  ]
+ ],
+ [
+  "b-ahuzot",
+  "אחוזות החוף",
+  [
+   "https://www.ahuzot.co.il/"
+  ]
+ ],
+ [
+  "b-tau",
+  "אוניברסיטת תל אביב",
+  [
+   "https://www.tau.ac.il/"
+  ]
+ ],
+ [
+  "b-biu",
+  "אוניברסיטת בר-אילן",
+  [
+   "https://www.biu.ac.il/"
+  ]
+ ],
+ [
+  "b-weizmann",
+  "מכון ויצמן",
+  [
+   "https://www.weizmann.ac.il/"
+  ]
+ ],
+ [
+  "b-mda",
+  "מגן דוד אדום",
+  [
+   "https://www.mdais.org/"
+  ]
+ ],
+ [
+  "b-laniado",
+  "מרכז רפואי לניאדו",
+  [
+   "https://www.laniado.org.il/"
+  ]
+ ],
+ [
+  "b-mayanei",
+  "מעייני הישועה",
+  [
+   "https://www.mymc.co.il/"
+  ]
+ ],
+ [
+  "b-iaa-antiq",
+  "רשות העתיקות",
+  [
+   "https://www.antiquities.org.il/"
+  ]
+ ],
+ [
+  "b-parks",
+  "רשות הטבע והגנים",
+  [
+   "https://www.parks.org.il/"
+  ]
+ ],
+ [
+  "b-kkl",
+  "קק\"ל",
+  [
+   "https://www.kkl.org.il/"
+  ]
+ ],
+ [
+  "b-post",
+  "דואר ישראל",
+  [
+   "https://www.israelpost.co.il/"
+  ]
+ ],
+ [
+  "b-mei-avivim",
+  "מי אביבים",
+  [
+   "https://www.meiavivim.co.il/"
+  ]
+ ],
+ [
+  "b-mei-netanya",
+  "מי נתניה",
+  [
+   "https://www.mei-netanya.co.il/"
+  ]
+ ],
+ [
+  "b-mei-raanana",
+  "מי רעננה",
+  [
+   "https://www.mei-raanana.co.il/"
+  ]
+ ],
+ [
+  "b-mei-kfarsaba",
+  "מי כפר סבא",
+  [
+   "https://www.mks.org.il/"
+  ]
+ ],
+ [
+  "b-mei-herzliya",
+  "מי הרצליה",
+  [
+   "https://www.meyherzliya.co.il/"
+  ]
+ ],
+ [
+  "b-mei-rg",
+  "מי רמת גן",
+  [
+   "https://www.mrg.co.il/"
+  ]
+ ],
+ [
+  "b-pelag",
+  "מי פתח תקווה",
+  [
+   "https://www.mpt.co.il/"
+  ]
+ ],
+ [
+  "b-mei-ziona",
+  "מי ציונה",
+  [
+   "https://www.meiziona.co.il/"
+  ]
+ ],
+ [
+  "b-yarkon",
+  "רשות ניקוז ירקון",
+  [
+   "https://www.yarkon.org.il/"
+  ]
+ ],
+ [
+  "b-sharon-drain",
+  "רשות ניקוז שרון",
+  [
+   "https://www.sharon-drainage.org.il/"
+  ]
+ ]
 ]

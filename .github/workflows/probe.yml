@@ -8,7 +8,7 @@ on:
         required: false
   push:
     branches: [main]
-    paths: ["scraper/probe.py", "scraper/munis.json", ".github/workflows/probe.yml"]
+    paths: ["scraper/probe.py", "scraper/probe_only.txt", ".github/workflows/probe.yml"]
 
 permissions:
   contents: write
@@ -31,7 +31,7 @@ jobs:
           pip install playwright==1.48.0
           python -m playwright install --with-deps chromium
       - name: Probe
-        run: python scraper/probe.py ${{ github.event.inputs.only }}
+        run: python scraper/probe.py ${{ github.event.inputs.only }} $(cat scraper/probe_only.txt 2>/dev/null)
       - name: Save
         run: |
           git config user.name "tenders-bot"
