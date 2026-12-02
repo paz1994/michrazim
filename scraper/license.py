@@ -66,3 +66,37 @@ def pdf_text(data: bytes, max_pages: int = 20) -> str:
         return "\n".join((p.extract_text() or "") for p in r.pages[:max_pages])
     except Exception:
         return ""
+
+
+# ---------------------------------------------------------------- סיור קבלנים
+RX_TOUR = re.compile(r"(סיור\s*(?:ה)?(?:קבלנים|מציעים|ספקים)|מפגש\s*(?:ה)?(?:מציעים|קבלנים|ספקים)|כנס\s*(?:ה)?(?:מציעים|ספקים|קבלנים))")
+RX_TOUR_NONE = re.compile(r"לא\s*(?:י(?:ת)?קיים|יערך|ייערך|מתוכנן)\s*(?:סיור|מפגש|כנס)|אין\s*סיור")
+RX_MAND_YES = re.compile(r"חובה|תנאי\s*(?:סף|להגשת)|השתתפות\s*(?:ב\S+\s*)?הינה\s*חובה|יפסל|תיפסל")
+RX_MAND_NO = re.compile(r"רשות|אינ[הו]\s*חובה|לא\s*חובה|אינה\s*מהווה\s*תנאי|אינה\s*תנאי")
+RX_DATE = re.compile(r"(\d{1,2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{2,4})")
+RX_TIME = re.compile(r"(?<!\d)([0-2]?\d:[0-5]\d)(?!\d)")
+
+
+def find_tour(text: str):
+    if not text:
+        return None
+    t = re.sub(r"[ \t‏‎]+", " ", _fix_visual(text))
+    for m in RX_TOUR.finditer(t):
+        win = t[m.start(): m.start() + 260]
+        if RX_TOUR_NONE.search(t[max(0, m.start() - 40): m.start() + 80]):
+            return {"none": True, "snippet": win.split("\n")[0][:160]}
+        d = RX_DATE.search(win)
+        if not d:
+            continue
+        day, mon, yr = (int(x) for x in d.groups())
+        yr = yr + 2000 if yr < 100 else yr
+        if not (1 <= day <= 31 and 1 <= mon <= 12 and 2024 <= yr <= 2030):
+            continue
+        tm = RX_TIME.search(win[d.end() - m.start() if False else 0:])
+        ctx = t[max(0, m.start() - 80): m.start() + 300]
+        mand = True if RX_MAND_YES.search(ctx) and not RX_MAND_NO.search(ctx) else (False if RX_MAND_NO.search(ctx) else None)
+        return {"none": False, "date": f"{yr}-{mon:02d}-{day:02d}", "time": tm.group(1) if tm else "",
+                "mandatory": mand, "snippet": win.split("\n")[0][:180]}
+    if RX_TOUR_NONE.search(t):
+        return {"none": True, "snippet": ""}
+    return None

@@ -19,7 +19,7 @@ from playwright.sync_api import sync_playwright
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from classify import area_of, kind_of  # noqa: E402
 from parsers import parse_clalit, parse_maccabi, time_of, to_iso  # noqa: E402
-from license import find_requirements, pdf_text  # noqa: E402
+from license import find_requirements, find_tour, pdf_text  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 JS = pathlib.Path(__file__).parent / "js"
@@ -159,7 +159,6 @@ def tag(all_items, prev, now):
 
 DOC_GOOD = re.compile(r"מודעה|נוסח פרסום|פרסום|מסמכי (?:מכרז|הליך|ההליך)|הזמנה|תנאי|חוברת|מכרז")
 DOC_SKIP = re.compile(r"כתב (?:ה)?כמויות|מפרט|תכני|תוכני|שרטוט|נספח בטיחות|הבהרות|פרוטוקול|dwg|xls", re.I)
-CACHE_FILE = OUT / "license_cache.json"
 
 
 def _doc_links(page):
@@ -177,66 +176,99 @@ def _doc_links(page):
     }""")
 
 
-def licence_for(ctx, t):
+def _good(x):
+    return bool(x and (x.get("reqs") or x.get("none")))
+
+
+def doc_info(ctx, t):
+    """Reads the tender page and then its documents until both the licence requirement and the tour are found."""
+    info = {"license": None, "tour": None}
     page = ctx.new_page()
     try:
         page.goto(t["url"], wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(1500)
-        found = find_requirements(page.inner_text("body"))
-        if found and (found["reqs"] or found["none"]):
-            found["from"] = "דף המכרז"
-            return found
-        links = _doc_links(page)
-        links = [l for l in links if not DOC_SKIP.search(l[0] + " " + l[1])]
+        text = page.inner_text("body")
+        lic, tour = find_requirements(text), find_tour(text)
+        if _good(lic):
+            lic["from"] = "דף המכרז"
+            info["license"] = lic
+        if tour:
+            info["tour"] = tour
+        if info["license"] and info["tour"]:
+            return info
+        links = [l for l in _doc_links(page) if not DOC_SKIP.search(l[0] + " " + l[1])]
         links.sort(key=lambda l: 0 if DOC_GOOD.search(l[0] + " " + l[1]) else 1)
-        last = found
         for name, href in links[:4]:
             try:
                 r = ctx.request.get(href, timeout=60000)
-                if not r.ok or len(r.body()) > 15_000_000:
+                body = r.body() if r.ok else b""
+                if not body.startswith(b"%PDF") or len(body) > 15_000_000:
                     continue
-                body = r.body()
-                if not body.startswith(b"%PDF"):
-                    continue
-                f = find_requirements(pdf_text(body))
-                if f and (f["reqs"] or f["none"]):
-                    f["from"] = name[:80]
-                    return f
-                last = f or last
+                txt = pdf_text(body)
+                if not info["license"]:
+                    lic = find_requirements(txt)
+                    if _good(lic):
+                        lic["from"] = name[:80]
+                        info["license"] = lic
+                if not info["tour"]:
+                    tour = find_tour(txt)
+                    if tour:
+                        tour["from"] = name[:80]
+                        info["tour"] = tour
+                if info["license"] and info["tour"]:
+                    break
             except Exception:
                 continue
-        return last or {"reqs": [], "none": False}
+        return info
     finally:
         page.close()
 
 
+CACHE_FILE = OUT / "docinfo_cache.json"
+
+
 def enrich_licenses(ctx, tenders, status, budget_seconds=900):
-    """Look up ענף+סיווג for construction tenders. Cached per tender, so each one is read once."""
+    """Reads תנאי סף (ענף+סיווג) and סיור קבלנים for construction tenders. Cached per tender, so each is read once."""
     try:
         cache = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
     except Exception:
         cache = {}
-    t0, done, hits = time.time(), 0, 0
+    t0, done = time.time(), 0
     todo = [t for t in tenders if t["kind"] == "ביצוע" and t.get("url") and t["id"] not in cache]
     for t in todo:
         if time.time() - t0 > budget_seconds:
             break
         try:
-            cache[t["id"]] = licence_for(ctx, t) or {"reqs": [], "none": False}
+            cache[t["id"]] = doc_info(ctx, t)
         except Exception as e:
-            cache[t["id"]] = {"reqs": [], "none": False, "error": str(e)[:150]}
+            cache[t["id"]] = {"license": None, "tour": None, "error": str(e)[:150]}
         done += 1
-        hits += bool(cache[t["id"]].get("reqs") or cache[t["id"]].get("none"))
     live = {t["id"] for t in tenders}
     cache = {k: v for k, v in cache.items() if k in live}
+    lic_hits = tour_hits = 0
     for t in tenders:
-        if t["id"] in cache:
-            t["license"] = cache[t["id"]]
+        c = cache.get(t["id"])
+        if not c:
+            continue
+        if c.get("license"):
+            t["license"] = c["license"]
+            lic_hits += 1
+        tour = c.get("tour")
+        if tour and not t.get("tour"):
+            if tour.get("none"):
+                t["tour_note"] = "אין סיור"
+            else:
+                t["tour"] = tour.get("date")
+                t["tour_note"] = " ".join(x for x in [
+                    {True: "חובה", False: "רשות"}.get(tour.get("mandatory"), ""), tour.get("time", "")] if x)
+                t["tour_mandatory"] = tour.get("mandatory")
+            tour_hits += 1
+        elif t.get("tour"):
+            t["tour_mandatory"] = "חובה" in (t.get("tour_note") or "")
     CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
-    status.append({"key": "license", "name": "חילוץ סיווג קבלני מתנאי הסף", "ok": True,
-                   "found": hits, "checked_now": done, "pending": len(todo) - done,
+    status.append({"key": "docs", "name": "קריאת תנאי סף וסיור קבלנים ממסמכי המכרז", "ok": True,
+                   "found": lic_hits, "tours": tour_hits, "checked_now": done, "pending": len(todo) - done,
                    "seconds": round(time.time() - t0, 1)})
-
 
 # ------------------------------------------------------------------ main
 def main():

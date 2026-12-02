@@ -113,6 +113,13 @@ fieldset.lic label{flex:1 1 140px;min-width:0}
     <label class="f" for="source">מקור
       <select id="source"><option value="">כל המקורות</option></select>
     </label>
+    <label class="f" for="tourf">סיור קבלנים
+      <select id="tourf">
+        <option value="hidepast">הסתר אם סיור החובה עבר</option>
+        <option value="">הכול</option>
+        <option value="upcoming">רק עם סיור שעוד לא היה</option>
+      </select>
+    </label>
     <label class="f" for="sort">מיון
       <select id="sort"><option value="due">מועד הגשה</option><option value="new">הכי חדשים</option></select>
     </label>
@@ -168,6 +175,17 @@ function fit(t){
   const mine=GR.indexOf(g);
   return L.reqs.some(r=>(!b||r.branch===b)&&GR.indexOf(r.grade)<=mine)?"yes":"no";
 }
+function tourPast(t){return t.tour&&days(t.tour)<0}
+function tourMand(t){return t.tour_mandatory===true||/חובה/.test(t.tour_note||"")}
+function tourTag(t){
+  if(!t.tour) return t.tour_note==="אין סיור"?'<span class="tag">אין סיור קבלנים</span>':"";
+  const d=days(t.tour), m=tourMand(t), past=d<0;
+  const time=(t.tour_note||"").match(/\d{1,2}:\d{2}/);
+  const label=`סיור קבלנים ${dmy(t.tour)}${time?" "+time[0]:""} · ${m?"חובה":(/רשות/.test(t.tour_note||"")?"רשות":"לא צוין אם חובה")}`;
+  if(past&&m) return `<span class="tag lic no">${label} · עבר, אי אפשר להגיש</span>`;
+  if(past) return `<span class="tag">${label} · עבר</span>`;
+  return `<span class="tag lic ${m&&d<=3?"no":""}">${label}${d<=7?` · בעוד ${d} ימים`:""}</span>`;
+}
 function licTag(t){
   const L=t.license;
   if(!L||(!L.none&&!(L.reqs&&L.reqs.length))) return t.kind==="ביצוע"?'<span class="tag lic unk" title="לא נמצא אוטומטית">סיווג: לבדוק במסמכים</span>':"";
@@ -191,6 +209,9 @@ function rows(){
   if(br) r=r.filter(t=>!t.license||t.license.none||!(t.license.reqs||[]).length||t.license.reqs.some(x=>x.branch===br));
   if(lm==="known") r=r.filter(t=>t.license&&(t.license.none||(t.license.reqs||[]).length));
   if(lm==="fit") r=r.filter(t=>fit(t)!=="no");
+  const tf=$("tourf").value;
+  if(tf==="hidepast") r=r.filter(t=>!(tourPast(t)&&tourMand(t)));
+  if(tf==="upcoming") r=r.filter(t=>t.tour&&!tourPast(t));
   if(q){const words=q.split(/\s+/); r=r.filter(t=>{const h=[t.title,t.publisher,t.area,t.number,t.location].join(" "); return words.every(w=>h.includes(w))})}
   const s=$("sort").value;
   return [...r].sort((a,b)=>s==="new"?(b.first_seen||"").localeCompare(a.first_seen||""):(a.deadline||"9999").localeCompare(b.deadline||"9999"));
@@ -209,7 +230,7 @@ function render(){
           <span class="tag ${t.in_area?"area":""}">${esc(t.area)}</span>
           ${t.kind!=="אחר"?`<span class="tag ${t.kind==="תכנון ופיקוח"?"prof":""}">${esc(t.kind)}</span>`:""}
           ${licTag(t)}
-          ${t.tour?`<span>סיור קבלנים ${dmy(t.tour)} ${esc(t.tour_note||"")}</span>`:""}
+          ${tourTag(t)}
           ${t.kind_note?`<span>${esc(t.kind_note)}</span>`:""}
         </div>
         ${t.note?`<div class="note">${esc(t.note)}</div>`:""}
@@ -240,7 +261,7 @@ async function load(){
 }
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-current",x===b));render()});
 ["branch","grade","licmode"].forEach(id=>{const v=store.get("mk_"+id,null);if(v!==null)$(id).value=v;$(id).addEventListener("input",()=>store.set("mk_"+id,$(id).value))});
-["q","kind","area","source","sort","branch","grade","licmode"].forEach(id=>$(id).addEventListener("input",render));
+["q","kind","area","source","sort","branch","grade","licmode","tourf"].forEach(id=>$(id).addEventListener("input",render));
 document.addEventListener("click",e=>{const s=e.target.closest("[data-s]");if(!s)return;const id=s.dataset.s;saved.has(id)?saved.delete(id):saved.add(id);store.set("mk_saved",[...saved]);render()});
 load();
 </script>
