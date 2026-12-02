@@ -7,6 +7,7 @@ tags them (construction kind + area) and writes:
 """
 import hashlib
 import json
+import re
 import pathlib
 import sys
 import time
@@ -18,6 +19,7 @@ from playwright.sync_api import sync_playwright
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from classify import area_of, kind_of  # noqa: E402
 from parsers import parse_clalit, parse_maccabi, time_of, to_iso  # noqa: E402
+from license import find_requirements, pdf_text  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 JS = pathlib.Path(__file__).parent / "js"
@@ -139,6 +141,103 @@ for key, name, url, pub in json.loads((pathlib.Path(__file__).parent / "generic_
     SOURCES.append((key, name, src_generic(url, name, pub)))
 
 
+# ------------------------------------------------------------------ tagging + licence (תנאי סף)
+def tag(all_items, prev, now):
+    tenders = []
+    for r in all_items:
+        if r.get("deadline") and r["deadline"] < TODAY.isoformat():
+            continue
+        if r.get("status") in ("סגור", "מבוטל", "חלף מועד הגשה"):
+            continue
+        r["id"] = uid(r["source"], r.get("number"), r["title"])
+        r["kind"] = kind_of(r["title"])
+        r["area"], r["in_area"] = area_of(r["title"], r.get("publisher", ""), r.get("location", ""))
+        r["first_seen"] = prev.get(r["id"], {}).get("first_seen", now)
+        tenders.append(r)
+    return tenders
+
+
+DOC_GOOD = re.compile(r"מודעה|נוסח פרסום|פרסום|מסמכי (?:מכרז|הליך|ההליך)|הזמנה|תנאי|חוברת|מכרז")
+DOC_SKIP = re.compile(r"כתב (?:ה)?כמויות|מפרט|תכני|תוכני|שרטוט|נספח בטיחות|הבהרות|פרוטוקול|dwg|xls", re.I)
+CACHE_FILE = OUT / "license_cache.json"
+
+
+def _doc_links(page):
+    """PDF / attachment links on a tender page: [(name, absolute_url)]"""
+    return page.evaluate("""() => {
+        const seen = new Set(), out = [];
+        for (const a of document.querySelectorAll('a[href]')) {
+            const h = a.href, n = (a.innerText || a.title || '').replace(/\\s+/g, ' ').trim();
+            if (!/\\.pdf($|\\?)|\\/attachment\\/|download|getfile|\\.ashx/i.test(h)) continue;
+            if (seen.has(h)) continue; seen.add(h);
+            const box = a.closest('.swiper-slide, li, tr, .document, div');
+            out.push([(box ? box.innerText : n).replace(/\\s+/g, ' ').trim().slice(0, 200) || decodeURIComponent(h.split('/').pop()), h]);
+        }
+        return out;
+    }""")
+
+
+def licence_for(ctx, t):
+    page = ctx.new_page()
+    try:
+        page.goto(t["url"], wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(1500)
+        found = find_requirements(page.inner_text("body"))
+        if found and (found["reqs"] or found["none"]):
+            found["from"] = "דף המכרז"
+            return found
+        links = _doc_links(page)
+        links = [l for l in links if not DOC_SKIP.search(l[0] + " " + l[1])]
+        links.sort(key=lambda l: 0 if DOC_GOOD.search(l[0] + " " + l[1]) else 1)
+        last = found
+        for name, href in links[:4]:
+            try:
+                r = ctx.request.get(href, timeout=60000)
+                if not r.ok or len(r.body()) > 15_000_000:
+                    continue
+                body = r.body()
+                if not body.startswith(b"%PDF"):
+                    continue
+                f = find_requirements(pdf_text(body))
+                if f and (f["reqs"] or f["none"]):
+                    f["from"] = name[:80]
+                    return f
+                last = f or last
+            except Exception:
+                continue
+        return last or {"reqs": [], "none": False}
+    finally:
+        page.close()
+
+
+def enrich_licenses(ctx, tenders, status, budget_seconds=900):
+    """Look up ענף+סיווג for construction tenders. Cached per tender, so each one is read once."""
+    try:
+        cache = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        cache = {}
+    t0, done, hits = time.time(), 0, 0
+    todo = [t for t in tenders if t["kind"] == "ביצוע" and t.get("url") and t["id"] not in cache]
+    for t in todo:
+        if time.time() - t0 > budget_seconds:
+            break
+        try:
+            cache[t["id"]] = licence_for(ctx, t) or {"reqs": [], "none": False}
+        except Exception as e:
+            cache[t["id"]] = {"reqs": [], "none": False, "error": str(e)[:150]}
+        done += 1
+        hits += bool(cache[t["id"]].get("reqs") or cache[t["id"]].get("none"))
+    live = {t["id"] for t in tenders}
+    cache = {k: v for k, v in cache.items() if k in live}
+    for t in tenders:
+        if t["id"] in cache:
+            t["license"] = cache[t["id"]]
+    CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    status.append({"key": "license", "name": "חילוץ סיווג קבלני מתנאי הסף", "ok": True,
+                   "found": hits, "checked_now": done, "pending": len(todo) - done,
+                   "seconds": round(time.time() - t0, 1)})
+
+
 # ------------------------------------------------------------------ main
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
@@ -185,21 +284,13 @@ def main():
                 traceback.print_exc()
             finally:
                 page.close()
-        browser.close()
 
-    now = datetime.now(IL).isoformat(timespec="minutes")
-    tenders = []
-    for r in all_items:
-        if r.get("deadline") and r["deadline"] < TODAY.isoformat():
-            continue
-        if r.get("status") in ("סגור", "מבוטל", "חלף מועד הגשה"):
-            continue
-        r["id"] = uid(r["source"], r.get("number"), r["title"])
-        r["kind"] = kind_of(r["title"])
-        r["area"], r["in_area"] = area_of(r["title"], r.get("publisher", ""), r.get("location", ""))
-        r["first_seen"] = prev.get(r["id"], {}).get("first_seen", now)
-        tenders.append(r)
+        now = datetime.now(IL).isoformat(timespec="minutes")
+        tenders = tag(all_items, prev, now)
+        enrich_licenses(ctx, tenders, status)
+        browser.close()
     tenders.sort(key=lambda r: (r.get("deadline") or "9999"))
+
 
     # If every source failed, keep yesterday's data instead of publishing an empty site.
     if not tenders and prev:

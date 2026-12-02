@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
       - name: Install
         run: |
-          pip install playwright==1.48.0
+          pip install playwright==1.48.0 pypdf==5.1.0
           python -m playwright install --with-deps chromium
       - name: Collect tenders
         run: python scraper/run.py

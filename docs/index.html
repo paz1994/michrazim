@@ -71,6 +71,13 @@ details.sources summary{cursor:pointer;font-weight:600}
 .srcrow:last-child{border:0}
 .ok{color:var(--ok)} .bad{color:var(--warn)}
 .err{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+fieldset.lic{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:10px 14px 12px;margin:0;display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+fieldset.lic legend{font-weight:600;padding:0 6px}
+fieldset.lic label{flex:1 1 140px;min-width:0}
+.hint{flex-basis:100%;margin:0;font-size:12px;color:var(--muted)}
+.tag.lic{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--fg);font-weight:600}
+.tag.lic.no{background:var(--warn-soft);border-color:var(--warn-soft);color:var(--warn)}
+.tag.lic.unk{background:transparent;border-style:dashed;font-weight:400;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -110,6 +117,31 @@ details.sources summary{cursor:pointer;font-weight:600}
       <select id="sort"><option value="due">מועד הגשה</option><option value="new">הכי חדשים</option></select>
     </label>
   </div>
+  <fieldset class="lic" id="licBox">
+    <legend>רישיון קבלן (תנאי סף)</legend>
+    <label class="f" for="branch">ענף
+      <select id="branch">
+        <option value="">כל הענפים</option>
+        <option value="100">100 – בנייה</option>
+        <option value="200">200 – כבישים, תשתיות ופיתוח</option>
+      </select>
+    </label>
+    <label class="f" for="grade">הסיווג שלי
+      <select id="grade">
+        <option value="">לא נבחר</option>
+        <option>א1</option><option>א2</option><option>ב1</option><option>ב2</option>
+        <option>ג1</option><option>ג2</option><option>ג3</option><option>ג4</option><option>ג5</option>
+      </select>
+    </label>
+    <label class="f" for="licmode">הצג
+      <select id="licmode">
+        <option value="">הכול</option>
+        <option value="fit">רק מכרזים שאני עומד בהם</option>
+        <option value="known">רק כשהסיווג ידוע</option>
+      </select>
+    </label>
+    <p class="hint">הסיווג נלקח אוטומטית מתנאי הסף במסמכי המכרז. כשהוא לא נמצא, המכרז מסומן "לבדוק במסמכים" ונשאר ברשימה.</p>
+  </fieldset>
   <p class="summary" id="summary"></p>
   <div class="list" id="list"></div>
   <details class="sources" id="sources"><summary id="srcSummary">מקורות</summary><div id="srcList"></div></details>
@@ -124,6 +156,26 @@ const days=iso=>iso?Math.round((new Date(iso+"T12:00:00")-today)/864e5):null;
 const dmy=iso=>{if(!iso)return"";const[y,m,d]=iso.split("-");return `${+d}.${+m}.${y.slice(2)}`};
 const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const isNew=t=>t.first_seen && (today-new Date(t.first_seen))/864e5<=7;
+const GR=["א1","א2","ב1","ב2","ג1","ג2","ג3","ג4","ג5"];
+const BRN={"100":"בנייה","200":"כבישים ותשתיות"};
+// "yes" = I meet it, "no" = I don't, "free" = no classification needed, null = unknown
+function fit(t){
+  const L=t.license; if(!L) return null;
+  if(L.none) return "free";
+  if(!L.reqs||!L.reqs.length) return null;
+  const b=$("branch").value, g=$("grade").value;
+  if(!g) return null;
+  const mine=GR.indexOf(g);
+  return L.reqs.some(r=>(!b||r.branch===b)&&GR.indexOf(r.grade)<=mine)?"yes":"no";
+}
+function licTag(t){
+  const L=t.license;
+  if(!L||(!L.none&&!(L.reqs&&L.reqs.length))) return t.kind==="ביצוע"?'<span class="tag lic unk" title="לא נמצא אוטומטית">סיווג: לבדוק במסמכים</span>':"";
+  if(L.none) return '<span class="tag lic">ללא דרישת סיווג</span>';
+  const f=fit(t);
+  const txt=L.reqs.map(r=>`${r.branch}${BRN[r.branch]?" "+BRN[r.branch]:""} ${r.grade}`).join(" או ");
+  return `<span class="tag lic ${f==="no"?"no":""}" title="${esc(L.snippet||"")}">דרוש: ${esc(txt)}${f==="no"?" · מעל הסיווג שלך":""}</span>`;
+}
 
 function rows(){
   const q=$("q").value.trim(), kind=$("kind").value, area=$("area").value, src=$("source").value;
@@ -135,6 +187,10 @@ function rows(){
   if(area==="mine") r=r.filter(t=>t.in_area!==false);
   if(area==="only") r=r.filter(t=>t.in_area===true);
   if(src) r=r.filter(t=>t.source_name===src);
+  const br=$("branch").value, lm=$("licmode").value;
+  if(br) r=r.filter(t=>!t.license||t.license.none||!(t.license.reqs||[]).length||t.license.reqs.some(x=>x.branch===br));
+  if(lm==="known") r=r.filter(t=>t.license&&(t.license.none||(t.license.reqs||[]).length));
+  if(lm==="fit") r=r.filter(t=>fit(t)!=="no");
   if(q){const words=q.split(/\s+/); r=r.filter(t=>{const h=[t.title,t.publisher,t.area,t.number,t.location].join(" "); return words.every(w=>h.includes(w))})}
   const s=$("sort").value;
   return [...r].sort((a,b)=>s==="new"?(b.first_seen||"").localeCompare(a.first_seen||""):(a.deadline||"9999").localeCompare(b.deadline||"9999"));
@@ -152,6 +208,7 @@ function render(){
         <div class="meta">
           <span class="tag ${t.in_area?"area":""}">${esc(t.area)}</span>
           ${t.kind!=="אחר"?`<span class="tag ${t.kind==="תכנון ופיקוח"?"prof":""}">${esc(t.kind)}</span>`:""}
+          ${licTag(t)}
           ${t.tour?`<span>סיור קבלנים ${dmy(t.tour)} ${esc(t.tour_note||"")}</span>`:""}
           ${t.kind_note?`<span>${esc(t.kind_note)}</span>`:""}
         </div>
@@ -174,13 +231,16 @@ async function load(){
     DATA=t.tenders||[];
     const u=new Date(t.updated);
     $("updated").textContent="עודכן "+u.toLocaleString("he-IL",{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"});
+    const known=new Set(["100","200"]);
+    [...new Set(DATA.flatMap(x=>(x.license&&x.license.reqs||[]).map(r=>r.branch)))].sort().forEach(b=>{if(!known.has(b)){known.add(b);$("branch").insertAdjacentHTML("beforeend",`<option value="${b}">${b}</option>`)}});
     [...new Set(DATA.map(x=>x.source_name))].forEach(n=>$("source").insertAdjacentHTML("beforeend",`<option>${esc(n)}</option>`));
     if(s) renderSources(s);
   }catch(e){$("updated").textContent="הנתונים עוד לא נאספו"}
   render();
 }
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-current",x===b));render()});
-["q","kind","area","source","sort"].forEach(id=>$(id).addEventListener("input",render));
+["branch","grade","licmode"].forEach(id=>{const v=store.get("mk_"+id,null);if(v!==null)$(id).value=v;$(id).addEventListener("input",()=>store.set("mk_"+id,$(id).value))});
+["q","kind","area","source","sort","branch","grade","licmode"].forEach(id=>$(id).addEventListener("input",render));
 document.addEventListener("click",e=>{const s=e.target.closest("[data-s]");if(!s)return;const id=s.dataset.s;saved.has(id)?saved.delete(id):saved.add(id);store.set("mk_saved",[...saved]);render()});
 load();
 </script>
