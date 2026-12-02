@@ -14,6 +14,8 @@ NEAR = 90  # characters between branch and grade
 RX_BRANCH_GRADE = re.compile(r"ענף\s*(?:ראשי\s*|משנה\s*)?(?:מס['׳]?\s*|מספר\s*)?(\d{3})(?!\d)[^\n]{0,%d}?(?:סיווג|בסיווג|היקף|קבוצה|קבוצת|בקבוצה)[^\n\d]{0,25}?%s" % (NEAR, G))
 RX_GRADE_BRANCH = re.compile(r"(?:סיווג|בסיווג|קבוצה|קבוצת|בקבוצה)[^\n\d]{0,20}?%s[^\n]{0,%d}?ענף\s*(?:ראשי\s*|משנה\s*)?(?:מס['׳]?\s*)?(\d{3})(?!\d)" % (G, NEAR))
 RX_COMPACT = re.compile(r"(?<!\d)(\d{3})\s*[-–/]\s*%s" % G)  # 100-ג-1 / 100/ג1
+RX_SIVUG = re.compile(r"(?:סיווג|בסיווג|קבוצה|בקבוצה)\s*[_:\-]?\s*(\d{3})\s*[-–]?\s*%s" % G)  # בעל סיווג 100 ג2
+RX_GOVFORM = re.compile(r"ענף\s*([1-5])\s*קבוצה\s*([אבג])\s*['׳]?\s*(\d{3})")  # scrambled: ענף1 קבוצה ג200 = 200 ג1
 RX_NONE = re.compile(r"אין (?:דרישה|צורך) (?:ל|ב)סיווג|ללא (?:דרישת )?סיווג|לא נדרש סיווג")
 RX_REGISTRY = re.compile(r"רשם הקבלנים|רשום בפנקס|פנקס הקבלנים|קבלן רשום")
 
@@ -35,10 +37,12 @@ def find_requirements(text: str):
         return None
     t = re.sub(r"[ \t‏‎]+", " ", _fix_visual(text))
     reqs, snippet = [], ""
-    for rx, order in ((RX_BRANCH_GRADE, "bg"), (RX_GRADE_BRANCH, "gb"), (RX_COMPACT, "bg")):
+    for rx, order in ((RX_BRANCH_GRADE, "bg"), (RX_GRADE_BRANCH, "gb"), (RX_SIVUG, "bg"), (RX_COMPACT, "bg"), (RX_GOVFORM, "ngl")):
         for m in rx.finditer(t):
             if order == "bg":
                 branch, letter, num = m.group(1), m.group(2), m.group(3)
+            elif order == "ngl":
+                num, letter, branch = m.group(1), m.group(2), m.group(3)
             else:
                 letter, num, branch = m.group(1), m.group(2), m.group(3)
             grade = letter + num
