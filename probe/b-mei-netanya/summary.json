@@ -1,0 +1,59 @@
+{
+ "key": "b-mei-netanya",
+ "name": "מי נתניה",
+ "tried": [
+  {
+   "url": "https://www.mei-netanya.co.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.mei-netanya.co.il/",
+   "title": "מי נתניה",
+   "text_len": 989,
+   "html_len": 47402,
+   "date_count": 0,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.mei-netanya.co.il/template/default.aspx?PageId=54&CatId=7",
+   "title": "מי נתניה",
+   "text_len": 2091,
+   "html_len": 63017,
+   "date_count": 0,
+   "michraz_count": 21,
+   "from_link": "מכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.mei-netanya.co.il/template/default.aspx?PageId=54&CatId=7"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.mei-netanya.co.il/template/default.aspx?PageId=54&CatId=7#"
+  },
+  {
+   "text": "מכרזים",
+   "href": "https://www.mei-netanya.co.il/template/default.aspx?CatId=7&PageId=54"
+  },
+  {
+   "text": "מכרז מס' 7/2026 מגובים מכניים בית יצחק",
+   "href": "https://dropsecure-mei-netanya.o0o0.co/?download&weblink=21699d7d2cec49efa0dcf8fbb1dc2430"
+  },
+  {
+   "text": "מכרז מס' 9/2026 לעבודות מים וביוב במתחם זלמן ארן",
+   "href": "https://dropsecure-mei-netanya.o0o0.co/?download&weblink=1642d00a60740c504f8f0e71aad77418"
+  },
+  {
+   "text": "מכרז מס' 4/2026 עבודות קו סניקה מנת/620 לתחנת שאיבה חוף ארגמן",
+   "href": "https://mt-link.o0o0.co/cl/IcdXa4b3Q73t2zvSq5TK1Cja1jCWAOU9fZCYVH0Y_7YOEJ0eoiJ.qXtgemyVQ3zisPmTUqVDQv8PO.gmdKRq.TE3mtW9XIxU9VR_NiUqzBA_1b6piDFZkX_nHC32ES7wO0wZFidoqxbyxt5Tbg3gB34MRoWa20oNWkqRg4pG3Q2LxEPffcjFyCWayxi7hoR6yeHkT0brslC53Ij1YC0f5cVgj6SGCVTM8KRKkhSrkl_yq8xrp8uI0jntyllFFIz8y6HS6d0p4hpXlHoLhk_yOg~~--ju7Htcq9jfDcbN98--yTPeoiAjGsV7cq8GSiGfyQ~~"
+  }
+ ]
+}

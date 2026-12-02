@@ -1,0 +1,73 @@
+{
+ "key": "b-iaa",
+ "name": "רשות שדות התעופה",
+ "tried": [
+  {
+   "url": "https://www.iaa.gov.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.iaa.gov.il/",
+   "title": "רשות שדות התעופה",
+   "text_len": 3510,
+   "html_len": 152680,
+   "date_count": 0,
+   "michraz_count": 3
+  },
+  {
+   "n": 1,
+   "url": "https://www.iaa.gov.il/tenders-and-contracts/active-tenders/",
+   "title": "רשימת מכרזים והתקשרויות",
+   "text_len": 4785,
+   "html_len": 597778,
+   "date_count": 19,
+   "michraz_count": 18,
+   "from_link": "רשימת מכרזים והתקשרויות"
+  },
+  {
+   "n": 2,
+   "url": "https://www.iaa.gov.il/tenders-and-contracts/notifications/",
+   "title": "הודעות ועדכונים",
+   "text_len": 2923,
+   "html_len": 113592,
+   "date_count": 1,
+   "michraz_count": 6,
+   "from_link": "הודעות ועדכונים"
+  }
+ ],
+ "links": [
+  {
+   "text": "רשימת מכרזים והתקשרויות",
+   "href": "https://www.iaa.gov.il/tenders-and-contracts/active-tenders/"
+  },
+  {
+   "text": "הודעות ועדכונים",
+   "href": "https://www.iaa.gov.il/tenders-and-contracts/notifications/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.iaa.gov.il/tenders-and-contracts/active-tenders/.tab--tenders"
+  },
+  {
+   "text": "לצפיה ברשימת המכרזים / הודעות",
+   "href": "https://www.iaa.gov.il/tenders-and-contracts/active-tenders/#"
+  },
+  {
+   "text": "התקשרות בחוזה מסגרת למתן שירותים משפטיים שוטפים בתחום עריכת מכרזים וחוזים מסחריים מקומיים ובינלאומיים ומתן שרותי ליטיגציה בתחום המשפט מנהלי, האזרחי, דיני מכרזים ודיני התחרות, עבור רשות שדות התעופה",
+   "href": "https://www.iaa.gov.il/tenders-and-contracts/tenders-collections/exemption-notifications/log_ptor_118_2025/"
+  },
+  {
+   "text": "EN",
+   "href": "https://www.iaa.gov.il/en/tenders-and-contracts/active-tenders/"
+  },
+  {
+   "text": "عربي",
+   "href": "https://www.iaa.gov.il/ar/tenders-and-contracts/active-tenders-ar/"
+  }
+ ]
+}

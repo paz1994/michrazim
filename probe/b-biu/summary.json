@@ -1,0 +1,59 @@
+{
+ "key": "b-biu",
+ "name": "אוניברסיטת בר-אילן",
+ "tried": [
+  {
+   "url": "https://www.biu.ac.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.biu.ac.il/",
+   "title": "אוניברסיטת בר אילן",
+   "text_len": 7735,
+   "html_len": 520097,
+   "date_count": 23,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://tiful.biu.ac.il/michrazim",
+   "title": "רשימת מכרזים | אגף תפעול",
+   "text_len": 5514,
+   "html_len": 110755,
+   "date_count": 31,
+   "michraz_count": 38,
+   "from_link": "מכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://tiful.biu.ac.il/michrazim"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "יחידת מכרזים",
+   "href": "https://tiful.biu.ac.il/node/649"
+  },
+  {
+   "text": "רכש מכרזים והתקשרויות",
+   "href": "https://tiful.biu.ac.il/purchasing"
+  },
+  {
+   "text": "הודעות/החלטות ועדת מכרזים",
+   "href": "https://tiful.biu.ac.il/michrazim/decisions"
+  },
+  {
+   "text": "דף 1",
+   "href": "https://tiful.biu.ac.il/michrazim?page=0"
+  },
+  {
+   "text": "דף 2",
+   "href": "https://tiful.biu.ac.il/michrazim?page=1"
+  }
+ ]
+}

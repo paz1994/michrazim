@@ -1,0 +1,22 @@
+{
+ "key": "b-laniado",
+ "name": "מרכז רפואי לניאדו",
+ "tried": [
+  {
+   "url": "https://www.laniado.org.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.laniado.org.il/",
+   "title": "בית חולים לניאדו בנתניה | מרכז רפואי צאנז",
+   "text_len": 5121,
+   "html_len": 161719,
+   "date_count": 0,
+   "michraz_count": 0
+  }
+ ],
+ "links": []
+}

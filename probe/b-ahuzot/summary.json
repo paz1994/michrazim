@@ -1,0 +1,87 @@
+{
+ "key": "b-ahuzot",
+ "name": "אחוזות החוף",
+ "tried": [
+  {
+   "url": "https://www.ahuzot.co.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.ahuzot.co.il/",
+   "title": "אחוזות החוף בע\"מ",
+   "text_len": 2958,
+   "html_len": 61000,
+   "date_count": 12,
+   "michraz_count": 6
+  },
+  {
+   "n": 1,
+   "url": "https://www.ahuzot.co.il/Tenders/",
+   "title": "מכרזים",
+   "text_len": 2172,
+   "html_len": 39668,
+   "date_count": 2,
+   "michraz_count": 10,
+   "from_link": ""
+  },
+  {
+   "n": 2,
+   "url": "https://www.ahuzot.co.il/Tenders/Agreements/",
+   "title": "חוזים",
+   "text_len": 1435,
+   "html_len": 36395,
+   "date_count": 0,
+   "michraz_count": 5,
+   "from_link": "חוזים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ahuzot.co.il/News/Content/?ID=982",
+   "title": "עדכון - למכרז פומבי מס` 5/2026 לתחזוקת תוכנת מערכת בקרת תנועה בדרכים תת קרקעיות",
+   "text_len": 1935,
+   "html_len": 37138,
+   "date_count": 4,
+   "michraz_count": 6,
+   "from_link": "עדכון - למכרז פומבי מס` 5/2026 לתחזוקת תוכנת מערכת בקרת תנועה בדרכים תת קרקעיות"
+  }
+ ],
+ "links": [
+  {
+   "text": "",
+   "href": "https://www.ahuzot.co.il/Tenders"
+  },
+  {
+   "text": "חוזים",
+   "href": "https://www.ahuzot.co.il/Tenders/Agreements"
+  },
+  {
+   "text": "עדכון - למכרז פומבי מס` 5/2026 לתחזוקת תוכנת מערכת בקרת תנועה בדרכים תת קרקעיות",
+   "href": "https://www.ahuzot.co.il/News/Content/?ID=982"
+  },
+  {
+   "text": "מכרז פומבי מס` 9/2026 לרכישה, שדרוג, תמיכה, תחזוקה ומתן שירותי אינטגרציה למוצרי חברת צ`קפוינט",
+   "href": "https://www.ahuzot.co.il/Tenders/TenderDetails/?ID=987"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים של אחוזות החוף ›",
+   "href": "https://www.ahuzot.co.il/Tenders/"
+  },
+  {
+   "text": "חוזים",
+   "href": "https://www.ahuzot.co.il/Tenders/Agreements/"
+  },
+  {
+   "text": "חזרה למעלה",
+   "href": "https://www.ahuzot.co.il/Tenders/#top"
+  },
+  {
+   "text": "⚙️ העדפות עוגיות",
+   "href": "https://www.ahuzot.co.il/Tenders/#"
+  }
+ ]
+}

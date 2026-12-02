@@ -1,0 +1,59 @@
+{
+ "key": "b-weizmann",
+ "name": "מכון ויצמן",
+ "tried": [
+  {
+   "url": "https://www.weizmann.ac.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.weizmann.ac.il/pages/",
+   "title": "Weizmann Institute of Science",
+   "text_len": 8062,
+   "html_len": 477941,
+   "date_count": 0,
+   "michraz_count": 0
+  },
+  {
+   "n": 1,
+   "url": "https://www.weizmann.ac.il/michrazim/",
+   "title": "מכרזים |",
+   "text_len": 9210,
+   "html_len": 50879,
+   "date_count": 0,
+   "michraz_count": 26,
+   "from_link": "Open in new tab"
+  }
+ ],
+ "links": [
+  {
+   "text": "Open in new tab",
+   "href": "https://www.weizmann.ac.il/michrazim/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים פומביים",
+   "href": "https://www.weizmann.ac.il/michrazim/public-tenders"
+  },
+  {
+   "text": ">> החניה הקרובה לענף מכרזים: גן המדע ע\"ש קלור",
+   "href": "https://ul.waze.com/ul?preview_venue_id=22806847.228134007.17369&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location"
+  },
+  {
+   "text": "צור קשר",
+   "href": "https://www.weizmann.ac.il/michrazim/contact"
+  },
+  {
+   "text": "מפת האתר",
+   "href": "http://www.weizmann.ac.il/michrazim/sitemap"
+  },
+  {
+   "text": "מעבר לחיפוש",
+   "href": "https://www.weizmann.ac.il/michrazim/#edit-search-block-form--2"
+  }
+ ]
+}

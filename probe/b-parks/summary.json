@@ -1,0 +1,51 @@
+{
+ "key": "b-parks",
+ "name": "רשות הטבע והגנים",
+ "tried": [
+  {
+   "url": "https://www.parks.org.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.parks.org.il/",
+   "title": "דף הבית - רשות הטבע והגנים",
+   "text_len": 11268,
+   "html_len": 236695,
+   "date_count": 4,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.parks.org.il/tenders/",
+   "title": "חיפוש מכרזים - רשות הטבע והגנים",
+   "text_len": 3227,
+   "html_len": 101798,
+   "date_count": 0,
+   "michraz_count": 4,
+   "from_link": ""
+  }
+ ],
+ "links": [
+  {
+   "text": "",
+   "href": "https://www.parks.org.il/tenders/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "Languages",
+   "href": "https://www.parks.org.il/tenders/#"
+  },
+  {
+   "text": "חיפוש באתר",
+   "href": "https://www.parks.org.il/tenders/#search"
+  },
+  {
+   "text": "תשלום עבור מסמכי מכרז",
+   "href": "https://secure.cardcom.solutions/e/wYu/"
+  }
+ ]
+}

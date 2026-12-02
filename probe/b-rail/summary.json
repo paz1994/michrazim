@@ -1,0 +1,12 @@
+{
+ "key": "b-rail",
+ "name": "רכבת ישראל",
+ "tried": [
+  {
+   "url": "https://www.rail.co.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

@@ -1,0 +1,22 @@
+{
+ "key": "b-iec",
+ "name": "חברת החשמל",
+ "tried": [
+  {
+   "url": "https://www.iec.co.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.iec.co.il/home",
+   "title": "חברת החשמל לישראל - עמוד הבית",
+   "text_len": 1291,
+   "html_len": 297629,
+   "date_count": 0,
+   "michraz_count": 0
+  }
+ ],
+ "links": []
+}

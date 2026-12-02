@@ -1,0 +1,12 @@
+{
+ "key": "b-mekorot",
+ "name": "מקורות",
+ "tried": [
+  {
+   "url": "https://www.mekorot.co.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

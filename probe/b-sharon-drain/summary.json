@@ -1,0 +1,12 @@
+{
+ "key": "b-sharon-drain",
+ "name": "רשות ניקוז שרון",
+ "tried": [
+  {
+   "url": "https://www.sharon-drainage.org.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.sharon-drainage.org.il/\nCall log:\nnavigating to \"https://www.sharon-drainage.org.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

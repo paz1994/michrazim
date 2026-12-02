@@ -1,0 +1,12 @@
+{
+ "key": "b-mei-herzliya",
+ "name": "מי הרצליה",
+ "tried": [
+  {
+   "url": "https://www.meyherzliya.co.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.meyherzliya.co.il/\nCall log:\nnavigating to \"https://www.meyherzliya.co.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

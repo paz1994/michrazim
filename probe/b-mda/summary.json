@@ -1,0 +1,22 @@
+{
+ "key": "b-mda",
+ "name": "מגן דוד אדום",
+ "tried": [
+  {
+   "url": "https://www.mdais.org/",
+   "status": 247
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.mdais.org/",
+   "title": "",
+   "text_len": 0,
+   "html_len": 571,
+   "date_count": 0,
+   "michraz_count": 0
+  }
+ ],
+ "links": []
+}

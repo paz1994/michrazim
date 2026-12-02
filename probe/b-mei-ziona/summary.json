@@ -1,0 +1,12 @@
+{
+ "key": "b-mei-ziona",
+ "name": "מי ציונה",
+ "tried": [
+  {
+   "url": "https://www.meiziona.co.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.meiziona.co.il/\nCall log:\nnavigating to \"https://www.meiziona.co.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

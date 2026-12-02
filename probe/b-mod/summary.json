@@ -1,0 +1,78 @@
+{
+ "key": "b-mod",
+ "name": "משרד הביטחון",
+ "tried": [
+  {
+   "url": "https://www.online.mod.gov.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.online.mod.gov.il/Online2016/pages/general/info/start.aspx",
+   "title": "משרד הביטחון - דף בית",
+   "text_len": 1804,
+   "html_len": 97519,
+   "date_count": 5,
+   "michraz_count": 5
+  },
+  {
+   "n": 1,
+   "url": "https://www.online.mod.gov.il/Online2016/pages/general/info/start.aspx#",
+   "title": "משרד הביטחון - דף בית",
+   "text_len": 1804,
+   "html_len": 97519,
+   "date_count": 5,
+   "michraz_count": 5,
+   "from_link": "רכש מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.online.mod.gov.il/Online2016/pages/general/Balam/BalamList.aspx?Reset=1",
+   "title": "רשימת מכרזים",
+   "text_len": 6940,
+   "html_len": 182624,
+   "date_count": 41,
+   "michraz_count": 26,
+   "from_link": "רשימת מכרזים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.online.mod.gov.il/Online2016/pages/general/Support/balamhelp.aspx",
+   "title": "משרד הביטחון - עזרה בנושא חיפוש מכרזים",
+   "text_len": 3050,
+   "html_len": 65948,
+   "date_count": 0,
+   "michraz_count": 31,
+   "from_link": "חיפוש מכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "רכש מכרזים",
+   "href": "https://www.online.mod.gov.il/Online2016/pages/general/info/start.aspx#"
+  },
+  {
+   "text": "רשימת מכרזים",
+   "href": "https://www.online.mod.gov.il/Online2016/pages/general/Balam/BalamList.aspx?Reset=1"
+  },
+  {
+   "text": "חיפוש מכרזים",
+   "href": "https://www.online.mod.gov.il/Online2016/pages/general/Support/balamhelp.aspx"
+  },
+  {
+   "text": "רשימת מכרזים",
+   "href": "https://www.online.mod.gov.il/Online2016/Pages/General/Balam/BalamList.aspx?Reset=1"
+  },
+  {
+   "text": "חיפוש מכרזים",
+   "href": "https://www.online.mod.gov.il/Online2016/Pages/General/Support/balamhelp.aspx"
+  },
+  {
+   "text": "מענה למכרזים באתר",
+   "href": "https://www.online.mod.gov.il/Online2016/Pages/General/Support/maanehelp.aspx"
+  }
+ ],
+ "deeper_links": []
+}

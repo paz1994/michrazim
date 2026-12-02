@@ -1,0 +1,59 @@
+{
+ "key": "b-tau",
+ "name": "אוניברסיטת תל אביב",
+ "tried": [
+  {
+   "url": "https://www.tau.ac.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.tau.ac.il/",
+   "title": "האוניברסיטה הגדולה והמגוונת בישראל | אוניברסיטת תל אביב",
+   "text_len": 4499,
+   "html_len": 150897,
+   "date_count": 16,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://tenders.tau.ac.il/",
+   "title": "אוניברסיטת תל אביב | אוניברסיטת תל אביב",
+   "text_len": 2091,
+   "html_len": 80913,
+   "date_count": 0,
+   "michraz_count": 12,
+   "from_link": "מכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "http://tenders.tau.ac.il/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים",
+   "href": "https://tenders.tau.ac.il/tenders-main"
+  },
+  {
+   "text": "מכרזים",
+   "href": "https://tenders.tau.ac.il/tenders"
+  },
+  {
+   "text": "תקנות חובת המכרזים",
+   "href": "https://www.nevo.co.il/law_html/Law01/500_283.htm"
+  },
+  {
+   "text": "לקבלת עידכונים עבור המכרזים",
+   "href": "https://tenders.tau.ac.il/registration_for_notifications"
+  },
+  {
+   "text": "מכרזים והתקשרויות אוניברסיטת תל אביב",
+   "href": "https://tenders.tau.ac.il/"
+  }
+ ]
+}

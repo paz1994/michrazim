@@ -1,0 +1,22 @@
+{
+ "key": "b-pelag",
+ "name": "מי פתח תקווה",
+ "tried": [
+  {
+   "url": "https://www.mpt.co.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://mpt.co.il/",
+   "title": "דף הבית - MPT",
+   "text_len": 1309,
+   "html_len": 273148,
+   "date_count": 0,
+   "michraz_count": 0
+  }
+ ],
+ "links": []
+}

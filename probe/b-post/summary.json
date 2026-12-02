@@ -1,0 +1,12 @@
+{
+ "key": "b-post",
+ "name": "דואר ישראל",
+ "tried": [
+  {
+   "url": "https://www.israelpost.co.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

@@ -1,0 +1,22 @@
+{
+ "key": "b-mei-kfarsaba",
+ "name": "מי כפר סבא",
+ "tried": [
+  {
+   "url": "https://www.mks.org.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.mks.org.il/",
+   "title": "מתנ\"ס קרני שומרון - האתר הרשמי",
+   "text_len": 25796,
+   "html_len": 980100,
+   "date_count": 84,
+   "michraz_count": 0
+  }
+ ],
+ "links": []
+}

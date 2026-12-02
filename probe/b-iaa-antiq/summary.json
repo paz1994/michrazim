@@ -1,0 +1,43 @@
+{
+ "key": "b-iaa-antiq",
+ "name": "רשות העתיקות",
+ "tried": [
+  {
+   "url": "https://www.antiquities.org.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.iaa.org.il/",
+   "title": "עמוד הבית של רשות העתיקות",
+   "text_len": 5554,
+   "html_len": 4996479,
+   "date_count": 8,
+   "michraz_count": 2
+  },
+  {
+   "n": 1,
+   "url": "https://www.iaa.org.il/page/bidding",
+   "title": "מכרזים ברשות העתיקות | רשות העתיקות",
+   "text_len": 2614,
+   "html_len": 4859166,
+   "date_count": 0,
+   "michraz_count": 10,
+   "from_link": "מכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.iaa.org.il/page/bidding"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "לכניסה למערכת המכרזים המקוונת",
+   "href": "https://app.vendors.co.il/israntique/michrazim"
+  }
+ ]
+}

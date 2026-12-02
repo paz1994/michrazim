@@ -1,0 +1,12 @@
+{
+ "key": "b-nta",
+ "name": "נת\"ע – נתיבי תחבורה עירוניים",
+ "tried": [
+  {
+   "url": "https://www.nta.co.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

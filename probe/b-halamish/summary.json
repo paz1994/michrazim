@@ -1,0 +1,12 @@
+{
+ "key": "b-halamish",
+ "name": "חלמיש",
+ "tried": [
+  {
+   "url": "https://www.halamish.co.il/",
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.halamish.co.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

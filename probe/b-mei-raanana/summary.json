@@ -1,0 +1,43 @@
+{
+ "key": "b-mei-raanana",
+ "name": "מי רעננה",
+ "tried": [
+  {
+   "url": "https://www.mei-raanana.co.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://mei-raanana.co.il/",
+   "title": "עמוד הבית - מי רעננה",
+   "text_len": 4865,
+   "html_len": 139491,
+   "date_count": 3,
+   "michraz_count": 6
+  },
+  {
+   "n": 1,
+   "url": "https://mei-raanana.co.il/info/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/",
+   "title": "מכרזים - מי רעננה",
+   "text_len": 3450,
+   "html_len": 106946,
+   "date_count": 0,
+   "michraz_count": 14,
+   "from_link": "מכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://mei-raanana.co.il/info/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים",
+   "href": "https://mei-raanana.co.il/info/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+  }
+ ]
+}

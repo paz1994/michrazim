@@ -1,0 +1,12 @@
+{
+ "key": "b-iroads",
+ "name": "נתיבי ישראל",
+ "tried": [
+  {
+   "url": "https://www.iroads.co.il/",
+   "status": 403
+  }
+ ],
+ "pages": [],
+ "links": []
+}

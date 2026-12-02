@@ -1,0 +1,22 @@
+{
+ "key": "b-mayanei",
+ "name": "מעייני הישועה",
+ "tried": [
+  {
+   "url": "https://www.mymc.co.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.mymc.co.il/",
+   "title": "המרכז הרפואי מעיני הישועה - עולם של רפואה מתקדמת",
+   "text_len": 3826,
+   "html_len": 664009,
+   "date_count": 0,
+   "michraz_count": 0
+  }
+ ],
+ "links": []
+}

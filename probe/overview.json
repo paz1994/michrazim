@@ -1,327 +1,239 @@
 [
  {
-  "key": "even-yehuda",
-  "name": "אבן יהודה",
+  "key": "b-iroads",
+  "name": "נתיבי ישראל",
   "home_ok": false,
   "best_url": null,
   "best_michraz": 0,
   "best_dates": 0
  },
  {
-  "key": "or-yehuda",
-  "name": "אור יהודה",
+  "key": "b-rail",
+  "name": "רכבת ישראל",
   "home_ok": false,
   "best_url": null,
   "best_michraz": 0,
   "best_dates": 0
  },
  {
-  "key": "or-akiva",
-  "name": "אור עקיבא",
+  "key": "b-nta",
+  "name": "נת\"ע – נתיבי תחבורה עירוניים",
   "home_ok": false,
   "best_url": null,
   "best_michraz": 0,
   "best_dates": 0
  },
  {
-  "key": "azor",
-  "name": "אזור",
+  "key": "b-mekorot",
+  "name": "מקורות",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "b-iec",
+  "name": "חברת החשמל",
   "home_ok": true,
-  "best_url": "https://www.azor.muni.il/bids/",
-  "best_michraz": 6,
-  "best_dates": 1
- },
- {
-  "key": "elad",
-  "name": "אלעד",
-  "home_ok": false,
-  "best_url": null,
+  "best_url": "https://www.iec.co.il/home",
   "best_michraz": 0,
   "best_dates": 0
  },
  {
-  "key": "beer-yaakov",
-  "name": "באר יעקב",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "bnei-brak",
-  "name": "בני ברק",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "bat-yam",
-  "name": "בת ים",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "givat-shmuel",
-  "name": "גבעת שמואל",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "givatayim",
-  "name": "גבעתיים",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "gedera",
-  "name": "גדרה",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "gan-yavne",
-  "name": "גן יבנה",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "hod-hasharon",
-  "name": "הוד השרון",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "herzliya",
-  "name": "הרצליה",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "hadera",
-  "name": "חדרה",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "holon",
-  "name": "חולון",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "yavne",
-  "name": "יבנה",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "yehud",
-  "name": "יהוד-מונוסון",
+  "key": "b-iaa",
+  "name": "רשות שדות התעופה",
   "home_ok": true,
-  "best_url": "https://yehud-monosson.muni.il/",
-  "best_michraz": 2,
-  "best_dates": 3
+  "best_url": "https://www.iaa.gov.il/tenders-and-contracts/active-tenders/",
+  "best_michraz": 18,
+  "best_dates": 19
  },
  {
-  "key": "kochav-yair",
-  "name": "כוכב יאיר-צור יגאל",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "kfar-yona",
-  "name": "כפר יונה",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "kfar-saba",
-  "name": "כפר סבא",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "lod",
-  "name": "לוד",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "modiin",
-  "name": "מודיעין",
+  "key": "b-mod",
+  "name": "משרד הביטחון",
   "home_ok": true,
-  "best_url": "https://www.modiin.muni.il/ModiinWebSite/ChannelArticle.aspx?PageID=487_468",
-  "best_michraz": 19,
-  "best_dates": 6
+  "best_url": "https://www.online.mod.gov.il/Online2016/pages/general/Support/balamhelp.aspx",
+  "best_michraz": 31,
+  "best_dates": 0
  },
  {
-  "key": "mazkeret-batya",
-  "name": "מזכרת בתיה",
+  "key": "b-amidar",
+  "name": "עמידר",
   "home_ok": false,
   "best_url": null,
   "best_michraz": 0,
   "best_dates": 0
  },
  {
-  "key": "ness-ziona",
-  "name": "נס ציונה",
+  "key": "b-halamish",
+  "name": "חלמיש",
   "home_ok": false,
   "best_url": null,
   "best_michraz": 0,
   "best_dates": 0
  },
  {
-  "key": "netanya",
-  "name": "נתניה",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "pardes-hanna",
-  "name": "פרדס חנה-כרכור",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "petah-tikva",
-  "name": "פתח תקווה",
+  "key": "b-ahuzot",
+  "name": "אחוזות החוף",
   "home_ok": true,
-  "best_url": "https://www.petah-tikva.muni.il/",
-  "best_michraz": 0,
-  "best_dates": 10
- },
- {
-  "key": "kadima-zoran",
-  "name": "קדימה-צורן",
-  "home_ok": true,
-  "best_url": "https://www.kadima-zoran.muni.il/?post_type=tender",
-  "best_michraz": 7,
-  "best_dates": 0
- },
- {
-  "key": "kiryat-ono",
-  "name": "קריית אונו",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "kiryat-ekron",
-  "name": "קריית עקרון",
-  "home_ok": true,
-  "best_url": "https://kiryat-ekron.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/",
-  "best_michraz": 7,
+  "best_url": "https://www.ahuzot.co.il/Tenders/",
+  "best_michraz": 10,
   "best_dates": 2
  },
  {
-  "key": "rosh-haayin",
-  "name": "ראש העין",
+  "key": "b-tau",
+  "name": "אוניברסיטת תל אביב",
   "home_ok": true,
-  "best_url": "https://www.rosh-haayin.com/%d7%9e%d7%9b%d7%a8%d7%96-%d7%9c%d7%a7%d7%91%d7%9c%d7%a0%d7%99-%d7%9e%d7%a1%d7%92%d7%a8%d7%aa-%d7%91%d7%aa%d7%97%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%91%d7%99%d7%a0%d7%95%d7%99-%d7%91/",
+  "best_url": "https://tenders.tau.ac.il/",
+  "best_michraz": 12,
+  "best_dates": 0
+ },
+ {
+  "key": "b-biu",
+  "name": "אוניברסיטת בר-אילן",
+  "home_ok": true,
+  "best_url": "https://tiful.biu.ac.il/michrazim",
+  "best_michraz": 38,
+  "best_dates": 31
+ },
+ {
+  "key": "b-weizmann",
+  "name": "מכון ויצמן",
+  "home_ok": true,
+  "best_url": "https://www.weizmann.ac.il/michrazim/",
+  "best_michraz": 26,
+  "best_dates": 0
+ },
+ {
+  "key": "b-mda",
+  "name": "מגן דוד אדום",
+  "home_ok": true,
+  "best_url": "https://www.mdais.org/",
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "b-laniado",
+  "name": "מרכז רפואי לניאדו",
+  "home_ok": true,
+  "best_url": "https://www.laniado.org.il/",
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "b-mayanei",
+  "name": "מעייני הישועה",
+  "home_ok": true,
+  "best_url": "https://www.mymc.co.il/",
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "b-iaa-antiq",
+  "name": "רשות העתיקות",
+  "home_ok": true,
+  "best_url": "https://www.iaa.org.il/page/bidding",
+  "best_michraz": 10,
+  "best_dates": 0
+ },
+ {
+  "key": "b-parks",
+  "name": "רשות הטבע והגנים",
+  "home_ok": true,
+  "best_url": "https://www.parks.org.il/tenders/",
+  "best_michraz": 4,
+  "best_dates": 0
+ },
+ {
+  "key": "b-kkl",
+  "name": "קק\"ל",
+  "home_ok": true,
+  "best_url": "https://www.kkl.org.il/about-us/tenders/tender-newsletter-sign-up/",
+  "best_michraz": 7,
+  "best_dates": 0
+ },
+ {
+  "key": "b-post",
+  "name": "דואר ישראל",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "b-mei-avivim",
+  "name": "מי אביבים",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "b-mei-netanya",
+  "name": "מי נתניה",
+  "home_ok": true,
+  "best_url": "https://www.mei-netanya.co.il/template/default.aspx?PageId=54&CatId=7",
   "best_michraz": 21,
-  "best_dates": 9
- },
- {
-  "key": "rishon",
-  "name": "ראשון לציון",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
   "best_dates": 0
  },
  {
-  "key": "rehovot",
-  "name": "רחובות",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "ramla",
-  "name": "רמלה",
-  "home_ok": false,
-  "best_url": null,
-  "best_michraz": 0,
-  "best_dates": 0
- },
- {
-  "key": "ramat-gan",
-  "name": "רמת גן",
+  "key": "b-mei-raanana",
+  "name": "מי רעננה",
   "home_ok": true,
-  "best_url": "https://www.ramat-gan.muni.il/",
-  "best_michraz": 0,
+  "best_url": "https://mei-raanana.co.il/info/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/",
+  "best_michraz": 14,
   "best_dates": 0
  },
  {
-  "key": "ramat-hasharon",
-  "name": "רמת השרון",
+  "key": "b-mei-kfarsaba",
+  "name": "מי כפר סבא",
   "home_ok": true,
-  "best_url": "https://ramat-hasharon.muni.il/all-tenders/",
-  "best_michraz": 9,
-  "best_dates": 0
+  "best_url": "https://www.mks.org.il/",
+  "best_michraz": 0,
+  "best_dates": 84
  },
  {
-  "key": "raanana",
-  "name": "רעננה",
+  "key": "b-mei-herzliya",
+  "name": "מי הרצליה",
   "home_ok": false,
   "best_url": null,
   "best_michraz": 0,
   "best_dates": 0
  },
  {
-  "key": "shoham",
-  "name": "שוהם",
+  "key": "b-mei-rg",
+  "name": "מי רמת גן",
   "home_ok": false,
   "best_url": null,
   "best_michraz": 0,
   "best_dates": 0
  },
  {
-  "key": "tel-aviv",
-  "name": "תל אביב-יפו",
+  "key": "b-pelag",
+  "name": "מי פתח תקווה",
   "home_ok": true,
-  "best_url": "https://www.tel-aviv.gov.il/AuctionAndCareers/Pages/Service.aspx",
-  "best_michraz": 36,
-  "best_dates": 13
+  "best_url": "https://mpt.co.il/",
+  "best_michraz": 0,
+  "best_dates": 0
  },
  {
-  "key": "tel-mond",
-  "name": "תל מונד",
+  "key": "b-mei-ziona",
+  "name": "מי ציונה",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "b-yarkon",
+  "name": "רשות ניקוז ירקון",
+  "home_ok": false,
+  "best_url": null,
+  "best_michraz": 0,
+  "best_dates": 0
+ },
+ {
+  "key": "b-sharon-drain",
+  "name": "רשות ניקוז שרון",
   "home_ok": false,
   "best_url": null,
   "best_michraz": 0,

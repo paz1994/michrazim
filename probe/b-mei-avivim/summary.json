@@ -1,0 +1,12 @@
+{
+ "key": "b-mei-avivim",
+ "name": "מי אביבים",
+ "tried": [
+  {
+   "url": "https://www.meiavivim.co.il/",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.meiavivim.co.il/\nCall log:\nnavigating to \"https://www.meiavivim.co.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "pages": [],
+ "links": []
+}

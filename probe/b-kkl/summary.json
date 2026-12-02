@@ -1,0 +1,78 @@
+{
+ "key": "b-kkl",
+ "name": "קק\"ל",
+ "tried": [
+  {
+   "url": "https://www.kkl.org.il/",
+   "status": 200
+  }
+ ],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.kkl.org.il/",
+   "title": "קרן קימת לישראל: בואו לטייל ביערות, פארקים ואתרים - דף הבית",
+   "text_len": 6665,
+   "html_len": 366898,
+   "date_count": 1,
+   "michraz_count": 6
+  },
+  {
+   "n": 1,
+   "url": "https://www.kkl.org.il/about-us/tenders/",
+   "title": "מכרזים, התקשרויות, קול קורא ומשרות פנויות - קרן קימת לישראל - קק\"ל",
+   "text_len": 2104,
+   "html_len": 293726,
+   "date_count": 0,
+   "michraz_count": 6,
+   "from_link": ""
+  },
+  {
+   "n": 2,
+   "url": "https://www.kkl.org.il/about-us/tenders/tender-newsletter-sign-up/",
+   "title": "הרשמה לדיוור מכרזי קק\"ל - קרן קימת לישראל - קק\"ל",
+   "text_len": 2164,
+   "html_len": 290699,
+   "date_count": 0,
+   "michraz_count": 7,
+   "from_link": ""
+  },
+  {
+   "n": 3,
+   "url": "https://www.kkl.org.il/about-us/tenders/offers-general-instructions/",
+   "title": "תנאים כלליים להגשת הצעות - קרן קימת לישראל - קק\"ל",
+   "text_len": 1775,
+   "html_len": 284444,
+   "date_count": 1,
+   "michraz_count": 1,
+   "from_link": ""
+  }
+ ],
+ "links": [
+  {
+   "text": "",
+   "href": "https://www.kkl.org.il/about-us/tenders/"
+  },
+  {
+   "text": "",
+   "href": "https://www.kkl.org.il/about-us/tenders/tender-newsletter-sign-up/"
+  },
+  {
+   "text": "",
+   "href": "https://www.kkl.org.il/about-us/tenders/offers-general-instructions/"
+  },
+  {
+   "text": "",
+   "href": "https://www.kkl.org.il/about-us/tenders/contracts-general-instructions/"
+  },
+  {
+   "text": "",
+   "href": "https://www.kkl.org.il/about-us/tenders/bids/"
+  },
+  {
+   "text": "",
+   "href": "https://www.kkl.org.il/about-us/tenders/list-bids/"
+  }
+ ],
+ "deeper_links": []
+}
