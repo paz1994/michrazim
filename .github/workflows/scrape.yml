@@ -41,8 +41,7 @@ jobs:
           git config user.email "tenders-bot@users.noreply.github.com"
           git add docs/data
           git diff --cached --quiet || git commit -m "עדכון מכרזים $(TZ=Asia/Jerusalem date +'%d/%m/%Y %H:%M')"
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep 10; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
