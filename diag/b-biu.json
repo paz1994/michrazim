@@ -1,0 +1,1181 @@
+[
+ {
+  "url": "https://tiful.biu.ac.il/michrazim",
+  "status": 200,
+  "final": "https://tiful.biu.ac.il/michrazim",
+  "title": "רשימת מכרזים | אגף תפעול",
+  "raw_rows": 10,
+  "raw_sample": [
+   {
+    "title": "אספקת ציוד משקי",
+    "href": "https://tiful.biu.ac.il/node/2984",
+    "text": "20/26 אספקת ציוד משקי אגף התפעול 25/11/2026 ג' שלישי , 08/12/2026 - 12:00 28/12/2026 - 14:00 מודעה בעברית מסמכי המכרז נספח 2ג' להסכם - נוהל בטיחות וביטחון טבלת הצעת מחיר פתוח",
+    "deadline_hint": "ג' שלישי , 08/12/2026 - 12:00",
+    "number": "20/26",
+    "kind": "table"
+   },
+   {
+    "title": "רכישת תוכנות ורישיונות",
+    "href": "https://tiful.biu.ac.il/node/2977",
+    "text": "16/26 רכישת תוכנות ורישיונות אגף תפעול 04/11/2026 ה חמישי , 19/11/2026 - 00:00 22/12/2026 - 14:00 מודעה בעברית מסמכי המכרז מסמך הבהרות 1 - עדכון במועד הגשת ההצעות מסמך הבהרות 2 - עדכון במועד הגשת ההצעות פתוח",
+    "deadline_hint": "00",
+    "number": "16/26",
+    "kind": "table"
+   },
+   {
+    "title": "שירותי הדברה לאוניברסיטת בר אילן",
+    "href": "https://tiful.biu.ac.il/node/2983",
+    "text": "15/26 שירותי הדברה לאוניברסיטת בר אילן מחלקת ביטחון בטיחות ואיכות הסביבה 19/11/2026 ב' שני , 30/11/2026 - 00:00 22/12/2026 - 14:00 מודעה תמציתית כולל קישור לתיבת מכרזים דיגיטלית פתוח",
+    "deadline_hint": "00",
+    "number": "15/26",
+    "kind": "table"
+   },
+   {
+    "title": "אספקת שירותי כוח אדם כללי לאוניברסיטה",
+    "href": "https://tiful.biu.ac.il/node/2962",
+    "text": "14/26 אספקת שירותי כוח אדם כללי לאוניברסיטה אגף התפעול 13/10/2026 א' ראשון , 25/10/2026 - 12:00 17/12/2026 - 14:00 מודעה בעברית מסמכי המכרז דחיית מועד הגשת הצעות ל-17/12/2026 פתוח",
+    "deadline_hint": "א' ראשון , 25/10/2026 - 12:00",
+    "number": "14/26",
+    "kind": "table"
+   },
+   {
+    "title": "ניהול כוח אדם במועדונים שיקומיים-תעסוקתיים לנכים המופעלים על ידי האוניברסיטה",
+    "href": "https://tiful.biu.ac.il/node/2979",
+    "text": "19/26 ניהול כוח אדם במועדונים שיקומיים-תעסוקתיים לנכים המופעלים על ידי האוניברסיטה אגף משאבי אנוש 10/11/2026 ד' רביעי , 18/11/2026 - 12:00 10/12/2026 - 14:00 מודעה בעברית מסמכי המכרז דחיית מועד הגשת הצעות פתוח",
+    "deadline_hint": "ד' רביעי , 18/11/2026 - 12:00",
+    "number": "19/26",
+    "kind": "table"
+   },
+   {
+    "title": "מכירת שני רכבים",
+    "href": "https://tiful.biu.ac.il/node/2973",
+    "text": "99/26 מכירת שני רכבים אגף התפעול 01/11/2026 15/11/2026 - 00:00 מכירת שני רכבים נסגר",
+    "deadline_hint": "",
+    "number": "99/26",
+    "kind": "table"
+   },
+   {
+    "title": "שירותי ניהול שוטף ופרויקטלי של רשתות חברתיות, אתרי אינטרנט והפקת סרטוני תוכן",
+    "href": "https://tiful.biu.ac.il/node/2953",
+    "text": "13/26 שירותי ניהול שוטף ופרויקטלי של רשתות חברתיות, אתרי אינטרנט והפקת סרטוני תוכן מערך שיווק ופיתוח עסקי 09/09/2026 ה חמישי , 22/10/2026 - 12:00 10/11/2026 - 14:00 דחיית המועד האחרון להגשת הצעות מסמך הבהרות 1 מסמכי המכרז - מתוקנים קובץ הצעת מחיר דחיית מועד ההגשה ליום 10/11/2026 מסמך הבהרות 2 נסגר",
+    "deadline_hint": "00",
+    "number": "13/26",
+    "kind": "table"
+   },
+   {
+    "title": "אספקת שירותי דוברות ויחסי ציבור עבור מרכז רקמן",
+    "href": "https://tiful.biu.ac.il/node/2951",
+    "text": "12/26 אספקת שירותי דוברות ויחסי ציבור עבור מרכז רקמן מרכז רקמן 26/08/2026 ג' שלישי , 08/09/2026 - 12:00 14/10/2026 - 14:00 מודעה בעברית מסמכי המכרז מסמך הבהרות 1 נסגר",
+    "deadline_hint": "ג' שלישי , 08/09/2026 - 12:00",
+    "number": "12/26",
+    "kind": "table"
+   },
+   {
+    "title": "לביצוע עבודות בנייה ושיפוצים",
+    "href": "https://tiful.biu.ac.il/node/2940",
+    "text": "7/26 לביצוע עבודות בנייה ושיפוצים אגף התפעול 06/07/2026 א' ראשון , 26/07/2026 - 12:00 12/08/2026 - 14:00 מודעה בעברית כתב המכרז נספח א' - הסכם נספח ה' - נוהל בטיחות וביטחון מסמך הבהרה 1 - דחיית מועדים מסמך הבהרות 2 נסגר",
+    "deadline_hint": "א' ראשון , 26/07/2026 - 12:00",
+    "number": "7/26",
+    "kind": "table"
+   },
+   {
+    "title": "מתן שירותים משפטיים בקשר עם גביית חובות",
+    "href": "https://tiful.biu.ac.il/node/2928",
+    "text": "6/26 מתן שירותים משפטיים בקשר עם גביית חובות אגף כספים 03/06/2026 ה חמישי , 18/06/2026 - 12:00 16/07/2026 - 13:00 כתב המכרז וחוברת ההצעה מודעה לאינטרנט - תמצית מסמך הבהרות 1 נסגר",
+    "deadline_hint": "00",
+    "number": "6/26",
+    "kind": "table"
+   }
+  ],
+  "items": [],
+  "n_items": 0,
+  "links": [
+   [
+    "דילוג לתוכן העיקרי",
+    "https://tiful.biu.ac.il/michrazim#main-content"
+   ],
+   [
+    "דילוג לתפריט ניווט ראשי",
+    "https://tiful.biu.ac.il/michrazim#primary"
+   ],
+   [
+    "רכש מכרזים והתקשרויות",
+    "https://tiful.biu.ac.il/purchasing"
+   ],
+   [
+    "יחידת מכרזים",
+    "https://tiful.biu.ac.il/node/649"
+   ],
+   [
+    "רשימת מכרזים",
+    "https://tiful.biu.ac.il/michrazim"
+   ],
+   [
+    "הודעות/החלטות ועדת מכרזים",
+    "https://tiful.biu.ac.il/michrazim/decisions"
+   ],
+   [
+    "רשימת ספקים למכרז סגור",
+    "https://tiful.biu.ac.il/michrazim/sapakim"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
+   ],
+   [
+    "מדור רכש חו\"ל - יבוא",
+    "https://tiful.biu.ac.il/node/905"
+   ],
+   [
+    "רמ\"ד מערכות מיחשוב ותהליכי רכש",
+    "https://tiful.biu.ac.il/node/875"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%A8%D7%9E%D7%93-%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%9E%D7%99%D7%97%D7%A9%D7%95%D7%91-%D7%95%D7%AA%D7%94%D7%9C%D7%99%D7%9B%D7%99-%D7%A8%D7%9B%D7%A9"
+   ],
+   [
+    "מדור רכש מקומי וציוד מחשוב",
+    "https://tiful.biu.ac.il/node/43"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%A8%D7%9B%D7%A9-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%95%D7%A1%D7%A4%D7%A7%D7%99%D7%9D"
+   ],
+   [
+    "מדור רכש מחקר - כימיקלים וציוד מדעי",
+    "https://tiful.biu.ac.il/node/629"
+   ],
+   [
+    "מידע לספקים",
+    "https://tiful.biu.ac.il/node/1562"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%A8%D7%9B%D7%A9-%D7%9E%D7%97%D7%A9%D7%91%D7%99%D7%9D"
+   ],
+   [
+    "בקר חוזים והתקשרויות",
+    "https://tiful.biu.ac.il/node/877"
+   ],
+   [
+    "רשימת זוכים במכרזים שנסגרו",
+    "https://biu365-my.sharepoint.com/:x:/g/personal/schward_biu_ac_il/IQDqyFTQvZi8ToeEYb9Sg8nJAXVTU7OMHQKl_Ny7umtC268?e=Jeopgp"
+   ],
+   [
+    "תאריך פרסום",
+    "https://tiful.biu.ac.il/michrazim?order=field_publishing_date&sort=asc"
+   ],
+   [
+    "מועד אחרון למסירת שאלות הבהרה",
+    "https://tiful.biu.ac.il/michrazim?order=field_last_buy_date&sort=asc"
+   ],
+   [
+    "מועד אחרון להגשת המכרז",
+    "https://tiful.biu.ac.il/michrazim?order=field_last_sbmt_date&sort=asc"
+   ],
+   [
+    "סטטוס",
+    "https://tiful.biu.ac.il/michrazim?order=field_michraz_status&sort=asc"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA_19.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A4%D7%95%D7%9E%D7%91%D7%99-%D7%9C%D7%90%D7%A1%D7%A4%D7%A7%D7%AA-%D7%A6%D7%99%D7%95%D7%93-%D7%9E%D7%A9%D7%A7%D7%99-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "נספח 2ג' להסכם - נוהל בטיחות וביטחון",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A0%D7%A1%D7%A4%D7%97-2%D7%92%27-%D7%9C%D7%94%D7%A1%D7%9B%D7%9D-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%95%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA-%D7%9C%D7%A7%D7%91%D7%9C%D7%A0%D7%99%D7%9D.pdf"
+   ],
+   [
+    "טבלת הצעת מחיר",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%98%D7%91%D7%9C%D7%AA-%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%97%D7%99%D7%A8.xlsx"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98_3.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9C%D7%A8%D7%9B%D7%A9-%D7%AA%D7%95%D7%9B%D7%A0%D7%95%D7%AA-%D7%95%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%A0%D7%95%D7%AA-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "מסמך הבהרות 1 - עדכון במועד הגשת ההצעות",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-1-%D7%A2%D7%93%D7%9B%D7%95%D7%9F-%D7%91%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%94%D7%A6%D7%A2%D7%95%D7%AA.pdf"
+   ],
+   [
+    "מסמך הבהרות 2 - עדכון במועד הגשת ההצעות",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-2-%D7%A2%D7%93%D7%9B%D7%95%D7%9F-%D7%91%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%94%D7%A6%D7%A2%D7%95%D7%AA.pdf"
+   ],
+   [
+    "מודעה תמציתית כולל קישור לתיבת מכרזים דיגיטלית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%AA%D7%A8-%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D.pdf"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%90%D7%A1%D7%A4%D7%A7%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D-%D7%9B%D7%9C%D7%9C%D7%99-%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%90%D7%A1%D7%A4%D7%A7%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D-%D7%9B%D7%9C%D7%9C%D7%99-%D7%9C%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "דחיית מועד הגשת הצעות ל-17/12/2026",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%95%D7%93%D7%A2%D7%AA-%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%9C%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%A6%D7%A2%D7%95%D7%AA.pdf"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D-%D7%91%D7%9E%D7%A8%D7%9B%D7%96%D7%99-%D7%A9%D7%99%D7%A7%D7%95%D7%9D-%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99-%D7%A9%D7%99%D7%A7%D7%95%D7%9D-%D7%9C%D7%A0%D7%9B%D7%99-%D7%A6%D7%94%D7%9C-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "דחיית מועד הגשת הצעות",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%95%D7%93%D7%A2%D7%AA-%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%92%D7%A9%D7%94.pdf"
+   ],
+   [
+    "מכירת שני רכבים",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%96%D7%9E%D7%A0%D7%94-%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%94%D7%A6%D7%A2%D7%95%D7%AA-%D7%9E%D7%9B%D7%99%D7%A8%D7%AA-%D7%A9%D7%A0%D7%99-%D7%A8%D7%9B%D7%91%D7%99%D7%9D.pdf"
+   ],
+   [
+    "דחיית המועד האחרון להגשת הצעות",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%9C%D7%94%D7%92%D7%A9%D7%94-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%95%D7%AA-%D7%95%D7%90%D7%AA%D7%A8%D7%99-%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94.pdf"
+   ],
+   [
+    "מסמך הבהרות 1",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-1-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%95%D7%AA-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "מסמכי המכרז - מתוקנים",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%A8-%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94-%D7%9E%D7%AA%D7%95%D7%A7%D7%9F-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "קובץ הצעת מחיר",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%97%D7%99%D7%A8-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%90%D7%AA%D7%A8%D7%99-%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98-%D7%95%D7%A1%D7%A8%D7%98%D7%95%D7%A0%D7%99-%D7%AA%D7%95%D7%9B%D7%9F_0.xlsx"
+   ],
+   [
+    "דחיית מועד ההגשה ליום 10/11/2026",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%95%D7%93%D7%A2%D7%94-%D7%A2%D7%9C-%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%9C%D7%94%D7%92%D7%A9%D7%94.pdf"
+   ],
+   [
+    "מסמך הבהרות 2",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-2-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%95%D7%AA-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%9C%D7%9E%D7%A8%D7%9B%D7%96-%D7%A8%D7%A7%D7%9E%D7%9F-%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%90%D7%A1%D7%A4%D7%A7%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%9C%D7%9E%D7%9B%D7%95%D7%9F-%D7%A8%D7%A7%D7%9E%D7%9F-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "מסמך הבהרות 1",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%9C%D7%9E%D7%A8%D7%9B%D7%96-%D7%A8%D7%A7%D7%9E%D7%9F-%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-1-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA_17.pdf"
+   ],
+   [
+    "כתב המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9B%D7%AA%D7%91-%D7%94%D7%9E%D7%9B%D7%A8%D7%96.pdf"
+   ],
+   [
+    "נספח א' - הסכם",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A0%D7%A1%D7%A4%D7%97-%D7%90-%D7%94%D7%A1%D7%9B%D7%9D.pdf"
+   ],
+   [
+    "נספח ה' - נוהל בטיחות וביטחון",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A0%D7%A1%D7%A4%D7%97-%D7%94%27-%D7%9C%D7%97%D7%95%D7%96%D7%94.pdf"
+   ],
+   [
+    "מסמך הבהרה 1 - דחיית מועדים",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%91%D7%94%D7%A8%D7%94-1-%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%9E%D7%95%D7%A2%D7%93%D7%99-%D7%94%D7%9E%D7%9B%D7%A8%D7%96_0.pdf"
+   ],
+   [
+    "מסמך הבהרות 2",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-2_7.pdf"
+   ],
+   [
+    "כתב המכרז וחוברת ההצעה",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%99%D7%9D-%D7%92%D7%91%D7%99%D7%99%D7%AA-%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%A9%D7%9B%D7%A8-%D7%9C%D7%99%D7%9E%D7%95%D7%93-13.05.26-%D7%A0%D7%95%D7%A1%D7%97-%D7%90%D7%97%D7%A8%D7%99-%D7%94%D7%A2%D7%A8%D7%95%D7%AA-%D7%94%D7%9C%D7%A9%D7%9B%D7%94-%D7%94%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA-%D7%A1%D7%9E%D7%A0%D7%9B%D7%9C-%D7%9B%D7%A1%D7%A4%D7%99%D7%9D-%D7%95%D7%A8%D7%9E%D7%97-%D7%A9%D7%9B%D7%A8-%D7%9C%D7%99%D7%9E%D7%95%D7%93-2%29.pdf"
+   ],
+   [
+    "מודעה לאינטרנט - תמצית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98-2%29.pdf"
+   ],
+   [
+    "מסמך הבהרות 1",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%91%D7%A8-%D7%90%D7%99%D7%9C%D7%9F-%D7%9E%D7%9B%D7%A8%D7%96-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%99%D7%9D-%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA.pdf"
+   ],
+   [
+    "דף 1",
+    "https://tiful.biu.ac.il/michrazim?page=0"
+   ],
+   [
+    "דף 2",
+    "https://tiful.biu.ac.il/michrazim?page=1"
+   ],
+   [
+    "דף 3",
+    "https://tiful.biu.ac.il/michrazim?page=2"
+   ]
+  ],
+  "all_links": [
+   [
+    "דילוג לתוכן העיקרי",
+    "https://tiful.biu.ac.il/michrazim#main-content"
+   ],
+   [
+    "דילוג לתפריט ניווט ראשי",
+    "https://tiful.biu.ac.il/michrazim#primary"
+   ],
+   [
+    "אוניברסיטת בר-אילן",
+    "https://biu.ac.il/"
+   ],
+   [
+    "אגף תפעול",
+    "https://tiful.biu.ac.il/"
+   ],
+   [
+    "לשכה-פרויקטים, נגישות וביטוח",
+    "https://tiful.biu.ac.il/node/2"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/2"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9C%D7%A9%D7%9B%D7%AA-%D7%94%D7%90%D7%92%D7%A3"
+   ],
+   [
+    "מחלקות האגף",
+    "https://tiful.biu.ac.il/node/830"
+   ],
+   [
+    "מנהל הלוגיסטיקה",
+    "https://tiful.biu.ac.il/node/830"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/830"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9E%D7%A0%D7%94%D7%9C-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94"
+   ],
+   [
+    "מדור לוגיסטיקה ואירועים",
+    "https://tiful.biu.ac.il/node/92"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/92"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94-%D7%95%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D"
+   ],
+   [
+    "מדור תחבורה ורכב תפעולי",
+    "https://tiful.biu.ac.il/node/40"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/40"
+   ],
+   [
+    "רכב עזר תפעולי",
+    "https://tiful.biu.ac.il/node/672"
+   ],
+   [
+    "שאטל",
+    "https://tiful.biu.ac.il/node/1198"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%95%D7%A8%D7%9B%D7%91-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C%D7%99"
+   ],
+   [
+    "יחידת הדואר האוניברסיטאית",
+    "https://tiful.biu.ac.il/node/41"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/41"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%93%D7%95%D7%90%D7%A8-%D7%A4%D7%A0%D7%99%D7%9E%D7%99"
+   ],
+   [
+    "רכש מכרזים והתקשרויות",
+    "https://tiful.biu.ac.il/purchasing"
+   ],
+   [
+    "כללי",
+    "https://tiful.biu.ac.il/purchasing"
+   ],
+   [
+    "יחידת מכרזים",
+    "https://tiful.biu.ac.il/node/649"
+   ],
+   [
+    "מידע כללי - יחידת המכרזים",
+    "https://tiful.biu.ac.il/node/649"
+   ],
+   [
+    "רשימת מכרזים",
+    "https://tiful.biu.ac.il/michrazim"
+   ],
+   [
+    "הודעות/החלטות ועדת מכרזים",
+    "https://tiful.biu.ac.il/michrazim/decisions"
+   ],
+   [
+    "רשימת ספקים למכרז סגור",
+    "https://tiful.biu.ac.il/michrazim/sapakim"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
+   ],
+   [
+    "מדור רכש חו\"ל - יבוא",
+    "https://tiful.biu.ac.il/node/905"
+   ],
+   [
+    "מדור רכש חו\"ל - יבוא",
+    "https://tiful.biu.ac.il/node/905"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%99%D7%91%D7%95%D7%90"
+   ],
+   [
+    "רמ\"ד מערכות מיחשוב ותהליכי רכש",
+    "https://tiful.biu.ac.il/node/875"
+   ],
+   [
+    "משתמשת מפתח בר-נט ומערכות מחשוב",
+    "https://tiful.biu.ac.il/node/875"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%A8%D7%9E%D7%93-%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%9E%D7%99%D7%97%D7%A9%D7%95%D7%91-%D7%95%D7%AA%D7%94%D7%9C%D7%99%D7%9B%D7%99-%D7%A8%D7%9B%D7%A9"
+   ],
+   [
+    "מדור רכש מקומי וציוד מחשוב",
+    "https://tiful.biu.ac.il/node/43"
+   ],
+   [
+    "מידע כללי-רכש",
+    "https://tiful.biu.ac.il/node/43"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%A8%D7%9B%D7%A9-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%95%D7%A1%D7%A4%D7%A7%D7%99%D7%9D"
+   ],
+   [
+    "מדור רכש מחקר - כימיקלים וציוד מדעי",
+    "https://tiful.biu.ac.il/node/629"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/629"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9B%D7%99%D7%9E%D7%99%D7%A7%D7%9C%D7%99%D7%9D-%D7%95%D7%A6%D7%99%D7%95%D7%93-%D7%9E%D7%93%D7%A2%D7%99"
+   ],
+   [
+    "קליטה והתאמת חשבוניות",
+    "https://tiful.biu.ac.il/node/726"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/797"
+   ],
+   [
+    "מידע לספקים",
+    "https://tiful.biu.ac.il/node/1562"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%A8%D7%9B%D7%A9-%D7%9E%D7%97%D7%A9%D7%91%D7%99%D7%9D"
+   ],
+   [
+    "תקשורת וברי רשות",
+    "https://tiful.biu.ac.il/node/1367"
+   ],
+   [
+    "ברי רשות",
+    "https://tiful.biu.ac.il/node/616"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/616"
+   ],
+   [
+    "בקר חוזים והתקשרויות",
+    "https://tiful.biu.ac.il/node/877"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%91%D7%A8%D7%99-%D7%A8%D7%A9%D7%95%D7%AA"
+   ],
+   [
+    "מוקד כיבודים",
+    "https://tiful.biu.ac.il/node/1355"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA-%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%AA"
+   ],
+   [
+    "בטחון בטיחות ואיה\"ס",
+    "https://tiful.biu.ac.il/node/1364"
+   ],
+   [
+    "מחלקת הביטחון",
+    "https://tiful.biu.ac.il/node/1370"
+   ],
+   [
+    "חירום ועזרה ראשונה",
+    "https://tiful.biu.ac.il/node/1378"
+   ],
+   [
+    "יחידת התנועה והחנייה",
+    "https://tiful.biu.ac.il/node/1374"
+   ],
+   [
+    "אבידות ומציאות",
+    "https://tiful.biu.ac.il/node/1372"
+   ],
+   [
+    "מדור הבטיחות - קמפוס רמת גן",
+    "https://tiful.biu.ac.il/safety"
+   ],
+   [
+    "איכות הסביבה",
+    "https://tiful.biu.ac.il/node/1376"
+   ],
+   [
+    "אחזקת חצר",
+    "https://tiful.biu.ac.il/node/1377"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%95%D7%A9%D7%99%D7%98%D7%95%D7%AA"
+   ],
+   [
+    "הנדסה אלקטרומכנית",
+    "https://tiful.biu.ac.il/electro"
+   ],
+   [
+    "פרויקטים",
+    "https://tiful.biu.ac.il/album/1958"
+   ],
+   [
+    "עוזר הנדסי ומנהל בינוי",
+    "https://tiful.biu.ac.il/node/1369"
+   ],
+   [
+    "תחזוקה",
+    "https://tiful.biu.ac.il/node/1365"
+   ],
+   [
+    "פיתוח ונוף",
+    "https://tiful.biu.ac.il/node/1366"
+   ],
+   [
+    "מוקד בקרה תקציבית ופרוייקטים",
+    "https://tiful.biu.ac.il/node/1368"
+   ],
+   [
+    "מוקד הבקרה",
+    "https://tiful.biu.ac.il/node/1387"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%95%D7%A9%D7%99%D7%98%D7%95%D7%AA"
+   ],
+   [
+    "מוקד 8000",
+    "https://cloud.power10-software.com/barilanuni/portals/"
+   ],
+   [
+    "מכרזים",
+    "https://tiful.biu.ac.il/michrazim"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact"
+   ],
+   [
+    "מנהל הלוגיסטיקה",
+    "https://tiful.biu.ac.il/node/830"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/830"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9E%D7%A0%D7%94%D7%9C-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94"
+   ],
+   [
+    "מדור לוגיסטיקה ואירועים",
+    "https://tiful.biu.ac.il/node/92"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/92"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94-%D7%95%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D"
+   ],
+   [
+    "מדור תחבורה ורכב תפעולי",
+    "https://tiful.biu.ac.il/node/40"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/40"
+   ],
+   [
+    "רכב עזר תפעולי",
+    "https://tiful.biu.ac.il/node/672"
+   ],
+   [
+    "שאטל",
+    "https://tiful.biu.ac.il/node/1198"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%95%D7%A8%D7%9B%D7%91-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C%D7%99"
+   ],
+   [
+    "יחידת הדואר האוניברסיטאית",
+    "https://tiful.biu.ac.il/node/41"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/41"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%93%D7%95%D7%90%D7%A8-%D7%A4%D7%A0%D7%99%D7%9E%D7%99"
+   ],
+   [
+    "רכש מכרזים והתקשרויות",
+    "https://tiful.biu.ac.il/purchasing"
+   ],
+   [
+    "כללי",
+    "https://tiful.biu.ac.il/purchasing"
+   ],
+   [
+    "יחידת מכרזים",
+    "https://tiful.biu.ac.il/node/649"
+   ],
+   [
+    "מידע כללי - יחידת המכרזים",
+    "https://tiful.biu.ac.il/node/649"
+   ],
+   [
+    "רשימת מכרזים",
+    "https://tiful.biu.ac.il/michrazim"
+   ],
+   [
+    "הודעות/החלטות ועדת מכרזים",
+    "https://tiful.biu.ac.il/michrazim/decisions"
+   ],
+   [
+    "רשימת ספקים למכרז סגור",
+    "https://tiful.biu.ac.il/michrazim/sapakim"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
+   ],
+   [
+    "מדור רכש חו\"ל - יבוא",
+    "https://tiful.biu.ac.il/node/905"
+   ],
+   [
+    "מדור רכש חו\"ל - יבוא",
+    "https://tiful.biu.ac.il/node/905"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%99%D7%91%D7%95%D7%90"
+   ],
+   [
+    "רמ\"ד מערכות מיחשוב ותהליכי רכש",
+    "https://tiful.biu.ac.il/node/875"
+   ],
+   [
+    "משתמשת מפתח בר-נט ומערכות מחשוב",
+    "https://tiful.biu.ac.il/node/875"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%A8%D7%9E%D7%93-%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%9E%D7%99%D7%97%D7%A9%D7%95%D7%91-%D7%95%D7%AA%D7%94%D7%9C%D7%99%D7%9B%D7%99-%D7%A8%D7%9B%D7%A9"
+   ],
+   [
+    "מדור רכש מקומי וציוד מחשוב",
+    "https://tiful.biu.ac.il/node/43"
+   ],
+   [
+    "מידע כללי-רכש",
+    "https://tiful.biu.ac.il/node/43"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%A8%D7%9B%D7%A9-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%95%D7%A1%D7%A4%D7%A7%D7%99%D7%9D"
+   ],
+   [
+    "מדור רכש מחקר - כימיקלים וציוד מדעי",
+    "https://tiful.biu.ac.il/node/629"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/629"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%9B%D7%99%D7%9E%D7%99%D7%A7%D7%9C%D7%99%D7%9D-%D7%95%D7%A6%D7%99%D7%95%D7%93-%D7%9E%D7%93%D7%A2%D7%99"
+   ],
+   [
+    "קליטה והתאמת חשבוניות",
+    "https://tiful.biu.ac.il/node/726"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/797"
+   ],
+   [
+    "מידע לספקים",
+    "https://tiful.biu.ac.il/node/1562"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%A8%D7%9B%D7%A9-%D7%9E%D7%97%D7%A9%D7%91%D7%99%D7%9D"
+   ],
+   [
+    "תקשורת וברי רשות",
+    "https://tiful.biu.ac.il/node/1367"
+   ],
+   [
+    "ברי רשות",
+    "https://tiful.biu.ac.il/node/616"
+   ],
+   [
+    "מידע כללי",
+    "https://tiful.biu.ac.il/node/616"
+   ],
+   [
+    "בקר חוזים והתקשרויות",
+    "https://tiful.biu.ac.il/node/877"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%91%D7%A8%D7%99-%D7%A8%D7%A9%D7%95%D7%AA"
+   ],
+   [
+    "מוקד כיבודים",
+    "https://tiful.biu.ac.il/node/1355"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA-%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%AA"
+   ],
+   [
+    "בטחון בטיחות ואיה\"ס",
+    "https://tiful.biu.ac.il/node/1364"
+   ],
+   [
+    "מחלקת הביטחון",
+    "https://tiful.biu.ac.il/node/1370"
+   ],
+   [
+    "חירום ועזרה ראשונה",
+    "https://tiful.biu.ac.il/node/1378"
+   ],
+   [
+    "יחידת התנועה והחנייה",
+    "https://tiful.biu.ac.il/node/1374"
+   ],
+   [
+    "אבידות ומציאות",
+    "https://tiful.biu.ac.il/node/1372"
+   ],
+   [
+    "מדור הבטיחות - קמפוס רמת גן",
+    "https://tiful.biu.ac.il/safety"
+   ],
+   [
+    "איכות הסביבה",
+    "https://tiful.biu.ac.il/node/1376"
+   ],
+   [
+    "אחזקת חצר",
+    "https://tiful.biu.ac.il/node/1377"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%95%D7%A9%D7%99%D7%98%D7%95%D7%AA"
+   ],
+   [
+    "הנדסה אלקטרומכנית",
+    "https://tiful.biu.ac.il/electro"
+   ],
+   [
+    "פרויקטים",
+    "https://tiful.biu.ac.il/album/1958"
+   ],
+   [
+    "עוזר הנדסי ומנהל בינוי",
+    "https://tiful.biu.ac.il/node/1369"
+   ],
+   [
+    "תחזוקה",
+    "https://tiful.biu.ac.il/node/1365"
+   ],
+   [
+    "פיתוח ונוף",
+    "https://tiful.biu.ac.il/node/1366"
+   ],
+   [
+    "מוקד בקרה תקציבית ופרוייקטים",
+    "https://tiful.biu.ac.il/node/1368"
+   ],
+   [
+    "מוקד הבקרה",
+    "https://tiful.biu.ac.il/node/1387"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact/%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%95%D7%A9%D7%99%D7%98%D7%95%D7%AA"
+   ],
+   [
+    "العربية",
+    "https://tiful.biu.ac.il/files/logistics/shared/br_yln_-_mkrzym_yntrnt.doc"
+   ],
+   [
+    "לחץ כאן",
+    "http://www.adobe.com/products/acrobat/readstep2.html"
+   ],
+   [
+    "רשימת זוכים במכרזים שנסגרו",
+    "https://biu365-my.sharepoint.com/:x:/g/personal/schward_biu_ac_il/IQDqyFTQvZi8ToeEYb9Sg8nJAXVTU7OMHQKl_Ny7umtC268?e=Jeopgp"
+   ],
+   [
+    "https://tiful.biu.ac.il/SIZE",
+    "https://tiful.biu.ac.il/SIZE"
+   ],
+   [
+    "תאריך פרסום",
+    "https://tiful.biu.ac.il/michrazim?order=field_publishing_date&sort=asc"
+   ],
+   [
+    "מועד אחרון למסירת שאלות הבהרה",
+    "https://tiful.biu.ac.il/michrazim?order=field_last_buy_date&sort=asc"
+   ],
+   [
+    "מועד אחרון להגשת המכרז",
+    "https://tiful.biu.ac.il/michrazim?order=field_last_sbmt_date&sort=asc"
+   ],
+   [
+    "סטטוס",
+    "https://tiful.biu.ac.il/michrazim?order=field_michraz_status&sort=asc"
+   ],
+   [
+    "אספקת ציוד משקי",
+    "https://tiful.biu.ac.il/node/2984"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA_19.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A4%D7%95%D7%9E%D7%91%D7%99-%D7%9C%D7%90%D7%A1%D7%A4%D7%A7%D7%AA-%D7%A6%D7%99%D7%95%D7%93-%D7%9E%D7%A9%D7%A7%D7%99-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "נספח 2ג' להסכם - נוהל בטיחות וביטחון",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A0%D7%A1%D7%A4%D7%97-2%D7%92%27-%D7%9C%D7%94%D7%A1%D7%9B%D7%9D-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%95%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA-%D7%9C%D7%A7%D7%91%D7%9C%D7%A0%D7%99%D7%9D.pdf"
+   ],
+   [
+    "טבלת הצעת מחיר",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%98%D7%91%D7%9C%D7%AA-%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%97%D7%99%D7%A8.xlsx"
+   ],
+   [
+    "רכישת תוכנות ורישיונות",
+    "https://tiful.biu.ac.il/node/2977"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98_3.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9C%D7%A8%D7%9B%D7%A9-%D7%AA%D7%95%D7%9B%D7%A0%D7%95%D7%AA-%D7%95%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%A0%D7%95%D7%AA-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "מסמך הבהרות 1 - עדכון במועד הגשת ההצעות",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-1-%D7%A2%D7%93%D7%9B%D7%95%D7%9F-%D7%91%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%94%D7%A6%D7%A2%D7%95%D7%AA.pdf"
+   ],
+   [
+    "מסמך הבהרות 2 - עדכון במועד הגשת ההצעות",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-2-%D7%A2%D7%93%D7%9B%D7%95%D7%9F-%D7%91%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%94%D7%A6%D7%A2%D7%95%D7%AA.pdf"
+   ],
+   [
+    "שירותי הדברה לאוניברסיטת בר אילן",
+    "https://tiful.biu.ac.il/node/2983"
+   ],
+   [
+    "מודעה תמציתית כולל קישור לתיבת מכרזים דיגיטלית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%AA%D7%A8-%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D.pdf"
+   ],
+   [
+    "אספקת שירותי כוח אדם כללי לאוניברסיטה",
+    "https://tiful.biu.ac.il/node/2962"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%90%D7%A1%D7%A4%D7%A7%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D-%D7%9B%D7%9C%D7%9C%D7%99-%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%90%D7%A1%D7%A4%D7%A7%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D-%D7%9B%D7%9C%D7%9C%D7%99-%D7%9C%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "דחיית מועד הגשת הצעות ל-17/12/2026",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%95%D7%93%D7%A2%D7%AA-%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%9C%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%A6%D7%A2%D7%95%D7%AA.pdf"
+   ],
+   [
+    "ניהול כוח אדם במועדונים שיקומיים-תעסוקתיים לנכים המופעלים על ידי האוניברסיטה",
+    "https://tiful.biu.ac.il/node/2979"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D-%D7%91%D7%9E%D7%A8%D7%9B%D7%96%D7%99-%D7%A9%D7%99%D7%A7%D7%95%D7%9D-%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99-%D7%A9%D7%99%D7%A7%D7%95%D7%9D-%D7%9C%D7%A0%D7%9B%D7%99-%D7%A6%D7%94%D7%9C-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "דחיית מועד הגשת הצעות",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%95%D7%93%D7%A2%D7%AA-%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%92%D7%A9%D7%94.pdf"
+   ],
+   [
+    "מכירת שני רכבים",
+    "https://tiful.biu.ac.il/node/2973"
+   ],
+   [
+    "מכירת שני רכבים",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%96%D7%9E%D7%A0%D7%94-%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%94%D7%A6%D7%A2%D7%95%D7%AA-%D7%9E%D7%9B%D7%99%D7%A8%D7%AA-%D7%A9%D7%A0%D7%99-%D7%A8%D7%9B%D7%91%D7%99%D7%9D.pdf"
+   ],
+   [
+    "שירותי ניהול שוטף ופרויקטלי של רשתות חברתיות, אתרי אינטרנט והפקת סרטוני תוכן",
+    "https://tiful.biu.ac.il/node/2953"
+   ],
+   [
+    "דחיית המועד האחרון להגשת הצעות",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%9C%D7%94%D7%92%D7%A9%D7%94-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%95%D7%AA-%D7%95%D7%90%D7%AA%D7%A8%D7%99-%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94.pdf"
+   ],
+   [
+    "מסמך הבהרות 1",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-1-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%95%D7%AA-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "מסמכי המכרז - מתוקנים",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%A8-%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94-%D7%9E%D7%AA%D7%95%D7%A7%D7%9F-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "קובץ הצעת מחיר",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%97%D7%99%D7%A8-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%90%D7%AA%D7%A8%D7%99-%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98-%D7%95%D7%A1%D7%A8%D7%98%D7%95%D7%A0%D7%99-%D7%AA%D7%95%D7%9B%D7%9F_0.xlsx"
+   ],
+   [
+    "דחיית מועד ההגשה ליום 10/11/2026",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%95%D7%93%D7%A2%D7%94-%D7%A2%D7%9C-%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%9C%D7%94%D7%92%D7%A9%D7%94.pdf"
+   ],
+   [
+    "מסמך הבהרות 2",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-2-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%95%D7%AA-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "אספקת שירותי דוברות ויחסי ציבור עבור מרכז רקמן",
+    "https://tiful.biu.ac.il/node/2951"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%9C%D7%9E%D7%A8%D7%9B%D7%96-%D7%A8%D7%A7%D7%9E%D7%9F-%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98.pdf"
+   ],
+   [
+    "מסמכי המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%90%D7%A1%D7%A4%D7%A7%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%9C%D7%9E%D7%9B%D7%95%D7%9F-%D7%A8%D7%A7%D7%9E%D7%9F-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "מסמך הבהרות 1",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%9C%D7%9E%D7%A8%D7%9B%D7%96-%D7%A8%D7%A7%D7%9E%D7%9F-%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-1-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf"
+   ],
+   [
+    "לביצוע עבודות בנייה ושיפוצים",
+    "https://tiful.biu.ac.il/node/2940"
+   ],
+   [
+    "מודעה בעברית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA_17.pdf"
+   ],
+   [
+    "כתב המכרז",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9B%D7%AA%D7%91-%D7%94%D7%9E%D7%9B%D7%A8%D7%96.pdf"
+   ],
+   [
+    "נספח א' - הסכם",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A0%D7%A1%D7%A4%D7%97-%D7%90-%D7%94%D7%A1%D7%9B%D7%9D.pdf"
+   ],
+   [
+    "נספח ה' - נוהל בטיחות וביטחון",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%A0%D7%A1%D7%A4%D7%97-%D7%94%27-%D7%9C%D7%97%D7%95%D7%96%D7%94.pdf"
+   ],
+   [
+    "מסמך הבהרה 1 - דחיית מועדים",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%94%D7%91%D7%94%D7%A8%D7%94-1-%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%9E%D7%95%D7%A2%D7%93%D7%99-%D7%94%D7%9E%D7%9B%D7%A8%D7%96_0.pdf"
+   ],
+   [
+    "מסמך הבהרות 2",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA-2_7.pdf"
+   ],
+   [
+    "מתן שירותים משפטיים בקשר עם גביית חובות",
+    "https://tiful.biu.ac.il/node/2928"
+   ],
+   [
+    "כתב המכרז וחוברת ההצעה",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%99%D7%9D-%D7%92%D7%91%D7%99%D7%99%D7%AA-%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%A9%D7%9B%D7%A8-%D7%9C%D7%99%D7%9E%D7%95%D7%93-13.05.26-%D7%A0%D7%95%D7%A1%D7%97-%D7%90%D7%97%D7%A8%D7%99-%D7%94%D7%A2%D7%A8%D7%95%D7%AA-%D7%94%D7%9C%D7%A9%D7%9B%D7%94-%D7%94%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA-%D7%A1%D7%9E%D7%A0%D7%9B%D7%9C-%D7%9B%D7%A1%D7%A4%D7%99%D7%9D-%D7%95%D7%A8%D7%9E%D7%97-%D7%A9%D7%9B%D7%A8-%D7%9C%D7%99%D7%9E%D7%95%D7%93-2%29.pdf"
+   ],
+   [
+    "מודעה לאינטרנט - תמצית",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98-2%29.pdf"
+   ],
+   [
+    "מסמך הבהרות 1",
+    "https://tiful.biu.ac.il/sites/tiful/files/michrazim/%D7%91%D7%A8-%D7%90%D7%99%D7%9C%D7%9F-%D7%9E%D7%9B%D7%A8%D7%96-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%99%D7%9D-%D7%9E%D7%A1%D7%9E%D7%9A-%D7%94%D7%91%D7%94%D7%A8%D7%95%D7%AA.pdf"
+   ],
+   [
+    "דף 1",
+    "https://tiful.biu.ac.il/michrazim?page=0"
+   ],
+   [
+    "דף 2",
+    "https://tiful.biu.ac.il/michrazim?page=1"
+   ],
+   [
+    "דף 3",
+    "https://tiful.biu.ac.il/michrazim?page=2"
+   ],
+   [
+    "הדף הבא ››",
+    "https://tiful.biu.ac.il/michrazim?page=1"
+   ],
+   [
+    "הדף האחרון העמוד האחרון »",
+    "https://tiful.biu.ac.il/michrazim?page=2"
+   ],
+   [
+    "",
+    "https://www.biu.ac.il/"
+   ],
+   [
+    "כניסה לעורכי האתר",
+    "https://tiful.biu.ac.il/user/login"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact"
+   ],
+   [
+    "אגף תקשוב, אוניברסיטת בר-אילן",
+    "https://ict.biu.ac.il/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.biu.ac.il/regulations-and-audit/accessibility-statement"
+   ],
+   [
+    "מדיניות פרטיות",
+    "https://www.biu.ac.il/regulations-and-audit/privacy-protection"
+   ],
+   [
+    "אקדימה בר-אילן",
+    "https://akadima.biu.ac.il/"
+   ],
+   [
+    "יצירת קשר",
+    "https://tiful.biu.ac.il/contact"
+   ],
+   [
+    "מיקום",
+    "https://maps.google.com/maps?z=18&q=32.068086,34.842936&hl=en"
+   ],
+   [
+    "Powered by iCreate",
+    "http://icreate.marketing/"
+   ],
+   [
+    "Powered by iCreate",
+    "http://icreate.marketing/"
+   ],
+   [
+    "Powered by iCreate",
+    "http://icreate.marketing/"
+   ],
+   [
+    "Powered by iCreate",
+    "http://icreate.marketing/"
+   ],
+   [
+    "Powered by iCreate",
+    "http://icreate.marketing/"
+   ],
+   [
+    "Powered by iCreate",
+    "http://icreate.marketing/"
+   ],
+   [
+    "Powered by iCreate",
+    "http://icreate.marketing/"
+   ]
+  ],
+  "frames": [
+   "https://tiful.biu.ac.il/michrazim",
+   "https://camp.mini-sites.net/0e99a069-c4f8-4eed-bc5c-622dae728325/?__onsite=1&__pm=desktop&site_url=https%3A%2F%2Ftiful.biu.ac.il%2Fmichrazim&e_vr_id=null&output=embed",
+   "https://lp.biu.ac.il/home_page/?__onsite=1&__pm=desktop&site_url=https%3A%2F%2Ftiful.biu.ac.il%2Fmichrazim&e_vr_id=null&output=embed",
+   "https://lp.biu.ac.il/popup_openday_2025/?__onsite=1&__pm=desktop&site_url=https%3A%2F%2Ftiful.biu.ac.il%2Fmichrazim&e_vr_id=null&output=embed",
+   "https://lp.biu.ac.il/popup_coupon25/?__onsite=1&__pm=desktop&site_url=https%3A%2F%2Ftiful.biu.ac.il%2Fmichrazim&e_vr_id=null&output=embed",
+   "https://lp.biu.ac.il/popup_copon2025/?__onsite=1&__pm=desktop&site_url=https%3A%2F%2Ftiful.biu.ac.il%2Fmichrazim&e_vr_id=null&output=embed",
+   "https://lp.biu.ac.il/popup_openday-sep-2025/?__onsite=1&__pm=desktop&site_url=https%3A%2F%2Ftiful.biu.ac.il%2Fmichrazim&e_vr_id=null&output=embed",
+   "https://lp.biu.ac.il/popup_openday-feb-2026/?__onsite=1&__pm=desktop&site_url=https%3A%2F%2Ftiful.biu.ac.il%2Fmichrazim&e_vr_id=null&output=embed"
+  ],
+  "text": "דילוג לתוכן העיקרי\nדילוג לתפריט ניווט ראשי\nאוניברסיטת בר-אילן\nאגף תפעול\nחיפוש\nחיפוש\nחיפוש\nלשכה-פרויקטים, נגישות וביטוח\nמידע כללי\nיצירת קשר\nמחלקות האגף\nמנהל הלוגיסטיקה\nמידע כללי\nיצירת קשר\nמדור לוגיסטיקה ואירועים\nמידע כללי\nיצירת קשר\nמדור תחבורה ורכב תפעולי\nמידע כללי\nרכב עזר תפעולי\nשאטל\nיצירת קשר\nיחידת הדואר האוניברסיטאית\nמידע כללי\nיצירת קשר\nרכש מכרזים והתקשרויות\nכללי\nיחידת מכרזים\nמידע כללי - יחידת המכרזים\nרשימת מכרזים\nהודעות/החלטות ועדת מכרזים\nרשימת ספקים למכרז סגור\nיצירת קשר\nמדור רכש חו\"ל - יבוא\nמדור רכש חו\"ל - יבוא\nיצירת קשר\nרמ\"ד מערכות מיחשוב ותהליכי רכש\nמשתמשת מפתח בר-נט ומערכות מחשוב\nיצירת קשר\nמדור רכש מקומי וציוד מחשוב\nמידע כללי-רכש\nיצירת קשר\nמדור רכש מחקר - כימיקלים וציוד מדעי\nמידע כללי\nיצירת קשר\nקליטה והתאמת חשבוניות\nמידע כללי\nמידע לספקים\nיצירת קשר\nתקשורת וברי רשות\nברי רשות\nמידע כללי\nבקר חוזים והתקשרויות\nיצירת קשר\nמוקד כיבודים\nיצירת קשר\nבטחון בטיחות ואיה\"ס\nמחלקת הביטחון\nחירום ועזרה ראשונה\nיחידת התנועה והחנייה\nאבידות ומציאות\nמדור הבטיחות - קמפוס רמת גן\nאיכות הסביבה\nאחזקת חצר\nיצירת קשר\nהנדסה אלקטרומכנית\nפרויקטים\nעוזר הנדסי ומנהל בינוי\nתחזוקה\nפיתוח ונוף\nמוקד בקרה תקציבית ופרוייקטים\nמוקד הבקרה\nיצירת קשר\nמוקד 8000\nמכרזים\nיצירת קשר\nמחלקות האגף\nמנהל הלוגיסטיקה\nמידע כללי\nיצירת קשר\nמדור לוגיסטיקה ואירועים\nמידע כללי\nיצירת קשר\nמדור תחבורה ורכב תפעולי\nמידע כללי\nרכב עזר תפעולי\nשאטל\nיצירת קשר\nיחידת הדואר האוניברסיטאית\nמידע כללי\nיצירת קשר\nרכש מכרזים והתקשרויות\nכללי\nיחידת מכרזים\nמידע כללי - יחידת המכרזים\nרשימת מכרזים\nהודעות/החלטות ועדת מכרזים\nרשימת ספקים למכרז סגור\nיצירת קשר\nמדור רכש חו\"ל - יבוא\nמדור רכש חו\"ל - יבוא\nיצירת קשר\nרמ\"ד מערכות מיחשוב ותהליכי רכש\nמשתמשת מפתח בר-נט ומערכות מחשוב\nיצירת קשר\nמדור רכש מקומי וציוד מחשוב\nמידע כללי-רכש\nיצירת קשר\nמדור רכש מחקר - כימיקלים וציוד מדעי\nמידע כללי\nיצירת קשר\nקליטה והתאמת חשבוניות\nמידע כללי\nמידע לספקים\nיצירת קשר\nתקשורת וברי רשות\nברי רשות\nמידע כללי\nבקר חוזים והתקשרויות\nיצירת קשר\nמוקד כיבודים\nיצירת קשר\nבטחון בטיחות ואיה\"ס\nמחלקת הביטחון\nחירום ועזרה ראשונה\nיחידת התנועה והחנייה\nאבידות ומציאות\nמדור הבטיחות - קמפוס רמת גן\nאיכות הסביבה\nאחזקת חצר\nיצירת קשר\nהנדסה אלקטרומכנית\nפרויקטים\nעוזר הנדסי ומנהל בינוי\nתחזוקה\nפיתוח ונוף\nמוקד בקרה תקציבית ופרוייקטים\nמוקד הבקרה\nיצירת קשר\nרשימת מכרזים\nהדפסה\n\nאוניברסיטת בר-אילן הקימה אתר אינטרנט ייעודי זה למכרזים, רכש והתקשרויות עם דגש רב על נוחות, זמינות ושקיפות המידע. לשאלות או הבהרות ניתן לפנות ליח' המכרזים בטלפונים 03-5318717, 03-5318552, 03-7384557, בפקס 077-3643655 או בדואר אלקטרוני michrazim.log@biu.ac.il.    العربية\n\n1. להתקנת תוכנת ACROBAT המאפשרת צפיה בקבצים מסוג PDF לחץ כאן\n\n2. לפרטים אודות מכרז מסוים יש לפנות לעורך המכרז המופיע במודעה.\n\n3. ספק / קבלן המתעניין בהשתתפות במכרז, מתבקש למסור את פרטיו למדור מכרזים וזאת לצורך קבלת עדכונים הנוגעים למכרז. האחריות על קבלת עדכונים / הבהרות הינה של המציע בלבד.\n\n4. לצפיה בתוצאות מכרזים לחץ כאן רשימת זוכים במכרזים שנסגרו לנתונים על גודל עסק לחץ כאןhttps://tiful.biu.ac.il/SIZE\n\n5. טל\"ח - אנו עושים כל מאמץ שהמידע בטבלה למטה יהיה מדויק אך בכל סתירה בין הטבלה ומסמכי המכרז, מסמכי המכרז הם הקובעים.\n\n6. תיבת המכרזים נמצאת בתוך משרד מאוייש, המעטפה המוגשת תוחתם בחותמת 'נתקבל' עם תאריך ושעת ההגשה - ההגעה מדי יום תתאפשר משעה 8:00 בבוקר ועד 15:00 (ובלבד שההגשה לא תהא מאוחרת מהשעה שנקבעה לכך במועד האחרון להגשת הצעות במכרז הנוגע בדבר).\n\nסטטוס\n- הכל -\nפתוח\nנסגר\nנושא\nיחידה מפרסמת\nהחל\nמספר\tנושא\tיחידה מפרסמת\tתאריך פרסום\tמועד אחרון למסירת שאלות הבהרה\tמועד אחרון להגשת המכרז\tמסמכי המכרז\tסטטוס\n20/26\tאספקת ציוד משקי\tאגף התפעול\t25/11/2026\tג'\nשלישי\n, 08/12/2026 - 12:00\t28/12/2026 - 14:00\t\nמודעה בעברית\nמסמכי המכרז\nנספח 2ג' להסכם - נוהל בטיחות וביטחון\nטבלת הצעת מחיר\n\tפתוח\n16/26\tרכישת תוכנות ורישיונות\tאגף תפעול\t04/11/2026\tה\nחמישי\n, 19/11/2026 - 00:00\t22/12/2026 - 14:00\t\nמודעה בעברית\nמסמכי המכרז\nמסמך הבהרות 1 - עדכון במועד הגשת ההצעות\nמסמך הבהרות 2 - עדכון במועד הגשת ההצעות\n\tפתוח\n15/26\tשירותי הדברה לאוניברסיטת בר אילן\tמחלקת ביטחון בטיחות ואיכות הסביבה\t19/11/2026\tב'\nשני\n, 30/11/2026 - 00:00\t22/12/2026 - 14:00\t\nמודעה תמציתית כולל קישור לתיבת מכרזים דיגיטלית\n\tפתוח\n14/26\tאספקת שירותי כוח אדם כללי לאוניברסיטה\tאגף התפעול\t13/10/2026\tא'\nראשון\n, 25/10/2026 - 12:00\t17/12/2026 - 14:00\t\nמודעה בעברית\nמסמכי המכרז\nדחיית מועד הגשת הצעות ל-17/12/2026\n\tפתוח\n19/26\tניהול כוח אדם במועדונים שיקומיים-תעסוקתיים לנכים המופעלים על ידי האוניברסיטה\tאגף משאבי אנוש\t10/11/2026\tד'\nרביעי\n, 18/11/2026 - 12:00\t10/12/2026 - 14:00\t\nמודעה בעברית\nמסמכי המכרז\nדחיית מועד הגשת הצעות\n\tפתוח\n99/26\tמכירת שני רכבים\tאגף התפעול\t01/11/2026\t\t15/11/2026 - 00:00\t\nמכירת שני רכבים\n\tנסגר\n13/26\tשירותי ניהול שוטף ופרויקטלי של רשתות חברתיות, אתרי אינטרנט והפקת סרטוני תוכן\tמערך שיווק ופיתוח עסקי\t09/09/2026\tה\nחמישי\n, 22/10/2026 - 12:00\t10/11/2026 - 14:00\t\nדחיית המועד האחרון להגשת הצעות\nמסמך הבהרות 1\nמסמכי המכרז - מתוקנים\nקובץ הצעת מחיר\nדחיית מועד ההגשה ליום 10/11/2026\nמסמך הבהרות 2\n\tנסגר\n12/26\tאספקת שירותי דוברות ויחסי ציבור עבור מרכז רקמן\tמרכז רקמן\t26/08/2026\tג'\nשלישי\n, 08/09/2026 - 12:00\t14/10/2026 - 14:00\t\nמודעה בעברית\nמסמכי המכרז\nמסמך הבהרות 1\n\tנסגר\n7/26\tלביצוע עבודות בנייה ושיפוצים\tאגף התפעול\t06/07/2026\tא'\nראשון\n, 26/07/2026 - 12:00\t12/08/2026 - 14:00\t\nמודעה בעברית\nכתב המכרז\nנספח א' - הסכם\nנספח ה' - נוהל בטיחות וביטחון\nמסמך הבהרה 1 - דחיית מועדים\nמסמך הבהרות 2\n\tנסגר\n6/26\tמתן שירותים משפטיים בקשר עם גביית חובות\tאגף כספים\t03/06/2026\tה\nחמישי\n, 18/06/2026 - 12:00\t16/07/2026 - 13:00\t\nכתב המכרז וחוברת ההצעה\nמודעה לאינטרנט - תמצית\nמסמך הבהרות 1\n\tנסגר\nדפדוף\nדף\n1 \nדף\n2 \nדף\n3 \nהדף הבא\n›› \nהדף האחרון\nהעמוד האחרון »\n\nכניסה לעורכי האתר\n\nכל הזכויות שמורות: אגף תפעול  אוניברסיטת בר אילן רמת גן 5290002 |  יצירת קשר\n\nיצירת קשר\n\nפיתוח: אגף תקשוב, אוניברסיטת בר-אילן\nהצהרת נגישות מדיניות פרטיות\nאקדימה בר-אילן",
+  "seconds": 16.3
+ }
+]
