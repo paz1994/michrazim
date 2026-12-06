@@ -54,23 +54,26 @@ def main():
     cfg = load_config()
     local = cfg.get("local", [])
     munis = {k: (n, urls) for k, n, urls in json.loads((pathlib.Path(__file__).parent / "munis.json").read_text(encoding="utf-8"))}
-    configured = {k for k, _, _ in cfg.get("auto", [])} | {k for k, _, _ in local}
+    configured = {e[0] for e in cfg.get("auto", [])} | {e[0] for e in local}
     to_probe = [k for k in cfg.get("probe_local", []) if k not in configured]
 
     tenders, status = [], []
     with sync_playwright() as p:
         browser = p.chromium.launch()
         ctx = browser.new_context(locale="he-IL", timezone_id="Asia/Jerusalem", viewport={"width": 1366, "height": 900})
-        for key, name, urls in local:
+        for entry in local:
+            key, name, urls = entry[0], entry[1], entry[2]
+            city = entry[3] if len(entry) > 3 else None
+            is_body = key.startswith("b-")
             page = ctx.new_page()
             t0 = time.time()
             try:
-                rows = scrape_city(page, key, name, urls)
+                rows = scrape_city(page, key, name, urls, city=city, kind="גוף" if is_body else "עירייה")
                 tenders.extend(rows)
-                status.append({"key": "muni-" + key, "name": "עיריית " + name, "ok": True, "found": len(rows),
+                status.append({"key": "muni-" + key, "name": name if is_body else "עיריית " + name, "ok": True, "found": len(rows),
                                "seconds": round(time.time() - t0, 1), "via": "local"})
             except Exception as e:
-                status.append({"key": "muni-" + key, "name": "עיריית " + name, "ok": False, "found": 0,
+                status.append({"key": "muni-" + key, "name": name if is_body else "עיריית " + name, "ok": False, "found": 0,
                                "error": f"{type(e).__name__}: {str(e)[:200]}", "via": "local"})
             finally:
                 page.close()
