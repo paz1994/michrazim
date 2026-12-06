@@ -4,9 +4,19 @@
  "tried": [
   {
    "url": "https://www.holon.muni.il/",
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.holon.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.holon.muni.il/Pages/default.aspx",
+   "title": "עיריית חולון - דף הבית",
+   "text_len": 2753,
+   "html_len": 682642,
+   "date_count": 0,
+   "michraz_count": 1
+  }
+ ],
  "links": []
 }
