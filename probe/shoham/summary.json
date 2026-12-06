@@ -4,9 +4,35 @@
  "tried": [
   {
    "url": "https://www.shoham.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.shoham.muni.il/",
+   "title": "מועצה מקומית שוהם",
+   "text_len": 683,
+   "html_len": 192831,
+   "date_count": 2,
+   "michraz_count": 0
+  },
+  {
+   "n": 1,
+   "url": "https://www.shoham.muni.il/25-10-2017-25-10-2017-%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D/",
+   "title": "רכש | מועצה מקומית שוהם",
+   "text_len": 1086,
+   "html_len": 209739,
+   "date_count": 0,
+   "michraz_count": 1,
+   "from_link": "רכש"
+  }
+ ],
+ "links": [
+  {
+   "text": "רכש",
+   "href": "https://www.shoham.muni.il/25-10-2017-25-10-2017-%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D/"
+  }
+ ],
+ "deeper_links": []
 }
