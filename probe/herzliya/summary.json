@@ -4,9 +4,63 @@
  "tried": [
   {
    "url": "https://www.herzliya.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.herzliya.muni.il/",
+   "title": "עיריית הרצליה",
+   "text_len": 1612,
+   "html_len": 240231,
+   "date_count": 2,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9/",
+   "title": "מחלקת רכש | עיריית הרצליה",
+   "text_len": 1777,
+   "html_len": 251723,
+   "date_count": 0,
+   "michraz_count": 2,
+   "from_link": "מחלקת רכש"
+  },
+  {
+   "n": 2,
+   "url": "https://www.herzliya.muni.il/bids/",
+   "title": "מכרזי תשתיות ושירותים: עיון, הרשמה והגשת הצעות | עיריית הרצליה | עיריית הרצליה",
+   "text_len": 1214,
+   "html_len": 240987,
+   "date_count": 0,
+   "michraz_count": 9,
+   "from_link": "מכרזי שירותים ותשתיות"
+  },
+  {
+   "n": 3,
+   "url": "https://www.herzliya.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%95%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%AA%D7%90%D7%92%D7%99%D7%93%D7%99%D7%9D-%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/",
+   "title": "מכרזי תשתיות ושירותים, מאגר יועצים ותמיכות | עיריית הרצליה | עיריית הרצליה",
+   "text_len": 1345,
+   "html_len": 244338,
+   "date_count": 0,
+   "michraz_count": 8,
+   "from_link": "מכרזי תשתיות ושירותים, מאגר יועצים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מחלקת רכש",
+   "href": "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9/"
+  },
+  {
+   "text": "מכרזי שירותים ותשתיות",
+   "href": "https://www.herzliya.muni.il/bids/"
+  },
+  {
+   "text": "מכרזי תשתיות ושירותים, מאגר יועצים",
+   "href": "https://www.herzliya.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%95%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%AA%D7%90%D7%92%D7%99%D7%93%D7%99%D7%9D-%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+  }
+ ],
+ "deeper_links": []
 }
