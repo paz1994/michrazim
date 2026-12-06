@@ -4,9 +4,66 @@
  "tried": [
   {
    "url": "https://www.gedera.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.gedera.muni.il/",
+   "title": "מועצה מקומית גדרה",
+   "text_len": 1201,
+   "html_len": 104667,
+   "date_count": 2,
+   "michraz_count": 0
+  },
+  {
+   "n": 1,
+   "url": "https://www.gedera.muni.il/bids/?filtering=1&archive=0&keyword=&category=5&type=0",
+   "title": "מכרזים | מועצה מקומית גדרה",
+   "text_len": 3251,
+   "html_len": 104307,
+   "date_count": 29,
+   "michraz_count": 43,
+   "from_link": "מכרזים פומביים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.gedera.muni.il/bids/?filtering=1&archive=0&keyword=&category=3&type=0",
+   "title": "מכרזים | מועצה מקומית גדרה",
+   "text_len": 602,
+   "html_len": 93628,
+   "date_count": 0,
+   "michraz_count": 6,
+   "from_link": "קולות קוראים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים פומביים",
+   "href": "https://www.gedera.muni.il/bids/?filtering=1&archive=0&keyword=&category=5&type=0"
+  },
+  {
+   "text": "קולות קוראים",
+   "href": "https://www.gedera.muni.il/bids/?filtering=1&archive=0&keyword=&category=3&type=0"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.gedera.muni.il/bids/"
+  },
+  {
+   "text": "דחיית מועד הגשה - מכרז פומבי 4/2026 להפעלת מרכז יום טיפולי שיקומי למבוגרים",
+   "href": "https://www.gedera.muni.il/bids/538/"
+  },
+  {
+   "text": "מכרז פומבי 24/2026 לקביעת מפעיל לקאנטרי עירוני גדרה - שלב ב' - דחיית מועד הגשה",
+   "href": "https://www.gedera.muni.il/bids/705/"
+  },
+  {
+   "text": "מכרז פומבי 1/2026 למתן שירותי איסוף, פינוי והובלת פסולת - עדכון מועד הגשה אחרון",
+   "href": "https://www.gedera.muni.il/bids/539/"
+  }
+ ]
 }
