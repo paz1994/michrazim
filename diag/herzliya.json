@@ -70,43 +70,1334 @@
     "https://twitter.com/intent/tweet?text=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D%20%D7%95%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA%20https://www.herzliya.muni.il/bids/"
    ]
   ],
-  "frames": [
-   "https://www.herzliya.muni.il/bids/",
-   "",
-   "about:blank",
-   "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfNX-cnAAAAAPDBJPyIjYnEz3IIyERQ-Juna_T4&co=aHR0cHM6Ly93d3cuaGVyemxpeWEubXVuaS5pbDo0NDM.&hl=iw&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=1msgd2w1chur",
-   "about:blank",
-   "about:blank",
-   "https://www.google.com/recaptcha/api2/bframe?hl=iw&v=DqDoLJqJmjhqr0vRwNZ2MCHA&k=6LfNX-cnAAAAAPDBJPyIjYnEz3IIyERQ-Juna_T4&bft=0dAFcWeA5nbcAHphZUviiun3uenHqCbUvDe8yIES9Fso5MZCYUkddb-svsZJ75gsZPFumHRoDq6-ecFD30v3yV7OcvwN3foh_41w"
-  ],
-  "text": "דלג לתוכן העמוד\nהעיר והעירייה\nמכרזים ודרושים\nשירות לתושבים\nמידע בחירום\nמה מעניין אותך?\nאירועים בעיר\nתפריט נגישות\nהמרחב האישי\nחיפוש\nENGLISH\nדף הבית  מכרזים ודרושים  מכרזי תשתיות ושירותים, מאגר יועצים  מכרזי שירותים ותשתיות \nמכרזי שירותים ותשתיות\n\nבעמוד זה תוכלו לעיין במסמכי המכרזים הפעילים בתחומי התשתיות והשירותים, לשלם את דמי השתתפות בגינם ולקבל את המידע המלא על אופן הגשת ההצעות לעירייה.\n\nעיון, תשלום והגשה\nסיכום תוצאות ועדת מכרזים\nאישור בקשות להתקשרות בפטור ממכרז בנימוק של \"ספק יחיד\"\n\nמכרזי השירותים והתשתיות\n \n\n \nהאם דף זה עזר לך?\n כן \n לא\nשתף את העמוד\nהדפס עמוד\n \nשתף ב-Whatsapp\n \nשתף בפייסבוק\n \nשתף ברשת החברתית איקס\n \nשתף באימייל\nחזור לראש הדף\nהעיר והעירייה\nקריירה בעירייה\nמידע בחירום\nשירות לתושבים\nמה מעניין אותך?\nאירועים בעיר\nשווים בעיר\nהגיל השלישי בהרצליה\nחופי הים של הרצליה\nמפת האתר\nתקנון אתר ותנאי שימוש\nמדיניות פרטיות\nהצהרת נגישות\nעיריית הרצליה\nבן גוריון 22, בניין העירייה, הרצליה\nלמוקד 106​09-9591520 \n\nLINKEDIN\nTIKTOK\nTELEGRAM\nYOUTUBE\nWHATSAPP\nINSTAGRAM\nFACEBOOK\n© כל הזכויות שמורות ל-עיריית הרצליה. האתר פותח ב-  על ידי בינה\nApple\nANDROID\nאנו משתמשים בעוגיות לשיפור חוויית הגלישה והתאמת תכנים ופרסומים. המשך שימוש באתר מהווה הסכמה לשימוש בעוגיות.\nאישור וסגירה\n×\nהיי, אני הרצלAI העוזר הדיגיטלי שלך",
-  "seconds": 22.4
- },
- {
-  "url": "https://www.herzliya.muni.il/",
-  "status": 200,
-  "final": "https://www.herzliya.muni.il/",
-  "title": "עיריית הרצליה",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
-  "links": [
+  "all_links": [
+   [
+    "דלג לתוכן העמוד",
+    "https://www.herzliya.muni.il/bids/#content"
+   ],
+   [
+    "",
+    "https://www.herzliya.muni.il/%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "אודות העיר",
+    "https://www.herzliya.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "מורשת העיר",
+    "https://www.herzliya.muni.il/%D7%9E%D7%95%D7%A8%D7%A9%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "יקירי העיר הרצליה",
+    "https://www.herzliya.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A2%D7%99%D7%A8-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "יקירי הרצליה | תשפ״ה - 2025",
+    "https://www.herzliya.muni.il/duplicated-1747050794/"
+   ],
+   [
+    "יקירי הרצליה | תשפ״ב - 2022",
+    "https://www.herzliya.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%AA%D7%A9%D7%A4-%D7%91-2022/"
+   ],
+   [
+    "יקירי הרצליה | תשע\"ט- 2019-2018",
+    "https://www.herzliya.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%AA%D7%A9%D7%A2-%D7%98-2019-2018/"
+   ],
+   [
+    "יקירי הרצליה | תשע\"ז - 2016",
+    "https://www.herzliya.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%AA%D7%A9%D7%A2-%D7%96-2016/"
+   ],
+   [
+    "יקירי הרצליה | תשע\"ב - 2012",
+    "https://www.herzliya.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%AA%D7%A9%D7%A2-%D7%91-2012/"
+   ],
+   [
+    "יקירי הרצליה | תשס\"ח - 2007",
+    "https://www.herzliya.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%AA%D7%A9%D7%A1-%D7%97-2007/"
+   ],
+   [
+    "יקירי הרצליה | עד תשס\"ח - 2007",
+    "https://www.herzliya.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-1984-2007/"
+   ],
+   [
+    "הזמנה להגשת המלצות למועמדים/ות - תואר יקיר.ת העיר הרצליה לשנת 2026 - 2027",
+    "https://www.herzliya.muni.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%99%D7%A7%D7%99%D7%A8-%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%9C%D7%A9%D7%A0%D7%AA-2026-2027-%D7%94%D7%96%D7%9E%D7%A0%D7%94-%D7%9C%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA-%D7%9C%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D-%D7%95%D7%AA/"
+   ],
+   [
+    "מפת שבילי אופניים",
+    "https://www.herzliya.muni.il/bike-map/"
+   ],
+   [
+    "נציגויות זרות",
+    "https://www.herzliya.muni.il/%D7%A0%D7%A6%D7%99%D7%92%D7%95%D7%99%D7%95%D7%AA-%D7%96%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "ערים תאומות",
+    "https://www.herzliya.muni.il/twin-cities/"
+   ],
+   [
+    "ראשי העיר בהרצליה",
+    "https://www.herzliya.muni.il/%D7%A8%D7%90%D7%A9%D7%99-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "ראשי העיר לשעבר",
+    "https://www.herzliya.muni.il/%D7%A8%D7%90%D7%A9%D7%99-%D7%94%D7%A2%D7%99%D7%A8-%D7%9C%D7%A9%D7%A2%D7%91%D7%A8/"
+   ],
+   [
+    "ראשי המועצה המקומית",
+    "https://www.herzliya.muni.il/%D7%A8%D7%90%D7%A9%D7%99-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94-%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%AA/"
+   ],
+   [
+    "ראשי ועד היישובים",
+    "https://www.herzliya.muni.il/%D7%A8%D7%90%D7%A9%D7%99-%D7%95%D7%A2%D7%93-%D7%94%D7%99%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "אגפי העירייה",
+    "https://www.herzliya.muni.il/%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "לשכת ראש העיר",
+    "https://www.herzliya.muni.il/%D7%9C%D7%A9%D7%9B%D7%AA-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "טופס פנייה ללשכת ראש העיר",
+    "https://www.herzliya.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%A4%D7%A0%D7%99%D7%99%D7%94-%D7%9C%D7%9C%D7%A9%D7%9B%D7%AA-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "לשכות סגני ראש העיר",
+    "https://www.herzliya.muni.il/%D7%9C%D7%A9%D7%9B%D7%AA-%D7%A1%D7%92%D7%A0%D7%99-%D7%A8%D7%94-%D7%A2/"
+   ],
+   [
+    "היחידה לאיכות הסביבה",
+    "https://www.herzliya.muni.il/%D7%94%D7%99%D7%97%D7%99%D7%93%D7%94-%D7%9C%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94/"
+   ],
+   [
+    "עיר ללא פלסטיק",
+    "https://www.herzliya.muni.il/%D7%A2%D7%99%D7%A8-%D7%9C%D7%9C%D7%90-%D7%A4%D7%9C%D7%A1%D7%98%D7%99%D7%A7/"
+   ],
+   [
+    "טבע עירוני בהרצליה",
+    "https://www.herzliya.muni.il/%D7%98%D7%91%D7%A2-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "אתגר ניטור טבע עירוני בינלאומי - City Nature Challenge",
+    "https://www.herzliya.muni.il/%D7%90%D7%AA%D7%92%D7%A8-%D7%A0%D7%99%D7%98%D7%95%D7%A8-%D7%98%D7%91%D7%A2-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99-%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99-city-nature-challenge/"
+   ],
+   [
+    "חיפושית - לגלות את הטבע בעיר",
+    "https://www.herzliya.muni.il/%D7%9E%D7%99%D7%96%D7%9D-%D7%97%D7%99%D7%A4%D7%95%D7%A9%D7%99%D7%AA/"
+   ],
+   [
+    "הרצליה - עיר חיה",
+    "https://www.herzliya.muni.il/%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%A2%D7%99%D7%A8-%D7%97%D7%99%D7%94/"
+   ],
+   [
+    "סקר טבע עירוני",
+    "https://www.herzliya.muni.il/%D7%A7%D7%95%D7%9E%D7%A4%D7%95%D7%A1%D7%98-%D7%9E%D7%99%D7%97%D7%96%D7%95%D7%A8/"
+   ],
+   [
+    "תל מיכל",
+    "https://www.herzliya.muni.il/tel-michal/"
+   ],
+   [
+    "גן לאומי אפולוניה",
+    "https://www.herzliya.muni.il/%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%90%D7%A4%D7%95%D7%9C%D7%95%D7%A0%D7%99%D7%94/"
+   ],
+   [
+    "תכנית אקלים עירונית",
+    "https://www.herzliya.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%90%D7%A7%D7%9C%D7%99%D7%9D-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "מערכות סולאריות",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "חוק חופש המידע - איכות הסביבה",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94/"
+   ],
+   [
+    "מדידות רעש",
+    "https://www.herzliya.muni.il/%D7%9E%D7%93%D7%99%D7%93%D7%95%D7%AA-%D7%A8%D7%A2%D7%A9/"
+   ],
+   [
+    "כביש 531",
+    "https://www.herzliya.muni.il/%D7%9B%D7%91%D7%99%D7%A9-531/"
+   ],
+   [
+    "איכות אוויר",
+    "https://www.herzliya.muni.il/%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%90%D7%95%D7%95%D7%99%D7%A8/"
+   ],
+   [
+    "קרקעות מזוהמות וגזי קרקע",
+    "https://www.herzliya.muni.il/%D7%A7%D7%A8%D7%A7%D7%A2%D7%95%D7%AA-%D7%9E%D7%96%D7%95%D7%94%D7%9E%D7%95%D7%AA-%D7%95%D7%92%D7%96%D7%99-%D7%A7%D7%A8%D7%A7%D7%A2/"
+   ],
+   [
+    "מדידות קרינה",
+    "https://www.herzliya.muni.il/279/"
+   ],
+   [
+    "אחוז שטחים ירוקים",
+    "https://www.cbs.gov.il/he/Statistics/Pages/%D7%9E%D7%97%D7%95%D7%9C%D7%9C%D7%99%D7%9D/%D7%9E%D7%97%D7%95%D7%9C%D7%9C-%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D.aspx"
+   ],
+   [
+    "פסולת",
+    "https://www.herzliya.muni.il/%D7%A4%D7%A1%D7%95%D7%9C%D7%AA/"
+   ],
+   [
+    "איכות מי שתיה",
+    "https://www.mey-herz.co.il/%D7%94%D7%9E%D7%99%D7%9D-%D7%A9%D7%9C%D7%99-%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%9E%D7%99-%D7%94%D7%A9%D7%AA%D7%99%D7%94-%D7%A2%D7%99-%D7%9E%D7%A9%D7%A8%D7%93-%D7%94/"
+   ],
+   [
+    "קיימות",
+    "https://www.herzliya.muni.il/%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%A1%D7%91%D7%99%D7%91%D7%AA%D7%99/"
+   ],
+   [
+    "עיר ללא פלסטיק",
+    "https://www.herzliya.muni.il/%D7%A2%D7%99%D7%A8-%D7%9C%D7%9C%D7%90-%D7%A4%D7%9C%D7%A1%D7%98%D7%99%D7%A7/"
+   ],
+   [
+    "גינות קהילתיות בהרצליה",
+    "https://www.herzliya.muni.il/%D7%92%D7%99%D7%A0%D7%95%D7%AA-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מטרדים סביבתיים",
+    "https://www.herzliya.muni.il/%D7%9E%D7%98%D7%A8%D7%93%D7%99%D7%9D-%D7%A1%D7%91%D7%99%D7%91%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "רעש",
+    "https://www.herzliya.muni.il/%D7%A8%D7%A2%D7%A9/"
+   ],
+   [
+    "קרינה",
+    "https://www.herzliya.muni.il/radiation/"
+   ],
+   [
+    "איכות אוויר וריחות",
+    "https://www.herzliya.muni.il/%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%90%D7%95%D7%95%D7%99%D7%A8-%D7%95%D7%A8%D7%99%D7%97%D7%95%D7%AA/"
+   ],
+   [
+    "אסבסט",
+    "https://www.herzliya.muni.il/%D7%90%D7%A1%D7%91%D7%A1%D7%98/"
+   ],
+   [
+    "הסקת עץ בקמין - מידע והנחיות",
+    "https://www.herzliya.muni.il/uploads/n/1580644094.7764.pdf"
+   ],
+   [
+    "עסקים",
+    "https://www.herzliya.muni.il/%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "מינהל התפעול",
+    "https://www.herzliya.muni.il/%D7%9E%D7%99%D7%A0%D7%94%D7%9C-%D7%94%D7%AA%D7%A4%D7%A2%D7%95%D7%9C/"
+   ],
+   [
+    "אגף שפ\"ע - שיפור פני העיר",
+    "https://www.herzliya.muni.il/%D7%90%D7%92%D7%A3-%D7%A9%D7%90%D7%99%D7%A4-%D7%94-%D7%9E%D7%99%D7%93%D7%A2-%D7%9B%D7%9C%D7%9C%D7%99-%D7%9C%D7%97%D7%A6%D7%95-%D7%9C%D7%94%D7%A8%D7%97%D7%91%D7%94/"
+   ],
+   [
+    "פינוי אשפה ביתית, גזם, פסולת גושית, רהיטים וגרוטאות",
+    "https://www.herzliya.muni.il/ashpa-gezem/"
+   ],
+   [
+    "מיחזור אשפה ופסולת אלקטרונית",
+    "https://www.herzliya.muni.il/%D7%9E%D7%99%D7%97%D7%96%D7%95%D7%A8/"
+   ],
+   [
+    "הדברת ומניעת מזיקים",
+    "https://www.herzliya.muni.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%9E%D7%96%D7%99%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "תרבות הדיור ומרחב ציבורי",
+    "https://www.herzliya.muni.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%94%D7%93%D7%99%D7%95%D7%A8/"
+   ],
+   [
+    "השירות הווטרינרי העירוני הרצליה",
+    "https://www.herzliya.muni.il/vet/"
+   ],
+   [
+    "רשות החופים",
+    "https://www.herzliya.muni.il/203/"
+   ],
+   [
+    "אגף גנים ונוף",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%92%D7%A0%D7%99%D7%9D-%D7%95%D7%A0%D7%95%D7%A3/"
+   ],
+   [
+    "ביטחון וסדר ציבורי",
+    "https://www.herzliya.muni.il/%D7%90%D7%92%D7%A3-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%95%D7%A1%D7%93%D7%A8-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99/"
+   ],
+   [
+    "ביטחון",
+    "https://www.herzliya.muni.il/%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F/"
+   ],
+   [
+    "הנחיות היערכות לרעידות אדמה לאנשים עם מוגבלות",
+    "https://www.herzliya.muni.il/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%94%D7%99%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%9C%D7%A8%D7%A2%D7%99%D7%93%D7%95%D7%AA-%D7%90%D7%93%D7%9E%D7%94-%D7%9C%D7%90%D7%A0%D7%A9%D7%99%D7%9D-%D7%A2%D7%9D-%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%AA/"
+   ],
+   [
+    "מערך החירום",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A2%D7%A8%D7%9A-%D7%94%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מקלטים ציבוריים ומרחבים מוגנים",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A7%D7%9C%D7%98%D7%99%D7%9D-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מידע למשפחה על מוכנות אזרחית",
+    "https://www.herzliya.muni.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%A2%D7%9C-%D7%9E%D7%95%D7%9B%D7%A0%D7%95%D7%AA-%D7%90%D7%96%D7%A8%D7%97%D7%99%D7%AA/"
+   ],
+   [
+    "רישוי עסקים",
+    "https://www.herzliya.muni.il/rishuy-asakim/"
+   ],
+   [
+    "שיטור עירוני",
+    "https://www.herzliya.muni.il/police/"
+   ],
+   [
+    "יצירת קשר",
+    "https://www.herzliya.muni.il/%D7%99%D7%A6%D7%99%D7%A8%D7%AA-%D7%A7%D7%A9%D7%A8-%D7%A2%D7%9D-%D7%90%D7%92%D7%A3-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%A4%D7%99%D7%A7%D7%95%D7%97-%D7%95%D7%A1%D7%93%D7%A8-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99/"
+   ],
+   [
+    "רישום תושבים למשמר השכונה",
+    "https://www.herzliya.muni.il/%D7%A8%D7%99%D7%A9%D7%95%D7%9D-%D7%AA%D7%95%D7%A9%D7%91%D7%99%D7%9D-%D7%9C%D7%9E%D7%A9%D7%9E%D7%A8-%D7%A9%D7%9B%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "אגף פניות ותלונות הציבור",
+    "https://www.herzliya.muni.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%AA%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "אגף אכיפה ופיקוח עירוני",
+    "https://www.herzliya.muni.il/%D7%90%D7%92%D7%A3-%D7%90%D7%9B%D7%99%D7%A4%D7%94-%D7%95%D7%A4%D7%99%D7%A7%D7%95%D7%97-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "תווי תושב והסדרי חניה",
+    "https://www.herzliya.muni.il/%D7%97%D7%A0%D7%99%D7%99%D7%94-%D7%95%D7%AA%D7%95%D7%95%D7%99-%D7%AA%D7%95%D7%A9%D7%91/"
+   ],
+   [
+    "תו תושב - תו חנייה דיגיטלי",
+    "https://www.herzliya.muni.il/%D7%AA%D7%95-%D7%AA%D7%95%D7%A9%D7%91-%D7%AA%D7%95-%D7%97%D7%A0%D7%99%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99/"
+   ],
+   [
+    "הסדרי חנייה מיוחדים",
+    "https://www.herzliya.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%97%D7%A0%D7%99%D7%99%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%99%D7%9D/"
+   ],
+   [
+    "הסדרת חובות בגין קנסות ואגרות",
+    "https://www.herzliya.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%AA-%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%91%D7%92%D7%99%D7%9F-%D7%A7%D7%A0%D7%A1%D7%95%D7%AA-%D7%95%D7%90%D7%92%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "Parking Permits for International Visitors",
+    "https://www.herzliya.muni.il/parking-permit-international-residents/"
+   ],
+   [
+    "שאלות ותשובות נפוצות",
+    "https://www.herzliya.muni.il/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%95%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA-%D7%A0%D7%A4%D7%95%D7%A6%D7%95%D7%AA/"
+   ],
+   [
+    "חנייה טפסים מקוונים",
+    "https://www.herzliya.muni.il/online-services/?name=&category=25&subject=&type="
+   ],
+   [
+    "אכיפת חניה חוקי תנועה ורכב דו גלגלי",
+    "https://www.herzliya.muni.il/%D7%90%D7%9B%D7%99%D7%A4%D7%AA-%D7%97%D7%95%D7%A7%D7%99-%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%95%D7%A8%D7%9B%D7%91-%D7%93%D7%95-%D7%92%D7%9C%D7%92%D7%9C%D7%99/"
+   ],
+   [
+    "אכיפת חוקי תנועה וחנייה באמצעות מצלמות נייחות וניידות",
+    "https://www.herzliya.muni.il/%D7%90%D7%9B%D7%99%D7%A4%D7%AA-%D7%97%D7%95%D7%A7%D7%99-%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%95%D7%97%D7%A0%D7%99%D7%99%D7%94-%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA-%D7%9E%D7%A6%D7%9C%D7%9E%D7%95%D7%AA-%D7%A0%D7%99%D7%99%D7%97%D7%95%D7%AA/"
+   ],
+   [
+    "אופניים וקורקינטים חשמליים - אכיפה וכללי רכיבה",
+    "https://www.herzliya.muni.il/%D7%90%D7%95%D7%A4%D7%A0%D7%99%D7%99%D7%9D-%D7%97%D7%A9%D7%9E%D7%9C%D7%99%D7%99%D7%9D-%D7%95%D7%A7%D7%95%D7%A8%D7%A7%D7%99%D7%A0%D7%98%D7%99%D7%9D/"
+   ],
+   [
+    "הצבת מכולות במרחב הציבורי",
+    "https://www.herzliya.muni.il/%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%94%D7%A6%D7%91%D7%AA-%D7%9E%D7%9B%D7%95%D7%9C%D7%95%D7%AA-%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%A4%D7%A1%D7%95%D7%9C%D7%AA-%D7%91%D7%9E%D7%A8%D7%97%D7%91-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99-%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "מרכז דוחות, ערעורים והסדרת חובות",
+    "https://www.herzliya.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%A7%D7%A0%D7%A1%D7%95%D7%AA-%D7%95%D7%A2%D7%A8%D7%A2%D7%95%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "תשלום וצפייה בפרטי הדו\"ח",
+    "https://www.herzliya.muni.il/2292-1766920558-%D7%A6%D7%A4%D7%99%D7%99%D7%94-%D7%91%D7%A4%D7%A8%D7%98%D7%99-%D7%94%D7%93%D7%95-%D7%97-%D7%95%D7%AA%D7%A9%D7%9C%D7%95%D7%9D/"
+   ],
+   [
+    "בקשה לביטול דו\"ח (ערעור)",
+    "https://www.herzliya.muni.il/%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%9C-%D7%93%D7%95-%D7%97-%D7%A2%D7%A8%D7%A2%D7%95%D7%A8/"
+   ],
+   [
+    "הסבת דוחות",
+    "https://www.herzliya.muni.il/%D7%94%D7%A1%D7%91%D7%AA-%D7%93%D7%95-%D7%97-%D7%94%D7%A2%D7%91%D7%A8%D7%AA-%D7%93%D7%95%D7%97-%D7%A2%D7%9C-%D7%A9%D7%9D-%D7%94%D7%A0%D7%94%D7%92-%D7%91%D7%A4%D7%95%D7%A2%D7%9C/"
+   ],
+   [
+    "בקשה להישפט",
+    "https://www.herzliya.muni.il/%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%94%D7%99%D7%A9%D7%A4%D7%98/"
+   ],
+   [
+    "שאלות ותשובות - דוחות חניה",
+    "https://www.herzliya.muni.il/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%95%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA-%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%97%D7%A0%D7%99%D7%94/"
+   ],
+   [
+    "אגף הספורט",
+    "https://www.herzliya.muni.il/sport-dpt/"
+   ],
+   [
+    "אגף דרכים, מאור ובקרת תנועה",
+    "https://www.herzliya.muni.il/%D7%90%D7%92%D7%A3-%D7%93%D7%A8%D7%9B%D7%99%D7%9D-%D7%9E%D7%90%D7%95%D7%A8-%D7%95%D7%91%D7%A7%D7%A8%D7%AA-%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "בקשה לביטול חנייה שמורה לרכב נכה",
+    "https://www.herzliya.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%9C-%D7%9E%D7%A7%D7%95%D7%9D-%D7%97%D7%A0%D7%99%D7%99%D7%94-%D7%A9%D7%9E%D7%95%D7%A8%D7%94-%D7%9C%D7%A8%D7%9B%D7%91-%D7%A0%D7%9B%D7%94/"
+   ],
+   [
+    "בקשה לשינוי תמרור חנייה שמורה לרכב נכה בשל החלפת רכב",
+    "https://www.herzliya.muni.il/%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A9%D7%99%D7%A0%D7%95%D7%99-%D7%AA%D7%9E%D7%A8%D7%95%D7%A8-%D7%97%D7%A0%D7%99%D7%99%D7%94-%D7%A9%D7%9E%D7%95%D7%A8%D7%94-%D7%9C%D7%A8%D7%9B%D7%91-%D7%A0%D7%9B%D7%94-%D7%91%D7%A9%D7%9C-%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A8%D7%9B%D7%91/"
+   ],
+   [
+    "מינהל החינוך",
+    "https://www.herzliya.muni.il/108-1585648826-%D7%90%D7%92%D7%A3-%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "פורטל החינוך הרצליה",
+    "https://eur05.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedu.herzliya.muni.il%2F&data=05%7C02%7CRachelMe%40herzliya.muni.il%7C0084b772f66c44c5172108de4db4d2cb%7Cc67925e28ff44739a6e865cb47b0d566%7C0%7C0%7C639033636171362393%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=uWjqSAQjjDVxn4bWMxdlMBeHB8mN53Sy3dEoM6H9lsk%3D&reserved=0"
+   ],
+   [
+    "רישום לגני ילדים 2021",
+    "http://www.herzliya.org.il/BRPortal/br/P103.jsp?cat=292339"
+   ],
+   [
+    "מוסדות החינוך בהרצליה",
+    "http://www.herzliya.org.il/BRPortal/br/P100.jsp"
+   ],
+   [
+    "מערכת הספריות העירוניות",
+    "https://www.herzliya.muni.il/150/"
+   ],
+   [
+    "סטודנטים",
+    "https://www.herzliya.muni.il/109/"
+   ],
+   [
+    "מרכז למידה עירוני הרצליה",
+    "http://www.herzliya.org.il/BRPortal/br/P103.jsp?cat=318939"
+   ],
+   [
+    "מ.ט.ר.ה - המרכז להוראה מתקנת הרצליה",
+    "http://www.herzliya.org.il/BRPortal/br/P103.jsp?cat=371350"
+   ],
+   [
+    "מרכז המדעים הרצליה",
+    "http://www.madaim.herzliya.org.il/BRPortal/br/P100.jsp"
+   ],
+   [
+    "שירות פסיכולוגי חינוכי",
+    "http://www.herzliya.org.il/BRPortal/br/P103.jsp?cat=292402"
+   ],
+   [
+    "המרכז הבינתחומי בהרצליה",
+    "https://www.idc.ac.il/he/pages/home.aspx"
+   ],
+   [
+    "קייטנות הקיץ 2026",
+    "https://www.herzliya.muni.il/%D7%A7%D7%99%D7%99%D7%98%D7%A0%D7%95%D7%AA-%D7%94%D7%A7%D7%99%D7%A5-2026/"
+   ],
+   [
+    "לגור, ללמד, לחנך בהרצליה | פרוייקט דיור למורים.ות וגננים.ות",
+    "https://www.herzliya.muni.il/%D7%9C%D7%92%D7%95%D7%A8-%D7%9C%D7%9C%D7%9E%D7%93-%D7%9C%D7%97%D7%A0%D7%9A-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98-%D7%93%D7%99%D7%95%D7%A8-%D7%9C%D7%9E%D7%95%D7%A8%D7%99%D7%9D-%D7%95%D7%AA-%D7%95%D7%92%D7%A0%D7%A0%D7%99%D7%9D-%D7%95%D7%AA/"
+   ],
+   [
+    "אגף תב\"ל - תחזוקה, בטיחות ולוגיסטיקה",
+    "https://www.herzliya.muni.il/%D7%90%D7%92%D7%A3-%D7%AA%D7%91-%D7%9C-%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94-%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA-%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94/"
+   ],
+   [
+    "אודות אגף תב\"ל",
+    "https://www.herzliya.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%90%D7%92%D7%A3-%D7%AA%D7%91-%D7%9C/"
+   ],
+   [
+    "סגן ראש האגף וממונה פרוייקטים",
+    "https://www.herzliya.muni.il/%D7%A1%D7%92%D7%9F-%D7%A8%D7%90%D7%A9-%D7%94%D7%90%D7%92%D7%A3-%D7%95%D7%9E%D7%9E%D7%95%D7%A0%D7%94-%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%D7%99%D7%9D/"
+   ],
+   [
+    "מחלקת חשבות",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%97%D7%A9%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "בטיחות בדרכים",
+    "https://www.herzliya.muni.il/%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA-%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D/"
+   ],
    [
     "מחלקת רכש",
     "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9/"
+   ],
+   [
+    "משל\"ט - מרכז שליטה ובקרה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A9%D7%9C-%D7%98-%D7%9E%D7%A8%D7%9B%D7%96-%D7%A9%D7%9C%D7%99%D7%98%D7%94-%D7%95%D7%91%D7%A7%D7%A8%D7%94/"
+   ],
+   [
+    "מחלקת בטיחות",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA/"
+   ],
+   [
+    "מחלקת תחזוקת מבנים",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%AA-%D7%9E%D7%91%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "מחלקת נגרות",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A0%D7%92%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "מחלקת חשמל ומאור רחובות",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%97%D7%A9%D7%9E%D7%9C-%D7%95%D7%9E%D7%90%D7%95%D7%A8-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "מחלקת לוגיסטיקה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94/"
+   ],
+   [
+    "מחלקת רכב",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%91/"
+   ],
+   [
+    "רכז תאום הנדסי",
+    "https://www.herzliya.muni.il/%D7%A8%D7%9B%D7%96-%D7%AA%D7%90%D7%95%D7%9D-%D7%94%D7%A0%D7%93%D7%A1%D7%99/"
+   ],
+   [
+    "מחלקת פיקוח ובקרת תנועה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A4%D7%99%D7%A7%D7%95%D7%97-%D7%95%D7%91%D7%A7%D7%A8%D7%AA-%D7%AA%D7%A0%D7%95%D7%A2%D7%94/"
+   ],
+   [
+    "פארק הרצליה",
+    "https://www.herzliya.muni.il/195/"
+   ],
+   [
+    "בית קינן",
+    "https://www.herzliya.muni.il/302/"
+   ],
+   [
+    "אגף תרבות, נוער וקהילה",
+    "https://www.herzliya.muni.il/147/"
+   ],
+   [
+    "האגף לשירותים חברתיים",
+    "https://www.herzliya.muni.il/revacha/"
+   ],
+   [
+    "ילדים ונוער (צעירים וצעירות)",
+    "https://www.herzliya.muni.il/%D7%99%D7%9C%D7%93%D7%99%D7%9D-%D7%A0%D7%95%D7%A2%D7%A8/"
+   ],
+   [
+    "חוק נוער",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%A7-%D7%A0%D7%95%D7%A2%D7%A8/"
+   ],
+   [
+    "יחידת נוער, צעירים וצעירות",
+    "https://www.herzliya.muni.il/%D7%99%D7%97%D7%99%D7%93%D7%AA-%D7%A0%D7%95%D7%A2%D7%A8-%D7%A6%D7%A2%D7%99%D7%A8%D7%95%D7%AA-%D7%95%D7%A6%D7%A2%D7%99%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "צוות משפחות",
+    "https://www.herzliya.muni.il/%D7%A6%D7%95%D7%95%D7%AA-%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA/"
+   ],
+   [
+    "עובדת סוציאלית ללהט״ב בהרצליה",
+    "https://www.herzliya.muni.il/%D7%A2%D7%95%D7%91%D7%93%D7%AA-%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99%D7%AA-%D7%9C%D7%9C%D7%94%D7%98-%D7%91-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "מתלבטים.ות מה ללמוד? תכנית מרחב לקידום תעסוקה לגילי 18 - 25",
+    "https://www.herzliya.muni.il/%D7%9E%D7%AA%D7%9C%D7%91%D7%98%D7%99%D7%9D-%D7%95%D7%AA-%D7%9E%D7%94-%D7%9C%D7%9C%D7%9E%D7%95%D7%93-%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%A8%D7%97%D7%91-%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94-%D7%9C%D7%92%D7%99%D7%9C%D7%99-18-25/"
+   ],
+   [
+    "שירותי תעסוקה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A8%D7%9B%D7%96%D7%99-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94/"
+   ],
+   [
+    "עו\"ס תעסוקה באגף לשרותים חברתיים",
+    "https://www.herzliya.muni.il/%D7%A2%D7%95-%D7%A1-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94-%D7%91%D7%90%D7%92%D7%A3-%D7%9C%D7%A9%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "אנזו – מרכז הצעירים של הרצליה",
+    "https://www.herzliya.muni.il/%D7%90%D7%A0%D7%96%D7%95-%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%A6%D7%A2%D7%99%D7%A8%D7%99%D7%9D-%D7%A9%D7%9C-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "חממת התעסוקה של עיריית הרצליה",
+    "https://www.herzliya.muni.il/%D7%97%D7%9E%D7%9E%D7%AA-%D7%94%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94-%D7%A9%D7%9C-%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "ותיקים בעבודה - תוכנית של המשרד לשוויון חברתי",
+    "https://www.herzliya.muni.il/%D7%95%D7%AA%D7%99%D7%A7%D7%99%D7%9D-%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%A9%D7%9C-%D7%94%D7%9E%D7%A9%D7%A8%D7%93-%D7%9C%D7%A9%D7%95%D7%95%D7%99%D7%95%D7%9F-%D7%97%D7%91%D7%A8%D7%AA%D7%99/"
+   ],
+   [
+    "מעגלי תעסוקה – החברה למתנ\"סים",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A2%D7%92%D7%9C%D7%99-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94-%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%9C%D7%9E%D7%AA%D7%A0-%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "תעסוקה שווה",
+    "https://www.herzliya.muni.il/%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94-%D7%A9%D7%95%D7%95%D7%94/"
+   ],
+   [
+    "אמצע הדרך – תוכנית של משרד העבודה",
+    "https://www.herzliya.muni.il/%D7%90%D7%9E%D7%A6%D7%A2-%D7%94%D7%93%D7%A8%D7%9A-%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%A9%D7%9C-%D7%9E%D7%A9%D7%A8%D7%93-%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94/"
+   ],
+   [
+    "מרכז-תעסוקה-רווחה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%AA-%D7%A8/"
+   ],
+   [
+    "יתד - תוכנית תעסוקה לצעירים",
+    "https://www.herzliya.muni.il/%D7%99%D7%AA%D7%93/"
+   ],
+   [
+    "שרות התעסוקה הישראלי",
+    "https://www.herzliya.muni.il/%D7%A9%D7%A8%D7%95%D7%AA-%D7%94%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94-%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99/"
+   ],
+   [
+    "שיקום נכויות וסיוע",
+    "https://www.herzliya.muni.il/%D7%A0%D7%9B%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%A9%D7%99%D7%A7%D7%95%D7%9D/"
+   ],
+   [
+    "מוגבלות שכלית התפתחותית",
+    "https://www.herzliya.muni.il/%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%AA-%D7%A9%D7%9B%D7%9C%D7%99%D7%AA-%D7%94%D7%AA%D7%A4%D7%AA%D7%97%D7%95%D7%AA%D7%99%D7%AA/"
+   ],
+   [
+    "שיקום ואוטיזם",
+    "https://www.herzliya.muni.il/%D7%A9%D7%99%D7%A7%D7%95%D7%9D-%D7%95%D7%90%D7%95%D7%98%D7%99%D7%96%D7%9D/"
+   ],
+   [
+    "יחידת סיוע וליווי",
+    "https://www.herzliya.muni.il/%D7%99%D7%97%D7%99%D7%93%D7%AA-%D7%94%D7%A1%D7%99%D7%95%D7%A2/"
+   ],
+   [
+    "ידיעון זכויות לילדים ובוגרים עם מוגבלות",
+    "https://www.herzliya.muni.il/uploads/n/1732531309.2898.pdf"
+   ],
+   [
+    "פרט ומשפחה",
+    "https://www.herzliya.muni.il/%D7%A4%D7%A8%D7%98-%D7%95%D7%9E%D7%A9%D7%A4%D7%97%D7%94/"
+   ],
+   [
+    "תחנת הבית - טיפול זוגי, ייעוץ משפחתי, ליווי להורים",
+    "https://www.herzliya.muni.il/%D7%94%D7%AA%D7%97%D7%A0%D7%94-%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A4%D7%A8%D7%98%D7%A0%D7%99-%D7%96%D7%95%D7%92%D7%99-%D7%95%D7%9E%D7%A9%D7%A4%D7%97%D7%AA%D7%99/"
+   ],
+   [
+    "קבוצת תמיכה לסבים וסבתות המתמודדים עם אובדן נכד/ה בעקבות המלחמה",
+    "https://www.herzliya.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%9C%D7%A1%D7%91%D7%99%D7%9D-%D7%95%D7%A1%D7%91%D7%AA%D7%95%D7%AA-%D7%94%D7%9E%D7%AA%D7%9E%D7%95%D7%93%D7%93%D7%99%D7%9D-%D7%A2%D7%9D-%D7%90%D7%95%D7%91%D7%93%D7%9F-%D7%A0%D7%9B%D7%93-%D7%94-%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%94%D7%9E%D7%9C%D7%97%D7%9E%D7%94/"
+   ],
+   [
+    "המרכז לשלום המשפחה",
+    "https://www.herzliya.muni.il/%D7%94%D7%9E%D7%A8%D7%9B%D7%96-%D7%9C%D7%A9%D7%9C%D7%95%D7%9D-%D7%94%D7%9E%D7%A9%D7%A4%D7%97%D7%94/"
+   ],
+   [
+    "עמותת חמניות",
+    "https://www.herzliya.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%AA-%D7%97%D7%9E%D7%A0%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "היחידה לטיפול בנפגעות תקיפה מינית",
+    "https://www.herzliya.muni.il/%D7%94%D7%99%D7%97%D7%99%D7%93%D7%94-%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%A0%D7%A4%D7%92%D7%A2%D7%95%D7%AA-%D7%AA%D7%A7%D7%99%D7%A4%D7%94-%D7%9E%D7%99%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "היחידה לטיפול בהתמכרויות ודרי רחוב",
+    "https://www.herzliya.muni.il/%D7%99%D7%97%D7%99%D7%93%D7%94-%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%94%D7%AA%D7%9E%D7%9B%D7%A8%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%93%D7%A8%D7%99-%D7%A8%D7%97%D7%95%D7%91/"
+   ],
+   [
+    "שיקום האסיר",
+    "https://www.herzliya.muni.il/%D7%A9%D7%99%D7%A7%D7%95%D7%9D-%D7%94%D7%90%D7%A1%D7%99%D7%A8/"
+   ],
+   [
+    "צוות סדרי דין",
+    "https://www.herzliya.muni.il/%D7%A6%D7%95%D7%95%D7%AA-%D7%A1%D7%93%D7%A8%D7%99-%D7%93%D7%99%D7%9F/"
+   ],
+   [
+    "מרכז קשר",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%A7%D7%A9%D7%A8/"
+   ],
+   [
+    "משאבי קהילה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%A7%D7%94%D7%99%D7%9C%D7%94/"
+   ],
+   [
+    "נכויות",
+    "https://www.herzliya.muni.il/%D7%A0%D7%9B%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "כלכלה ותעסוקה",
+    "https://www.herzliya.muni.il/%D7%9B%D7%9C%D7%9B%D7%9C%D7%94-%D7%95%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94/"
+   ],
+   [
+    "מרכז גישור ודיאלוג קהילתי עירוני",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%92%D7%99%D7%A9%D7%95%D7%A8-%D7%95%D7%93%D7%99%D7%90%D7%9C%D7%95%D7%92-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "ארגון ופיתוח",
+    "https://www.herzliya.muni.il/%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%95%D7%A4%D7%99%D7%AA%D7%95%D7%97/"
+   ],
+   [
+    "חשבות",
+    "https://www.herzliya.muni.il/%D7%97%D7%A9%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "גיוס כוח אדם",
+    "https://www.herzliya.muni.il/careers/"
+   ],
+   [
+    "פרויקט ריסטארט",
+    "https://www.herzliya.muni.il/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A8%D7%99%D7%A1%D7%98%D7%A8%D7%98-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%9E%D7%A9%D7%94%D7%95-%D7%91%D7%A9%D7%91%D7%99%D7%9C-%D7%9E%D7%99%D7%A9%D7%94%D7%95/"
+   ],
+   [
+    "תוכנית \"אמצע הדרך\" בהרצליה",
+    "https://www.herzliya.muni.il/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%90%D7%9E%D7%A6%D7%A2-%D7%94%D7%93%D7%A8%D7%9A-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "טופס פנייה למחלקה לשירותים חברתיים",
+    "https://govforms.gov.il/mw/forms/SocialDepartmentRequest@molsa.gov.il"
+   ],
+   [
+    "טופס פנייה - מעטפת לשורדי הנובה",
+    "https://www.herzliya.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%A4%D7%A0%D7%99%D7%99%D7%94-%D7%9E%D7%A2%D7%98%D7%A4%D7%AA-%D7%9C%D7%A9%D7%95%D7%A8%D7%93%D7%99-%D7%94%D7%A0%D7%95%D7%91%D7%94/"
+   ],
+   [
+    "תאגידים עירוניים",
+    "https://www.herzliya.muni.il/%D7%AA%D7%90%D7%92%D7%99%D7%93%D7%99%D7%9D-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מרכזים קהילתיים",
+    "https://www.herzliya.muni.il/09-07-2019-%D7%9E%D7%A8%D7%9B%D7%96%D7%99%D7%9D-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "עמותת בני הרצליה",
+    "https://www.herzliya.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%AA-%D7%91%D7%A0%D7%99-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "החברה לפיתוח הרצליה",
+    "https://www.herzliya.muni.il/%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%9C%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "החברה העירונית לפיתוח תיירות בהרצליה בע\"מ",
+    "https://www.herzliya.muni.il/%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%91%D7%A2-%D7%9E/"
+   ],
+   [
+    "החברה לאמנות ולתרבות",
+    "https://www.herzliya.muni.il/%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%9C%D7%90%D7%95%D7%9E%D7%A0%D7%95%D7%AA-%D7%95%D7%AA%D7%A8%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "אגדה - מרכז להורים וילדים",
+    "https://www.herzliya.muni.il/1438/"
+   ],
+   [
+    "דידה -מרכז לאומנות רב תחומית",
+    "https://www.dida.org.il/"
+   ],
+   [
+    "היכל אומנויות הבמה",
+    "https://www.hoh-herzliya.co.il/"
+   ],
+   [
+    "היכל בעיר",
+    "https://www.heichalbair.co.il/"
+   ],
+   [
+    "מוזיאונים בעיר",
+    "https://www.herzliya.muni.il/%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "מרכז המוסיקה הרצליה ♪",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%9E%D7%95%D7%A1%D7%99%D7%A7%D7%94-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "קולנוע - סינמטק הרצליה",
+    "https://www.hcinema.org.il/"
+   ],
+   [
+    "תאו - מרכז תרבות במערב העיר",
+    "https://teo.org.il/"
+   ],
+   [
+    "המסילה",
+    "https://hamesila.org.il/"
+   ],
+   [
+    "חוגי העשרה ופעילויות פנאי 2026 - 2027",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%92%D7%99-%D7%94%D7%A2%D7%A9%D7%A8%D7%94-%D7%95%D7%A4%D7%A0%D7%90%D7%99-%D7%91%D7%A2%D7%99%D7%A8-%D7%AA%D7%A9%D7%A4-%D7%96-2026-2027/"
+   ],
+   [
+    "תוכנית \"חוג חינם\" – השתתפות במימון חוגים",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%92-%D7%97%D7%99%D7%A0%D7%9D-%D7%91%D7%A9%D7%A0%D7%AA-%D7%94%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%AA%D7%A9%D7%A4-%D7%95/"
+   ],
+   [
+    "עמותת ע.ל.ה",
+    "https://www.herzliya.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%AA-%D7%A2%D7%9C%D7%94/"
+   ],
+   [
+    "בית שלום - בית ההורים העירוני",
+    "https://www.herzliya.muni.il/%D7%91%D7%99%D7%AA-%D7%A9%D7%9C%D7%95%D7%9D/"
+   ],
+   [
+    "בית העלמין העירוני",
+    "https://www.herzliya.muni.il/cemetery/"
+   ],
+   [
+    "הנחיות כיצד לנהוג לאחר פטירה",
+    "https://www.herzliya.muni.il/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%9B%D7%99%D7%A6%D7%93-%D7%9C%D7%A0%D7%94%D7%95%D7%92-%D7%9C%D7%90%D7%97%D7%A8-%D7%A4%D7%98%D7%99%D7%A8%D7%94/"
+   ],
+   [
+    "יצירת קשר ודרכי גישה",
+    "https://www.herzliya.muni.il/%D7%99%D7%A6%D7%99%D7%A8%D7%AA-%D7%A7%D7%A9%D7%A8-%D7%91%D7%99%D7%AA-%D7%94%D7%A2%D7%9C%D7%9E%D7%99%D7%9F-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "שאלות ותשובות – תאגידים עירוניים",
+    "https://www.herzliya.muni.il/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%95%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA-%D7%AA%D7%90%D7%92%D7%99%D7%93%D7%99%D7%9D-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מי הרצליה - תאגיד המים והביוב",
+    "https://www.herzliya.muni.il/%D7%9E%D7%99-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%AA%D7%90%D7%92%D7%99%D7%93-%D7%94%D7%9E%D7%99%D7%9D-%D7%95%D7%94%D7%91%D7%99%D7%95%D7%91/"
+   ],
+   [
+    "אגף אסטרטגיה",
+    "https://www.herzliya.muni.il/%D7%90%D7%92%D7%A3-%D7%90%D7%A1%D7%98%D7%A8%D7%98%D7%92%D7%99%D7%94/"
+   ],
+   [
+    "שיתוף ציבור: משפיעים על העיר יחד",
+    "https://www.herzliya.muni.il/%D7%A9%D7%99%D7%AA%D7%95%D7%A3-%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "הסכם גג חדש לעיר הרצליה",
+    "https://www.herzliya.muni.il/%D7%94%D7%A1%D7%9B%D7%9D-%D7%92%D7%92-%D7%97%D7%93%D7%A9-%D7%9C%D7%A2%D7%99%D7%A8-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "מתחמי תע\"ש בהרצליה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%AA%D7%97%D7%9E%D7%99-%D7%AA%D7%A2-%D7%A9-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "פרויקט שדרוג רחוב העצמאות",
+    "https://www.herzliya.muni.il/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A9%D7%93%D7%A8%D7%95%D7%92-%D7%A8%D7%97%D7%95%D7%91-%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "הרובע הצפוני בהרצליה",
+    "https://www.herzliya.muni.il/%D7%94%D7%A8%D7%95%D7%91%D7%A2-%D7%94%D7%A6%D7%A4%D7%95%D7%A0%D7%99-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "מפגש נשים בעת חירום",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A4%D7%92%D7%A9-%D7%A0%D7%A9%D7%99%D7%9D-%D7%91%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "שיתוף ציבור תכנית אסטרטגית שיוויון מגדרי",
+    "https://www.herzliya.muni.il/%D7%A9%D7%99%D7%AA%D7%95%D7%A3-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%90%D7%A1%D7%98%D7%A8%D7%98%D7%92%D7%99%D7%AA-%D7%A9%D7%99%D7%95%D7%95%D7%99%D7%95%D7%9F-%D7%9E%D7%92%D7%93%D7%A8%D7%99/"
+   ],
+   [
+    "תכניות עבודה עירוניות",
+    "https://www.herzliya.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94/"
+   ],
+   [
+    "תכנית העבודה של העירייה לשנת 2026",
+    "https://www.herzliya.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%A9%D7%9C-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%9C%D7%A9%D7%A0%D7%AA-2026/"
+   ],
+   [
+    "תכנית העבודה של העירייה לשנת 2025",
+    "https://www.herzliya.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%A9%D7%9C-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%9C%D7%A9%D7%A0%D7%AA-2025/"
+   ],
+   [
+    "תכנית העבודה של העירייה לשנת 2023",
+    "https://www.herzliya.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%A9%D7%9C-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%9C%D7%A9%D7%A0%D7%AA-2023/"
+   ],
+   [
+    "תכנית העבודה של העירייה לשנת 2022",
+    "https://www.herzliya.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%A9%D7%9C-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%9C%D7%A9%D7%A0%D7%AA-2022/"
+   ],
+   [
+    "אגף הכנסות העירייה: ארנונה, טאבו, אגרות והיטלים",
+    "https://www.herzliya.muni.il/%D7%90%D7%92%D7%A3-%D7%94%D7%9B%D7%A0%D7%A1%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%98%D7%90%D7%91%D7%95-%D7%90%D7%92%D7%A8%D7%95%D7%AA-%D7%95%D7%94%D7%99%D7%98%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "רישום מחזיקים בארנונה",
+    "https://www.herzliya.muni.il/%D7%A8%D7%99%D7%A9%D7%95%D7%9D-%D7%9E%D7%97%D7%96%D7%99%D7%A7%D7%99%D7%9D-%D7%91%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הנחות ופטורים בארנונה: בדיקת זכאות והגשה",
+    "https://www.herzliya.muni.il/%D7%94%D7%A0%D7%97%D7%95%D7%AA-%D7%95%D7%A4%D7%98%D7%95%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "אזרחים ותיקים (גמלאים)",
+    "https://www.herzliya.muni.il/%D7%90%D7%96%D7%A8%D7%97%D7%99%D7%9D-%D7%95%D7%AA%D7%99%D7%A7%D7%99%D7%9D-%D7%92%D7%9E%D7%9C%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "מצב כלכלי ואישי",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A6%D7%91-%D7%9B%D7%9C%D7%9B%D7%9C%D7%99-%D7%95%D7%90%D7%99%D7%A9%D7%99/"
+   ],
+   [
+    "בריאות ומוגבלויות",
+    "https://www.herzliya.muni.il/%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "חיילים, כוחות הבטחון, משפחות שכולות",
+    "https://www.herzliya.muni.il/%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D-%D7%9B%D7%95%D7%97%D7%95%D7%AA-%D7%94%D7%91%D7%98%D7%97%D7%95%D7%9F-%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%A9%D7%9B%D7%95%D7%9C%D7%95%D7%AA/"
+   ],
+   [
+    "פטורים והנחות לנכס - לא לאדם",
+    "https://www.herzliya.muni.il/%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%A4%D7%98%D7%95%D7%A8%D7%99%D7%9D-%D7%95%D7%94%D7%A0%D7%97%D7%95%D7%AA-%D7%9C%D7%A0%D7%9B%D7%A1/"
+   ],
+   [
+    "מוסד מתנדב",
+    "https://www.herzliya.muni.il/%D7%A4%D7%98%D7%95%D7%A8%D7%99%D7%9D-%D7%9C%D7%9E%D7%95%D7%A1%D7%93-%D7%9E%D7%AA%D7%A0%D7%93%D7%91/"
+   ],
+   [
+    "תשלום ארנונה, שוברים ובירור מצב חשבון",
+    "https://www.herzliya.muni.il/%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%95%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D/"
+   ],
+   [
+    "אישור לטאבו",
+    "https://www.herzliya.muni.il/%D7%90%D7%99%D7%A9%D7%95%D7%A8-%D7%9C%D7%98%D7%90%D7%91%D7%95/"
+   ],
+   [
+    "צו הארנונה, השגות ועררים",
+    "https://www.herzliya.muni.il/0-1768729258-%D7%A6%D7%95-%D7%94%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%94%D7%A9%D7%92%D7%95%D7%AA-%D7%95%D7%A2%D7%A8%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "צווי הארנונה וחוברות לתושב",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%A6%D7%95%D7%95%D7%99-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%9C%D7%AA%D7%95%D7%A9%D7%91/"
+   ],
+   [
+    "מפת אזורי ארנונה",
+    "https://www.herzliya.muni.il/839-1762241613-%D7%9E%D7%A4%D7%AA-%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הגשת השגה על חיוב הארנונה",
+    "https://www.herzliya.muni.il/%D7%A6%D7%95-%D7%94%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%94%D7%A9%D7%92%D7%95%D7%AA-%D7%95%D7%A2%D7%A8%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "אגרות והיטלים",
+    "https://www.herzliya.muni.il/%D7%94%D7%99%D7%98%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "היטל השבחה",
+    "https://www.herzliya.muni.il/%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%91%D7%A8%D7%95%D7%A8-%D7%9E%D7%99%D7%93%D7%A2-%D7%94%D7%99%D7%98%D7%9C-%D7%94%D7%A9%D7%91%D7%97%D7%94/"
+   ],
+   [
+    "היטלי פיתוח",
+    "https://www.herzliya.muni.il/%D7%91%D7%99%D7%A8%D7%95%D7%A8-%D7%94%D7%99%D7%98%D7%9C%D7%99-%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "בקשה לדחיית תשלום היטלים",
+    "https://www.herzliya.muni.il/%D7%A4%D7%A0%D7%99%D7%99%D7%94-%D7%9C%D7%95%D7%95%D7%A2%D7%93%D7%AA-%D7%94%D7%A0%D7%97%D7%95%D7%AA-%D7%9C%D7%93%D7%97%D7%99%D7%99%D7%AA-%D7%AA%D7%A9%D7%9C%D7%95%D7%9D-%D7%94%D7%99%D7%98%D7%9C/"
+   ],
+   [
+    "חוקי עזר עירוניים בנושא היטלים",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D-%D7%91%D7%A0%D7%95%D7%A9%D7%90-%D7%94%D7%99%D7%98%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "מדיניות אכיפה וגביית חובות",
+    "https://www.herzliya.muni.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%A0%D7%95%D7%A1%D7%A3/"
+   ],
+   [
+    "כללים למדיניות גביית חובות",
+    "https://www.herzliya.muni.il/%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%91%D7%99%D7%99%D7%AA-%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "המינהל הכספי",
+    "https://www.herzliya.muni.il/%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C-%D7%94%D7%9B%D7%A1%D7%A4%D7%99/"
+   ],
+   [
+    "יחידות המינהל",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%94%D7%90%D7%92%D7%A3/"
+   ],
+   [
+    "מחלקת בקרת תאגידים ויחידות סמך",
+    "https://www.herzliya.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%91%D7%A7%D7%A8%D7%AA-%D7%AA%D7%90%D7%92%D7%99%D7%93%D7%99%D7%9D-%D7%95%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA-%D7%A1%D7%9E%D7%9A/"
+   ],
+   [
+    "רשות איתנה",
+    "https://www.herzliya.muni.il/rashut-eitana/"
+   ],
+   [
+    "הצעת מדף להקמת מתקני שידור סלולריים - עיריית הרצליה",
+    "https://www.herzliya.muni.il/%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%93%D7%A3-%D7%9C%D7%94%D7%A7%D7%9E%D7%AA-%D7%9E%D7%AA%D7%A7%D7%A0%D7%99-%D7%A9%D7%99%D7%93%D7%95%D7%A8-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99%D7%99%D7%9D-%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "קול קורא למתן זכות שימוש במבנים עירוניים לגנים פרטיים",
+    "https://www.herzliya.muni.il/%D7%A7%D7%95%D7%9C-%D7%A7%D7%95%D7%A8%D7%90-%D7%9E%D7%AA%D7%9F-%D7%96%D7%9B%D7%95%D7%AA-%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%91%D7%9E%D7%91%D7%A0%D7%99%D7%9D-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D-%D7%9C%D7%92%D7%A0%D7%99%D7%9D-%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מינהל הנדסה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%99%D7%A0%D7%94%D7%9C-%D7%94%D7%A0%D7%93%D7%A1%D7%94/"
+   ],
+   [
+    "הודעה לבעלי הזכויות שלא אותרה כתובתם",
+    "https://www.herzliya.muni.il/%D7%94%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%91%D7%A2%D7%9C%D7%99-%D7%94%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA-%D7%A9%D7%9C%D7%90-%D7%90%D7%95%D7%AA%D7%A8%D7%94-%D7%9B%D7%AA%D7%95%D7%91%D7%AA%D7%9D/"
+   ],
+   [
+    "טופס בקשה לקבלת היתר להפעלת מעון במבנה מגורים",
+    "https://www.herzliya.muni.il/1398/"
+   ],
+   [
+    "שאלות ותשובות נפוצות",
+    "https://www.herzliya.muni.il/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%95%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA-%D7%9E%D7%99%D7%A0%D7%94%D7%9C-%D7%94%D7%A0%D7%93%D7%A1%D7%94/"
+   ],
+   [
+    "הלשכה המשפטית",
+    "https://www.herzliya.muni.il/%D7%94%D7%9C%D7%A9%D7%9B%D7%94-%D7%94%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA/"
+   ],
+   [
+    "אגף דוברות והסברה",
+    "https://www.herzliya.muni.il/%D7%9C%D7%A9%D7%9B%D7%AA-%D7%94%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "חדשות העיר",
+    "https://www.herzliya.muni.il/news/"
+   ],
+   [
+    "מוקד עירוני - 106",
+    "https://www.herzliya.muni.il/moked/"
+   ],
+   [
+    "מחלקת הנגישות",
+    "https://www.herzliya.muni.il/negishut-dep/"
+   ],
+   [
+    "הרצליה עיר נגישה",
+    "https://www.herzliya.muni.il/%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "נגישות בעיר הרצליה",
+    "https://www.herzliya.muni.il/%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "הנגשת בתי עסק",
+    "https://www.herzliya.muni.il/%D7%94%D7%A0%D7%92%D7%A9%D7%AA-%D7%91%D7%AA%D7%99-%D7%A2%D7%A1%D7%A7/"
+   ],
+   [
+    "הסדרי נגישות במבני העירייה",
+    "https://www.herzliya.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.herzliya.muni.il/negishut/"
+   ],
+   [
+    "חוק ההסדרים להנגשה של מקומות ציבוריים",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%A7-%D7%94%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "חניית נכים שמורה",
+    "https://www.herzliya.muni.il/handicapped-parking/"
+   ],
+   [
+    "טופס בקשה להנגשה בזימון תורים",
+    "https://www.herzliya.muni.il/%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%94%D7%A0%D7%92%D7%A9%D7%94-%D7%91%D7%96%D7%99%D7%9E%D7%95%D7%9F-%D7%AA%D7%95%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "מחלקת נגישות",
+    "https://www.herzliya.muni.il/negishut-dep/"
+   ],
+   [
+    "מקלטים נגישים בהרצליה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A7%D7%9C%D7%98%D7%99%D7%9D-%D7%A0%D7%92%D7%99%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "פרוטוקולים של ועדת נגישות",
+    "https://bit.ly/2OOUuDw"
+   ],
+   [
+    "הגשת בקשה לחניית נכה",
+    "https://www.herzliya.muni.il/260/"
+   ],
+   [
+    "הסדרי נגישות במבני ציבור בהרצליה",
+    "https://www.herzliya.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "התאמות נגישות במקומות ציבוריים",
+    "https://www.herzliya.muni.il/%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "כללי הזהב לשירות נגיש ורגיש",
+    "https://www.herzliya.muni.il/%D7%9B%D7%9C%D7%9C%D7%99-%D7%94%D7%96%D7%94%D7%91-%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%A0%D7%92%D7%99%D7%A9-%D7%95%D7%A8%D7%92%D7%99%D7%A9/"
+   ],
+   [
+    "רמפות נגישות לבתי עסק",
+    "https://www.herzliya.muni.il/%D7%A8%D7%9E%D7%A4%D7%95%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%9C%D7%91%D7%AA%D7%99-%D7%A2%D7%A1%D7%A7/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.herzliya.muni.il/negishut/"
+   ],
+   [
+    "סרטוני הסברה נגישים",
+    "https://www.herzliya.muni.il/%D7%A1%D7%A8%D7%98%D7%95%D7%A0%D7%99-%D7%94%D7%A1%D7%91%D7%A8%D7%94-%D7%A0%D7%92%D7%99%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "קישורים חשובים",
+    "https://www.herzliya.muni.il/1928-1723452459-%D7%A7%D7%99%D7%A9%D7%95%D7%A8%D7%99%D7%9D-%D7%97%D7%A9%D7%95%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "בית המשפט לעניינים מקומיים",
+    "https://www.herzliya.muni.il/%D7%91%D7%99%D7%AA-%D7%94%D7%9E%D7%A9%D7%A4%D7%98-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D-%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "בעלי תפקידים בעירית הרצליה",
+    "https://www.herzliya.muni.il/phonebook/"
+   ],
+   [
+    "הרצליה זוכרת",
+    "https://www.herzliya-remembers.co.il/"
+   ],
+   [
+    "ישיבות מועצה",
+    "https://www.herzliya.muni.il/council-meetings/"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2026",
+    "https://www.herzliya.muni.il/protocols/?vaadot=&year=2026&type=-1&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2025",
+    "https://www.herzliya.muni.il/protocols/?vaadot=&year=2025&type=-1&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2024",
+    "https://www.herzliya.muni.il/protocols/?vaadot=&year=2024&type=-1&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2023",
+    "https://www.herzliya.muni.il/protocols/?vaadot=&year=2023&type=-1&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2022",
+    "https://www.herzliya.muni.il/protocols/?vaadot=&year=2022&type=-1&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2021",
+    "https://www.herzliya.muni.il/protocols/?year=2021&category=3&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2019",
+    "https://www.herzliya.muni.il/protocols/?year=2019&category=3&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2020",
+    "https://www.herzliya.muni.il/protocols/?year=2020&category=3&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2018",
+    "https://www.herzliya.muni.il/protocols/?year=2018&category=3&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2017",
+    "https://www.herzliya.muni.il/protocols/?year=2017&category=3&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2016",
+    "https://www.herzliya.muni.il/protocols/?year=2016&category=3&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2015",
+    "https://www.herzliya.muni.il/protocols/?year=2015&category=3&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2014",
+    "https://www.herzliya.muni.il/protocols/?year=2014&category=3&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2013",
+    "https://www.herzliya.muni.il/protocols/?year=2013&category=3&order=date-desc"
+   ],
+   [
+    "פרוטוקולים מישיבות המועצה משנת 2012",
+    "https://www.herzliya.muni.il/protocols/?year=2012&category=3&order=date-desc"
+   ],
+   [
+    "חדשות העיר",
+    "https://www.herzliya.muni.il/news/"
+   ],
+   [
+    "שקיפות מידע - הרצליה",
+    "https://www.herzliya.muni.il/%D7%93%D7%95-%D7%97-%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2-%D7%91%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "ועדות עירוניות ופרוטוקולים",
+    "https://www.herzliya.muni.il/datatable_1766308102/"
+   ],
+   [
+    "חזון העיר",
+    "https://www.herzliya.muni.il/%D7%97%D7%96%D7%95%D7%9F-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "הקוד האתי - עיריית הרצליה",
+    "https://www.herzliya.muni.il/codes/"
+   ],
+   [
+    "המבנה הארגוני",
+    "https://www.herzliya.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99-%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "תקציב העירייה",
+    "https://www.herzliya.muni.il/muni-budget/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.herzliya.muni.il/%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "הסדרי מניעת ניגוד עניינים",
+    "https://www.herzliya.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%9E%D7%A0%D7%99%D7%A2%D7%AA-%D7%A0%D7%99%D7%92%D7%95%D7%93-%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "פניות ותלונות הציבור",
+    "https://www.herzliya.muni.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%AA%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "פניות הציבור",
+    "https://www.herzliya.muni.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "הממונה על תלונות הציבור",
+    "https://www.herzliya.muni.il/%D7%94%D7%9E%D7%9E%D7%95%D7%A0%D7%94-%D7%A2%D7%9C-%D7%AA%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "הממונה על תלונות הציבור – דוחות שנתיים ונוהלים",
+    "https://www.herzliya.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%A9%D7%A0%D7%AA%D7%99%D7%99%D7%9D-%D7%95%D7%A0%D7%95%D7%94%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "חוק חופש המידע והגשת בקשות",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "הגשת בקשה לקבלת מידע",
+    "https://www.herzliya.muni.il/%D7%94%D7%92%D7%A9%D7%AA-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "דוחות הממונה על חופש המידע",
+    "https://www.herzliya.muni.il/2242-1765456586-%D7%94%D7%92%D7%A9%D7%AA-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "דו\"ח פעולות העירייה",
+    "https://www.herzliya.muni.il/%D7%93%D7%95-%D7%97-%D7%A4%D7%A2%D7%95%D7%9C%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "חוקי עזר עירוניים",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8/"
+   ],
+   [
+    "חוקי העזר העירוניים לפי נושאים",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%94%D7%A2%D7%96%D7%A8-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D-%D7%AA%D7%95%D7%9B%D7%9F-%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D-%D7%9E%D7%A4%D7%95%D7%A8%D7%98/"
+   ],
+   [
+    "יומן ראש העיר",
+    "https://www.herzliya.muni.il/%D7%99%D7%95%D7%9E%D7%9F-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
    ],
    [
     "רשימת בעלי תפקידים ופרטי התקשרות",
     "https://www.herzliya.muni.il/phonebook/"
    ],
    [
+    "זימון תורים: מוקדי שירות וקבלת קהל",
+    "https://www.herzliya.muni.il/torim/"
+   ],
+   [
+    "ISO 9001",
+    "https://www.herzliya.muni.il/iso/"
+   ],
+   [
+    "מלגות",
+    "https://www.herzliya.muni.il/110/"
+   ],
+   [
+    "תמיכות עירוניות למוסדות ציבור",
+    "https://www.herzliya.muni.il/%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%95%D7%AA-%D7%9C%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "הון אנושי ברשות - עיריית הרצליה",
+    "https://www.herzliya.muni.il/%D7%94%D7%95%D7%9F-%D7%90%D7%A0%D7%95%D7%A9%D7%99-%D7%91%D7%A8%D7%A9%D7%AA-%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "מאגרי מידע",
+    "https://www.herzliya.muni.il/%D7%9E%D7%90%D7%92%D7%A8%D7%99-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "רשימת חמשת מקבלי השכר הגבוה",
+    "https://www.herzliya.muni.il/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%97%D7%9E%D7%A9%D7%AA-%D7%9E%D7%A7%D7%91%D7%9C%D7%99-%D7%94%D7%A9%D7%9B%D7%A8-%D7%94%D7%92%D7%91%D7%95%D7%94/"
+   ],
+   [
+    "פסקי דין",
+    "https://www.herzliya.muni.il/%D7%A4%D7%A1%D7%A7%D7%99-%D7%93%D7%99%D7%9F/"
+   ],
+   [
+    "זירת עסקים",
+    "https://www.herzliya.muni.il/services/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.herzliya.muni.il/negishut/"
+   ],
+   [
+    "מפות עירוניות ונקודות עניין",
+    "https://www.herzliya.muni.il/%D7%9E%D7%90%D7%92%D7%A8-%D7%9E%D7%A4%D7%95%D7%AA-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "הסביבה שלי",
+    "https://www.herzliya.muni.il/map/"
+   ],
+   [
+    "נקודות עניין בעיר",
+    "https://www.herzliya.muni.il/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA-%D7%A2%D7%A0%D7%99%D7%99%D7%9F/"
+   ],
+   [
+    "חופי הים של הרצליה",
+    "https://www.herzliya.muni.il/2361/"
+   ],
+   [
+    "שכונות העיר - פרויקטים ועדכונים",
+    "https://www.herzliya.muni.il/%D7%A9%D7%9B%D7%95%D7%A0%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "התחדשות עירונית בשכונת יד התשעה | מידע לתושב",
+    "https://www.herzliya.muni.il/%D7%94%D7%AA%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA-%D7%91%D7%A9%D7%9B%D7%95%D7%A0%D7%AA-%D7%99%D7%93-%D7%94%D7%AA%D7%A9%D7%A2%D7%94-%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%AA%D7%95%D7%A9%D7%91/"
+   ],
+   [
+    "עיריית הרצליה מקשיבה לתושבי יד התשעה: שאלון מקוון",
+    "https://www.herzliya.muni.il/%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%9E%D7%A7%D7%A9%D7%99%D7%91%D7%94-%D7%9C%D7%AA%D7%95%D7%A9%D7%91%D7%99-%D7%99%D7%93-%D7%94%D7%AA%D7%A9%D7%A2%D7%94-%D7%A9%D7%90%D7%9C%D7%95%D7%9F-%D7%9E%D7%A7%D7%95%D7%95%D7%9F/"
+   ],
+   [
+    "התחדשות עירונית בשכונת יד התשעה | מידע לתושב ברוסית",
+    "https://www.herzliya.muni.il/%D7%94%D7%AA%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA-%D7%91%D7%A9%D7%9B%D7%95%D7%A0%D7%AA-%D7%99%D7%93-%D7%94%D7%AA%D7%A9%D7%A2%D7%94-%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%AA%D7%95%D7%A9%D7%91-%D7%91%D7%A8%D7%95%D7%A1%D7%99%D7%AA/"
+   ],
+   [
+    "שכונת גליל ים",
+    "https://www.herzliya.muni.il/1251/"
+   ],
+   [
+    "בית הכנסת רש\"י - הנדיב",
+    "https://www.herzliya.muni.il/%D7%91%D7%99%D7%AA-%D7%94%D7%9B%D7%A0%D7%A1%D7%AA-%D7%A8%D7%A9-%D7%99-%D7%94%D7%A0%D7%93%D7%99%D7%91/"
+   ],
+   [
     "",
     "https://www.herzliya.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
    ],
    [
+    "קריירה בעירייה",
+    "https://www.herzliya.muni.il/careers/"
+   ],
+   [
     "מכרזי כוח אדם ודרושים",
     "https://www.herzliya.muni.il/drushim/"
+   ],
+   [
+    "קריירה בחינוך והוראה",
+    "https://www.herzliya.muni.il/%D7%A7%D7%A8%D7%99%D7%99%D7%A8%D7%94-%D7%91%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%95%D7%94%D7%95%D7%A8%D7%90%D7%94/"
+   ],
+   [
+    "גיוס מורים ומורות",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%91%D7%AA%D7%97%D7%95%D7%9D-%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%92%D7%99%D7%95%D7%A1-%D7%9E%D7%95%D7%A8%D7%99%D7%9D-%D7%95%D7%9E%D7%95%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "גיוס גננות וגננים לגני הילדים העירוניים",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%91%D7%AA%D7%97%D7%95%D7%9D-%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%92%D7%99%D7%95%D7%A1-%D7%92%D7%A0%D7%A0%D7%95%D7%AA-%D7%99%D7%9D-%D7%9C%D7%92%D7%A0%D7%99-%D7%94%D7%99%D7%9C%D7%93%D7%99%D7%9D-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "גיוס תומכות ותומכי חינוך לגני הילדים העירוניים",
+    "https://www.herzliya.muni.il/%D7%92%D7%99%D7%95%D7%A1-%D7%AA%D7%95%D7%9E%D7%9B%D7%95%D7%AA-%D7%95%D7%AA%D7%95%D7%9E%D7%9B%D7%99-%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%9C%D7%92%D7%A0%D7%99-%D7%94%D7%99%D7%9C%D7%93%D7%99%D7%9D-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "קריירה לסטודנטים",
+    "https://www.herzliya.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D-%D7%99%D7%95%D7%AA/"
    ],
    [
     "מכרזי תשתיות ושירותים, מאגר יועצים",
@@ -117,6 +1408,10 @@
     "https://www.herzliya.muni.il/bids/"
    ],
    [
+    "עיון, תשלום והגשה",
+    "https://www.herzliya.muni.il/%D7%A2%D7%99%D7%95%D7%9F-%D7%AA%D7%A9%D7%9C%D7%95%D7%9D-%D7%95%D7%94%D7%92%D7%A9%D7%94/"
+   ],
+   [
     "סיכום תוצאות ועדת מכרזים",
     "https://www.herzliya.muni.il/protocols/?year=0&category=8&order=date-desc"
    ],
@@ -125,12 +1420,252 @@
     "https://www.herzliya.muni.il/uploads/n/1724842734.5574.pdf"
    ],
    [
+    "מאגר יועצים",
+    "https://www.herzliya.muni.il/82/"
+   ],
+   [
     "משרות ומכרזי כ\"א תאגידים",
     "https://www.herzliya.muni.il/corporate/"
    ],
    [
+    "תנאים לביצוע עבודות ו/או שירותים ו/או אספקת ו/או רכישת טובין",
+    "https://www.herzliya.muni.il/uploads/n/1768125609.1756.pdf"
+   ],
+   [
     "התקשרויות בפטור ממכרז לפי סעיף 198א לפקודת העיריות [נוסח חדש] (ספק יחיד)",
     "https://www.herzliya.muni.il/%D7%A4%D7%98%D7%95%D7%A8-%D7%9E%D7%9E%D7%9B%D7%A8%D7%96-%D7%9C%D7%A4%D7%99-%D7%A1%D7%A2%D7%99%D7%A3-198%D7%90-%D7%9C%D7%A4%D7%A7%D7%95%D7%93%D7%AA-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA-%D7%A0%D7%95%D7%A1%D7%97-%D7%97%D7%93%D7%A9/"
+   ],
+   [
+    "",
+    "https://www.herzliya.muni.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%A9%D7%91/"
+   ],
+   [
+    "ברוכים הבאים לעיר הרצליה",
+    "https://www.herzliya.muni.il/welcome/"
+   ],
+   [
+    "סקר איכלוס - ברוכים הבאים לעיר הרצליה",
+    "https://www.herzliya.muni.il/%D7%A1%D7%A7%D7%A8-%D7%91%D7%93%D7%99%D7%A7%D7%94/"
+   ],
+   [
+    "תחבורה וניידות",
+    "https://www.herzliya.muni.il/public-transpotation/"
+   ],
+   [
+    "תחבורה ציבורית לאירועים ברחבי העיר הרצליה",
+    "https://herzliyamobility.com/neighborhoods/"
+   ],
+   [
+    "סקיפר - שירות ההיסעים של הרצליה",
+    "https://www.herzliya.muni.il/%D7%A1%D7%A7%D7%99%D7%A4%D7%A8-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%94%D7%99%D7%A1%D7%A2%D7%99%D7%9D-%D7%A9%D7%9C-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "קול קורא להפעלת מערך שירותי השכרת קורקינטים חשמליים בהרצליה",
+    "https://www.herzliya.muni.il/%D7%A7%D7%95%D7%9C-%D7%A7%D7%95%D7%A8%D7%90-%D7%9C%D7%94%D7%A4%D7%A2%D7%9C%D7%AA-%D7%9E%D7%A2%D7%A8%D7%9A-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%A9%D7%9B%D7%A8%D7%AA-%D7%A7%D7%95%D7%A8%D7%A7%D7%99%D7%A0%D7%98%D7%99%D7%9D-%D7%97%D7%A9%D7%9E%D7%9C%D7%99%D7%99%D7%9D-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "Herzliya Mobility - פורטל מידע על שרותי התחבורה בעיר",
+    "https://www.herzliya.muni.il/herzliya-mobility-%D7%A4%D7%95%D7%A8%D7%98%D7%9C-%D7%9E%D7%99%D7%93%D7%A2-%D7%A2%D7%9C-%D7%A9%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "נעים בסופ\"ש בהרצליה",
+    "https://www.herzliya.muni.il/%D7%A0%D7%A2%D7%99%D7%9D-%D7%91%D7%A1%D7%95%D7%A4-%D7%A9-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "קו 721: הרצליה מרכז -> חוף הים תל-אביב",
+    "https://www.herzliya.muni.il/%D7%A7%D7%95-721-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%9E%D7%A8%D7%9B%D7%96-%D7%97%D7%95%D7%A3-%D7%94%D7%99%D7%9D-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91/"
+   ],
+   [
+    "קו 721: חוף הים תל-אביב -> הרצליה מרכז",
+    "https://www.herzliya.muni.il/%D7%A7%D7%95-721-%D7%97%D7%95%D7%A3-%D7%94%D7%99%D7%9D-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%9E%D7%A8%D7%9B%D7%96/"
+   ],
+   [
+    "קו 722: הרצליה צפון -> חוף הים תל-אביב",
+    "https://www.herzliya.muni.il/%D7%A7%D7%95-722-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%A6%D7%A4%D7%95%D7%9F-%D7%97%D7%95%D7%A3-%D7%94%D7%99%D7%9D-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91/"
+   ],
+   [
+    "קו 722: חוף הים תל-אביב - > הרצליה צפון",
+    "https://www.herzliya.muni.il/%D7%A7%D7%95-722-%D7%97%D7%95%D7%A3-%D7%94%D7%99%D7%9D-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%A6%D7%A4%D7%95%D7%9F/"
+   ],
+   [
+    "משוב לשירות ושיפור התחבורה הציבורית בעיר",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A9%D7%95%D7%91-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%AA-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "טעינת רב קו הרצליה",
+    "https://www.herzliya.muni.il/%D7%98%D7%A2%D7%99%D7%A0%D7%AA-%D7%A8%D7%91-%D7%A7%D7%95-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "קו המטרו בהרצליה",
+    "https://www.herzliya.muni.il/%D7%A7%D7%95-%D7%94%D7%9E%D7%98%D7%A8%D7%95-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "ארנונה, טאבו והיטלים",
+    "https://www.herzliya.muni.il/2219/"
+   ],
+   [
+    "חניה ותווי תושב",
+    "https://www.herzliya.muni.il/2255/"
+   ],
+   [
+    "פינוי אשפה וגזם",
+    "https://www.herzliya.muni.il/403/"
+   ],
+   [
+    "פיקוח ואכיפה",
+    "https://www.herzliya.muni.il/%D7%A4%D7%99%D7%A7%D7%95%D7%97-%D7%95%D7%90%D7%9B%D7%99%D7%A4%D7%94/"
+   ],
+   [
+    "השירות הוטרינרי",
+    "https://www.herzliya.muni.il/220/"
+   ],
+   [
+    "הוואטסאפ העירוני של הרצליה",
+    "https://www.herzliya.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%A6%D7%90%D7%A4-%D7%A2%D7%9C-%D7%A4%D7%99-%D7%97%D7%9C%D7%95%D7%A7%D7%94-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99%D7%AA/"
+   ],
+   [
+    "כל הדרכים לעקוב אחרינו",
+    "https://www.herzliya.muni.il/%D7%9B%D7%9C-%D7%94%D7%93%D7%A8%D7%9B%D7%99%D7%9D-%D7%9C%D7%A2%D7%A7%D7%95%D7%91-%D7%90%D7%97%D7%A8%D7%99%D7%A0%D7%95-%D7%A9%D7%9C%D7%90-%D7%AA%D7%92%D7%99%D7%93%D7%95-%D7%A9%D7%9C%D7%90-%D7%99%D7%93%D7%A2%D7%AA%D7%9D/"
+   ],
+   [
+    "אפליקציה | הרצליה בכף ידך",
+    "https://www.herzliya.muni.il/%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%91%D7%9B%D7%A3-%D7%99%D7%93%D7%9A/"
+   ],
+   [
+    "רישום לדיוור ישיר | ניוזלטר עירוני",
+    "https://www.herzliya.muni.il/newsletter/"
+   ],
+   [
+    "בחירות לכנסת ה-26",
+    "https://www.herzliya.muni.il/%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA-%D7%94-26/"
+   ],
+   [
+    "",
+    "https://www.herzliya.muni.il/herum/"
+   ],
+   [
+    "",
+    "https://www.herzliya.muni.il/%D7%9E%D7%94-%D7%9E%D7%A2%D7%A0%D7%99%D7%99%D7%9F-%D7%90%D7%95%D7%AA%D7%9A/"
+   ],
+   [
+    "אגף תרבות, נוער וקהילה",
+    "https://www.herzliya.muni.il/%D7%90%D7%92%D7%A3-%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%A0%D7%95%D7%A2%D7%A8-%D7%95%D7%A1%D7%A4%D7%95%D7%A8%D7%98/"
+   ],
+   [
+    "שבוע זכויות הילד בעיריית הרצליה",
+    "https://www.herzliya.muni.il/%D7%99%D7%95%D7%9D-%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA-%D7%94%D7%99%D7%9C%D7%93-%D7%91%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "מערכת הספריות העירוניות הרצליה",
+    "https://www.herzliya.muni.il/library/"
+   ],
+   [
+    "מחוננים למדעים",
+    "http://www.madaim.herzliya.org.il/BRPortal/br/P100.jsp"
+   ],
+   [
+    "חינוך",
+    "https://www.herzliya.muni.il/152/"
+   ],
+   [
+    "ילדים ונוער",
+    "https://www.herzliya.muni.il/160/"
+   ],
+   [
+    "ביטחון קהילתי: שומרים על הרצליה בטוחה יחד",
+    "https://www.herzliya.muni.il/%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99-%D7%A9%D7%95%D7%9E%D7%A8%D7%99%D7%9D-%D7%A2%D7%9C-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%91%D7%98%D7%95%D7%97%D7%94-%D7%99%D7%97%D7%93/"
+   ],
+   [
+    "קהילות בהרצליה - פרטי קשר רכזות קהילה",
+    "https://www.herzliya.muni.il/%D7%A7%D7%94%D7%99%D7%9C%D7%95%D7%AA-%D7%93%D7%A3-%D7%A7%D7%A9%D7%A8/"
+   ],
+   [
+    "הינשופים - סיירת הורים לילית",
+    "https://www.herzliya.muni.il/%D7%94%D7%99%D7%A0%D7%A9%D7%95%D7%A4%D7%99%D7%9D-%D7%A1%D7%99%D7%99%D7%A8%D7%AA-%D7%94%D7%95%D7%A8%D7%99%D7%9D-%D7%9C%D7%99%D7%9C%D7%99%D7%AA/"
+   ],
+   [
+    "מרכז נגה",
+    "https://www.herzliya.muni.il/noga/"
+   ],
+   [
+    "לונה: מרכז ההורות של הרצליה",
+    "https://www.herzliya.muni.il/%D7%9C%D7%95%D7%A0%D7%94-%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%94%D7%95%D7%A8%D7%95%D7%AA-%D7%A9%D7%9C-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "כלים וטיפים להסברה לנוער",
+    "https://www.herzliya.muni.il/%D7%9B%D7%9C%D7%99%D7%9D-%D7%95%D7%98%D7%99%D7%A4%D7%99%D7%9D-%D7%9C%D7%94%D7%A1%D7%91%D7%A8%D7%94-%D7%9C%D7%A0%D7%95%D7%A2%D7%A8/"
+   ],
+   [
+    "'שביט' מרכזי למידה",
+    "https://www.herzliya.muni.il/merkaz-shavit/"
+   ],
+   [
+    "עולים חדשים: קליטה, קהילה וזכויות",
+    "https://www.herzliya.muni.il/%D7%A2%D7%95%D7%9C%D7%99%D7%9D-%D7%97%D7%93%D7%A9%D7%99%D7%9D-%D7%A7%D7%9C%D7%99%D7%98%D7%94-%D7%A7%D7%94%D7%99%D7%9C%D7%94-%D7%95%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "ספורט",
+    "https://www.herzliya.muni.il/sport-dpt/"
+   ],
+   [
+    "תיירות ובילוי",
+    "https://www.herzliya.muni.il/%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%95%D7%91%D7%99%D7%9C%D7%95%D7%99/"
+   ],
+   [
+    "חופי הים - שירות ומידע",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%A4%D7%99-%D7%94%D7%99%D7%9D-%D7%A9%D7%9C-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%9E%D7%AA%D7%A8%D7%97%D7%A6%D7%99%D7%9D-%D7%95%D7%9E%D7%99%D7%93%D7%A2-%D7%A2%D7%9C-%D7%94%D7%97%D7%95%D7%A4%D7%99%D7%9D/"
+   ],
+   [
+    "רשות החופים – שירותי הצלה ומידע למתרחץ",
+    "https://www.herzliya.muni.il/%D7%A8%D7%A9%D7%95%D7%AA-%D7%94%D7%97%D7%95%D7%A4%D7%99%D7%9D-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%A6%D7%9C%D7%94-%D7%95%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%9E%D7%AA%D7%A8%D7%97%D7%A5/"
+   ],
+   [
+    "דוחות 'חוף נקי'",
+    "https://www.herzliya.muni.il/hof-naki/"
+   ],
+   [
+    "מפת איכות מי הרחצה בחופים - משרד הבריאות",
+    "https://www.gov.il/he/pages/clean-shores-map"
+   ],
+   [
+    "חופי הים של הרצליה",
+    "https://www.herzliya.muni.il/beach/"
+   ],
+   [
+    "החוף הנפרד",
+    "https://www.herzliya.muni.il/%D7%94%D7%97%D7%95%D7%A3-%D7%94%D7%A0%D7%A4%D7%A8%D7%93/"
+   ],
+   [
+    "מרינה הרצליה",
+    "https://www.herzliya.muni.il/%D7%9E%D7%A8%D7%99%D7%A0%D7%94-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "מועדוני הגלישה בחופי העיר הרצליה",
+    "https://www.herzliya.muni.il/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%94%D7%A1%D7%93%D7%A8%D7%AA-%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99-%D7%94%D7%92%D7%9C%D7%99%D7%A9%D7%94-%D7%91%D7%97%D7%95%D7%A4%D7%99-%D7%94%D7%A2%D7%99%D7%A8-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "חוף אונליין",
+    "https://www.herzliya.muni.il/%D7%97%D7%95%D7%A3-%D7%90%D7%95%D7%A0%D7%9C%D7%99%D7%99%D7%9F/"
+   ],
+   [
+    "אירועים בעיר",
+    "https://www.herzliya.muni.il/events/"
+   ],
+   [
+    "קאנטרי הרצליה",
+    "https://bho.co.il/%d7%a7%d7%90%d7%a0%d7%98%d7%a8%d7%99-%d7%94%d7%a8%d7%a6%d7%9c%d7%99%d7%94/"
+   ],
+   [
+    "בריכת נורדאו",
+    "https://www.herzliya.muni.il/%D7%91%D7%A8%D7%99%D7%9B%D7%AA-%D7%A0%D7%95%D7%A8%D7%93%D7%90%D7%95/"
+   ],
+   [
+    "שעות פעילות, מידע על מנוי וכרטיסיות",
+    "https://www.herzliya.muni.il/%D7%A9%D7%A2%D7%95%D7%AA-%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2-%D7%A2%D7%9C-%D7%9E%D7%A0%D7%95%D7%99-%D7%95%D7%9B%D7%A8%D7%98%D7%99%D7%A1%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "יצירת קשר והסדרי נגישות",
+    "https://www.herzliya.muni.il/%D7%99%D7%A6%D7%99%D7%A8%D7%AA-%D7%A7%D7%A9%D7%A8-%D7%95%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
    ],
    [
     "הזמנה להציע הצעות למתן שירותי ייעוץ משפטי לתאגיד בריכת נורדאו",
@@ -138,12 +1673,18 @@
    ]
   ],
   "frames": [
-   "https://www.herzliya.muni.il/",
+   "https://www.herzliya.muni.il/bids/",
+   "about:blank",
+   "https://michrazim.telepay.co.il/(S(eolt3nrqvortq1byyq0vjrrx))/Tenders/Boards?instituteId=8a1bcad4-7dd2-4cb6-8390-06c9964ae5b4",
+   "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfNX-cnAAAAAPDBJPyIjYnEz3IIyERQ-Juna_T4&co=aHR0cHM6Ly93d3cuaGVyemxpeWEubXVuaS5pbDo0NDM.&hl=iw&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=sn1orem0ecp",
+   "about:blank",
    "about:blank",
    "https://widget.melingo.ai/button.html",
-   "https://widget.melingo.ai/chat.html"
+   "https://widget.melingo.ai/chat.html",
+   "https://www.google.com/recaptcha/api2/bframe?hl=iw&v=DqDoLJqJmjhqr0vRwNZ2MCHA&k=6LfNX-cnAAAAAPDBJPyIjYnEz3IIyERQ-Juna_T4&bft=0dAFcWeA5psFBF2w6okgVInT6YZKvMQaBqU_9k-GUoKQ5F-hRdO5mL-Cdns7l6t3jkBiT_xdcLNYnFmwBGwxUChtQJAKTNi8KFCQ",
+   "about:blank"
   ],
-  "text": "דלג לתוכן העמוד\nהעיר והעירייה\nמכרזים ודרושים\nשירות לתושבים\nמידע בחירום\nמה מעניין אותך?\nאירועים בעיר\nתפריט נגישות\nהמרחב האישי\nחיפוש\nENGLISH\nעמוד ראשי - עיריית הרצליה\nהרצליה באורות\n\nכל מה שקורה בחנוכה\n\nקרא עוד >\nCity of Lights\n\nפסטיבל האורות הגדול בהרצליה\n\nקרא עוד >\n\"חוג חינם\"\n\nהתוכנית ממשיכה גם השנה\n\nקרא עוד >\nהירשמו לדיוור העירוני\n\nמה קורה בעיר? הירשמו לניוזלטר\n\nקרא עוד >\nקבוצות הוואטסאפ העירוניות של הרצליה\n\nרוצים לקבל עדכונים לוואטסאפ? היכנסו ללינק\n\nקרא עוד >\nשירותים בקליק\nPrevious\nהמרחב האישי\nדבר ראש העיר\nזימון תורים\nפנייה מקוונת\nתשלומים\nאירועים בעיר\nמידע הנדסי\nיצירת קשר\nNext\nשעות פעילות העירייה בחנוכה\n\nביום ראשון 6.12, עד השעה 13:00\n\n26.11.2026\nסגירת חופי רחצת החורף\n\nאיסור רחצה עד הודעה חדשה\n\n02.12.2026\nלכל המבזקים   >\nהמוקד העירוני\n\nמסייעים בכל נושא, בכל זמן\n\n106 אקספרס\n\nדיווח מהיר למוקד העירוני\n\n106 וואטסאפ\n\nצ׳אט עם הנציגים\n\n106 מקוצר\n\nחייגו אלינו מכל טלפון\n\n \n\nלמידע נוסף >\nהמרחב האישי\n\nפעולות ומידע אישי עירוני\n\nלהתחברות >\nאירועים בעיר\n\nמגוון פעילויות ברחבי העיר\n\nלכל האירועים >\nמה קורה בעיר\n\nחדשות וכתבות שכדאי לקרוא\n\nלכל הכתבות >\nהעיר והעירייה\nקריירה בעירייה\nמידע בחירום\nשירות לתושבים\nמה מעניין אותך?\nאירועים בעיר\nשווים בעיר\nהגיל השלישי בהרצליה\nחופי הים של הרצליה\nמפת האתר\nתקנון אתר ותנאי שימוש\nמדיניות פרטיות\nהצהרת נגישות\nעיריית הרצליה\nבן גוריון 22, בניין העירייה, הרצליה\nלמוקד 106​09-9591520 \n\nLINKEDIN\nTIKTOK\nTELEGRAM\nYOUTUBE\nWHATSAPP\nINSTAGRAM\nFACEBOOK\n© כל הזכויות שמורות ל-עיריית הרצליה. האתר פותח ב-  על ידי בינה\nApple\nANDROID\nאנו משתמשים בעוגיות לשיפור חוויית הגלישה והתאמת תכנים ופרסומים. המשך שימוש באתר מהווה הסכמה לשימוש בעוגיות.\nאישור וסגירה\n×\nהיי, אני הרצלAI העוזר הדיגיטלי שלך",
-  "seconds": 15.4
+  "text": "דלג לתוכן העמוד\nהעיר והעירייה\nמכרזים ודרושים\nשירות לתושבים\nמידע בחירום\nמה מעניין אותך?\nאירועים בעיר\nתפריט נגישות\nהמרחב האישי\nחיפוש\nENGLISH\nדף הבית  מכרזים ודרושים  מכרזי תשתיות ושירותים, מאגר יועצים  מכרזי שירותים ותשתיות \nמכרזי שירותים ותשתיות\n\nבעמוד זה תוכלו לעיין במסמכי המכרזים הפעילים בתחומי התשתיות והשירותים, לשלם את דמי השתתפות בגינם ולקבל את המידע המלא על אופן הגשת ההצעות לעירייה.\n\nעיון, תשלום והגשה\nסיכום תוצאות ועדת מכרזים\nאישור בקשות להתקשרות בפטור ממכרז בנימוק של \"ספק יחיד\"\n\nמכרזי השירותים והתשתיות\n \n\n \nהאם דף זה עזר לך?\n כן \n לא\nשתף את העמוד\nהדפס עמוד\n \nשתף ב-Whatsapp\n \nשתף בפייסבוק\n \nשתף ברשת החברתית איקס\n \nשתף באימייל\nחזור לראש הדף\nהעיר והעירייה\nקריירה בעירייה\nמידע בחירום\nשירות לתושבים\nמה מעניין אותך?\nאירועים בעיר\nשווים בעיר\nהגיל השלישי בהרצליה\nחופי הים של הרצליה\nמפת האתר\nתקנון אתר ותנאי שימוש\nמדיניות פרטיות\nהצהרת נגישות\nעיריית הרצליה\nבן גוריון 22, בניין העירייה, הרצליה\nלמוקד 106​09-9591520 \n\nLINKEDIN\nTIKTOK\nTELEGRAM\nYOUTUBE\nWHATSAPP\nINSTAGRAM\nFACEBOOK\n© כל הזכויות שמורות ל-עיריית הרצליה. האתר פותח ב-  על ידי בינה\nApple\nANDROID\nאנו משתמשים בעוגיות לשיפור חוויית הגלישה והתאמת תכנים ופרסומים. המשך שימוש באתר מהווה הסכמה לשימוש בעוגיות.\nאישור וסגירה\n×\nהיי, אני הרצלAI העוזר הדיגיטלי שלך",
+  "seconds": 15.8
  }
 ]
