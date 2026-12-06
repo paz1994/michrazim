@@ -4,9 +4,76 @@
  "tried": [
   {
    "url": "https://www.oraqiva.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.orakiva.muni.il/",
+   "title": "דף הבית - עיריית אור עקיבא",
+   "text_len": 1420,
+   "html_len": 1801176,
+   "date_count": 1,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.orakiva.muni.il/tenders/",
+   "title": "מכרזים - עיריית אור עקיבא",
+   "text_len": 873,
+   "html_len": 1699887,
+   "date_count": 0,
+   "michraz_count": 11,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.orakiva.muni.il/bids/category/municipal-company/",
+   "title": "ארכיון מכרזים בחברות עירוניות - עיריית אור עקיבא",
+   "text_len": 907,
+   "html_len": 1705423,
+   "date_count": 0,
+   "michraz_count": 5,
+   "from_link": "מכרזים בחברות עירוניות"
+  },
+  {
+   "n": 3,
+   "url": "https://www.orakiva.muni.il/tenders/nagar_yotziim/",
+   "title": "מאגר יועצים - עיריית אור עקיבא",
+   "text_len": 1900,
+   "html_len": 1703901,
+   "date_count": 1,
+   "michraz_count": 2,
+   "from_link": "מאגר יועצים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.orakiva.muni.il/tenders/"
+  },
+  {
+   "text": "מכרזים בחברות עירוניות",
+   "href": "https://www.orakiva.muni.il/bids/category/municipal-company/"
+  },
+  {
+   "text": "מאגר יועצים",
+   "href": "https://www.orakiva.muni.il/tenders/nagar_yotziim/"
+  },
+  {
+   "text": "מכרזי קבלנים",
+   "href": "https://www.orakiva.muni.il/bids/category/contractual-tender/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "",
+   "href": "https://www.orakiva.muni.il/tenders/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEwNDAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+  },
+  {
+   "text": "",
+   "href": "https://www.orakiva.muni.il/tenders/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEwNDIiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+  }
+ ]
 }
