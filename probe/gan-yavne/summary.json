@@ -4,13 +4,66 @@
  "tried": [
   {
    "url": "https://www.ganyavne.muni.il/",
-   "status": 403
-  },
-  {
-   "url": "https://www.gan-yavne.muni.il/",
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.gan-yavne.muni.il/\nCall log:\nnavigating to \"https://www.gan-yavne.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.ganyavne.muni.il/",
+   "title": "דף הבית - מועצה מקומית גן יבנה",
+   "text_len": 2164,
+   "html_len": 1039601,
+   "date_count": 17,
+   "michraz_count": 2
+  },
+  {
+   "n": 1,
+   "url": "https://www.ganyavne.muni.il/info/bids/",
+   "title": "מכרזים - מועצה מקומית גן יבנה",
+   "text_len": 16196,
+   "html_len": 1462878,
+   "date_count": 100,
+   "michraz_count": 305,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.ganyavne.muni.il/departments/acquisition/",
+   "title": "אגף רכש ולוגיסטיקה - מועצה מקומית גן יבנה",
+   "text_len": 1943,
+   "html_len": 955911,
+   "date_count": 0,
+   "michraz_count": 2,
+   "from_link": "אגף רכש ולוגיסטיקה"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.ganyavne.muni.il/info/bids/"
+  },
+  {
+   "text": "אגף רכש ולוגיסטיקה",
+   "href": "https://www.ganyavne.muni.il/departments/acquisition/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.ganyavne.muni.il/bids/category/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+  },
+  {
+   "text": "הבהרות והודעות לעניין מכרזים",
+   "href": "https://www.ganyavne.muni.il/bids/category/%d7%94%d7%91%d7%94%d7%a8%d7%95%d7%aa-%d7%95%d7%94%d7%95%d7%93%d7%a2%d7%95%d7%aa-%d7%9c%d7%a2%d7%a0%d7%99%d7%99%d7%9f-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+  },
+  {
+   "text": "מכרזי רכש",
+   "href": "https://www.ganyavne.muni.il/bids/category/%d7%9e%d7%9b%d7%a8%d7%96%d7%99-%d7%a8%d7%9b%d7%a9/"
+  },
+  {
+   "text": "מכרזי משאבי אנוש",
+   "href": "https://www.ganyavne.muni.il/bids/category/%d7%9e%d7%9b%d7%a8%d7%96%d7%99-%d7%9e%d7%a9%d7%90%d7%91%d7%99-%d7%90%d7%a0%d7%95%d7%a9/"
+  }
+ ]
 }
