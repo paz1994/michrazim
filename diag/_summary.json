@@ -1,0 +1,326 @@
+{
+ "hadera": [
+  {
+   "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+   "status": 200,
+   "rows": 12,
+   "items": 11,
+   "links": 28,
+   "error": null
+  }
+ ],
+ "holon": [
+  {
+   "url": "https://www.holon.muni.il/CityHall/Bids",
+   "status": 200,
+   "rows": 59,
+   "items": 28,
+   "links": 79,
+   "error": null
+  }
+ ],
+ "kfar-saba": [
+  {
+   "url": "https://www.kfar-saba.muni.il/bids/",
+   "status": 200,
+   "rows": 10,
+   "items": 10,
+   "links": 50,
+   "error": null
+  },
+  {
+   "url": "https://kfar-saba.metropolinet.co.il/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 6,
+   "error": null
+  }
+ ],
+ "netanya": [
+  {
+   "url": "https://www.netanya.muni.il/tenders/Pages/tenderLists.aspx",
+   "status": 200,
+   "rows": 2,
+   "items": 2,
+   "links": 9,
+   "error": null
+  }
+ ],
+ "ramat-gan": [
+  {
+   "url": "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 8,
+   "error": null
+  }
+ ],
+ "hod-hasharon": [
+  {
+   "url": "https://www.hod-hasharon.muni.il/502/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 26,
+   "error": null
+  }
+ ],
+ "tel-mond": [
+  {
+   "url": "https://www.tel-mond.muni.il/bids/",
+   "status": 200,
+   "rows": 4,
+   "items": 1,
+   "links": 20,
+   "error": null
+  },
+  {
+   "url": "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 13,
+   "error": null
+  }
+ ],
+ "herzliya": [
+  {
+   "url": "https://www.herzliya.muni.il/bids/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 15,
+   "error": null
+  }
+ ],
+ "petah-tikva": [
+  {
+   "url": "https://www.petah-tikva.muni.il/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 0,
+   "error": null
+  }
+ ],
+ "rehovot": [
+  {
+   "url": "https://www.rehovot.muni.il/bids/?categoryId=3",
+   "status": 200,
+   "rows": 5,
+   "items": 0,
+   "links": 19,
+   "error": null
+  },
+  {
+   "url": "https://www.rehovot.muni.il/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 8,
+   "error": null
+  }
+ ],
+ "beer-yaakov": [
+  {
+   "url": "https://www.b-y.org.il/bids/",
+   "status": 200,
+   "rows": 307,
+   "items": 171,
+   "links": 200,
+   "error": null
+  }
+ ],
+ "ness-ziona": [
+  {
+   "url": "https://www.nzc.org.il/bids/",
+   "status": 200,
+   "rows": 10,
+   "items": 8,
+   "links": 26,
+   "error": null
+  },
+  {
+   "url": "https://www.nzc.org.il/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 9,
+   "error": null
+  }
+ ],
+ "ramla": [
+  {
+   "url": "https://www.ramle.org.il/bids/",
+   "status": 200,
+   "rows": 6,
+   "items": 3,
+   "links": 26,
+   "error": null
+  },
+  {
+   "url": "https://www.ramle.org.il/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 9,
+   "error": null
+  }
+ ],
+ "kochav-yair": [
+  {
+   "url": "https://www.kyair.org.il/bids/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 11,
+   "error": null
+  },
+  {
+   "url": "https://www.kyair.org.il/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 6,
+   "error": null
+  }
+ ],
+ "pardes-hanna": [
+  {
+   "url": "https://www.pardes-hanna-karkur.muni.il/",
+   "status": null,
+   "rows": null,
+   "items": null,
+   "links": 0,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.pardes-hanna-karkur.muni.il/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "url": "https://www.pardes-hanna-karkur.muni.il/tenders/",
+   "status": 404,
+   "rows": 0,
+   "items": 0,
+   "links": 8,
+   "error": null
+  }
+ ],
+ "raanana": [
+  {
+   "url": "https://www.raanana.muni.il/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 14,
+   "error": null
+  },
+  {
+   "url": "https://www.raanana.muni.il/bids/",
+   "status": 200,
+   "rows": 11,
+   "items": 11,
+   "links": 47,
+   "error": null
+  }
+ ],
+ "b-post": [
+  {
+   "url": "https://doar.israelpost.co.il/content/tenders/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 3,
+   "error": null
+  }
+ ],
+ "b-amidar": [
+  {
+   "url": "https://www.amidar.co.il/wps/portal/amidar/applications/tenders",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 10,
+   "error": null
+  }
+ ],
+ "b-rail": [
+  {
+   "url": "https://www.rail.co.il/",
+   "status": 403,
+   "rows": 0,
+   "items": 0,
+   "links": 0,
+   "error": null
+  }
+ ],
+ "b-nta": [
+  {
+   "url": "https://www.nta.co.il/",
+   "status": 403,
+   "rows": 0,
+   "items": 0,
+   "links": 0,
+   "error": null
+  }
+ ],
+ "b-halamish": [
+  {
+   "url": "https://www.halamish.co.il/",
+   "status": null,
+   "rows": null,
+   "items": null,
+   "links": 0,
+   "error": "Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.halamish.co.il/\nCall log:\nnavigating to \"https://www.halamish.co.il/\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
+ "b-iroads": [
+  {
+   "url": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+   "status": 200,
+   "rows": 556,
+   "items": 556,
+   "links": 200,
+   "error": null
+  }
+ ],
+ "b-biu": [
+  {
+   "url": "https://tiful.biu.ac.il/michrazim",
+   "status": 200,
+   "rows": 10,
+   "items": 0,
+   "links": 59,
+   "error": null
+  }
+ ],
+ "b-weizmann": [
+  {
+   "url": "https://www.weizmann.ac.il/michrazim/",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 17,
+   "error": null
+  }
+ ],
+ "b-iaa-antiq": [
+  {
+   "url": "https://www.iaa.org.il/page/bidding",
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 0,
+   "error": null
+  }
+ ],
+ "b-parks": [
+  {
+   "url": "https://www.parks.org.il/tenders/",
+   "status": null,
+   "rows": null,
+   "items": null,
+   "links": 0,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.parks.org.il/tenders/\", waiting until \"domcontentloaded\"\n"
+  }
+ ]
+}
