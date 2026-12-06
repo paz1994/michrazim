@@ -4,9 +4,88 @@
  "tried": [
   {
    "url": "https://www.bat-yam.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.bat-yam.muni.il/he/",
+   "title": "עיריית בת ים",
+   "text_len": 1816,
+   "html_len": 230375,
+   "date_count": 7,
+   "michraz_count": 2
+  },
+  {
+   "n": 1,
+   "url": "https://www.bat-yam.muni.il/he/bids/",
+   "title": "מכרזים ודרושים | עיריית בת ים",
+   "text_len": 8589,
+   "html_len": 271630,
+   "date_count": 146,
+   "michraz_count": 129,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.bat-yam.muni.il/he/463/",
+   "title": "ועדת מכרזים | עיריית בת ים",
+   "text_len": 1430,
+   "html_len": 187749,
+   "date_count": 3,
+   "michraz_count": 4,
+   "from_link": "ועדת מכרזים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.bat-yam.muni.il/he/962/",
+   "title": "רכש | עיריית בת ים",
+   "text_len": 1095,
+   "html_len": 177738,
+   "date_count": 3,
+   "michraz_count": 1,
+   "from_link": "רכש"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.bat-yam.muni.il/he/bids/"
+  },
+  {
+   "text": "ועדת מכרזים",
+   "href": "https://www.bat-yam.muni.il/he/463/"
+  },
+  {
+   "text": "רכש",
+   "href": "https://www.bat-yam.muni.il/he/962/"
+  },
+  {
+   "text": "מכרזי חוף בת ים",
+   "href": "https://www.bat-yam.muni.il/he/bids/?category=3"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים פעילים",
+   "href": "https://www.bat-yam.muni.il/bids/?category=0"
+  },
+  {
+   "text": "זימון לועדת מכרזים",
+   "href": "https://www.bat-yam.muni.il/bids/?archive=0&category=9"
+  },
+  {
+   "text": "זימון לועדת מכרזים 7.9.26",
+   "href": "https://www.bat-yam.muni.il/bids/3394/"
+  },
+  {
+   "text": "זימון לועדת מכרזים 2.8.26",
+   "href": "https://www.bat-yam.muni.il/bids/3267/"
+  },
+  {
+   "text": "זימון לועדת מכרזים 3.5.26",
+   "href": "https://www.bat-yam.muni.il/bids/3050/"
+  }
+ ]
 }
