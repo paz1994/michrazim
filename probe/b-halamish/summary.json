@@ -4,7 +4,7 @@
  "tried": [
   {
    "url": "https://www.halamish.co.il/",
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.halamish.co.il/\", waiting until \"domcontentloaded\"\n"
+   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.halamish.co.il/\nCall log:\nnavigating to \"https://www.halamish.co.il/\", waiting until \"domcontentloaded\"\n"
   }
  ],
  "pages": [],
