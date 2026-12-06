@@ -1,9 +1,9 @@
 [
  {
-  "url": "https://www.ramat-gan.muni.il/",
+  "url": "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/",
   "status": 200,
-  "final": "https://www.ramat-gan.muni.il/",
-  "title": "עיריית רמת גן - עיר לכל החיים",
+  "final": "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby",
+  "title": "מכרזים ודרושים ברמת גן",
   "raw_rows": 0,
   "raw_sample": [],
   "items": [],
@@ -12,53 +12,637 @@
    [
     "מכרזים ודרושים",
     "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/"
+   ],
+   [
+    "מכרזים לספקים",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/michrazim-public/"
+   ],
+   [
+    "קול קורא",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/kol-kore/"
+   ],
+   [
+    "דרושים - מכרזי כח אדם",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/jobs-manpower/"
+   ],
+   [
+    "דרושים - משרות בפטור ממכרז",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/jobs-no-michraz/"
+   ],
+   [
+    "דרושים - תומכות חינוך",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/education-support/"
+   ],
+   [
+    "תאגידים עירוניים",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/michrazim-corporations/"
+   ],
+   [
+    "התקשרויות משכ\"ל",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/auctions-mashkal/"
+   ]
+  ],
+  "all_links": [
+   [
+    "דף הבית",
+    "https://www.ramat-gan.muni.il/home"
+   ],
+   [
+    "ארנונה",
+    "https://www.ramat-gan.muni.il/department-money/content-pages/arnona-header/"
+   ],
+   [
+    "חניה",
+    "https://www.ramat-gan.muni.il/department-security-and-enforcement/content-pages/parking-lobby/"
+   ],
+   [
+    "השכונה שלי",
+    "https://www.ramat-gan.muni.il/my-neighborhood/"
+   ],
+   [
+    "מרכז השירות",
+    "https://www.ramat-gan.muni.il/department-ceo/business-units/service-center/"
+   ],
+   [
+    "רווחה",
+    "https://www.ramat-gan.muni.il/department-social-services/content-pages/welfare/"
+   ],
+   [
+    "בריאות",
+    "https://www.ramat-gan.muni.il/department-social-services/business-units/health-care/"
+   ],
+   [
+    "סביבה וקיימות",
+    "https://www.ramat-gan.muni.il/department-infrastructure-ramat-gan/content-pages/environment/"
+   ],
+   [
+    "בעלי חיים",
+    "https://www.ramat-gan.muni.il/veterinary-services/"
+   ],
+   [
+    "סבבוס",
+    "https://www.ramat-gan.muni.il/sababus/"
+   ],
+   [
+    "הנדסה",
+    "https://www.ramat-gan.muni.il/department-engineering/"
+   ],
+   [
+    "חירום",
+    "https://www.ramat-gan.muni.il/department-security-and-enforcement/business-units/emergency-ramat-gan/"
+   ],
+   [
+    "אירועים",
+    "https://www.ramat-gan.muni.il/event-lobby/"
+   ],
+   [
+    "מוזיאונים",
+    "https://www.ramat-gan.muni.il/museums/"
+   ],
+   [
+    "תיאטראות",
+    "https://www.ramat-gan.muni.il/theaters/"
+   ],
+   [
+    "מוזיקה",
+    "https://www.ramat-gan.muni.il/music/"
+   ],
+   [
+    "ספריות רמת-גן",
+    "https://www.ramat-gan.muni.il/library/"
+   ],
+   [
+    "הפארק הלאומי",
+    "https://www.ramat-gan.muni.il/parks/business-units/park-leumi/"
+   ],
+   [
+    "פארק מרום נווה",
+    "https://www.ramat-gan.muni.il/parks/business-units/park-marom-nave/"
+   ],
+   [
+    "סקייטפארק",
+    "https://www.ramat-gan.muni.il/parks/business-units/skatepark/"
+   ],
+   [
+    "מזרקה בפארק הלאומי",
+    "https://www.ramat-gan.muni.il/parks/articles/park-leumi-fountain/"
+   ],
+   [
+    "מזרקה בגן המלך דוד",
+    "https://www.ramat-gan.muni.il/parks/content-pages/king-david-garden/"
+   ],
+   [
+    "ספארי",
+    "https://www.ramat-gan.muni.il/safari/"
+   ],
+   [
+    "ספורט",
+    "https://www.ramat-gan.muni.il/sport/"
+   ],
+   [
+    "וואטסאפ וטלגרם עירוני",
+    "https://www.ramat-gan.muni.il/department-spokesmanship/content-pages/whatsup-and-telegram/"
+   ],
+   [
+    "נוער, צעירים וסטודנטים",
+    "https://www.ramat-gan.muni.il/education-youth-young-people-students/"
+   ],
+   [
+    "מילואים/פצועים/נפגעי איבה",
+    "https://www.ramat-gan.muni.il/profile-lobbies/miluim/"
+   ],
+   [
+    "60+ מידע ופעילויות",
+    "https://www.ramat-gan.muni.il/city-departments-lobby/business-units/senior-activities/"
+   ],
+   [
+    "מרכזי קהילה",
+    "https://www.ramat-gan.muni.il/community-centers/"
+   ],
+   [
+    "פיתוח קהילתי",
+    "https://www.ramat-gan.muni.il/department-social-services/business-units/community_development/"
+   ],
+   [
+    "דת ומסורת",
+    "https://www.ramat-gan.muni.il/department-heritage/content-pages/religion-and-tradition/"
+   ],
+   [
+    "התנדבות בעיר",
+    "https://www.ramat-gan.muni.il/profile-lobbies/volunteering/"
+   ],
+   [
+    "מועדוני הטבות",
+    "https://www.ramat-gan.muni.il/services/content-pages/ramatgan-benefits/"
+   ],
+   [
+    "רמת גן+ גולד",
+    "https://www.ramat-gan.muni.il/services/content-pages/ramatgan-gold-benefits/"
+   ],
+   [
+    "רמת גן+ לילדי העיר",
+    "https://www.ramat-gan.muni.il/profile-lobbies/ramatgan-plus/"
+   ],
+   [
+    "אודות רמת גן",
+    "https://www.ramat-gan.muni.il/about-ramat-gan/"
+   ],
+   [
+    "חדשות העיר",
+    "https://www.ramat-gan.muni.il/articles-lobby/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.ramat-gan.muni.il/city-council/"
+   ],
+   [
+    "כל אגפי העירייה",
+    "https://www.ramat-gan.muni.il/city-departments-lobby/"
+   ],
+   [
+    "לשכת ראש העיר",
+    "https://www.ramat-gan.muni.il/department-mayor/"
+   ],
+   [
+    "לשכת מנכ\"לית",
+    "https://www.ramat-gan.muni.il/department-ceo/"
+   ],
+   [
+    "חינוך",
+    "https://www.ramat-gan.muni.il/department-education/"
+   ],
+   [
+    "הנדסה",
+    "https://www.ramat-gan.muni.il/department-engineering/"
+   ],
+   [
+    "שירותים חברתיים",
+    "https://www.ramat-gan.muni.il/department-social-services/"
+   ],
+   [
+    "שקיפות עירונית",
+    "https://www.ramat-gan.muni.il/city-dashboard/"
+   ],
+   [
+    "תאגידים",
+    "https://www.ramat-gan.muni.il/corporations/"
+   ],
+   [
+    "תמיכות למוסדות ציבור",
+    "https://www.ramat-gan.muni.il/corporations/business-units/support/"
+   ],
+   [
+    "חוק שיקום נזקי מלחמה",
+    "https://www.ramat-gan.muni.il/city-departments-lobby/business-units/war_damage_restoration_urban_renewal/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/"
+   ],
+   [
+    "יצירת קשר עיריית רמת גן",
+    "https://www.ramat-gan.muni.il/profile-lobbies/phonebook-ramat-gan/"
+   ],
+   [
+    "לידה עד 3",
+    "https://www.ramat-gan.muni.il/education-birth-to-3/"
+   ],
+   [
+    "גני ילדים",
+    "https://www.ramat-gan.muni.il/education-kinder-gardens/"
+   ],
+   [
+    "חינוך מיוחד",
+    "https://www.ramat-gan.muni.il/education-special-needs/"
+   ],
+   [
+    "חינוך יסודי",
+    "https://www.ramat-gan.muni.il/education-elementary-schools/"
+   ],
+   [
+    "חינוך על יסודי",
+    "https://www.ramat-gan.muni.il/education-high-schools/"
+   ],
+   [
+    "השירות הפסיכולוגי",
+    "https://www.ramat-gan.muni.il/education-psychological-service/"
+   ],
+   [
+    "ילדים ונוער בסיכון",
+    "https://www.ramat-gan.muni.il/education-children-at-risk/"
+   ],
+   [
+    "חינוך חברתי ערכי",
+    "https://www.ramat-gan.muni.il/education-support-departments/business-units/value-social-education/"
+   ],
+   [
+    "חדשנות מחקר ופיתוח",
+    "https://www.ramat-gan.muni.il/education-innovation/"
+   ],
+   [
+    "תומכי חינוך",
+    "https://www.ramat-gan.muni.il/education-support-departments/"
+   ],
+   [
+    "עסקים בעיר",
+    "https://www.ramat-gan.muni.il/business/"
+   ],
+   [
+    "רישוי עסקים",
+    "https://www.ramat-gan.muni.il/business/business-units/business-registration/"
+   ],
+   [
+    "שילוט מסחרי",
+    "https://www.ramat-gan.muni.il/business/content-pages/sign/"
+   ],
+   [
+    "החלפת מחזיקים בשכירות",
+    "https://por759.cityforms.co.il/ApplicationBuilder/eFormRender.html?code=81030050568A4D0111BB33BA9A6234DE&Process=ProcessOneClick&NOSE=1&TAT=1008&SUG=73"
+   ],
+   [
+    "תשלום ארנונה",
+    "https://city4u.co.il/PortalServicesSite/cityPay/186000/mislaka/1?SId=1&LAMASID=186000"
+   ],
+   [
+    "תשלום אגרת עסק",
+    "https://city4u.co.il/PortalServicesSite/cityPay/186000?SId=119&LAMASID=186000"
+   ],
+   [
+    "גמר חשבון",
+    "https://por759.cityforms.co.il/ApplicationBuilder/eFormRender.html?code=81030050568A4D0111BB33BA9A6234DE&Process=ProcessOneClick&NOSE=1&TAT=1008&SUG=74"
+   ],
+   [
+    "החלפת מחזיקים בשכירות",
+    "https://por759.cityforms.co.il/ApplicationBuilder/eFormRender.html?code=81030050568A4D0111BB33BA9A6234DE&Process=ProcessOneClick&NOSE=1&TAT=1001&SUG=1"
+   ],
+   [
+    "הנחות ארנונה",
+    "https://www.ramat-gan.muni.il/department-money/content-pages/lobby-arnona/"
+   ],
+   [
+    "טפסים מקוונים",
+    "https://por759.cityforms.co.il/ApplicationBuilder/eFormRender.html?code=81030050568A4D0111BB33BA9A6234DE&Process=ProcessOneClick"
+   ],
+   [
+    "ארנונה דיגיטלית בדוא\"ל",
+    "https://city4u.co.il/PortalServicesSite/usersManagement/186000/registerForVoucherMail"
+   ],
+   [
+    "בקשה לאישור טאבו",
+    "https://por759.cityforms.co.il/ApplicationBuilder/eFormRender.html?code=8153005056A14F7F11FFB6E93368A9D5&Process=Tabo759"
+   ],
+   [
+    "בקשה לביצוע גמר חשבון",
+    "https://por759.cityforms.co.il/ApplicationBuilder/eFormRender.html?code=81030050568A4D0111BB33BA9A6234DE&Process=ProcessOneClick&NOSE=1&TAT=1001&SUG=2"
+   ],
+   [
+    "בקשה לפירוט תשלומים",
+    "https://por759.cityforms.co.il/ApplicationBuilder/eFormRender.html?code=81030050568A4D0111BB33BA9A6234DE&Process=ProcessOneClick&NOSE=1&TAT=1011&SUG=101"
+   ],
+   [
+    "תו חניה",
+    "https://www.ramat-gan.muni.il/department-security-and-enforcement/content-pages/parking-tav/"
+   ],
+   [
+    "הנפקת תו חניה",
+    "https://mileon-portal.co.il/DynamicForm/resnew.aspx?prm=186111-1&language=he"
+   ],
+   [
+    "לבדיקת תוקף תו",
+    "https://mileon-portal.co.il/DynamicForm/ValidationLabelsNew.aspx?prm=186111-1&language=he"
+   ],
+   [
+    "תשלום דוח חניה",
+    "https://www.doh.co.il/Default.aspx?ReportType=1&Rashut=186111"
+   ],
+   [
+    "בקשה לביטול דוח",
+    "https://mileon-portal.co.il/DynamicForm/CourtLabelsNew.aspx?prm=186111-1&language=he&ReportType=0"
+   ],
+   [
+    "הסבת דוח חניה",
+    "https://mileon-portal.co.il/DynamicForm/ConversionLabelsNew.aspx?prm=186111-1&language=he"
+   ],
+   [
+    "בקשה להישפט",
+    "https://mileon-portal.co.il/DynamicForm/CancelNEW.aspx?prm=186111-1&language=he&ReportType=0"
+   ],
+   [
+    "סטטוס ערעור",
+    "https://mileon-portal.co.il/DynamicForm/StatusRequestNew.aspx?prm=186111-1&language=he"
+   ],
+   [
+    "תשלום דוח פיקוח",
+    "https://www.doh.co.il/Default.aspx?ReportType=2&Rashut=186111&language=he"
+   ],
+   [
+    "צפייה בפרטי דוח",
+    "https://www.doh.co.il/Default.aspx?ReportType=2&Rashut=186111&language=he&SwShow=1"
+   ],
+   [
+    "בקשה לביטול דוח",
+    "https://mileon-portal.co.il/DynamicForm/CourtLabelsNew.aspx?prm=186111-1&language=he&ReportType=1"
+   ],
+   [
+    "סטטוס ערעור",
+    "https://mileon-portal.co.il/DynamicForm/StatusRequestNew.aspx?prm=186111-2&language=he"
+   ],
+   [
+    "תשלום דוח תעבורה מנהלתי",
+    "https://www.doh.co.il/Default.aspx?ReportType=5&Rashut=186111&language=he"
+   ],
+   [
+    "ביטול דוח תעבורה מנהלתי",
+    "https://mileon-portal.co.il/DynamicForm/CourtLabelsNew.aspx?prm=186111-1&language=he&ReportType=5"
+   ],
+   [
+    "הסבת דוח תעבורה מנהלתי",
+    "https://mileon-portal.co.il/DynamicForm/ConversionLabelsNew.aspx?prm=186111-1&language=he"
+   ],
+   [
+    "בקשה להישפט (הגשת ערר)",
+    "https://unicourt.justice.gov.il/"
+   ],
+   [
+    "תשלום חיסון נגד כלבת",
+    "https://vetclick.co.il/AllUsersAccess/HomePay/IdentifyPayer.aspx?code=9144"
+   ],
+   [
+    "טופס העברת בעלות",
+    "https://forms-vetdan.binaa.co.il/19/"
+   ],
+   [
+    "עיקור חתולים",
+    "http://www.vet-dan.com/%D7%98%D7%95%D7%A4%D7%A1-%D7%A2%D7%99%D7%A7%D7%95%D7%A8-%D7%97%D7%AA%D7%95%D7%9C%D7%99%D7%9D"
+   ],
+   [
+    "טופס 4 לאיכלוס",
+    "https://handasa.ramat-gan.muni.il/tufes4/"
+   ],
+   [
+    "חיפוש תיק בניין",
+    "https://handasa.ramat-gan.muni.il/tikbinyan/"
+   ],
+   [
+    "סטטוס בקשה להיתר",
+    "https://handasa.ramat-gan.muni.il/iturbakashot/"
+   ],
+   [
+    "בקשה לאישור טאבו",
+    "https://por759.cityforms.co.il/ApplicationBuilder/eFormRender.html?code=8153005056A14F7F11FFB6E93368A9D5&Process=Tabo759"
+   ],
+   [
+    "אפליקציית ArgI",
+    "https://www.ramat-gan.muni.il/argi/"
+   ],
+   [
+    "תשלום ארנונה",
+    "https://city4u.co.il/PortalServicesSite/cityPay/186000?SId=1&LAMASID=186000"
+   ],
+   [
+    "תשלום דוח חניה",
+    "https://www.doh.co.il/Default.aspx?ReportType=1&Rashut=186111"
+   ],
+   [
+    "תשלום דוח פיקוח",
+    "https://www.doh.co.il/Default.aspx?ReportType=2&Rashut=186111&language=he"
+   ],
+   [
+    "תשלום דוח תעבורה מנהלתי",
+    "https://www.doh.co.il/Default.aspx?ReportType=5&Rashut=186111&language=he"
+   ],
+   [
+    "תשלום גזר דין",
+    "https://city4u.co.il/PortalServicesSite/cityPay/186000/mislaka/34"
+   ],
+   [
+    "אגרת בקשה למידע",
+    "https://ramatgan.paykal.co.il/product/freeindo/"
+   ],
+   [
+    "מרכז שירות לתושב",
+    "https://qfsrv.qnomy.com:12443/RamatGanEndUserJourneyClient/#/a67e2376-7393-4e23-9a83-46c769415708?lang=he"
+   ],
+   [
+    "ארנונה מגורים/אישורי טאבו",
+    "https://qfsrv.qnomy.com:12443/RamatGanEndUserJourneyClient/#/7d5ebb94-4906-4fe8-ad66-a5ec7842b44a"
+   ],
+   [
+    "אכיפת גבייה/שומה/עסקים",
+    "https://qfsrv.qnomy.com:12443/RamatGanEndUserJourneyClient/#/b8d06dd6-c6b3-430f-b82f-e707af224a84"
+   ],
+   [
+    "אגף הנדסה",
+    "https://qfsrv.qnomy.com:12443/RamatGanEndUserJourneyClient/#/ebc99b0e-a5da-47d3-b1ab-d7f7e6ef5b72"
+   ],
+   [
+    "אגף חינוך",
+    "https://qfsrv.qnomy.com:12443/RamatGanEndUserJourneyClient/#/f92a123e-90b1-4a12-bbb8-3bafe54601cd"
+   ],
+   [
+    "אגף בינוי ציבורי",
+    "https://qfsrv.qnomy.com:12443/RamatGanEndUserJourneyClient/#/ce9380a2-53a0-4b13-9a55-4b61160f9acc"
+   ],
+   [
+    "ימי פינוי גזם",
+    "https://www.ramat-gan.muni.il/my-neighborhood?category=57221"
+   ],
+   [
+    "מיקום גני ילדים",
+    "https://www.ramat-gan.muni.il/my-neighborhood?category=57201&category=57202&category=57203&category=57204&category=57205"
+   ],
+   [
+    "איתור מקלט",
+    "https://www.ramat-gan.muni.il/my-neighborhood?category=57254"
+   ],
+   [
+    "אתר הנדסה",
+    "https://handasa.ramat-gan.muni.il/"
+   ],
+   [
+    "בית עמנואל",
+    "https://www.mbe-rg.co.il/index.php"
+   ],
+   [
+    "פנייה למוקד",
+    "https://www.ramat-gan.muni.il/interaction-form/"
+   ],
+   [
+    "כניסה לחשבון שלי",
+    "https://www.ramat-gan.muni.il/personal-area/personal-area-homepage"
+   ],
+   [
+    "מבזקים",
+    "https://www.ramat-gan.muni.il/notifications/"
+   ],
+   [
+    "",
+    "https://www.ramat-gan.muni.il/home"
+   ],
+   [
+    "פנייה למוקד",
+    "https://www.ramat-gan.muni.il/interaction-form/"
+   ],
+   [
+    "",
+    "https://www.ramat-gan.muni.il/search"
+   ],
+   [
+    "דף הבית",
+    "https://www.ramat-gan.muni.il/"
+   ],
+   [
+    "מכרזים לספקים",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/michrazim-public/"
+   ],
+   [
+    "קול קורא",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/kol-kore/"
+   ],
+   [
+    "דרושים - מכרזי כח אדם",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/jobs-manpower/"
+   ],
+   [
+    "דרושים - משרות בפטור ממכרז",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/jobs-no-michraz/"
+   ],
+   [
+    "דרושים - תומכות חינוך",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/education-support/"
+   ],
+   [
+    "תאגידים עירוניים",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/michrazim-corporations/"
+   ],
+   [
+    "התקשרויות משכ\"ל",
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/content-pages/auctions-mashkal/"
+   ],
+   [
+    "ארנונה",
+    "https://www.ramat-gan.muni.il/department-money/content-pages/arnona-header/"
+   ],
+   [
+    "חניה",
+    "https://www.ramat-gan.muni.il/department-security-and-enforcement/content-pages/parking-lobby/"
+   ],
+   [
+    "חינוך",
+    "https://www.ramat-gan.muni.il/department-education/"
+   ],
+   [
+    "השכונה שלי",
+    "https://www.ramat-gan.muni.il/my-neighborhood/"
+   ],
+   [
+    "סבבוס",
+    "https://www.ramat-gan.muni.il/sababus/"
+   ],
+   [
+    "פינוי גזם",
+    "https://www.ramat-gan.muni.il/my-neighborhood?category=57221"
+   ],
+   [
+    "אפליקציית ArgI",
+    "https://www.ramat-gan.muni.il/argi/"
+   ],
+   [
+    "רישוי עסקים",
+    "https://www.ramat-gan.muni.il/business/business-units/business-registration/"
+   ],
+   [
+    "שילוט",
+    "https://www.ramat-gan.muni.il/business/content-pages/sign/"
+   ],
+   [
+    "סטטוס רשיון שלט",
+    "https://forms.ramat-gan.muni.il/moked-profile/"
+   ],
+   [
+    "ארנונה מסחרית",
+    "https://city4u.co.il/PortalServicesSite/cityPay/186000?SId=1&LAMASID=186000"
+   ],
+   [
+    "תקנון שימוש אתר ואפליקציה",
+    "https://www.ramat-gan.muni.il/department-ceo/content-pages/terms-app/"
+   ],
+   [
+    "מדיניות הפרטיות",
+    "https://www.ramat-gan.muni.il/department-ceo/content-pages/privacy-policy/"
+   ],
+   [
+    "משוב לאתר",
+    "https://forms.ramat-gan.muni.il/%d7%9e%d7%94-%d7%93%d7%a2%d7%aa%d7%9a-%d7%a2%d7%9c-%d7%94%d7%90%d7%aa%d7%a8-%d7%94%d7%a2%d7%99%d7%a8%d7%95%d7%a0%d7%99-%d7%94%d7%97%d7%93%d7%a9/"
+   ],
+   [
+    "",
+    "https://he-il.facebook.com/ramat.gan"
+   ],
+   [
+    "",
+    "https://www.instagram.com/ramat_gan_official/?hl=he"
+   ],
+   [
+    "",
+    "https://www.tiktok.com/@ramat.gan.official?_t=ZS-8stXx84kwXS&_r=1"
+   ],
+   [
+    "",
+    "https://www.ramat-gan.muni.il/city-transparency/content-pages/accessibility-statement/"
+   ],
+   [
+    "מוקד עירוני",
+    "https://www.ramat-gan.muni.il/interaction-form"
    ]
   ],
   "frames": [
-   "https://www.ramat-gan.muni.il/",
-   "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcjKQsqAAAAAOlO6bTXMbUaQkX4EgPoM7uTT9zo&co=aHR0cHM6Ly93d3cucmFtYXQtZ2FuLm11bmkuaWw6NDQz&hl=iw&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=pcn1oulx4u0w",
+   "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby",
+   "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcjKQsqAAAAAOlO6bTXMbUaQkX4EgPoM7uTT9zo&co=aHR0cHM6Ly93d3cucmFtYXQtZ2FuLm11bmkuaWw6NDQz&hl=iw&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=4aqsc4gk8lvp",
    "about:blank",
    "about:blank"
   ],
-  "text": "עיריית רמת גן - עיר לכל החיים\nדלג לתוכן הראשי\nמבזקים\nתושבים\nעסקים\nפעולות בדיגיטל\nפנייה למוקד\nעיריית רמת גן\nכאן בשבילך\nנעים להכיר: RGPT- עוזר אישי מבוסס AI\nהועלו לאחרונה\n1\n/\nמתוך\n4\nשינויים בשעות פעילות העירייה בחג החנוכה\nלפני 5 שעות\nתושבות ותושבים יקרים, לרגל חג החנוכה, משרדי העירייה יפעלו עד השעה 15:30 במועדים הבאים: - יום שני, 07.12.26 - יום רביעי, 09.12.26 עיריית רמת גן מאחלת לכם חג חנוכה שמח ומלא אור!\nלכל המבזקים\nשינויים בשעות פעילות העירייה בחג החנוכה\nלפני 5 שעות\nמדליקים נרות חנוכה בבטחה - להלן כללי בטיחות חשובים:\nלפני 3 ימים\nשעות הפעילות מזרקת גן המלך דוד במהלך ימי חג החנוכה, בתאריכים 4-12.12.26\nלפני 7 ימים\nהודעה בדבר פעילות האגף לשירותים חברתיים ימים ראשון, שני 13-14.12\nלפני 14 ימים\nכיצד נוכל לעזור?\nפתח רכיב חיפוש\nארנונה\nחניה\nאירועים\nחינוך\nהשכונה שלי\nפארק לאומי\nהנדסה\n60+\nתושבים\nארנונה\nחניה\nחינוך\nהשכונה שלי\nסבבוס\nפינוי גזם\nאפליקציית ArgI\nעסקים\nרישוי עסקים\nשילוט\nסטטוס רשיון שלט\nארנונה מסחרית\nתנאי שימוש\nתקנון שימוש אתר ואפליקציה\nמדיניות הפרטיות\nמשוב לאתר\nעקבו אחרינו\nהצהרת נגישות\nהגברת ניגודיות\nמיזם הפרפר\n\nכל הזכויות על עיצוב, פיתוח ותכני האתר שמורים לעיריית רמת גן.\n\nאין להעתיק, להפיץ, לשנות או להשתמש בתכנים ללא אישור מראש ובכתב מעיריית רמת גן. כל הפרה תגרור צעדים משפטיים בהתאם.",
-  "seconds": 24.1
- },
- {
-  "url": "https://www.ramat-gan.muni.il/tenders/",
-  "status": 200,
-  "final": "https://www.ramat-gan.muni.il/not-found",
-  "title": "עיריית רמת גן",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
-  "links": [],
-  "frames": [
-   "https://www.ramat-gan.muni.il/not-found",
-   "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcjKQsqAAAAAOlO6bTXMbUaQkX4EgPoM7uTT9zo&co=aHR0cHM6Ly93d3cucmFtYXQtZ2FuLm11bmkuaWw6NDQz&hl=iw&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=parrnn3agej5",
-   "about:blank",
-   "about:blank"
-  ],
-  "text": "עיריית רמת גן\nשגיאה 404\nלא מצאנו את העמוד שחיפשת\nחזרה לאתר",
-  "seconds": 10.9
- },
- {
-  "url": "https://www.ramat-gan.muni.il/bids/",
-  "status": 200,
-  "final": "https://www.ramat-gan.muni.il/not-found",
-  "title": "עיריית רמת גן",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
-  "links": [],
-  "frames": [
-   "https://www.ramat-gan.muni.il/not-found",
-   "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcjKQsqAAAAAOlO6bTXMbUaQkX4EgPoM7uTT9zo&co=aHR0cHM6Ly93d3cucmFtYXQtZ2FuLm11bmkuaWw6NDQz&hl=iw&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=wx349shqg6ks",
-   "about:blank",
-   "about:blank"
-  ],
-  "text": "עיריית רמת גן\nשגיאה 404\nלא מצאנו את העמוד שחיפשת\nחזרה לאתר",
-  "seconds": 4.8
+  "text": "מכרזים ודרושים ברמת גן\nדלג לתוכן הראשי\nמבזקים\nתושבים\nעסקים\nפעולות בדיגיטל\nפנייה למוקד\nRGPT\nשלנו לשירותך\nדף הבית\nמכרזים ודרושים ברמת-גן\nמכרזים ודרושים ברמת-גן\nמכרזים לספקים\nקול קורא\nדרושים - מכרזי כח אדם\nדרושים - משרות בפטור ממכרז\nדרושים - תומכות חינוך\nתאגידים עירוניים\nהתקשרויות משכ\"ל\nתושבים\nארנונה\nחניה\nחינוך\nהשכונה שלי\nסבבוס\nפינוי גזם\nאפליקציית ArgI\nעסקים\nרישוי עסקים\nשילוט\nסטטוס רשיון שלט\nארנונה מסחרית\nתנאי שימוש\nתקנון שימוש אתר ואפליקציה\nמדיניות הפרטיות\nמשוב לאתר\nעקבו אחרינו\nהצהרת נגישות\nהגברת ניגודיות\nמיזם הפרפר\n\nכל הזכויות על עיצוב, פיתוח ותכני האתר שמורים לעיריית רמת גן.\n\nאין להעתיק, להפיץ, לשנות או להשתמש בתכנים ללא אישור מראש ובכתב מעיריית רמת גן. כל הפרה תגרור צעדים משפטיים בהתאם.",
+  "seconds": 11.6
  }
 ]
