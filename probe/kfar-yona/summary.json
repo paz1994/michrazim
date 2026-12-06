@@ -4,13 +4,56 @@
  "tried": [
   {
    "url": "https://www.kfar-yona.muni.il/",
-   "status": 403
-  },
-  {
-   "url": "https://www.kfaryona.muni.il/",
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kfaryona.muni.il/\nCall log:\nnavigating to \"https://www.kfaryona.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.kfar-yona.muni.il/",
+   "title": "עיריית כפר יונה",
+   "text_len": 1340,
+   "html_len": 110144,
+   "date_count": 6,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.kfar-yona.muni.il/bids/#bids_2",
+   "title": "מכרזים",
+   "text_len": 5297,
+   "html_len": 131255,
+   "date_count": 53,
+   "michraz_count": 54,
+   "from_link": "מכרזי החברה הכלכלית"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזי החברה הכלכלית",
+   "href": "https://www.kfar-yona.muni.il/bids/#bids_2"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.kfar-yona.muni.il/bids/?filtering=1&archive=0&keyword=&category=2&type=0#bids_2"
+  },
+  {
+   "text": "מכרזים",
+   "href": "https://www.kfar-yona.muni.il/bids/?archive=0&category=9"
+  },
+  {
+   "text": "מכרזי החברה הכלכלית",
+   "href": "https://www.kfar-yona.muni.il/bids/?archive=0&category=2"
+  },
+  {
+   "text": "מכרז מס' 16/2026 לתפקיד מנהל/ת משרד",
+   "href": "https://www.kfar-yona.muni.il/bids/792/"
+  },
+  {
+   "text": "מכרז מס' 551/26 לתפקיד ספרן/ית בבית ספר",
+   "href": "https://www.kfar-yona.muni.il/bids/785/"
+  }
+ ]
 }
