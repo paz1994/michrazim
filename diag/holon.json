@@ -1,55 +1,2023 @@
 [
  {
-  "url": "https://www.holon.muni.il/Pages/default.aspx",
+  "url": "https://www.holon.muni.il/CityHall/Bids",
   "status": 200,
-  "final": "https://www.holon.muni.il/Pages/default.aspx",
-  "title": "עיריית חולון - דף הבית",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
+  "final": "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx",
+  "title": "עיריית חולון - דרושים ומכרזים",
+  "raw_rows": 59,
+  "raw_sample": [
+   {
+    "title": "עובד/ת גינון באגף גנים ונוף",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2936",
+    "text": "מכרזי משאבי אנוש עובד/ת גינון באגף גנים ונוף 31/12/2099 | 00:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "",
+    "kind": "table"
+   },
+   {
+    "title": "בת שירות ליחידת קידום מעמד האישה",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4381",
+    "text": "מכרזי משאבי אנוש בת שירות ליחידת קידום מעמד האישה 485/2026 31/12/2099 | 00:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "485/2026",
+    "kind": "table"
+   },
+   {
+    "title": "נציג/ת HELPDESK באגף מערכות מידע",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4403",
+    "text": "מכרזי משאבי אנוש נציג/ת HELPDESK באגף מערכות מידע 505/2026 31/12/2099 | 00:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "505/2026",
+    "kind": "table"
+   },
+   {
+    "title": "עובד/ת אחזקה במערך אחזקת תשתיות",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4526",
+    "text": "מכרזי משאבי אנוש עובד/ת אחזקה במערך אחזקת תשתיות 609/2026 31/12/2099 | 00:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "609/2026",
+    "kind": "table"
+   },
+   {
+    "title": "מכרז לרכישת ואספקת רכבים חשמליים לעיריית חולון",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4687",
+    "text": "מכרזי רכש בינוי ושירותים מכרז לרכישת ואספקת רכבים חשמליים לעיריית חולון 53/2026 24/12/2026 | 12:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "53/2026",
+    "kind": "table"
+   },
+   {
+    "title": "מכרז לרכישה, אספקה ותחזוקה של קלנועית לצורכי פיקוח, ביטחון ואכיפה עירונית",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4688",
+    "text": "מכרזי רכש בינוי ושירותים מכרז לרכישה, אספקה ותחזוקה של קלנועית לצורכי פיקוח, ביטחון ואכיפה עירונית 54/2026 24/12/2026 | 12:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "54/2026",
+    "kind": "table"
+   },
+   {
+    "title": "מכרז לאספקת כלי רכב למערך הפסולת עבור עיריית חולון",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4676",
+    "text": "מכרזי רכש בינוי ושירותים מכרז לאספקת כלי רכב למערך הפסולת עבור עיריית חולון 51/2026 21/12/2026 | 12:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "51/2026",
+    "kind": "table"
+   },
+   {
+    "title": "מכרז להשתלמות עובדים שנתית 2027",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4681",
+    "text": "מכרזי רכש בינוי ושירותים מכרז להשתלמות עובדים שנתית 2027 52/2026 21/12/2026 | 12:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "52/2026",
+    "kind": "table"
+   },
+   {
+    "title": "מדריך/ת מוגנות במרחב הציבורי",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4684",
+    "text": "מכרזי משאבי אנוש מדריך/ת מוגנות במרחב הציבורי 753/2026 17/12/2026 | 12:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "753/2026",
+    "kind": "table"
+   },
+   {
+    "title": "מדריך/ה חינוכי/ת טיפולי/ת בתכנית תה\"ל (תכנית העצמה לילדים ונוער בסיכון)",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4685",
+    "text": "מכרזי משאבי אנוש מדריך/ה חינוכי/ת טיפולי/ת בתכנית תה\"ל (תכנית העצמה לילדים ונוער בסיכון) 754/2026 17/12/2026 | 12:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "754/2026",
+    "kind": "table"
+   },
+   {
+    "title": "מפקח/ת רישוי בנייה",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4686",
+    "text": "מכרזי משאבי אנוש מפקח/ת רישוי בנייה 756/2026 17/12/2026 | 12:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "756/2026",
+    "kind": "table"
+   },
+   {
+    "title": "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם חב' \"מוטורולה סולושנס ישראל בע\"מ\" כספק יחיד לביצוע תחזוקה ופיתוחים למערכות שבאחריותם",
+    "href": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4689",
+    "text": "קולות קוראים קול קורא-הודעה על כוונת עיריית חולון להתקשר עם חב' \"מוטורולה סולושנס ישראל בע\"מ\" כספק יחיד לביצוע תחזוקה ופיתוחים למערכות שבאחריותם קול קורא 48/2026 17/12/2026 | 12:00 לפרטים נוספים",
+    "deadline_hint": "00",
+    "number": "קול קורא 48/2026",
+    "kind": "table"
+   }
+  ],
+  "items": [
+   {
+    "title": "מכרז לרכישת ואספקת רכבים חשמליים לעיריית חולון",
+    "number": "53/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4687",
+    "deadline": "2026-12-24",
+    "deadline_time": ""
+   },
+   {
+    "title": "מכרז לרכישה, אספקה ותחזוקה של קלנועית לצורכי פיקוח, ביטחון ואכיפה עירונית",
+    "number": "54/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4688",
+    "deadline": "2026-12-24",
+    "deadline_time": ""
+   },
+   {
+    "title": "מכרז לאספקת כלי רכב למערך הפסולת עבור עיריית חולון",
+    "number": "51/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4676",
+    "deadline": "2026-12-21",
+    "deadline_time": ""
+   },
+   {
+    "title": "מכרז להשתלמות עובדים שנתית 2027",
+    "number": "52/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4681",
+    "deadline": "2026-12-21",
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם חב' \"מוטורולה סולושנס ישראל בע\"מ\" כספק יחיד לביצוע תחזוקה ופיתוחים למערכות שבאחריותם",
+    "number": "קול קורא 48/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4689",
+    "deadline": "2026-12-17",
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא הודעה על כוונת עיריית חולון להתקשר עם חברת \"אגם בקרה ניטור ושליטה בע\"מ\" כספק יחיד לביצוע תחזוקה ופיתוחים למערכות שבאחריותם",
+    "number": "קול קורא 47/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4690",
+    "deadline": "2026-12-17",
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם עמותת דגן כספק יחיד להפעלת תוכנית בטחון ומודיעין",
+    "number": "קול קורא 44/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4683",
+    "deadline": "2026-12-16",
+    "deadline_time": ""
+   },
+   {
+    "title": "מכרז לאספקת שירותי מסרונים, סקרים, דפי נחיתה, הודעות קוליות, המרה אוטומטית של מסרונים להודעה קולית בטלפונים כשרים, וואטסאפ, טופס הרשמה ודיוור אלקטרוני",
+    "number": "50/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4655",
+    "deadline": "2026-12-15",
+    "deadline_time": ""
+   },
+   {
+    "title": "עו\"ס לצעירים ולצעירות במצוקה - ללא מכרז",
+    "number": "748/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4677",
+    "deadline": "2026-12-15",
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא הודעה על כוונת עיריית חולון להתקשר עם חב' See-T טכנולוגיות העתיד בע\"מ כספק יחיד לאספקת מערכת טכנולוגית למתן שירותי השבחת נכסים",
+    "number": "43/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4679",
+    "deadline": "2026-12-15",
+    "deadline_time": ""
+   },
+   {
+    "title": "מכרז לאספקת מוצרי מזון, משקאות וכיבוד קל לעיריית חולון",
+    "number": "49/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4653",
+    "deadline": "2026-12-14",
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא להצטרפות למאגר בתי עסק מקומיים בבעלות משרתי ומשרתות מילואים ו/או בני ובנות זוגם או בבעלות בני ובנות זוג של אנשי ונשות קבע",
+    "number": "קול קורא 42/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4647",
+    "deadline": "2026-12-12",
+    "deadline_time": ""
+   },
+   {
+    "title": "מכרז למתן שירותי פרסום, הצבת מודעות ומסירת הודעות אישיות במסגרת חוק התכנון",
+    "number": "47/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4550",
+    "deadline": "2026-12-08",
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם חברת דואר ישראל בע\"מ ח.פ. 513467191 כספק יחיד למשלוח דברי דואר רשום דרך מרכז הפצה ומתן אישורי דואר רשום",
+    "number": "קול קורא 41/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4654",
+    "deadline": "2026-12-08",
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא לקבלת היתר להפעלת מערך קורקינטים חשמליים בחולון",
+    "number": "קול קורא 21/2021",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1039",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא - פעילות חינמית עבור צעירים תושבי חולון",
+    "number": "",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1090",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא לשיתוף פעולה בין קופות החולים ובין מרכזי הצעירים בעיר חולון",
+    "number": "קול קורא 25/2021",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1102",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא לקיום קורסים מקצועיים לצעירים תושבי חולון",
+    "number": "קול קורא 1/2022",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1162",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא לקיום פעילות על ידי נשים תושבות העיר חולון במרכז לקידום מעמד האישה",
+    "number": "קול קורא 6/2022",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1200",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא להצטרפות אומני במה לפורום אומנים תושבי העיר",
+    "number": "קול קורא 7/2022",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1222",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא להקמת תוכנית מלגות משותפת לעיריית חולון ולמוסדות אקדמאיים עבור תלמידי תיכון תושבי העיר אשר לומדים לתואר ראשון",
+    "number": "קול קורא 16/2022",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1345",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא לקבלת היתר להצבת כלים זעירים שיתופיים להשכרה במרחב הציבורי בחולון",
+    "number": "קול קורא 8/2025",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3183",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא למעסיקים המעוניינים לקחת חלק ביריד תעסוקה למציאת עבודה בחודשי הקיץ לנוער מעל גיל 14 בעיר חולון",
+    "number": "קול קורא 13/2025",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3248",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא-לקבלת הצעות למתן חסויות לאירועים ופעילויות לנוער וצעירים בחולון",
+    "number": "קול קורא 25/2025",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3427",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "הזמנה להגשת בקשה להיכלל במאגר יועצים למתן שירותי כמאות וביצוע בקרה על פרויקטים בתחום התשתיות והבניה",
+    "number": "",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3655",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא לגיוס מתנדבים לסיירת האופנועים של עיריית חולון",
+    "number": "קול קורא 4/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3863",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "הזמנה להגשת בקשה להיכלל במאגר יועצים בתחום מתן שירותי ליווי וייעוץ בנושאי שכר ופנסיה – עיריית חולון",
+    "number": "",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4097",
+    "deadline": null,
+    "deadline_time": ""
+   },
+   {
+    "title": "קול קורא לשיתוף פעולה בין קופות החולים ועיריית חולון לקידום רווחה, בריאות הציבור ואיכות החיים בעיר",
+    "number": "27/2026",
+    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4344",
+    "deadline": null,
+    "deadline_time": ""
+   }
+  ],
+  "n_items": 28,
   "links": [
+   [
+    "הפעל מצב נגיש יותר",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx#"
+   ],
+   [
+    "היכנס",
+    "https://www.holon.muni.il/CityHall/Bids/_layouts/15/Authenticate.aspx?Source=%2FCityHall%2FBids%2FPages%2Fdefault%2Easpx"
+   ],
    [
     "דרושים ומכרזים",
     "https://www.holon.muni.il/CityHall/Bids"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx"
+   ],
+   [
+    "עובד/ת גינון באגף גנים ונוף",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2936"
+   ],
+   [
+    "בת שירות ליחידת קידום מעמד האישה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4381"
+   ],
+   [
+    "נציג/ת HELPDESK באגף מערכות מידע",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4403"
+   ],
+   [
+    "עובד/ת אחזקה במערך אחזקת תשתיות",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4526"
+   ],
+   [
+    "מכרז לרכישת ואספקת רכבים חשמליים לעיריית חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4687"
+   ],
+   [
+    "מכרז לרכישה, אספקה ותחזוקה של קלנועית לצורכי פיקוח, ביטחון ואכיפה עירונית",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4688"
+   ],
+   [
+    "מכרז לאספקת כלי רכב למערך הפסולת עבור עיריית חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4676"
+   ],
+   [
+    "מכרז להשתלמות עובדים שנתית 2027",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4681"
+   ],
+   [
+    "מדריך/ת מוגנות במרחב הציבורי",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4684"
+   ],
+   [
+    "מדריך/ה חינוכי/ת טיפולי/ת בתכנית תה\"ל (תכנית העצמה לילדים ונוער בסיכון)",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4685"
+   ],
+   [
+    "מפקח/ת רישוי בנייה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4686"
+   ],
+   [
+    "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם חב' \"מוטורולה סולושנס ישראל בע\"מ\" כספק יחיד לביצוע תחזוקה ופיתוחים למערכו",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4689"
+   ],
+   [
+    "קול קורא הודעה על כוונת עיריית חולון להתקשר עם חברת \"אגם בקרה ניטור ושליטה בע\"מ\" כספק יחיד לביצוע תחזוקה ופיתוחים למערכו",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4690"
+   ],
+   [
+    "מנהל/ת תחום בקרה ותפעול במוסדות חינוך",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4678"
+   ],
+   [
+    "עובד/ת סוציאלי/ת לחוקי הגנה על אזרחים ותיקים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4680"
+   ],
+   [
+    "מנהל/ת מחלקת משי\"ק – משפחה וילד בקהילה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4682"
+   ],
+   [
+    "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם עמותת דגן כספק יחיד להפעלת תוכנית בטחון ומודיעין",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4683"
+   ],
+   [
+    "מכרז לאספקת שירותי מסרונים, סקרים, דפי נחיתה, הודעות קוליות, המרה אוטומטית של מסרונים להודעה קולית בטלפונים כשרים, וואטס",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4655"
+   ],
+   [
+    "פסיכולוג/ית מומחה/ית לתחום חרמות, מוגנות ומניעת מצבי סיכון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4674"
+   ],
+   [
+    "רכז/ת מוגנות ברשת",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4675"
+   ],
+   [
+    "עו\"ס לצעירים ולצעירות במצוקה - ללא מכרז",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4677"
+   ],
+   [
+    "קול קורא הודעה על כוונת עיריית חולון להתקשר עם חב' See-T טכנולוגיות העתיד בע\"מ כספק יחיד לאספקת מערכת טכנולוגית למתן שיר",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4679"
+   ],
+   [
+    "מכרז לאספקת מוצרי מזון, משקאות וכיבוד קל לעיריית חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4653"
+   ],
+   [
+    "מפקחים/ות עירוניים/ות לשיטור המקומי",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4662"
+   ],
+   [
+    "לבורנט/ית לביה\"ס העל-יסודי השש-שנתי הצומח יוני נתניהו",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4663"
+   ],
+   [
+    "סייר/ת רכוב/ה בשיטור המקומי",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4664"
+   ],
+   [
+    "מוקדן/ית מבצעי/ת",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4665"
+   ],
+   [
+    "מפקחים/ות עירוניים/ות לאכיפת חוקי העזר",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4666"
+   ],
+   [
+    "רכז/ת פניות והסדרי תנועה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4668"
+   ],
+   [
+    "מנהל/ת מחלקת היטלי פיתוח במינהל גזברות",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4669"
+   ],
+   [
+    "מנהל/ת מחלקת תכנון תנועה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4670"
+   ],
+   [
+    "מפקח/ת תיאום הנדסי",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4671"
+   ],
+   [
+    "פסיכולוג/ית חינוכי/ת מתמחה לשפ\"ח",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4672"
+   ],
+   [
+    "פסיכולוג/ית שיקומי/ת מומחה/ית לשפ\"ח",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4673"
+   ],
+   [
+    "מתכנן/ת סביבתי/ת במערך איכות הסביבה וקיימות",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4661"
+   ],
+   [
+    "קול קורא להצטרפות למאגר בתי עסק מקומיים בבעלות משרתי ומשרתות מילואים ו/או בני ובנות זוגם או בבעלות בני ובנות זוג של אנשי",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4647"
+   ],
+   [
+    "מפקח/ת בכיר/ה (חוקר/ת) לתכנון ולבנייה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4660"
+   ],
+   [
+    "מחסנאי/ת ונהג/ת חלוקה למחסני העירייה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4659"
+   ],
+   [
+    "מכרז למתן שירותי פרסום, הצבת מודעות ומסירת הודעות אישיות במסגרת חוק התכנון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4550"
+   ],
+   [
+    "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם חברת דואר ישראל בע\"מ ח.פ. 513467191 כספק יחיד למשלוח דברי דואר רשום דרך מ",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4654"
+   ],
+   [
+    "נציג/ת שירות למוקד העירוני",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4657"
+   ],
+   [
+    "מ\"מ מנהל/ת מערך תכנון כוללני- החלפה לחל\"ד",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4656"
+   ],
+   [
+    "קול קורא לקבלת היתר להפעלת מערך קורקינטים חשמליים בחולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1039"
+   ],
+   [
+    "קול קורא - פעילות חינמית עבור צעירים תושבי חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1090"
+   ],
+   [
+    "קול קורא לשיתוף פעולה בין קופות החולים ובין מרכזי הצעירים בעיר חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1102"
+   ],
+   [
+    "קול קורא לקיום קורסים מקצועיים לצעירים תושבי חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1162"
+   ],
+   [
+    "קול קורא לקיום פעילות על ידי נשים תושבות העיר חולון במרכז לקידום מעמד האישה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1200"
+   ],
+   [
+    "קול קורא להצטרפות אומני במה לפורום אומנים תושבי העיר",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1222"
+   ],
+   [
+    "קול קורא להקמת תוכנית מלגות משותפת לעיריית חולון ולמוסדות אקדמאיים עבור תלמידי תיכון תושבי העיר אשר לומדים לתואר ראשון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1345"
+   ],
+   [
+    "יו\"ר/ מ\"מ יו\"ר/ חבר/ מ\"מ חבר ועדת ערר ארנונה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2790"
+   ],
+   [
+    "יו\"ר/ מ\"מ יו\"ר/ חבר/ מ\"מ חבר ועדת ערר ארנונה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2791"
+   ],
+   [
+    "קול קורא לקבלת היתר להצבת כלים זעירים שיתופיים להשכרה במרחב הציבורי בחולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3183"
+   ],
+   [
+    "קול קורא למעסיקים המעוניינים לקחת חלק ביריד תעסוקה למציאת עבודה בחודשי הקיץ לנוער מעל גיל 14 בעיר חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3248"
+   ],
+   [
+    "קול קורא-לקבלת הצעות למתן חסויות לאירועים ופעילויות לנוער וצעירים בחולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3427"
+   ],
+   [
+    "הזמנה להגשת בקשה להיכלל במאגר יועצים למתן שירותי כמאות וביצוע בקרה על פרויקטים בתחום התשתיות והבניה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3655"
+   ],
+   [
+    "קול קורא לגיוס מתנדבים לסיירת האופנועים של עיריית חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3863"
+   ],
+   [
+    "הזמנה להגשת בקשה להיכלל במאגר יועצים בתחום מתן שירותי ליווי וייעוץ בנושאי שכר ופנסיה – עיריית חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4097"
+   ],
+   [
+    "מורים למרכזי למידה ברחבי העיר בחולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4241"
+   ],
+   [
+    "קול קורא לשיתוף פעולה בין קופות החולים ועיריית חולון לקידום רווחה, בריאות הציבור ואיכות החיים בעיר",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4344"
+   ],
+   [
+    "הצטרפות למאגר היועצים נפתח בחלון חדש",
+    "https://www.holon.muni.il/DynamicForms/Pages/Bids-Consultants.aspx"
+   ],
+   [
+    "תחומי ייעוץ דרושים ותנאי הצטרפות למאגר היועצים נפתח בחלון חדש",
+    "https://www.holon.muni.il/CityHall/Bids/Documents/%D7%AA%D7%97%D7%95%D7%9E%D7%99%20%D7%99%D7%99%D7%A2%D7%95%D7%A5%20%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D%20%D7%95%D7%AA%D7%A0%D7%90%D7%99%20%D7%94%D7%A6%D7%98%D7%A8%D7%A4%D7%95%D7%AA%20%D7%9C%D7%9E%D7%90%D7%92%D7%A8%20%D7%94%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D.pdf"
+   ],
+   [
+    "תצהיר בהתאם לחוק עסקאות גופים ציבוריים נפתח בחלון חדש",
+    "https://www.holon.muni.il/CityHall/Bids/Documents/%D7%AA%D7%A6%D7%94%D7%99%D7%A8%20%D7%91%D7%94%D7%AA%D7%90%D7%9D%20%D7%9C%D7%97%D7%95%D7%A7%20%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA%20%D7%92%D7%95%D7%A4%D7%99%D7%9D%20%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D.pdf"
+   ],
+   [
+    "שאלון לאיתור חשש לניגוד עניינים בהתאם לנוהל משרד הפנים נפתח בחלון חדש",
+    "https://www.holon.muni.il/CityHall/Bids/Documents/%D7%A9%D7%90%D7%9C%D7%95%D7%9F%20%D7%9C%D7%90%D7%99%D7%AA%D7%95%D7%A8%20%D7%97%D7%A9%D7%A9%20%D7%9C%D7%A0%D7%99%D7%92%D7%95%D7%93%20%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D%20%D7%91%D7%94%D7%AA%D7%90%D7%9D%20%D7%9C%D7%A0%D7%95%D7%94%D7%9C%20%D7%9E%D7%A9%D7%A8%D7%93%20%D7%94%D7%A4%D7%A0%D7%99%D7%9D.pdf"
+   ],
+   [
+    "הצטרפות לספר הספקים והקבלנים נפתח בחלון חדש",
+    "https://www.holon.muni.il/DynamicForms/Pages/Tenders-RegistrationToContractorsBook.aspx"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/Supplaiers.aspx"
+   ],
+   [
+    "ספר קבלנים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/contractors.aspx"
+   ],
+   [
+    "מכרזי מינהל מקרקעי ישראל נפתח בחלון חדש",
+    "http://land.gov.il/Pages/redirect.aspx"
+   ],
+   [
+    "תוצאות מכרזי מקרקעין",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/ResultsLandBids.aspx"
+   ],
+   [
+    "המלצות ועדת מכרזים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/Recommendations.aspx"
+   ],
+   [
+    "ועדת מכרזים עפ\"י נוהל אישור חוזים משותפים ('ועדת השלושה')",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/committee3.aspx"
+   ],
+   [
+    "החלטות הוועדה לביצוע עבודה מקצועית הדורשת ידע ומומחיות מיוחדים או יחסי אמון מיוחדים בפטור ממכרז",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/MesiratAvodotWinners.aspx"
+   ],
+   [
+    "היקף התקשרויות עם יועצים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/Financ-Budget.aspx"
+   ],
+   [
+    "זוכים במכרזי רכש בינוי ושירותים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/-TendersWinners.aspx"
+   ],
+   [
+    "הסכם פיתוח - פטור ממכרז (סעיף 198א)",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/sign-agreement.aspx"
+   ],
+   [
+    "חזור ללמעלה",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx#top"
+   ]
+  ],
+  "all_links": [
+   [
+    "הפעל מצב נגיש יותר",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx#"
+   ],
+   [
+    "בטל מצב נגיש יותר",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx#"
+   ],
+   [
+    "בטל הנפשות",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx#"
+   ],
+   [
+    "הפעל הנפשות",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx#"
+   ],
+   [
+    "",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx#"
+   ],
+   [
+    "היכנס",
+    "https://www.holon.muni.il/CityHall/Bids/_layouts/15/Authenticate.aspx?Source=%2FCityHall%2FBids%2FPages%2Fdefault%2Easpx"
+   ],
+   [
+    "התמקד בתוכן",
+    "https://www.holon.muni.il/_catalogs/masterpage/#"
+   ],
+   [
+    "התמקד בתוכן",
+    "https://www.holon.muni.il/_catalogs/masterpage/#"
+   ],
+   [
+    "",
+    "https://www.holon.muni.il/"
+   ],
+   [
+    "העירייה",
+    "https://www.holon.muni.il/CityHall"
+   ],
+   [
+    "אתר הנדסה",
+    "https://www.holon.muni.il/Residents/Engineering"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://www.holon.muni.il/CityHall/Bids"
+   ],
+   [
+    "חירום וביטחון",
+    "https://www.holon.muni.il/Residents/Emergency/Pages/default.aspx"
+   ],
+   [
+    "חולון שלי נפתח בחלון חדש",
+    "https://city4u.co.il/PortalServicesSite/_portal/266000"
+   ],
+   [
+    "חולון בקליק",
+    "https://www.holon.muni.il/CityHall/Pages/ClickService.aspx"
+   ],
+   [
+    "English",
+    "https://www.holon.muni.il/English"
+   ],
+   [
+    "חולון לתושבים",
+    "https://www.holon.muni.il/Residents"
+   ],
+   [
+    "חינוך",
+    "https://www.holon.muni.il/Residents/Education"
+   ],
+   [
+    "בריאות ורווחה",
+    "https://www.holon.muni.il/Residents/Healthwelfare"
+   ],
+   [
+    "סביבה",
+    "https://www.holon.muni.il/Residents/Environment"
+   ],
+   [
+    "קהילה וספורט",
+    "https://www.holon.muni.il/Residents/CommunitySports"
+   ],
+   [
+    "ארנונה ומים",
+    "https://www.holon.muni.il/Residents/TaxesWater"
+   ],
+   [
+    "השירות הווטרינרי",
+    "https://www.holon.muni.il/Residents/VeterinaryService"
+   ],
+   [
+    "חירום וביטחון",
+    "https://www.holon.muni.il/Residents/Emergency"
+   ],
+   [
+    "תנועה ותחבורה",
+    "https://www.holon.muni.il/Residents/Traffic"
+   ],
+   [
+    "הנדסה",
+    "https://www.holon.muni.il/Residents/Engineering"
+   ],
+   [
+    "שיתוף ציבור",
+    "https://www.holon.muni.il/Residents/PublicParticipation"
+   ],
+   [
+    "תשלומים",
+    "https://www.holon.muni.il/Residents/Pages/Payments.aspx"
+   ],
+   [
+    "דו\"חות פיקוח",
+    "https://www.holon.muni.il/Residents/Pages/InspectionReports.aspx"
+   ],
+   [
+    "מה בסביבה שלי?",
+    "https://www.holon.muni.il/Pages/MyArea.aspx"
+   ],
+   [
+    "אכיפה",
+    "https://www.holon.muni.il/Residents/enforce"
+   ],
+   [
+    "רפורמת חוק הפרות תעבורה מנהליות",
+    "https://www.holon.muni.il/Residents/Pages/Tabura_minahaly.aspx"
+   ],
+   [
+    "חולון למבלים",
+    "https://www.holon.muni.il/Havingfun"
+   ],
+   [
+    "פסטיבלים ואירועים שנתיים",
+    "https://www.holon.muni.il/Havingfun/FestivalsEvents"
+   ],
+   [
+    "תיירות ובילוי",
+    "https://www.holon.muni.il/Havingfun/TourismRecreation"
+   ],
+   [
+    "תרבות ואומנות",
+    "https://www.holon.muni.il/Havingfun/CultureAndArt"
+   ],
+   [
+    "אירועים לילדים",
+    "https://www.holon.muni.il/Havingfun/Pages/ChildrenEvents.aspx"
+   ],
+   [
+    "הגלריות העירוניות לעיצוב ולאומנות",
+    "https://www.holon.muni.il/Havingfun/Pages/ArtGalleries.aspx"
+   ],
+   [
+    "לוח אירועים",
+    "https://www.holon.muni.il/Havingfun/Pages/AllEvents.aspx"
+   ],
+   [
+    "עיר הילדים",
+    "https://www.holon.muni.il/Havingfun/Pages/CityOfChildren.aspx"
+   ],
+   [
+    "עיר העיצוב",
+    "https://www.holon.muni.il/Havingfun/Pages/CityDesign.aspx"
+   ],
+   [
+    "אירועים ופעילויות בתצוגת תמונות",
+    "https://www.holon.muni.il/Havingfun/Pages/WarEvents.aspx"
+   ],
+   [
+    "אירועי ספטמבר",
+    "https://www.holon.muni.il/Havingfun/Pages/%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99-%D7%A1%D7%A4%D7%98%D7%9E%D7%91%D7%A8-.aspx"
+   ],
+   [
+    "תערוכת המעגל",
+    "https://www.holon.muni.il/Havingfun/Pages/%D7%AA%D7%A2%D7%A8%D7%95%D7%9B%D7%AA-%D7%94%D7%9E%D7%A2%D7%92%D7%9C-.aspx"
+   ],
+   [
+    "אירועי סוכות 2026",
+    "https://www.holon.muni.il/Havingfun/Pages/%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99-%D7%A1%D7%95%D7%9B%D7%95%D7%AA-2026-.aspx"
+   ],
+   [
+    "אירועי אוקטובר",
+    "https://www.holon.muni.il/Havingfun/Pages/%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99-%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8-.aspx"
+   ],
+   [
+    "אירועי חנוכה 2026",
+    "https://www.holon.muni.il/Havingfun/Pages/%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99-%D7%A0%D7%95%D7%91%D7%9E%D7%91%D7%A8-.aspx"
+   ],
+   [
+    "חולון לעסקים",
+    "https://www.holon.muni.il/Business"
+   ],
+   [
+    "תעשייה ומסחר בחולון",
+    "https://www.holon.muni.il/Business/Pages/Industry&Commerce.aspx"
+   ],
+   [
+    "רישוי עסקים",
+    "https://www.holon.muni.il/Business/BusinessRegistration"
+   ],
+   [
+    "תעשייה ואיכות הסביבה",
+    "https://www.holon.muni.il/Business/Pages/Environment.aspx"
+   ],
+   [
+    "אזור התעשייה והמסחר",
+    "https://www.holon.muni.il/Business/Pages/Industry&CommerceZone.aspx"
+   ],
+   [
+    "מידע ליזמים",
+    "https://www.holon.muni.il/Business/Pages/InformationForEntrepreneurs.aspx"
+   ],
+   [
+    "פרויקטים בעסקים",
+    "https://www.holon.muni.il/Business/Pages/BusinessProjects.aspx"
+   ],
+   [
+    "מחזקים את העסקים בחולון",
+    "https://www.holon.muni.il/Business/Pages/mehazkim.aspx"
+   ],
+   [
+    "העיר חולון",
+    "https://www.holon.muni.il/HolonCity"
+   ],
+   [
+    "ראש העירייה",
+    "https://www.holon.muni.il/HolonCity/Mayor"
+   ],
+   [
+    "חזון העיר",
+    "https://www.holon.muni.il/HolonCity/Pages/CityVision.aspx"
+   ],
+   [
+    "הרשות לביטחון קהילתי",
+    "https://www.holon.muni.il/HolonCity/NoViolence"
+   ],
+   [
+    "מדריך הרחובות",
+    "https://www.holon.muni.il/HolonCity/Pages/StreetGuide.aspx"
+   ],
+   [
+    "היסטוריה",
+    "https://www.holon.muni.il/HolonCity/History"
+   ],
+   [
+    "שירים",
+    "https://www.holon.muni.il/HolonCity/Pages/Songs.aspx"
+   ],
+   [
+    "ערים תאומות",
+    "https://www.holon.muni.il/HolonCity/Pages/TwinCities.aspx"
+   ],
+   [
+    "יקירי העיר ואזרחי כבוד",
+    "https://www.holon.muni.il/HolonCity/Pages/HonoraryCitizens.aspx"
+   ],
+   [
+    "שנתונים סטטיסטיים",
+    "https://www.holon.muni.il/HolonCity/Pages/StatisticalData.aspx"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.holon.muni.il/HolonCity/CityCouncil"
+   ],
+   [
+    "מנוי על חולוןנפתח בחלון חדש",
+    "https://city4u.co.il/PortalServicesSite/usersManagement/266000/SignUpNewsletter"
+   ],
+   [
+    "מפות העיר",
+    "https://www.holon.muni.il/HolonCity/Pages/Maps.aspx"
+   ],
+   [
+    "חללי מערכות ישראלנפתח בחלון חדש",
+    "https://www.izkor.gov.il/"
+   ],
+   [
+    "חללי פעולות האיבהנפתח בחלון חדש",
+    "https://laad.btl.gov.il/Web/He/Default.aspx"
+   ],
+   [
+    "נרצחים ונופלים ב-7 באוקטובר ובמלחמת חרבות ברזל",
+    "https://www.holon.muni.il/HolonCity/Pages/fallen.aspx"
+   ],
+   [
+    "ארנונה",
+    "https://www.holon.muni.il/Residents/TaxesWater/Pages/default.aspx"
+   ],
+   [
+    "תשלומים",
+    "https://www.holon.muni.il/Residents/Pages/Payments.aspx"
+   ],
+   [
+    "דו\"חות חנייה",
+    "https://www.holon.muni.il/Residents/enforce/Pages/ParkingReports.aspx"
+   ],
+   [
+    "אירועים בעיר",
+    "https://www.holon.muni.il/Havingfun/Pages/AllEvents.aspx"
+   ],
+   [
+    "פינוי אשפה ומחזור",
+    "https://www.holon.muni.il/Residents/Environment/Recycling/Pages/pinuyGezem.aspx"
+   ],
+   [
+    "זימון תור מרחוק",
+    "https://www.holon.muni.il/CityHall/ContactUs/Pages/ZimunToriim.aspx"
+   ],
+   [
+    "",
+    "https://www.holon.muni.il/"
+   ],
+   [
+    "En",
+    "https://www.holon.muni.il/English"
+   ],
+   [
+    "העירייה",
+    "https://www.holon.muni.il/CityHall/Pages/default.aspx"
+   ],
+   [
+    "תשלום ארנונהנפתח בחלון חדש",
+    "https://www.citypay.co.il/htmls_Heb/tofes_tashlum.asp?SId=21&LAMASID=266000&glufanum=8112"
+   ],
+   [
+    "תשלומים נוספים",
+    "https://www.holon.muni.il/Residents/Pages/Payments.aspx"
+   ],
+   [
+    "פניות הציבור",
+    "https://www.holon.muni.il/CityHall/ContactUs/Pages/NewPniyatTzibur-Bina.aspx"
+   ],
+   [
+    "מוקד עירוני",
+    "https://www.holon.muni.il/CityHall/ContactUs/Pages/NewPniyatMoked-Bina.aspx"
+   ],
+   [
+    "תיק תושבנפתח בחלון חדש",
+    "https://forms.holon.muni.il/moked-profile/?full=1"
+   ],
+   [
+    "דף הבית",
+    "https://www.holon.muni.il/Pages/default.aspx"
+   ],
+   [
+    "העירייה",
+    "https://www.holon.muni.il/CityHall/Pages/default.aspx"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx"
+   ],
+   [
+    "עובד/ת גינון באגף גנים ונוף",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2936"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2936"
+   ],
+   [
+    "בת שירות ליחידת קידום מעמד האישה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4381"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4381"
+   ],
+   [
+    "נציג/ת HELPDESK באגף מערכות מידע",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4403"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4403"
+   ],
+   [
+    "עובד/ת אחזקה במערך אחזקת תשתיות",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4526"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4526"
+   ],
+   [
+    "מכרז לרכישת ואספקת רכבים חשמליים לעיריית חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4687"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4687"
+   ],
+   [
+    "מכרז לרכישה, אספקה ותחזוקה של קלנועית לצורכי פיקוח, ביטחון ואכיפה עירונית",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4688"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4688"
+   ],
+   [
+    "מכרז לאספקת כלי רכב למערך הפסולת עבור עיריית חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4676"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4676"
+   ],
+   [
+    "מכרז להשתלמות עובדים שנתית 2027",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4681"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4681"
+   ],
+   [
+    "מדריך/ת מוגנות במרחב הציבורי",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4684"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4684"
+   ],
+   [
+    "מדריך/ה חינוכי/ת טיפולי/ת בתכנית תה\"ל (תכנית העצמה לילדים ונוער בסיכון)",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4685"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4685"
+   ],
+   [
+    "מפקח/ת רישוי בנייה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4686"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4686"
+   ],
+   [
+    "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם חב' \"מוטורולה סולושנס ישראל בע\"מ\"",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4689"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4689"
+   ],
+   [
+    "קול קורא הודעה על כוונת עיריית חולון להתקשר עם חברת \"אגם בקרה ניטור ושליטה בע\"מ\"",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4690"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4690"
+   ],
+   [
+    "מנהל/ת תחום בקרה ותפעול במוסדות חינוך",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4678"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4678"
+   ],
+   [
+    "עובד/ת סוציאלי/ת לחוקי הגנה על אזרחים ותיקים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4680"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4680"
+   ],
+   [
+    "מנהל/ת מחלקת משי\"ק – משפחה וילד בקהילה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4682"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4682"
+   ],
+   [
+    "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם עמותת דגן כספק יחיד להפעלת תוכנית",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4683"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4683"
+   ],
+   [
+    "מכרז לאספקת שירותי מסרונים, סקרים, דפי נחיתה, הודעות קוליות, המרה אוטומטית של מס",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4655"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4655"
+   ],
+   [
+    "פסיכולוג/ית מומחה/ית לתחום חרמות, מוגנות ומניעת מצבי סיכון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4674"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4674"
+   ],
+   [
+    "רכז/ת מוגנות ברשת",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4675"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4675"
+   ],
+   [
+    "עו\"ס לצעירים ולצעירות במצוקה - ללא מכרז",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4677"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4677"
+   ],
+   [
+    "קול קורא הודעה על כוונת עיריית חולון להתקשר עם חב' See-T טכנולוגיות העתיד בע\"מ כ",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4679"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4679"
+   ],
+   [
+    "מכרז לאספקת מוצרי מזון, משקאות וכיבוד קל לעיריית חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4653"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4653"
+   ],
+   [
+    "מפקחים/ות עירוניים/ות לשיטור המקומי",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4662"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4662"
+   ],
+   [
+    "לבורנט/ית לביה\"ס העל-יסודי השש-שנתי הצומח יוני נתניהו",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4663"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4663"
+   ],
+   [
+    "סייר/ת רכוב/ה בשיטור המקומי",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4664"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4664"
+   ],
+   [
+    "מוקדן/ית מבצעי/ת",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4665"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4665"
+   ],
+   [
+    "מפקחים/ות עירוניים/ות לאכיפת חוקי העזר",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4666"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4666"
+   ],
+   [
+    "רכז/ת פניות והסדרי תנועה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4668"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4668"
+   ],
+   [
+    "מנהל/ת מחלקת היטלי פיתוח במינהל גזברות",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4669"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4669"
+   ],
+   [
+    "מנהל/ת מחלקת תכנון תנועה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4670"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4670"
+   ],
+   [
+    "מפקח/ת תיאום הנדסי",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4671"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4671"
+   ],
+   [
+    "פסיכולוג/ית חינוכי/ת מתמחה לשפ\"ח",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4672"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4672"
+   ],
+   [
+    "פסיכולוג/ית שיקומי/ת מומחה/ית לשפ\"ח",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4673"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4673"
+   ],
+   [
+    "מתכנן/ת סביבתי/ת במערך איכות הסביבה וקיימות",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4661"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4661"
+   ],
+   [
+    "קול קורא להצטרפות למאגר בתי עסק מקומיים בבעלות משרתי ומשרתות מילואים ו/או בני וב",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4647"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4647"
+   ],
+   [
+    "מפקח/ת בכיר/ה (חוקר/ת) לתכנון ולבנייה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4660"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4660"
+   ],
+   [
+    "מחסנאי/ת ונהג/ת חלוקה למחסני העירייה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4659"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4659"
+   ],
+   [
+    "מכרז למתן שירותי פרסום, הצבת מודעות ומסירת הודעות אישיות במסגרת חוק התכנון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4550"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4550"
+   ],
+   [
+    "קול קורא-הודעה על כוונת עיריית חולון להתקשר עם חברת דואר ישראל בע\"מ ח.פ. 5134671",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4654"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4654"
+   ],
+   [
+    "נציג/ת שירות למוקד העירוני",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4657"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4657"
+   ],
+   [
+    "מ\"מ מנהל/ת מערך תכנון כוללני- החלפה לחל\"ד",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4656"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4656"
+   ],
+   [
+    "קול קורא לקבלת היתר להפעלת מערך קורקינטים חשמליים בחולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1039"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1039"
+   ],
+   [
+    "קול קורא - פעילות חינמית עבור צעירים תושבי חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1090"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1090"
+   ],
+   [
+    "קול קורא לשיתוף פעולה בין קופות החולים ובין מרכזי הצעירים בעיר חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1102"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1102"
+   ],
+   [
+    "קול קורא לקיום קורסים מקצועיים לצעירים תושבי חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1162"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1162"
+   ],
+   [
+    "קול קורא לקיום פעילות על ידי נשים תושבות העיר חולון במרכז לקידום מעמד האישה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1200"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1200"
+   ],
+   [
+    "קול קורא להצטרפות אומני במה לפורום אומנים תושבי העיר",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1222"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1222"
+   ],
+   [
+    "קול קורא להקמת תוכנית מלגות משותפת לעיריית חולון ולמוסדות אקדמאיים עבור תלמידי ת",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1345"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=1345"
+   ],
+   [
+    "יו\"ר/ מ\"מ יו\"ר/ חבר/ מ\"מ חבר ועדת ערר ארנונה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2790"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2790"
+   ],
+   [
+    "יו\"ר/ מ\"מ יו\"ר/ חבר/ מ\"מ חבר ועדת ערר ארנונה",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2791"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=2791"
+   ],
+   [
+    "קול קורא לקבלת היתר להצבת כלים זעירים שיתופיים להשכרה במרחב הציבורי בחולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3183"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3183"
+   ],
+   [
+    "קול קורא למעסיקים המעוניינים לקחת חלק ביריד תעסוקה למציאת עבודה בחודשי הקיץ לנוע",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3248"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3248"
+   ],
+   [
+    "קול קורא-לקבלת הצעות למתן חסויות לאירועים ופעילויות לנוער וצעירים בחולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3427"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3427"
+   ],
+   [
+    "הזמנה להגשת בקשה להיכלל במאגר יועצים למתן שירותי כמאות וביצוע בקרה על פרויקטים ב",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3655"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3655"
+   ],
+   [
+    "קול קורא לגיוס מתנדבים לסיירת האופנועים של עיריית חולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3863"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3863"
+   ],
+   [
+    "הזמנה להגשת בקשה להיכלל במאגר יועצים בתחום מתן שירותי ליווי וייעוץ בנושאי שכר ופ",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4097"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4097"
+   ],
+   [
+    "מורים למרכזי למידה ברחבי העיר בחולון",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4241"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4241"
+   ],
+   [
+    "קול קורא לשיתוף פעולה בין קופות החולים ועיריית חולון לקידום רווחה, בריאות הציבור",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4344"
+   ],
+   [
+    "לפרטים נוספים",
+    "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4344"
+   ],
+   [
+    "הצטרפות למאגר היועצים נפתח בחלון חדש",
+    "https://www.holon.muni.il/DynamicForms/Pages/Bids-Consultants.aspx"
+   ],
+   [
+    "תחומי ייעוץ דרושים ותנאי הצטרפות למאגר היועצים נפתח בחלון חדש",
+    "https://www.holon.muni.il/CityHall/Bids/Documents/%D7%AA%D7%97%D7%95%D7%9E%D7%99%20%D7%99%D7%99%D7%A2%D7%95%D7%A5%20%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D%20%D7%95%D7%AA%D7%A0%D7%90%D7%99%20%D7%94%D7%A6%D7%98%D7%A8%D7%A4%D7%95%D7%AA%20%D7%9C%D7%9E%D7%90%D7%92%D7%A8%20%D7%94%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D.pdf"
+   ],
+   [
+    "תצהיר בהתאם לחוק עסקאות גופים ציבוריים נפתח בחלון חדש",
+    "https://www.holon.muni.il/CityHall/Bids/Documents/%D7%AA%D7%A6%D7%94%D7%99%D7%A8%20%D7%91%D7%94%D7%AA%D7%90%D7%9D%20%D7%9C%D7%97%D7%95%D7%A7%20%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA%20%D7%92%D7%95%D7%A4%D7%99%D7%9D%20%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D.pdf"
+   ],
+   [
+    "שאלון לאיתור חשש לניגוד עניינים בהתאם לנוהל משרד הפנים נפתח בחלון חדש",
+    "https://www.holon.muni.il/CityHall/Bids/Documents/%D7%A9%D7%90%D7%9C%D7%95%D7%9F%20%D7%9C%D7%90%D7%99%D7%AA%D7%95%D7%A8%20%D7%97%D7%A9%D7%A9%20%D7%9C%D7%A0%D7%99%D7%92%D7%95%D7%93%20%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D%20%D7%91%D7%94%D7%AA%D7%90%D7%9D%20%D7%9C%D7%A0%D7%95%D7%94%D7%9C%20%D7%9E%D7%A9%D7%A8%D7%93%20%D7%94%D7%A4%D7%A0%D7%99%D7%9D.pdf"
+   ],
+   [
+    "הצטרפות לספר הספקים והקבלנים נפתח בחלון חדש",
+    "https://www.holon.muni.il/DynamicForms/Pages/Tenders-RegistrationToContractorsBook.aspx"
+   ],
+   [
+    "שאלון למועמד למשרה בעירייה נפתח בחלון חדש",
+    "https://payroll.malam.com/Salprd1Root/faces/candidates5810?_adf.ctrl-state=36pxlv1sc_3&_afrRedirect=392753766246408"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/Supplaiers.aspx"
+   ],
+   [
+    "ספר קבלנים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/contractors.aspx"
+   ],
+   [
+    "מכרזי מינהל מקרקעי ישראל נפתח בחלון חדש",
+    "http://land.gov.il/Pages/redirect.aspx"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx"
+   ],
+   [
+    "תוצאות מכרזי מקרקעין",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/ResultsLandBids.aspx"
+   ],
+   [
+    "המלצות ועדת מכרזים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/Recommendations.aspx"
+   ],
+   [
+    "ועדת מכרזים עפ\"י נוהל אישור חוזים משותפים ('ועדת השלושה')",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/committee3.aspx"
+   ],
+   [
+    "מאגר היועצים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/Supplaiers.aspx"
+   ],
+   [
+    "החלטות הוועדה לביצוע עבודה מקצועית הדורשת ידע ומומחיות מיוחדים או יחסי אמון מיוח",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/MesiratAvodotWinners.aspx"
+   ],
+   [
+    "היקף התקשרויות עם יועצים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/Financ-Budget.aspx"
+   ],
+   [
+    "ספר קבלנים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/contractors.aspx"
+   ],
+   [
+    "זוכים במכרזי רכש בינוי ושירותים",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/-TendersWinners.aspx"
+   ],
+   [
+    "הסכם פיתוח - פטור ממכרז (סעיף 198א)",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/sign-agreement.aspx"
+   ],
+   [
+    "פנו אלינו",
+    "https://www.holon.muni.il/CityHall/ContactUs/Pages/default.aspx"
+   ],
+   [
+    "זימון פגישה טלפונית נפתח בחלון חדש",
+    "https://myvisit.com/#!/home/signin/"
+   ],
+   [
+    "מוקד 106",
+    "https://www.holon.muni.il/CityHall/Lists/List6/CustomDispForm.aspx?ID=47"
+   ],
+   [
+    "הרשמה לקבלת הודעות נפתח בחלון חדש",
+    "https://www.holon.muni.il/DynamicForms/Pages/Arnona-IdkunPratim.aspx"
+   ],
+   [
+    "תשלומים",
+    "https://www.holon.muni.il/Residents/Pages/Payments.aspx"
+   ],
+   [
+    "לוח אירועים",
+    "https://www.holon.muni.il/Havingfun/Pages/default.aspx"
+   ],
+   [
+    "להרשמה - לִחצו כאן נפתח בחלון חדש",
+    "https://city4u.co.il/PortalServicesSite/usersManagement/266000/SignUpNewsletter"
+   ],
+   [
+    "טפסים נפתח בחלון חדש",
+    "https://www.holon.muni.il/CityHall/Pages/Forms.aspx"
+   ],
+   [
+    "תשלומי ארנונה נפתח בחלון חדש",
+    "https://www.citypay.co.il/htmls_Heb/tofes_tashlum.asp?SId=21&LAMASID=266000&glufanum=8112"
+   ],
+   [
+    "אישור לטאבו",
+    "https://www.holon.muni.il/Residents/TaxesWater/Pages/CertificateOfTaboo.aspx"
+   ],
+   [
+    "תשלום עבור אגרת שילוט נפתח בחלון חדש",
+    "https://www.citypay.co.il/htmls_Heb/tofes_tashlum.asp?SId=50&LAMASID=266000"
+   ],
+   [
+    "תשלום עבור חופש המידע נפתח בחלון חדש",
+    "https://paykal.holon.muni.il/product/free_info/"
+   ],
+   [
+    "דוחות חנייה - צפייה, תשלום והגשת ערעור",
+    "https://www.holon.muni.il/Residents/enforce/Pages/ParkingReports.aspx"
+   ],
+   [
+    "דו-גלגליים: אכיפה והחרמה",
+    "https://www.holon.muni.il/Residents/enforce/Pages/enforcement.aspx"
+   ],
+   [
+    "דו\"חות פיקוח (לא חנייה) - צפייה ותשלום",
+    "https://www.holon.muni.il/Residents/Pages/InspectionReports.aspx"
+   ],
+   [
+    "דו\"חות נת\"צים",
+    "https://www.holon.muni.il/Residents/enforce/Pages/PublicReports.aspx"
+   ],
+   [
+    "דוחות הפרה תעבורה מנהלי נפתח בחלון חדש",
+    "https://www.holon.muni.il/Residents/Pages/Tabura_minahaly.aspx"
+   ],
+   [
+    "תשלום אגרת חיסון כלבים נפתח בחלון חדש",
+    "https://www.citypay.co.il/htmls_Heb/tofes_tashlum.asp?SId=55&LAMASID=266000"
+   ],
+   [
+    "תשלומים נוספים",
+    "https://www.holon.muni.il/Residents/Pages/Payments.aspx"
+   ],
+   [
+    "הודעה בדבר הגשת בקשה לאישור הסדר פשרה נפתח בחלון חדש",
+    "https://www.holon.muni.il/DocLib3/%D7%A0%D7%95%D7%A1%D7%97%20%D7%A4%D7%A8%D7%A1%D7%95%D7%9D%20%D7%9C%D7%90%D7%AA%D7%A8%20%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99.pdf"
+   ],
+   [
+    "קישור לבקשה לתו חניה נפתח בחלון חדש",
+    "https://www.metropark.co.il/select-authority/"
+   ],
+   [
+    "שאלות ותשובות בנושא חניה בכחול לבן",
+    "https://www.holon.muni.il/Residents/Traffic/Pages/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%95%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA-%D7%91%D7%A0%D7%95%D7%A9%D7%90-%D7%97%D7%A0%D7%99%D7%94-%D7%91%D7%9B%D7%97%D7%95%D7%9C-%D7%9C%D7%91%D7%9F.aspx"
+   ],
+   [
+    "הטבות לתושבים",
+    "https://www.holon.muni.il/Residents/Pages/ResidentBenefits.aspx"
+   ],
+   [
+    "גני סיפור",
+    "https://www.holon.muni.il/Havingfun/TourismRecreation/Pages/ganSipur.aspx"
+   ],
+   [
+    "גלריות",
+    "https://www.holon.muni.il/Havingfun/CultureAndArt/Pages/Museums%26Galleries.aspx"
+   ],
+   [
+    "מדיטק נפתח בחלון חדש",
+    "https://www.mediatheque.org.il/"
+   ],
+   [
+    "מוזיאון הילדים נפתח בחלון חדש",
+    "https://www.childrensmuseum.org.il/pages/information/prices.aspx"
+   ],
+   [
+    "ימית ספארק המים נפתח בחלון חדש",
+    "https://www.yamitspark.co.il/"
+   ],
+   [
+    "תיאטרון חולון נפתח בחלון חדש",
+    "https://www.hth.co.il/%d7%94%d7%98%d7%91%d7%95%d7%aa_%d7%9c%d7%aa%d7%95%d7%a9%d7%91%d7%99_%d7%97%d7%95%d7%9c%d7%95%d7%9f/"
+   ],
+   [
+    "\"גם אני חולוני\": הטבות נפתח בחלון חדש",
+    "https://www.facebook.com/imholoni/"
+   ],
+   [
+    "שיתוף ציבור",
+    "https://www.holon.muni.il/Residents/PublicParticipation/Pages/PublicParticipation.aspx"
+   ],
+   [
+    "קבוצות הווטסאפ השכונתיות",
+    "https://www.holon.muni.il/CityHall/Pages/WhatsApp.aspx"
+   ],
+   [
+    "תוכנית אב לאזרחים ותיקים",
+    "https://www.holon.muni.il/Residents/CommunitySports/SeniorCitizens/Pages/ProgramforSeniorC.aspx"
+   ],
+   [
+    "עבודות לשיפור התנועה והתחבורה",
+    "https://www.holon.muni.il/Residents/Traffic/Pages/default.aspx"
+   ],
+   [
+    "התחדשות עירונית ברחוב סוקולוב",
+    "https://www.holon.muni.il/Residents/PublicParticipation/Pages/renewalSokolov.aspx"
+   ],
+   [
+    "התחדשות עירונית תל גיבורים",
+    "https://www.holon.muni.il/Residents/PublicParticipation/Pages/renewalTelGiboriim.aspx"
+   ],
+   [
+    "תכנון מתחם מבני ציבור נווה ארזים",
+    "https://www.holon.muni.il/Residents/PublicParticipation/Pages/NeveArazim.aspx"
+   ],
+   [
+    "פייסבוק העיר חולון נפתח בחלון חדש",
+    "https://www.facebook.com/holon.muni"
+   ],
+   [
+    "חירום וביטחון",
+    "https://www.holon.muni.il/Residents/Emergency/Pages/default.aspx"
+   ],
+   [
+    "פנו אלינו",
+    "https://www.holon.muni.il/CityHall/ContactUs/Pages/default.aspx"
+   ],
+   [
+    "זימון פגישה נפתח בחלון חדש",
+    "https://myvisit.com/#!/home/signin/"
+   ],
+   [
+    "חולון בקליק",
+    "https://www.holon.muni.il/CityHall/Pages/ClickService.aspx"
+   ],
+   [
+    "מוקד 106",
+    "https://www.holon.muni.il/CityHall/Lists/List6/CustomDispForm.aspx?ID=47"
+   ],
+   [
+    "יישומון (אפליקציה) נפתח בחלון חדש",
+    "https://play.google.com/store/apps/details?id=esbina.holon"
+   ],
+   [
+    "ממ\"ש",
+    "https://www.holon.muni.il/CityHall/Lists/List6/CustomDispForm.aspx?ID=89"
+   ],
+   [
+    "כתובות וטלפונים",
+    "https://www.holon.muni.il/CityHall/ContactUs/pages/contactunits.aspx"
+   ],
+   [
+    "פרוטוקולים",
+    "https://www.holon.muni.il/HolonCity/CityCouncil/Pages/Protokos.aspx"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.holon.muni.il/CityHall/Pages/AccessibilityDeclaration.aspx"
+   ],
+   [
+    "מפת אתר",
+    "https://www.holon.muni.il/CityHall/Pages/SiteMap.aspx"
+   ],
+   [
+    "מדיניות פרטיות ותנאי שימוש באתר נפתח בחלון חדש",
+    "https://www.holon.muni.il/DocLib3/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA%20%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA%20%D7%95%D7%AA%D7%A0%D7%90%D7%99%20%D7%A9%D7%99%D7%9E%D7%95%D7%A9%20%D7%91%D7%90%D7%AA%D7%A8%20%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA%20%D7%97%D7%95%D7%9C%D7%95%D7%9F.pdf"
+   ],
+   [
+    "חוק חופש המידע",
+    "https://www.holon.muni.il/CityHall/FreedomInfo/Pages/default.aspx"
+   ],
+   [
+    "מבקר העירייה",
+    "https://www.holon.muni.il/CityHall/Pages/DochMevakerIrya.aspx"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://www.holon.muni.il/CityHall/Pages/WorkPlan.aspx"
+   ],
+   [
+    "תקציב העירייה ודוחות כספיים",
+    "https://www.holon.muni.il/CityHall/Pages/Budget%26FinancialReports.aspx"
+   ],
+   [
+    "שידור ישיר ממועצת העיר נפתח בחלון חדש",
+    "https://www.youtube.com/live/a_8XBUVj_Ig"
+   ],
+   [
+    "מפת GIS נפתח בחלון חדש",
+    "https://v5.gis-net.co.il/v5/Holon"
+   ],
+   [
+    "גני סיפור נפתח בחלון חדש",
+    "https://www.holon.muni.il/HolonCity/Documents/mapatGaneiSipur.pdf"
+   ],
+   [
+    "מפת העיר נפתח בחלון חדש",
+    "https://www.holon.muni.il/HolonCity/Documents/%D7%9E%D7%A4%D7%AA%20%D7%94%D7%A2%D7%99%D7%A8-2024.pdf"
+   ],
+   [
+    "טפסיםנפתח בחלון חדש",
+    "https://www.holon.muni.il/CityHall/Pages/Forms.aspx"
+   ],
+   [
+    "תשלומי ארנונהנפתח בחלון חדש",
+    "https://www.citypay.co.il/htmls_Heb/tofes_tashlum.asp?SId=21&LAMASID=266000&glufanum=8112"
+   ],
+   [
+    "אישור לטאבו",
+    "https://www.holon.muni.il/Residents/TaxesWater/Pages/CertificateOfTaboo.aspx"
+   ],
+   [
+    "תשלום עבור אגרת שילוטנפתח בחלון חדש",
+    "https://www.citypay.co.il/htmls_Heb/tofes_tashlum.asp?SId=50&LAMASID=266000"
+   ],
+   [
+    "תשלום עבור חופש המידענפתח בחלון חדש",
+    "https://paykal.holon.muni.il/product/free_info/"
+   ],
+   [
+    "דוחות חנייה - צפייה, תשלום והגשת ערעור",
+    "https://www.holon.muni.il/Residents/enforce/Pages/ParkingReports.aspx"
+   ],
+   [
+    "דו-גלגליים: אכיפה והחרמה",
+    "https://www.holon.muni.il/Residents/enforce/Pages/enforcement.aspx"
+   ],
+   [
+    "דו\"חות פיקוח (לא חנייה) - צפייה ותשלום",
+    "https://www.holon.muni.il/Residents/Pages/InspectionReports.aspx"
+   ],
+   [
+    "דו\"חות נת\"צים",
+    "https://www.holon.muni.il/Residents/enforce/Pages/PublicReports.aspx"
+   ],
+   [
+    "דוחות הפרה תעבורה מנהלינפתח בחלון חדש",
+    "https://www.holon.muni.il/Residents/Pages/Tabura_minahaly.aspx"
+   ],
+   [
+    "תשלום אגרת חיסון כלביםנפתח בחלון חדש",
+    "https://www.citypay.co.il/htmls_Heb/tofes_tashlum.asp?SId=55&LAMASID=266000"
+   ],
+   [
+    "תשלומים נוספים",
+    "https://www.holon.muni.il/Residents/Pages/Payments.aspx"
+   ],
+   [
+    "הודעה בדבר הגשת בקשה לאישור הסדר פשרהנפתח בחלון חדש",
+    "https://www.holon.muni.il/DocLib3/%D7%A0%D7%95%D7%A1%D7%97%20%D7%A4%D7%A8%D7%A1%D7%95%D7%9D%20%D7%9C%D7%90%D7%AA%D7%A8%20%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99.pdf"
+   ],
+   [
+    "קישור לבקשה לתו חניהנפתח בחלון חדש",
+    "https://www.metropark.co.il/select-authority/"
+   ],
+   [
+    "שאלות ותשובות בנושא חניה בכחול לבן",
+    "https://www.holon.muni.il/Residents/Traffic/Pages/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%95%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA-%D7%91%D7%A0%D7%95%D7%A9%D7%90-%D7%97%D7%A0%D7%99%D7%94-%D7%91%D7%9B%D7%97%D7%95%D7%9C-%D7%9C%D7%91%D7%9F.aspx"
+   ],
+   [
+    "הטבות לתושבים",
+    "https://www.holon.muni.il/Residents/Pages/ResidentBenefits.aspx"
+   ],
+   [
+    "גני סיפור",
+    "https://www.holon.muni.il/Havingfun/TourismRecreation/Pages/ganSipur.aspx"
+   ],
+   [
+    "גלריות",
+    "https://www.holon.muni.il/Havingfun/CultureAndArt/Pages/Museums%26Galleries.aspx"
+   ],
+   [
+    "מדיטקנפתח בחלון חדש",
+    "https://www.mediatheque.org.il/"
+   ],
+   [
+    "מוזיאון הילדיםנפתח בחלון חדש",
+    "https://www.childrensmuseum.org.il/pages/information/prices.aspx"
+   ],
+   [
+    "ימית ספארק המיםנפתח בחלון חדש",
+    "https://www.yamitspark.co.il/"
+   ],
+   [
+    "תיאטרון חולוןנפתח בחלון חדש",
+    "https://www.hth.co.il/%d7%94%d7%98%d7%91%d7%95%d7%aa_%d7%9c%d7%aa%d7%95%d7%a9%d7%91%d7%99_%d7%97%d7%95%d7%9c%d7%95%d7%9f/"
+   ],
+   [
+    "\"גם אני חולוני\": הטבותנפתח בחלון חדש",
+    "https://www.facebook.com/imholoni/"
+   ],
+   [
+    "שיתוף ציבור",
+    "https://www.holon.muni.il/Residents/PublicParticipation/Pages/PublicParticipation.aspx"
+   ],
+   [
+    "קבוצות הווטסאפ השכונתיות",
+    "https://www.holon.muni.il/CityHall/Pages/WhatsApp.aspx"
+   ],
+   [
+    "תוכנית אב לאזרחים ותיקים",
+    "https://www.holon.muni.il/Residents/CommunitySports/SeniorCitizens/Pages/ProgramforSeniorC.aspx"
+   ],
+   [
+    "עבודות לשיפור התנועה והתחבורה",
+    "https://www.holon.muni.il/Residents/Traffic/Pages/default.aspx"
+   ],
+   [
+    "התחדשות עירונית ברחוב סוקולוב",
+    "https://www.holon.muni.il/Residents/PublicParticipation/Pages/renewalSokolov.aspx"
+   ],
+   [
+    "התחדשות עירונית תל גיבורים",
+    "https://www.holon.muni.il/Residents/PublicParticipation/Pages/renewalTelGiboriim.aspx"
+   ],
+   [
+    "תכנון מתחם מבני ציבור נווה ארזים",
+    "https://www.holon.muni.il/Residents/PublicParticipation/Pages/NeveArazim.aspx"
+   ],
+   [
+    "פייסבוק העיר חולוןנפתח בחלון חדש",
+    "https://www.facebook.com/holon.muni"
+   ],
+   [
+    "חירום וביטחון",
+    "https://www.holon.muni.il/Residents/Emergency/Pages/default.aspx"
+   ],
+   [
+    "פנו אלינו",
+    "https://www.holon.muni.il/CityHall/ContactUs/Pages/default.aspx"
+   ],
+   [
+    "זימון פגישהנפתח בחלון חדש",
+    "https://myvisit.com/#!/home/signin/"
+   ],
+   [
+    "חולון בקליק",
+    "https://www.holon.muni.il/CityHall/Pages/ClickService.aspx"
+   ],
+   [
+    "מוקד 106",
+    "https://www.holon.muni.il/CityHall/Lists/List6/CustomDispForm.aspx?ID=47"
+   ],
+   [
+    "יישומון (אפליקציה)נפתח בחלון חדש",
+    "https://play.google.com/store/apps/details?id=esbina.holon"
+   ],
+   [
+    "ממ\"ש",
+    "https://www.holon.muni.il/CityHall/Lists/List6/CustomDispForm.aspx?ID=89"
+   ],
+   [
+    "כתובות וטלפונים",
+    "https://www.holon.muni.il/CityHall/ContactUs/pages/contactunits.aspx"
+   ],
+   [
+    "פרוטוקולים",
+    "https://www.holon.muni.il/HolonCity/CityCouncil/Pages/Protokos.aspx"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.holon.muni.il/CityHall/Pages/AccessibilityDeclaration.aspx"
+   ],
+   [
+    "מפת אתר",
+    "https://www.holon.muni.il/CityHall/Pages/SiteMap.aspx"
+   ],
+   [
+    "מדיניות פרטיות ותנאי שימוש באתרנפתח בחלון חדש",
+    "https://www.holon.muni.il/DocLib3/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA%20%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA%20%D7%95%D7%AA%D7%A0%D7%90%D7%99%20%D7%A9%D7%99%D7%9E%D7%95%D7%A9%20%D7%91%D7%90%D7%AA%D7%A8%20%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA%20%D7%97%D7%95%D7%9C%D7%95%D7%9F.pdf"
+   ],
+   [
+    "חוק חופש המידע",
+    "https://www.holon.muni.il/CityHall/FreedomInfo/Pages/default.aspx"
+   ],
+   [
+    "מבקר העירייה",
+    "https://www.holon.muni.il/CityHall/Pages/DochMevakerIrya.aspx"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://www.holon.muni.il/CityHall/Pages/WorkPlan.aspx"
+   ],
+   [
+    "תקציב העירייה ודוחות כספיים",
+    "https://www.holon.muni.il/CityHall/Pages/Budget%26FinancialReports.aspx"
+   ],
+   [
+    "שידור ישיר ממועצת העירנפתח בחלון חדש",
+    "https://www.youtube.com/live/a_8XBUVj_Ig"
+   ],
+   [
+    "מפת GISנפתח בחלון חדש",
+    "https://v5.gis-net.co.il/v5/Holon"
+   ],
+   [
+    "גני סיפורנפתח בחלון חדש",
+    "https://www.holon.muni.il/HolonCity/Documents/mapatGaneiSipur.pdf"
+   ],
+   [
+    "מפת העירנפתח בחלון חדש",
+    "https://www.holon.muni.il/HolonCity/Documents/%D7%9E%D7%A4%D7%AA%20%D7%94%D7%A2%D7%99%D7%A8-2024.pdf"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://www.youtube.com/live/E09b8op7w6w"
+   ],
+   [
+    "",
+    "https://www.holon.muni.il/CityHall/Lists/List6/CustomDispForm.aspx?ID=47"
+   ],
+   [
+    "",
+    "https://www.holon.muni.il/Residents/Environment/Recycling/pages/pinuygezem.aspx"
+   ],
+   [
+    "",
+    "https://www.holon.muni.il/Residents/Traffic/Pages/default.aspx/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://www.facebook.com/holon.muni/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "http://www.youtube.com/user/HolonMunicipality"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://instagram.com/holon.muni?igshid=zb0iddlodcfs"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://t.me/holonmuni"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://www.holon.muni.il/DocLib3/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA%20%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA%20%D7%95%D7%AA%D7%A0%D7%90%D7%99%20%D7%A9%D7%99%D7%9E%D7%95%D7%A9%20%D7%91%D7%90%D7%AA%D7%A8%20%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA%20%D7%97%D7%95%D7%9C%D7%95%D7%9F.pdf"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://www.izkor.gov.il/"
+   ],
+   [
+    "",
+    "https://www.holon.muni.il/CityHall/Pages/AccessibilityDeclaration.aspx"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://www.onecity.co.il/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "http://www.tzur.com/"
+   ],
+   [
+    "חזור ללמעלה",
+    "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx#top"
    ]
   ],
   "frames": [
-   "https://www.holon.muni.il/Pages/default.aspx"
+   "https://www.holon.muni.il/CityHall/Bids/Pages/default.aspx"
   ],
-  "text": "הפעל נגישות לקוראי מסך\nנגישות\nדלג לתוכן מרכזי\n \nnavigation\nהעירייה\nאתר הנדסה\nדרושים ומכרזים\nחירום וביטחון\nחולון שלי\nנפתח בחלון חדש\nחולון בקליק\nEnglish\nחיפוש\nmain\n להתאהב בעיר חולון\nחולון לתושבים\nחולון לתושבים\nחולון למבלים\nחולון למבלים\nחולון לעסקים\nחולון לעסקים\nהעיר חולון\nהעיר חולון\n המרחב שלי  חולון בקליק\n\n\n\n\nעדכו​​נים חמים​\n\n\n\nלעדכון הבא\n\t\nפתח תפריט שיתוף\nסיכום כנס נאות רחל.pdf\nפתח תפריט שיתוף\nעדכון\nפתח תפריט שיתוף\nעדכון- קבלת קהל במשרדי העירייה\nפתח תפריט שיתוף\nאירועי חנוכה בחולון\nפתח תפריט שיתוף\nאוהבים את הכלבים - ושומרים על הבריאות\nפתח תפריט שיתוף\nהנפקת תו חניה\nנפתח בחלון חדש\nפתח תפריט שיתוף\nבואו להאיר את הבניין יחד! 🕎\nפתח תפריט שיתוף\nמאירים את השכונות, מאירים את העיר✨\nפתח תפריט שיתוף\n📣 הזדמנות עסקית בלה-פארק חולון!\nפתח תפריט שיתוף\nפסטיבל חנוכה לנוער חולון! 🔥\nפתח תפריט שיתוף\nפעילויות למגויסים ומגויסות\nפתח תפריט שיתוף\nכנס ״פורשים כנפיים״ – ערב של מידע, הרצאה ומופע בידור\nפתח תפריט שיתוף\nעדכוני תנועה בחולון\nפתח תפריט שיתוף\nהזמנה לפתיחת תערוכה- לוחמים למען לוחמים\nפתח תפריט שיתוף\nשינוי זמני בהסדרי התנועה\n\t\nלעדכון הקודם\nלכל העדכונים החמים\nפנו אלינו\nזימון פגישה טלפונית\nנפתח בחלון חדש\nמוקד 106\nהרשמה לקבלת הודעות\nנפתח בחלון חדש\nתשלומים\nלוח אירועים\nלעדכונים נוספים - הירשמו לניוזלטר\n\nלהרשמה - לִחצו כאן\nנפתח בחלון חדש\n \n\nתשלומים וטפסים\nטפסים\nנפתח בחלון חדש\nתשלומי ארנונה\nנפתח בחלון חדש\nאישור לטאבו\nתשלום עבור אגרת שילוט\nנפתח בחלון חדש\nתשלום עבור חופש המידע\nנפתח בחלון חדש\nדוחות חנייה - צפייה, תשלום והגשת ערעור\nדו-גלגליים: אכיפה והחרמה\nדו\"חות פיקוח (לא חנייה) - צפייה ותשלום\nדו\"חות נת\"צים\nדוחות הפרה תעבורה מנהלי\nנפתח בחלון חדש\nתשלום אגרת חיסון כלבים\nנפתח בחלון חדש\nתשלומים נוספים\nהודעה בדבר הגשת בקשה לאישור הסדר פשרה\nנפתח בחלון חדש\nקישור לבקשה לתו חניה\nנפתח בחלון חדש\nשאלות ותשובות בנושא חניה בכחול לבן\nהטבות לתושבים\nגני סיפור\nגלריות\nמדיטק\nנפתח בחלון חדש\nמוזיאון הילדים\nנפתח בחלון חדש\nימית ספארק המים\nנפתח בחלון חדש\nתיאטרון חולון\nנפתח בחלון חדש\n\"גם אני חולוני\": הטבות\nנפתח בחלון חדש\nשיתוף ציבור\nקבוצות הווטסאפ השכונתיות\nתוכנית אב לאזרחים ותיקים\nעבודות לשיפור התנועה והתחבורה\nהתחדשות עירונית ברחוב סוקולוב\nהתחדשות עירונית תל גיבורים\nתכנון מתחם מבני ציבור נווה ארזים\nפייסבוק העיר חולון\nנפתח בחלון חדש\nחירום וביטחון\nשקיפות ושירות\nפנו אלינו\nזימון פגישה\nנפתח בחלון חדש\nחולון בקליק\nמוקד 106\nיישומון (אפליקציה)\nנפתח בחלון חדש\nממ\"ש\nכתובות וטלפונים\nפרוטוקולים\nהצהרת נגישות\nמפת אתר\nמדיניות פרטיות ותנאי שימוש באתר\nנפתח בחלון חדש\nחוק חופש המידע\nמבקר העירייה\nתוכניות עבודה\nתקציב העירייה ודוחות כספיים\nשידור ישיר ממועצת העיר\nנפתח בחלון חדש\nמפות העיר\nמפת GIS\nנפתח בחלון חדש\nגני סיפור\nנפתח בחלון חדש\nמפת העיר\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\n​​ עיריית חולון, ויצמן 58, 5837309, טל': 03-5027222, פקס: 03-6511851​\nנבנה ע\"י \nנפתח בחלון חדש\n\n\nנפתח בחלון חדש",
-  "seconds": 27.5
- },
- {
-  "url": "https://www.holon.muni.il/Business/Tenders/Pages/default.aspx",
-  "status": 404,
-  "final": "https://www.holon.muni.il/Pages/PageNotFoundError.aspx?requestUrl=https://www.holon.muni.il/Business/Tenders/Pages/default.aspx",
-  "title": "",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
-  "links": [],
-  "frames": [
-   "https://www.holon.muni.il/Pages/PageNotFoundError.aspx?requestUrl=https://www.holon.muni.il/Business/Tenders/Pages/default.aspx"
-  ],
-  "text": "404 NOT FOUND",
-  "seconds": 3.7
- },
- {
-  "url": "https://www.holon.muni.il/tenders",
-  "status": 404,
-  "final": "https://www.holon.muni.il/Pages/PageNotFoundError.aspx?requestUrl=https://www.holon.muni.il/tenders",
-  "title": "",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
-  "links": [],
-  "frames": [
-   "https://www.holon.muni.il/Pages/PageNotFoundError.aspx?requestUrl=https://www.holon.muni.il/tenders"
-  ],
-  "text": "404 NOT FOUND",
-  "seconds": 2.9
+  "text": "הפעל נגישות לקוראי מסך\nנגישות\nדלג לתוכן מרכזי\n \nnavigation\nהעירייה\nאתר הנדסה\nדרושים ומכרזים\nחירום וביטחון\nחולון שלי\nנפתח בחלון חדש\nחולון בקליק\nEnglish\nתפריט, לחץ לדילוג על אזור זה\nnavigation\nחולון לתושבים\nחולון למבלים\nחולון לעסקים\nהעיר חולון\nskipskipArea0\nחיפוש\nmain\n \nדף הבית\nהעירייה\nדרושים ומכרזים\nדרושים ומכרזים\n​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​כחלק ממדיניות הנגשת המידע לציבור מפורסמים באתר העירייה המכרזים המתקיימים בימים אלה ורשימת התפקידים הדרושים בעירייה.\n\nבלחיצה על כל אחד מהפריטים תוכלו לקבל מידע רלבנטי אודות המכרזים והתפקידים, מועדי ההגשה ואופן הפנייה, המסמכים הנדרשים לצירוף, אנשי הקשר ועוד.\n\nלנוחותכם סנן לבחירת סוג המכרז. לחצו על החץ בשדה 'קטגוריות' ובחרו את סוג המכרזים שאתם מעוניינים לראות. כמו כן ניתן לבצע חיפוש חופשי.\n\nבהצלחה!​\n\n\nקטגוריות\nכולם\nמכרזי משאבי אנוש\nמכרזי רכש בינוי ושירותים\nקולות קוראים\nחיפוש חופשי\nקטגוריה\tשם מכרז/משרה\tמספר מכרז\tתאריך אחרון להגשה\t\nקישור לפרטים נוספים\n\nמכרזי משאבי אנוש\tעובד/ת גינון באגף גנים ונוף\t\t\n31/12/2099 | 00:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tבת שירות ליחידת קידום מעמד האישה\t485/2026\t\n31/12/2099 | 00:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tנציג/ת HELPDESK באגף מערכות מידע\t505/2026\t\n31/12/2099 | 00:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tעובד/ת אחזקה במערך אחזקת תשתיות\t609/2026\t\n31/12/2099 | 00:00\n\tלפרטים נוספים\nמכרזי רכש בינוי ושירותים\tמכרז לרכישת ואספקת רכבים חשמליים לעיריית חולון\t53/2026\t\n24/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי רכש בינוי ושירותים\tמכרז לרכישה, אספקה ותחזוקה של קלנועית לצורכי פיקוח, ביטחון ואכיפה עירונית\t54/2026\t\n24/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי רכש בינוי ושירותים\tמכרז לאספקת כלי רכב למערך הפסולת עבור עיריית חולון\t51/2026\t\n21/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי רכש בינוי ושירותים\tמכרז להשתלמות עובדים שנתית 2027\t52/2026\t\n21/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמדריך/ת מוגנות במרחב הציבורי\t753/2026\t\n17/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמדריך/ה חינוכי/ת טיפולי/ת בתכנית תה\"ל (תכנית העצמה לילדים ונוער בסיכון)\t754/2026\t\n17/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמפקח/ת רישוי בנייה\t756/2026\t\n17/12/2026 | 12:00\n\tלפרטים נוספים\nקולות קוראים\tקול קורא-הודעה על כוונת עיריית חולון להתקשר עם חב' \"מוטורולה סולושנס ישראל בע\"מ\" כספק יחיד לביצוע תחזוקה ופיתוחים למערכות שבאחריותם\tקול קורא 48/2026\t\n17/12/2026 | 12:00\n\tלפרטים נוספים\nקולות קוראים\tקול קורא הודעה על כוונת עיריית חולון להתקשר עם חברת \"אגם בקרה ניטור ושליטה בע\"מ\" כספק יחיד לביצוע תחזוקה ופיתוחים למערכות שבאחריותם\tקול קורא 47/2026\t\n17/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמנהל/ת תחום בקרה ותפעול במוסדות חינוך\t749/2026\t\n16/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tעובד/ת סוציאלי/ת לחוקי הגנה על אזרחים ותיקים\t750/2026\t\n16/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמנהל/ת מחלקת משי\"ק – משפחה וילד בקהילה\t751/2026\t\n16/12/2026 | 12:00\n\tלפרטים נוספים\nקולות קוראים\tקול קורא-הודעה על כוונת עיריית חולון להתקשר עם עמותת דגן כספק יחיד להפעלת תוכנית בטחון ומודיעין\tקול קורא 44/2026\t\n16/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי רכש בינוי ושירותים\tמכרז לאספקת שירותי מסרונים, סקרים, דפי נחיתה, הודעות קוליות, המרה אוטומטית של מסרונים להודעה קולית בטלפונים כשרים, וואטסאפ, טופס הרשמה ודיוור אלקטרוני\t50/2026\t\n15/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tפסיכולוג/ית מומחה/ית לתחום חרמות, מוגנות ומניעת מצבי סיכון\t745/2026\t\n15/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tרכז/ת מוגנות ברשת\t746/2026\t\n15/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tעו\"ס לצעירים ולצעירות במצוקה - ללא מכרז\t748/2026\t\n15/12/2026 | 12:00\n\tלפרטים נוספים\nקולות קוראים\tקול קורא הודעה על כוונת עיריית חולון להתקשר עם חב' See-T טכנולוגיות העתיד בע\"מ כספק יחיד לאספקת מערכת טכנולוגית למתן שירותי השבחת נכסים\t43/2026\t\n15/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי רכש בינוי ושירותים\tמכרז לאספקת מוצרי מזון, משקאות וכיבוד קל לעיריית חולון\t49/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמפקחים/ות עירוניים/ות לשיטור המקומי\t374/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tלבורנט/ית לביה\"ס העל-יסודי השש-שנתי הצומח יוני נתניהו\t732/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tסייר/ת רכוב/ה בשיטור המקומי\t735/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמוקדן/ית מבצעי/ת\t736/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמפקחים/ות עירוניים/ות לאכיפת חוקי העזר\t737/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tרכז/ת פניות והסדרי תנועה\t739/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמנהל/ת מחלקת היטלי פיתוח במינהל גזברות\t740/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמנהל/ת מחלקת תכנון תנועה\t741/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמפקח/ת תיאום הנדסי\t742/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tפסיכולוג/ית חינוכי/ת מתמחה לשפ\"ח\t743/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tפסיכולוג/ית שיקומי/ת מומחה/ית לשפ\"ח\t744/2026\t\n14/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמתכנן/ת סביבתי/ת במערך איכות הסביבה וקיימות\t733/2026\t\n13/12/2026 | 12:00\n\tלפרטים נוספים\nקולות קוראים\tקול קורא להצטרפות למאגר בתי עסק מקומיים בבעלות משרתי ומשרתות מילואים ו/או בני ובנות זוגם או בבעלות בני ובנות זוג של אנשי ונשות קבע\tקול קורא 42/2026\t\n12/12/2026 | 18:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמפקח/ת בכיר/ה (חוקר/ת) לתכנון ולבנייה\t731/2026\t\n10/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמחסנאי/ת ונהג/ת חלוקה למחסני העירייה\t729/2026\t\n09/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי רכש בינוי ושירותים\tמכרז למתן שירותי פרסום, הצבת מודעות ומסירת הודעות אישיות במסגרת חוק התכנון\t47/2026\t\n08/12/2026 | 12:00\n\tלפרטים נוספים\nקולות קוראים\tקול קורא-הודעה על כוונת עיריית חולון להתקשר עם חברת דואר ישראל בע\"מ ח.פ. 513467191 כספק יחיד למשלוח דברי דואר רשום דרך מרכז הפצה ומתן אישורי דואר רשום\tקול קורא 41/2026\t\n08/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tנציג/ת שירות למוקד העירוני\t727/2026\t\n08/12/2026 | 12:00\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמ\"מ מנהל/ת מערך תכנון כוללני- החלפה לחל\"ד\t721/2026\t\n07/12/2026 | 12:00\n\tלפרטים נוספים\nקולות קוראים\tקול קורא לקבלת היתר להפעלת מערך קורקינטים חשמליים בחולון\tקול קורא 21/2021\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא - פעילות חינמית עבור צעירים תושבי חולון\t\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא לשיתוף פעולה בין קופות החולים ובין מרכזי הצעירים בעיר חולון\tקול קורא 25/2021\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא לקיום קורסים מקצועיים לצעירים תושבי חולון\tקול קורא 1/2022\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא לקיום פעילות על ידי נשים תושבות העיר חולון במרכז לקידום מעמד האישה\tקול קורא 6/2022\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא להצטרפות אומני במה לפורום אומנים תושבי העיר\tקול קורא 7/2022\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא להקמת תוכנית מלגות משותפת לעיריית חולון ולמוסדות אקדמאיים עבור תלמידי תיכון תושבי העיר אשר לומדים לתואר ראשון\tקול קורא 16/2022\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tיו\"ר/ מ\"מ יו\"ר/ חבר/ מ\"מ חבר ועדת ערר ארנונה\t\t\n// | :\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tיו\"ר/ מ\"מ יו\"ר/ חבר/ מ\"מ חבר ועדת ערר ארנונה\t\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא לקבלת היתר להצבת כלים זעירים שיתופיים להשכרה במרחב הציבורי בחולון\tקול קורא 8/2025\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא למעסיקים המעוניינים לקחת חלק ביריד תעסוקה למציאת עבודה בחודשי הקיץ לנוער מעל גיל 14 בעיר חולון\tקול קורא 13/2025\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא-לקבלת הצעות למתן חסויות לאירועים ופעילויות לנוער וצעירים בחולון\tקול קורא 25/2025\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tהזמנה להגשת בקשה להיכלל במאגר יועצים למתן שירותי כמאות וביצוע בקרה על פרויקטים בתחום התשתיות והבניה\t\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא לגיוס מתנדבים לסיירת האופנועים של עיריית חולון\tקול קורא 4/2026\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tהזמנה להגשת בקשה להיכלל במאגר יועצים בתחום מתן שירותי ליווי וייעוץ בנושאי שכר ופנסיה – עיריית חולון\t\t\n// | :\n\tלפרטים נוספים\nמכרזי משאבי אנוש\tמורים למרכזי למידה ברחבי העיר בחולון\tמשרה מס' 1327\t\n// | :\n\tלפרטים נוספים\nקולות קוראים\tקול קורא לשיתוף פעולה בין קופות החולים ועיריית חולון לקידום רווחה, בריאות הציבור ואיכות החיים בעיר\t27/2026\t\n// | :\n\tלפרטים נוספים\n \n\n \nטפסים ומסמכים\nהצטרפות למאגר היועצים\nנפתח בחלון חדש\nתחומי ייעוץ דרושים ותנאי הצטרפות למאגר היועצים\nנפתח בחלון חדש\nתצהיר בהתאם לחוק עסקאות גופים ציבוריים\nנפתח בחלון חדש\nשאלון לאיתור חשש לניגוד עניינים בהתאם לנוהל משרד הפנים\nנפתח בחלון חדש\nהצטרפות לספר הספקים והקבלנים\nנפתח בחלון חדש\nשאלון למועמד למשרה בעירייה\nנפתח בחלון חדש\n​ ​\n \n​\nקישורים נוספים\n\t\nמאגר יועצים\nספר קבלנים\nמכרזי מינהל מקרקעי ישראל\nנפתח בחלון חדש\n\t\nתפריט, לחץ לדילוג על אזור זה\nדרושים ומכרזים\nתוצאות מכרזי מקרקעין\n \nהמלצות ועדת מכרזים\n \nועדת מכרזים עפ\"י נוהל אישור חוזים משותפים ('ועדת השלושה')\n \nמאגר היועצים\n \nפתח תפריט החלטות הוועדה לביצוע עבודה מקצועית הדורשת ידע ומומחיות מיוחדים או יחסי אמון מיוחדים בפטור ממכרז\nהחלטות הוועדה לביצוע עבודה מקצועית הדורשת ידע ומומחיות מיוחדים או יחסי אמון מיוחדים בפטור ממכרז\n \nספר קבלנים\n \nזוכים במכרזי רכש בינוי ושירותים\n \nהסכם פיתוח - פטור ממכרז (סעיף 198א)\n \nskipskipArea1\nפנו אלינו\nזימון פגישה טלפונית\nנפתח בחלון חדש\nמוקד 106\nהרשמה לקבלת הודעות\nנפתח בחלון חדש\nתשלומים\nלוח אירועים\nלעדכונים נוספים - הירשמו לניוזלטר\n\nלהרשמה - לִחצו כאן\nנפתח בחלון חדש\n \n\nתשלומים וטפסים\nטפסים\nנפתח בחלון חדש\nתשלומי ארנונה\nנפתח בחלון חדש\nאישור לטאבו\nתשלום עבור אגרת שילוט\nנפתח בחלון חדש\nתשלום עבור חופש המידע\nנפתח בחלון חדש\nדוחות חנייה - צפייה, תשלום והגשת ערעור\nדו-גלגליים: אכיפה והחרמה\nדו\"חות פיקוח (לא חנייה) - צפייה ותשלום\nדו\"חות נת\"צים\nדוחות הפרה תעבורה מנהלי\nנפתח בחלון חדש\nתשלום אגרת חיסון כלבים\nנפתח בחלון חדש\nתשלומים נוספים\nהודעה בדבר הגשת בקשה לאישור הסדר פשרה\nנפתח בחלון חדש\nקישור לבקשה לתו חניה\nנפתח בחלון חדש\nשאלות ותשובות בנושא חניה בכחול לבן\nהטבות לתושבים\nגני סיפור\nגלריות\nמדיטק\nנפתח בחלון חדש\nמוזיאון הילדים\nנפתח בחלון חדש\nימית ספארק המים\nנפתח בחלון חדש\nתיאטרון חולון\nנפתח בחלון חדש\n\"גם אני חולוני\": הטבות\nנפתח בחלון חדש\nשיתוף ציבור\nקבוצות הווטסאפ השכונתיות\nתוכנית אב לאזרחים ותיקים\nעבודות לשיפור התנועה והתחבורה\nהתחדשות עירונית ברחוב סוקולוב\nהתחדשות עירונית תל גיבורים\nתכנון מתחם מבני ציבור נווה ארזים\nפייסבוק העיר חולון\nנפתח בחלון חדש\nחירום וביטחון\nשקיפות ושירות\nפנו אלינו\nזימון פגישה\nנפתח בחלון חדש\nחולון בקליק\nמוקד 106\nיישומון (אפליקציה)\nנפתח בחלון חדש\nממ\"ש\nכתובות וטלפונים\nפרוטוקולים\nהצהרת נגישות\nמפת אתר\nמדיניות פרטיות ותנאי שימוש באתר\nנפתח בחלון חדש\nחוק חופש המידע\nמבקר העירייה\nתוכניות עבודה\nתקציב העירייה ודוחות כספיים\nשידור ישיר ממועצת העיר\nנפתח בחלון חדש\nמפות העיר\nמפת GIS\nנפתח בחלון חדש\nגני סיפור\nנפתח בחלון חדש\nמפת העיר\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\n​​ עיריית חולון, ויצמן 58, 5837309, טל': 03-5027222, פקס: 03-6511851​\nנבנה ע\"י \nנפתח בחלון חדש\n\n\nנפתח בחלון חדש",
+  "seconds": 4.9
  }
 ]
