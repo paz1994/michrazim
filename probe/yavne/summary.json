@@ -4,9 +4,80 @@
  "tried": [
   {
    "url": "https://www.yavne.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.yavne.muni.il/",
+   "title": "עיריית יבנה",
+   "text_len": 4183,
+   "html_len": 216274,
+   "date_count": 19,
+   "michraz_count": 3
+  },
+  {
+   "n": 1,
+   "url": "https://www.yavne.muni.il/bids/",
+   "title": "מכרזים | עיריית יבנה",
+   "text_len": 1956,
+   "html_len": 197581,
+   "date_count": 5,
+   "michraz_count": 17,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.yavne.muni.il/bids/",
+   "title": "מכרזים | עיריית יבנה",
+   "text_len": 1956,
+   "html_len": 197581,
+   "date_count": 5,
+   "michraz_count": 17,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.yavne.muni.il/%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/",
+   "title": "קריירה ומכרזים | עיריית יבנה",
+   "text_len": 1416,
+   "html_len": 186030,
+   "date_count": 0,
+   "michraz_count": 7,
+   "from_link": "קריירה ומכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.yavne.muni.il/bids/"
+  },
+  {
+   "text": "מכרזים",
+   "href": "https://www.yavne.muni.il/412/"
+  },
+  {
+   "text": "קריירה ומכרזים",
+   "href": "https://www.yavne.muni.il/%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+  },
+  {
+   "text": "מזכירות מועצת העיר ומכרזים",
+   "href": "https://www.yavne.muni.il/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%95%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+  },
+  {
+   "text": "רכש",
+   "href": "https://www.yavne.muni.il/%D7%A8%D7%9B%D7%A9-%D7%99%D7%91%D7%A0%D7%94/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרז 40/2026- ניהול תיקי השקעות עודפי מזומנים- הארכה",
+   "href": "https://www.yavne.muni.il/bids/?id=177"
+  },
+  {
+   "text": "הזמנה להגשת בקשה להיכלל במאגר יועצים בתחום ייעוץ משפטי-טיפול במכרז BOT",
+   "href": "https://www.yavne.muni.il/bids/?id=19"
+  }
+ ]
 }
