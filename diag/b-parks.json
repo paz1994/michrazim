@@ -1,0 +1,7 @@
+[
+ {
+  "url": "https://www.parks.org.il/tenders/",
+  "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.parks.org.il/tenders/\", waiting until \"domcontentloaded\"\n",
+  "seconds": 45.0
+ }
+]
