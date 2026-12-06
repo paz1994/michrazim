@@ -1,83 +1,59 @@
 [
  {
-  "url": "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/",
+  "url": "https://www.tel-mond.muni.il/bids/",
   "status": 200,
-  "final": "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/",
-  "title": "מכרזים פומביים | מועצה מקומית תל מונד",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
+  "final": "https://www.tel-mond.muni.il/bids/",
+  "title": "דרושים ומכרזים | מועצה מקומית תל מונד",
+  "raw_rows": 4,
+  "raw_sample": [
+   {
+    "title": "מכרז סימון כבישים 4-2026",
+    "href": "https://www.tel-mond.muni.il/bids/?id=397",
+    "text": "שם המכרז: מכרז סימון כבישים 4-2026 סוג המכרז: פומבי תאריך פתיחת המכרז: 01/12/2026 תאריך סגירת המכרז: 15/12/2026",
+    "deadline_hint": "15/12/2026",
+    "number": "",
+    "kind": "table"
+   },
+   {
+    "title": "ועדת התקשרויות 2019",
+    "href": "https://www.tel-mond.muni.il/bids/?id=18",
+    "text": "שם המכרז: ועדת התקשרויות 2019 סוג המכרז: תאריך פתיחת המכרז: תאריך סגירת המכרז:",
+    "deadline_hint": "",
+    "number": "",
+    "kind": "table"
+   },
+   {
+    "title": "וועדת התקשרויות 2020",
+    "href": "https://www.tel-mond.muni.il/bids/?id=19",
+    "text": "שם המכרז: וועדת התקשרויות 2020 סוג המכרז: תאריך פתיחת המכרז: תאריך סגירת המכרז:",
+    "deadline_hint": "",
+    "number": "",
+    "kind": "table"
+   },
+   {
+    "title": "וועדת התקשרויות 2021",
+    "href": "https://www.tel-mond.muni.il/bids/?id=20",
+    "text": "שם המכרז: וועדת התקשרויות 2021 סוג המכרז: תאריך פתיחת המכרז: תאריך סגירת המכרז:",
+    "deadline_hint": "",
+    "number": "",
+    "kind": "table"
+   }
+  ],
+  "items": [
+   {
+    "title": "מכרז סימון כבישים 4-2026",
+    "number": "",
+    "url": "https://www.tel-mond.muni.il/bids/?id=397",
+    "deadline": "2026-12-15",
+    "deadline_time": ""
+   }
+  ],
+  "n_items": 1,
   "links": [
    [
     "דלג לתוכן העמוד",
-    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/#content"
+    "https://www.tel-mond.muni.il/bids/#content"
    ],
-   [
-    "פרטי התקשרות וטלפונים",
-    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%AA-%D7%95%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D/"
-   ],
-   [
-    "פרטי התקשרות וטלפונים",
-    "https://www.tel-mond.muni.il/%D7%90%D7%92%D7%A4%D7%99-%D7%95%D7%9E%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
-   ],
-   [
-    "אגף רכש תאום ובקרה",
-    "https://www.tel-mond.muni.il/%D7%A8%D7%9B%D7%A9-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%97%D7%95%D7%96%D7%99%D7%9D/"
-   ],
-   [
-    "מכרזים והתקשרויות",
-    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
-   ],
-   [
-    "מכרזים פומביים",
-    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
-   ],
-   [
-    "שמות חברי ועדת מכרזים",
-    "https://www.tel-mond.muni.il/%D7%A9%D7%9E%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
-   ],
-   [
-    "פרסומי מכרזים",
-    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
-   ],
-   [
-    "התקשרויות בפטור ממכרז",
-    "https://tel-mond.muni.il/bids/#bids_4"
-   ],
-   [
-    "מכרזי כח אדם",
-    "https://tel-mond.muni.il/bids/#bids_2"
-   ],
-   [
-    "שתף ב-Whatsapp",
-    "https://api.whatsapp.com/send?text=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D%20https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
-   ],
-   [
-    "שתף בפייסבוק",
-    "https://www.facebook.com/sharer/sharer.php?u=https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
-   ],
-   [
-    "שתף בטוויטר",
-    "https://twitter.com/intent/tweet?text=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D%20https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
-   ]
-  ],
-  "frames": [
-   "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
-  ],
-  "text": "פרסומת\nסגור פרסומת ו\nדלג לאתר \nדלג לתוכן העמוד\nדבר ראש המועצה\nעל המועצה\nשקיפות מידע\nצור קשר\nמדיניות תכנון מרכז היישוב\nהשכרת מבני המועצה\n\"יזכור\"\nזימון תורים\nלעמוד האינסטגרם שלנו\nלדף הפייסבוק שלנו\nלעמוד היוטיוב שלנו\nאפליקציה ישובית להורדה\nלחיפוש באתר\nנגישות\nתפריט צדדי. לחץ לדילוג על איזור זה\nמכרזים והתקשרויות\nמכרזים פומביים\n \nשמות חברי ועדת מכרזים\n \nפרסומי מכרזים\n \nהתקשרויות בפטור ממכרז\n \nפרטי קשר\nדף הבית  שקיפות מידע  זירת השקיפות  מכרזים והתקשרויות  מכרזים פומביים \nמכרזים פומביים\n שמות חברי ועדת מכרזים\n פרסומי מכרזים\nהאם דף זה עזר לך?\n כן \n לא\nשתף את העמוד\nהדפס עמוד\n \nשתף ב-Whatsapp\n \nשתף בפייסבוק\n \nשתף בטוויטר\n \nשתף באימייל\nכותרת תחתונה של האתר. לחץ לדילוג על איזור זה\nמפת האתר\n  ▪  \nהצהרת נגישות\n  © כל הזכויות שמורות ל-מועצה מקומית תל מונד.\nהאתר פותח על ידי א.ש בינה \nנפתח בחלון חדש\nלידיעתך, באתר זה נעשה שימוש בקבצי Cookies של צדדים שלישיים בהם אנו נעזרים לניתוח השימוש באתר ו/או לצרכי פרסום מותאם. המשך גלישה באתר מהווה הסכמה לשימוש זה.\nעיון במדיניות הפרטיות >\nהבנתי",
-  "seconds": 20.3
- },
- {
-  "url": "https://www.tel-mond.muni.il/",
-  "status": 200,
-  "final": "https://www.tel-mond.muni.il/",
-  "title": "מועצה מקומית תל מונד",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
-  "links": [
    [
     "פרטי התקשרות וטלפונים",
     "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%AA-%D7%95%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D/"
@@ -117,12 +93,2685 @@
    [
     "דרושים ומכרזים",
     "https://www.tel-mond.muni.il/bids/"
+   ],
+   [
+    "רשימת נציגי ציבור לוועדות בחינה",
+    "https://www.tel-mond.muni.il/bids/#q-50"
+   ],
+   [
+    "מכרז סימון כבישים 4-2026",
+    "https://www.tel-mond.muni.il/bids/?id=397"
+   ],
+   [
+    "ועדת התקשרויות 2019",
+    "https://www.tel-mond.muni.il/bids/?id=18"
+   ],
+   [
+    "וועדת התקשרויות 2020",
+    "https://www.tel-mond.muni.il/bids/?id=19"
+   ],
+   [
+    "וועדת התקשרויות 2021",
+    "https://www.tel-mond.muni.il/bids/?id=20"
+   ],
+   [
+    "עבור לארכיון",
+    "https://www.tel-mond.muni.il/bids/?archive=1"
+   ],
+   [
+    "שתף ב-Whatsapp",
+    "https://api.whatsapp.com/send?text=%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D%20%D7%95%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.tel-mond.muni.il/bids/"
+   ],
+   [
+    "שתף בפייסבוק",
+    "https://www.facebook.com/sharer/sharer.php?u=https://www.tel-mond.muni.il/bids/"
+   ],
+   [
+    "שתף בטוויטר",
+    "https://twitter.com/intent/tweet?text=%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D%20%D7%95%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.tel-mond.muni.il/bids/"
+   ]
+  ],
+  "all_links": [
+   [
+    "",
+    "https://tel-mond.muni.il/appointments/?id=66&select-date=1"
+   ],
+   [
+    "סגור פרסומת ו דלג לאתר",
+    "https://www.tel-mond.muni.il/"
+   ],
+   [
+    "דלג לתוכן העמוד",
+    "https://www.tel-mond.muni.il/bids/#content"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.tel-mond.muni.il/accessibility/"
+   ],
+   [
+    "א.ש. בינה",
+    "http://binaa.co.il/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/0-1767868005-%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/%D7%A2%D7%9C-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "תל מונד שלנו",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93-%D7%A9%D7%9C%D7%A0%D7%95/"
+   ],
+   [
+    "מפת התמצאות",
+    "https://www.tel-mond.muni.il/107/"
+   ],
+   [
+    "המנון תל מונד",
+    "https://www.tel-mond.muni.il/%D7%94%D7%9E%D7%A0%D7%95%D7%9F-%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "שירותים למען הקהילה",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9C%D7%9E%D7%A2%D7%9F-%D7%94%D7%A7%D7%94%D7%99%D7%9C%D7%94/"
+   ],
+   [
+    "השכרת מבני המועצה",
+    "https://www.tel-mond.muni.il/829/"
+   ],
+   [
+    "ספרייה ציבורית",
+    "https://www.tel-mond.muni.il/%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%AA/"
+   ],
+   [
+    "אתר הספרייה",
+    "https://telmond.libraries.co.il/BuildaGate5library/general2/company_search_tree.php?mc=100396"
+   ],
+   [
+    "פרסומים בספרייה",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99%D7%9D-%D7%91%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "מתנ\"ס - המרכז הקהילתי",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%AA%D7%A0-%D7%A1-%D7%94%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99/"
+   ],
+   [
+    "פרטי התקשרות וטלפונים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%AA-%D7%95%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "אתר המתנ\"ס",
+    "https://telmond.smarticket.co.il/"
+   ],
+   [
+    "שומרות הסף תל-מונד",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%AA-%D7%94%D7%A1%D7%A3-%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "מה זה שומרות הסף?",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%94-%D7%96%D7%94-%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%AA-%D7%94%D7%A1%D7%A3/"
+   ],
+   [
+    "הגדרת 'שומרי סף' ושמירת סף",
+    "https://www.tel-mond.muni.il/%D7%94%D7%92%D7%93%D7%A8%D7%AA-%D7%A9%D7%95%D7%9E%D7%A8%D7%99-%D7%A1%D7%A3-%D7%95%D7%A9%D7%9E%D7%99%D7%A8%D7%AA-%D7%A1%D7%A3/"
+   ],
+   [
+    "יצירת קשר",
+    "https://www.tel-mond.muni.il/%D7%99%D7%A6%D7%99%D7%A8%D7%AA-%D7%A7%D7%A9%D7%A8/"
+   ],
+   [
+    "קהילה תומכת",
+    "https://www.tel-mond.muni.il/%D7%A7%D7%94%D7%99%D7%9C%D7%94-%D7%AA%D7%95%D7%9E%D7%9B%D7%AA/"
+   ],
+   [
+    "ג'וב מונד – מיזם תעסוקה",
+    "https://www.tel-mond.muni.il/%D7%A2%D7%9C-%D7%A9%D7%99-%D7%9C-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%99%D7%99%D7%A2%D7%95%D7%A5-%D7%9C%D7%90%D7%96%D7%A8%D7%97-%D7%92-%D7%95%D7%91-%D7%9E%D7%95%D7%A0%D7%93-%D7%9E%D7%99%D7%96%D7%9D-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94/"
+   ],
+   [
+    "מה זה ג'וב מונד?",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%94-%D7%96%D7%94-%D7%92-%D7%95%D7%91-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "הכירו את הצוות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%9B%D7%99%D7%A8%D7%95-%D7%90%D7%AA-%D7%94%D7%A6%D7%95%D7%95%D7%AA-%D7%A0%D7%A1%D7%99%D7%95%D7%9F/"
+   ],
+   [
+    "שי\"ל – שירות ייעוץ לאזרח",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99-%D7%9C-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%99%D7%99%D7%A2%D7%95%D7%A5-%D7%9C%D7%90%D7%96%D7%A8%D7%97/"
+   ],
+   [
+    "טופס פניה מקוון לשי\"ל",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfOzKHqAh7wToIEMvYdA1wSiyqyH4MtmQcqF_lRa8xuDy424w/viewform?pli=1"
+   ],
+   [
+    "דף הפייסבוק של תחנת שי\"ל אזורית השרון",
+    "https://www.facebook.com/profile.php?id=100080914622327"
+   ],
+   [
+    "פרטי התקשרות וטלפונים",
+    "https://www.tel-mond.muni.il/%D7%90%D7%92%D7%A4%D7%99-%D7%95%D7%9E%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "לשכת ראש המועצה",
+    "https://www.tel-mond.muni.il/%D7%9C%D7%A9%D7%9B%D7%AA-%D7%A8%D7%90%D7%A9-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "לשכת מנכ\"ל המועצה",
+    "https://www.tel-mond.muni.il/%D7%9C%D7%A9%D7%9B%D7%AA-%D7%9E%D7%A0%D7%9B-%D7%9C%D7%99%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "מוקד \"קשובים לך\"",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%95%D7%A7%D7%93-%D7%A7%D7%A9%D7%95%D7%91%D7%99%D7%9D-%D7%9C%D7%9A/"
+   ],
+   [
+    "מחלקת ביטחון וחירום",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%95%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מחלקת דוברות",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%A7%D7%93-%D7%A7%D7%A9%D7%95%D7%91%D7%99%D7%9D-%D7%9C%D7%9A/"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/0-1677047995-%D7%9E%D7%91%D7%A7%D7%A8-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "אגף חינוך",
+    "https://www.tel-mond.muni.il/%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "מחלקת פרט וחינוך מיוחד",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A4%D7%A8%D7%98-%D7%95%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%9E%D7%99%D7%95%D7%97%D7%93/"
+   ],
+   [
+    "מחלקת הגיל הרך והגנים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%94%D7%92%D7%99%D7%9C-%D7%94%D7%A8%D7%9A-%D7%95%D7%94%D7%92%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "היחידה לגילי לידה עד 3",
+    "https://www.tel-mond.muni.il/330/"
+   ],
+   [
+    "השירות הפסיכולוגי החינוכי",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%A4%D7%A1%D7%99%D7%9B%D7%95%D7%9C%D7%95%D7%92%D7%99-%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9B%D7%99/"
+   ],
+   [
+    "הספרייה הציבורית",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%AA/"
+   ],
+   [
+    "מחלקת נוער וצעירים",
+    "https://www.tel-mond.muni.il/%D7%A0%D7%95%D7%A2%D7%A8/"
+   ],
+   [
+    "אגף תפעול וחזות הישוב",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-%D7%95%D7%97%D7%96%D7%95%D7%AA-%D7%94%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "מחלקת גביה",
+    "https://www.tel-mond.muni.il/0-1738763866-%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%92%D7%91%D7%99%D7%94/"
+   ],
+   [
+    "המחלקה לשירותים חברתיים - רווחה",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%95%D7%95%D7%97%D7%94/"
+   ],
+   [
+    "מחלקת הנדסה",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A0%D7%93%D7%A1%D7%94/"
+   ],
+   [
+    "אגף רכש תאום ובקרה",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%9B%D7%A9-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%97%D7%95%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "מחלקת גזברות והנהלת חשבונות",
+    "https://www.tel-mond.muni.il/%D7%92%D7%96%D7%91%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "הנהלת חשבונות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A0%D7%94%D7%9C%D7%AA-%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%95%D7%AA/"
+   ],
+   [
+    "מחלקת ביטחון קהילתי",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99/"
+   ],
+   [
+    "מחלקת משאבי אנוש",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D/"
+   ],
+   [
+    "אירועים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/"
+   ],
+   [
+    "החברה הכלכלית",
+    "https://www.tel-mond.muni.il/0-1677054034-%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA/"
+   ],
+   [
+    "מחלקת רישוי עסקים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "קידום עסקים",
+    "https://www.tel-mond.muni.il/%D7%A7%D7%99%D7%93%D7%95%D7%9D-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "וטרינרית רשותית",
+    "https://www.tel-mond.muni.il/0-1677054222-%D7%95%D7%98%D7%A8%D7%99%D7%A0%D7%A8/"
+   ],
+   [
+    "רשימת חברי המועצה",
+    "https://www.tel-mond.muni.il/526/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://tel-mond.muni.il/837/"
+   ],
+   [
+    "חוברות עשייה",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%A2%D7%A9%D7%99%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99/"
+   ],
+   [
+    "מפת הישוב",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "רשימת ועדות המועצה ופרוטוקולים",
+    "https://www.tel-mond.muni.il/433/"
+   ],
+   [
+    "ועדת השקעות",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=25&order=date-desc"
+   ],
+   [
+    "פרוטוקולים ישיבת מליאה",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=3&order=date-desc"
+   ],
+   [
+    "מליאת המועצה",
+    "https://www.tel-mond.muni.il/429/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "הצהרת מדיניות פרטיות ותנאי שימוש באתר",
+    "https://www.tel-mond.muni.il/privacy-policy/"
+   ],
+   [
+    "פרטי ממונה הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%9E%D7%9E%D7%95%D7%A0%D7%94-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "תיקון 13 לחוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-13-%D7%9C%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "אתר רשות הגנת הפרטיות",
+    "https://did.li/tfimC"
+   ],
+   [
+    "חוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "טופס בקשה לעיון, תיקון או מחיקת מידע אישי בהתאם לחוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A2%D7%99%D7%95%D7%9F-%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%90%D7%95-%D7%9E%D7%97%D7%99%D7%A7%D7%AA-%D7%9E%D7%99%D7%93%D7%A2-%D7%90%D7%99%D7%A9%D7%99-%D7%91%D7%94%D7%AA%D7%90%D7%9D-%D7%9C%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מילוי טופס באופן מקוון",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%99-%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%90%D7%95%D7%A4%D7%9F-%D7%9E%D7%A7%D7%95%D7%95%D7%9F/"
+   ],
+   [
+    "מילוי טופס כהורדה ושליחה",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%99-%D7%98%D7%95%D7%A4%D7%A1-%D7%9B%D7%94%D7%95%D7%A8%D7%93%D7%94-%D7%95%D7%A9%D7%9C%D7%99%D7%97%D7%94/"
+   ],
+   [
+    "הסכם קואליציוני",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%9B%D7%9D-%D7%A7%D7%95%D7%90%D7%9C%D7%99%D7%A6%D7%99%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "חופש המידע ופניות הציבור",
+    "https://www.tel-mond.muni.il/465/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דוח רבעוני 1 לשנת 2023",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97-%D7%A8%D7%91%D7%A2%D7%95%D7%A0%D7%99-1-%D7%9C%D7%A9%D7%A0%D7%AA-2023/"
+   ],
+   [
+    "תמיכות",
+    "https://www.tel-mond.muni.il/479/"
+   ],
+   [
+    "תבחינים ופרוטוקולים",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=23&order=date-desc"
+   ],
+   [
+    "טופס בקשה לקבלת הקצבה למתן תמיכות",
+    "https://www.tel-mond.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%94%D7%A7%D7%A6%D7%91%D7%94-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA/"
+   ],
+   [
+    "תבחינים למתן תמיכות לשנת 2025",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%91%D7%97%D7%99%D7%A0%D7%99%D7%9D-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA-%D7%9C%D7%A9%D7%A0%D7%AA-2023/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/475/"
+   ],
+   [
+    "צווי ארנונה",
+    "https://www.tel-mond.muni.il/%D7%A6%D7%95%D7%95%D7%99-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הקצאות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "תבחינים",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%91%D7%97%D7%99%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "פרוגרמת הקצאות",
+    "https://www.tel-mond.muni.il/0-1744033627-%D7%A4%D7%A8%D7%95%D7%92%D7%A8%D7%9E%D7%AA-%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "זירת השקיפות",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-2024/"
+   ],
+   [
+    "תכניות עבודה, דוחות כספיים, תקציב וארנונה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-%D7%95%D7%AA%D7%A7%D7%A6%D7%99%D7%91/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://www.tel-mond.muni.il/837/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/0-1720616213-%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "לפי שנים",
+    "https://www.tel-mond.muni.il/260/"
+   ],
+   [
+    "פרוטוקולים אישורי תקציב 2021-2024",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%9C%D7%90%D7%99%D7%A9%D7%95%D7%A8/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/56/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/0-1720616275-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הנחות ופטורים מארנונה",
+    "https://www.tel-mond.muni.il/0-1720616308-%D7%94%D7%A1%D7%91%D7%A8/"
+   ],
+   [
+    "צו ארנונה לפי שנים",
+    "https://www.tel-mond.muni.il/51/"
+   ],
+   [
+    "מדיניות חיוב ארנונה במרתפים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%97%D7%99%D7%95%D7%91-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%91%D7%9E%D7%A8%D7%AA%D7%A4%D7%99%D7%9D/"
+   ],
+   [
+    "סקר נכסים - שאלות ותשובות",
+    "https://www.tel-mond.muni.il/%D7%A1%D7%A7%D7%A8-%D7%A0%D7%9B%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "חינוך",
+    "https://www.tel-mond.muni.il/0-1720615742-%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "רישום לקראת שנת הלימודים",
+    "https://www.tel-mond.muni.il/14/"
+   ],
+   [
+    "טפסים שימושיים",
+    "https://www.tel-mond.muni.il/615/"
+   ],
+   [
+    "מליאת המועצה",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9C%D7%99%D7%90%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "חברי המועצה",
+    "https://www.tel-mond.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "הזמנות למליאה",
+    "https://www.tel-mond.muni.il/%D7%94%D7%96%D7%9E%D7%A0%D7%95%D7%AA-%D7%9C%D7%9E%D7%9C%D7%99%D7%90%D7%94/"
+   ],
+   [
+    "הקלטות שידורי מליאה",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99-%D7%9E%D7%9C%D7%99%D7%90%D7%94/"
+   ],
+   [
+    "הקלטות שידורי מליאה שנת 2025",
+    "https://youtube.com/playlist?list=PLKM_BJQcXYjs&si=l7b1J8h-KHT8nDE6"
+   ],
+   [
+    "הקלטות שידורי מליאה שנת 2026",
+    "https://youtube.com/playlist?list=PLcxAnGG5ZZLls-TJT6y0zmWZmBgGPi3Fs&si=bJOjZSgh8-NfijvK"
+   ],
+   [
+    "קישור לצפייה ישירה",
+    "https://www.youtube.com/@-zm1yr/streams"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/0-1720615807-%D7%9E%D7%91%D7%A7%D7%A8-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "מידע",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "דוחות המבקר לפי שנים",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%91%D7%A7%D7%A8-%D7%9C%D7%A4%D7%99-%D7%A9%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "ועדות המועצה",
+    "https://www.tel-mond.muni.il/0-1720602536-%D7%95%D7%A2%D7%93%D7%95%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "פרוטוקולים של הועדות",
+    "https://www.tel-mond.muni.il/124/"
+   ],
+   [
+    "ועדת השלושה",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=22&order=date-desc"
+   ],
+   [
+    "חברי הועדות",
+    "https://www.tel-mond.muni.il/123/"
+   ],
+   [
+    "פניות הציבור וחופש המידע",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%95%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "פניות ציבור",
+    "https://www.tel-mond.muni.il/0-1741536034-%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "הסבר אודות פניות הציבור",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "חופש המידע",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "הגשת בקשה מקוונת לקבלת מידע + תשלום אגרה",
+    "https://govforms.gov.il/mw/forms/HofeshMeyda@justice.gov.il?gbxid=1"
+   ],
+   [
+    "חוק חופש המידע",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "דוח חופש המידע",
+    "https://tel-mond.muni.il/63/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "רשימת חוקי עזר",
+    "https://tel-mond.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8/"
+   ],
+   [
+    "מידע כללי",
+    "https://www.tel-mond.muni.il/0-1739286168-%D7%9E%D7%99%D7%93%D7%A2-%D7%9B%D7%9C%D7%9C%D7%99/"
+   ],
+   [
+    "מבנה ארגוני",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "תכניות עבודה",
+    "https://www.tel-mond.muni.il/duplicated-1766406524/"
+   ],
+   [
+    "הסכמי פשרה בתביעות יצוגיות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%9B%D7%9E%D7%99-%D7%A4%D7%A9%D7%A8%D7%94-%D7%91%D7%AA%D7%91%D7%99%D7%A2%D7%95%D7%AA-%D7%99%D7%A6%D7%95%D7%92%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים והתקשרויות",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים פומביים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "שמות חברי ועדת מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%9E%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+   ],
+   [
+    "פרסומי מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "התקשרויות בפטור ממכרז",
+    "https://tel-mond.muni.il/bids/#bids_4"
+   ],
+   [
+    "פרטי קשר",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%A7%D7%A9%D7%A8/"
+   ],
+   [
+    "ביטחון וחירום",
+    "https://www.tel-mond.muni.il/0-1720616677-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%95%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מכשירי החייאה - דפיברילטורים",
+    "https://www.tel-mond.muni.il/313/"
+   ],
+   [
+    "מיקומי עמדות לחלוקת מים בחירום",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%A7%D7%95%D7%9E%D7%99-%D7%A2%D7%9E%D7%93%D7%95%D7%AA-%D7%9C%D7%97%D7%9C%D7%95%D7%A7%D7%AA-%D7%9E%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מקלטים",
+    "https://www.tel-mond.muni.il/121/"
+   ],
+   [
+    "מצלמות",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A6%D7%9C%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "פריסת מצלמות",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%99%D7%A1%D7%AA-%D7%9E%D7%A6%D7%9C%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "חוק הפרטיות",
+    "https://www.gov.il/he/pages/privacy_law"
+   ],
+   [
+    "ועדת מל\"ח",
+    "https://www.tel-mond.muni.il/0-1720616693-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9C-%D7%97/"
+   ],
+   [
+    "חברי הועדה",
+    "https://www.tel-mond.muni.il/0-1738584424-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+   ],
+   [
+    "פרוטוקולים ועדת מל\"ח",
+    "https://www.tel-mond.muni.il/171/"
+   ],
+   [
+    "פרוטוקולים ועדת ביטחון",
+    "https://tel-mond.muni.il/protocols/?year=0&type=-1&category=19&order=date-desc"
+   ],
+   [
+    "כוח אדם",
+    "https://www.tel-mond.muni.il/%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D/"
+   ],
+   [
+    "מכרזי כח אדם",
+    "https://tel-mond.muni.il/bids/#bids_2"
+   ],
+   [
+    "דף קשר עובדים לפי יחידות",
+    "https://tel-mond.muni.il/127/"
+   ],
+   [
+    "עסקים בתל מונד",
+    "https://www.tel-mond.muni.il/%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-%D7%91%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "מרכז העסקים של תל מונד",
+    "https://tel-mond.muni.il/564/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "רישוי עסקים ושילוט",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-%D7%95%D7%A9%D7%99%D7%9C%D7%95%D7%98/"
+   ],
+   [
+    "שילוט",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99%D7%9C%D7%95%D7%98/"
+   ],
+   [
+    "רישוי עסקים",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת ערר",
+    "https://www.tel-mond.muni.il/0-1751373610-%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "קול קורא לוועדת ערר",
+    "https://www.tel-mond.muni.il/%D7%A7%D7%95%D7%9C-%D7%A7%D7%95%D7%A8%D7%90-%D7%9C%D7%95%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "שאלון למועמד/ת לוועדת ערר",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%90%D7%9C%D7%95%D7%9F-%D7%9C%D7%9E%D7%95%D7%A2%D7%9E%D7%93-%D7%AA-%D7%9C%D7%95%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "פרוטוקולים של ועדת ערר",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=24&order=date-desc"
+   ],
+   [
+    "תכנית מתאר",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%AA%D7%90%D7%A8/"
+   ],
+   [
+    "שיתופי ציבור ינואר-פברואר 2023",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99%D7%AA%D7%95%D7%A4%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%99%D7%A0%D7%95%D7%90%D7%A8-%D7%A4%D7%91%D7%A8%D7%95%D7%90%D7%A8-2023/"
+   ],
+   [
+    "תכנית המתאר המתגבשת 2022",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%A8-%D7%94%D7%9E%D7%AA%D7%92%D7%91%D7%A9%D7%AA-2022/"
+   ],
+   [
+    "וידאו של הצגת תכנית המתאר 23.11.22",
+    "https://www.tel-mond.muni.il/%D7%95%D7%99%D7%93%D7%90%D7%95-%D7%A9%D7%9C-%D7%94%D7%A6%D7%92%D7%AA-%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%A8-23-11-22/"
+   ],
+   [
+    "מצגת תכנית המתאר",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A6%D7%92%D7%AA-%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%A8/"
+   ],
+   [
+    "רולאפים של תכנית המתאר",
+    "https://www.tel-mond.muni.il/%D7%97%D7%9C%D7%A7-3/"
+   ],
+   [
+    "תכנית מתאר משנת 2016",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%AA%D7%90%D7%A8-%D7%9E%D7%A9%D7%A0%D7%AA-2016/"
+   ],
+   [
+    "חוקי עזר",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8/"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/462/"
+   ],
+   [
+    "שיתוף ציבור",
+    "https://tel-mond.muni.il/621/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/phonebook/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%99%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/829/"
+   ],
+   [
+    "השכרה - מרכז עסקים וצעירים",
+    "https://www.tel-mond.muni.il/duplicated-1780399240/"
+   ],
+   [
+    "השכרה - מועדון הותיקים",
+    "https://www.tel-mond.muni.il/duplicated-1780835232/"
+   ],
+   [
+    "השכרה - חורשת האירועים",
+    "https://www.tel-mond.muni.il/duplicated-1780836244/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/yizcor/"
+   ],
+   [
+    "זימון תורים",
+    "https://tel-mond.muni.il/appointments/?id=65"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/telmond.city/"
+   ],
+   [
+    "לדף הפייסבוק שלנו",
+    "https://www.facebook.com/telmond/"
+   ],
+   [
+    "לעמוד היוטיוב שלנו",
+    "https://www.youtube.com/channel/UCFru7RJPd4SjJXejIBEm_6w"
+   ],
+   [
+    "נגישות",
+    "https://tel-mond.muni.il/206/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/"
+   ],
+   [
+    "דבר ראש המועצה",
+    "https://www.tel-mond.muni.il/0-1767868005-%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "על המועצה",
+    "https://www.tel-mond.muni.il/%D7%A2%D7%9C-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "תל מונד שלנו",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93-%D7%A9%D7%9C%D7%A0%D7%95/"
+   ],
+   [
+    "פרטי התקשרות וטלפונים",
+    "https://www.tel-mond.muni.il/%D7%90%D7%92%D7%A4%D7%99-%D7%95%D7%9E%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "רשימת חברי המועצה",
+    "https://www.tel-mond.muni.il/526/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://tel-mond.muni.il/837/"
+   ],
+   [
+    "חוברות עשייה",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%A2%D7%A9%D7%99%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99/"
+   ],
+   [
+    "מפת הישוב",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "שקיפות מידע",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "רשימת ועדות המועצה ופרוטוקולים",
+    "https://www.tel-mond.muni.il/433/"
+   ],
+   [
+    "פרוטוקולים ישיבת מליאה",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=3&order=date-desc"
+   ],
+   [
+    "מליאת המועצה",
+    "https://www.tel-mond.muni.il/429/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "הסכם קואליציוני",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%9B%D7%9D-%D7%A7%D7%95%D7%90%D7%9C%D7%99%D7%A6%D7%99%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "חופש המידע ופניות הציבור",
+    "https://www.tel-mond.muni.il/465/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "תמיכות",
+    "https://www.tel-mond.muni.il/479/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/475/"
+   ],
+   [
+    "הקצאות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "זירת השקיפות",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-2024/"
+   ],
+   [
+    "ועדת ערר",
+    "https://www.tel-mond.muni.il/0-1751373610-%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "תכנית מתאר",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%AA%D7%90%D7%A8/"
+   ],
+   [
+    "חוקי עזר",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8/"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/462/"
+   ],
+   [
+    "שיתוף ציבור",
+    "https://tel-mond.muni.il/621/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "צור קשר",
+    "https://www.tel-mond.muni.il/phonebook/"
+   ],
+   [
+    "מדיניות תכנון מרכז היישוב",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%99%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "השכרת מבני המועצה",
+    "https://www.tel-mond.muni.il/829/"
+   ],
+   [
+    "השכרה - מרכז עסקים וצעירים",
+    "https://www.tel-mond.muni.il/duplicated-1780399240/"
+   ],
+   [
+    "השכרה - מועדון הותיקים",
+    "https://www.tel-mond.muni.il/duplicated-1780835232/"
+   ],
+   [
+    "השכרה - חורשת האירועים",
+    "https://www.tel-mond.muni.il/duplicated-1780836244/"
+   ],
+   [
+    "\"יזכור\"",
+    "https://www.tel-mond.muni.il/yizcor/"
+   ],
+   [
+    "זימון תורים",
+    "https://tel-mond.muni.il/appointments/?id=65"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/telmond.city/"
+   ],
+   [
+    "לדף הפייסבוק שלנו",
+    "https://www.facebook.com/telmond/"
+   ],
+   [
+    "לעמוד היוטיוב שלנו",
+    "https://www.youtube.com/channel/UCFru7RJPd4SjJXejIBEm_6w"
+   ],
+   [
+    "אפליקציה ישובית להורדה",
+    "https://forms.tel-mond.muni.il/getApp/"
+   ],
+   [
+    "לחיפוש באתר",
+    "https://www.tel-mond.muni.il/"
+   ],
+   [
+    "נגישות",
+    "https://tel-mond.muni.il/206/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "תפריט",
+    "https://www.tel-mond.muni.il/sitemap/"
+   ],
+   [
+    "תפריט צדדי. לחץ לדילוג על איזור זה",
+    "https://www.tel-mond.muni.il/#"
+   ],
+   [
+    "רשימת ועדות המועצה ופרוטוקולים",
+    "https://www.tel-mond.muni.il/433/"
+   ],
+   [
+    "ועדת השקעות",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=25&order=date-desc"
+   ],
+   [
+    "פרוטוקולים ישיבת מליאה",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=3&order=date-desc"
+   ],
+   [
+    "מליאת המועצה",
+    "https://www.tel-mond.muni.il/429/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "הצהרת מדיניות פרטיות ותנאי שימוש באתר",
+    "https://www.tel-mond.muni.il/privacy-policy/"
+   ],
+   [
+    "פרטי ממונה הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%9E%D7%9E%D7%95%D7%A0%D7%94-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "תיקון 13 לחוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-13-%D7%9C%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "אתר רשות הגנת הפרטיות",
+    "https://did.li/tfimC"
+   ],
+   [
+    "חוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "טופס בקשה לעיון, תיקון או מחיקת מידע אישי בהתאם לחוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A2%D7%99%D7%95%D7%9F-%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%90%D7%95-%D7%9E%D7%97%D7%99%D7%A7%D7%AA-%D7%9E%D7%99%D7%93%D7%A2-%D7%90%D7%99%D7%A9%D7%99-%D7%91%D7%94%D7%AA%D7%90%D7%9D-%D7%9C%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מילוי טופס באופן מקוון",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%99-%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%90%D7%95%D7%A4%D7%9F-%D7%9E%D7%A7%D7%95%D7%95%D7%9F/"
+   ],
+   [
+    "מילוי טופס כהורדה ושליחה",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%99-%D7%98%D7%95%D7%A4%D7%A1-%D7%9B%D7%94%D7%95%D7%A8%D7%93%D7%94-%D7%95%D7%A9%D7%9C%D7%99%D7%97%D7%94/"
+   ],
+   [
+    "הסכם קואליציוני",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%9B%D7%9D-%D7%A7%D7%95%D7%90%D7%9C%D7%99%D7%A6%D7%99%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "חופש המידע ופניות הציבור",
+    "https://www.tel-mond.muni.il/465/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דוח רבעוני 1 לשנת 2023",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97-%D7%A8%D7%91%D7%A2%D7%95%D7%A0%D7%99-1-%D7%9C%D7%A9%D7%A0%D7%AA-2023/"
+   ],
+   [
+    "תמיכות",
+    "https://www.tel-mond.muni.il/479/"
+   ],
+   [
+    "תבחינים ופרוטוקולים",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=23&order=date-desc"
+   ],
+   [
+    "טופס בקשה לקבלת הקצבה למתן תמיכות",
+    "https://www.tel-mond.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%94%D7%A7%D7%A6%D7%91%D7%94-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA/"
+   ],
+   [
+    "תבחינים למתן תמיכות לשנת 2025",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%91%D7%97%D7%99%D7%A0%D7%99%D7%9D-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA-%D7%9C%D7%A9%D7%A0%D7%AA-2023/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/475/"
+   ],
+   [
+    "צווי ארנונה",
+    "https://www.tel-mond.muni.il/%D7%A6%D7%95%D7%95%D7%99-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הקצאות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "תבחינים",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%91%D7%97%D7%99%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "פרוגרמת הקצאות",
+    "https://www.tel-mond.muni.il/0-1744033627-%D7%A4%D7%A8%D7%95%D7%92%D7%A8%D7%9E%D7%AA-%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "זירת השקיפות",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-2024/"
+   ],
+   [
+    "תכניות עבודה, דוחות כספיים, תקציב וארנונה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-%D7%95%D7%AA%D7%A7%D7%A6%D7%99%D7%91/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://www.tel-mond.muni.il/837/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/0-1720616213-%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "לפי שנים",
+    "https://www.tel-mond.muni.il/260/"
+   ],
+   [
+    "פרוטוקולים אישורי תקציב 2021-2024",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%9C%D7%90%D7%99%D7%A9%D7%95%D7%A8/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/56/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/0-1720616275-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הנחות ופטורים מארנונה",
+    "https://www.tel-mond.muni.il/0-1720616308-%D7%94%D7%A1%D7%91%D7%A8/"
+   ],
+   [
+    "צו ארנונה לפי שנים",
+    "https://www.tel-mond.muni.il/51/"
+   ],
+   [
+    "מדיניות חיוב ארנונה במרתפים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%97%D7%99%D7%95%D7%91-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%91%D7%9E%D7%A8%D7%AA%D7%A4%D7%99%D7%9D/"
+   ],
+   [
+    "סקר נכסים - שאלות ותשובות",
+    "https://www.tel-mond.muni.il/%D7%A1%D7%A7%D7%A8-%D7%A0%D7%9B%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "חינוך",
+    "https://www.tel-mond.muni.il/0-1720615742-%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "רישום לקראת שנת הלימודים",
+    "https://www.tel-mond.muni.il/14/"
+   ],
+   [
+    "טפסים שימושיים",
+    "https://www.tel-mond.muni.il/615/"
+   ],
+   [
+    "מליאת המועצה",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9C%D7%99%D7%90%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "חברי המועצה",
+    "https://www.tel-mond.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "הזמנות למליאה",
+    "https://www.tel-mond.muni.il/%D7%94%D7%96%D7%9E%D7%A0%D7%95%D7%AA-%D7%9C%D7%9E%D7%9C%D7%99%D7%90%D7%94/"
+   ],
+   [
+    "הקלטות שידורי מליאה",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99-%D7%9E%D7%9C%D7%99%D7%90%D7%94/"
+   ],
+   [
+    "הקלטות שידורי מליאה שנת 2025",
+    "https://youtube.com/playlist?list=PLKM_BJQcXYjs&si=l7b1J8h-KHT8nDE6"
+   ],
+   [
+    "הקלטות שידורי מליאה שנת 2026",
+    "https://youtube.com/playlist?list=PLcxAnGG5ZZLls-TJT6y0zmWZmBgGPi3Fs&si=bJOjZSgh8-NfijvK"
+   ],
+   [
+    "קישור לצפייה ישירה",
+    "https://www.youtube.com/@-zm1yr/streams"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/0-1720615807-%D7%9E%D7%91%D7%A7%D7%A8-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "מידע",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "דוחות המבקר לפי שנים",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%91%D7%A7%D7%A8-%D7%9C%D7%A4%D7%99-%D7%A9%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "ועדות המועצה",
+    "https://www.tel-mond.muni.il/0-1720602536-%D7%95%D7%A2%D7%93%D7%95%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "פרוטוקולים של הועדות",
+    "https://www.tel-mond.muni.il/124/"
+   ],
+   [
+    "ועדת השלושה",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=22&order=date-desc"
+   ],
+   [
+    "חברי הועדות",
+    "https://www.tel-mond.muni.il/123/"
+   ],
+   [
+    "פניות הציבור וחופש המידע",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%95%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "פניות ציבור",
+    "https://www.tel-mond.muni.il/0-1741536034-%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "הסבר אודות פניות הציבור",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "חופש המידע",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "הגשת בקשה מקוונת לקבלת מידע + תשלום אגרה",
+    "https://govforms.gov.il/mw/forms/HofeshMeyda@justice.gov.il?gbxid=1"
+   ],
+   [
+    "חוק חופש המידע",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "נוסח חוק חופש המידע",
+    "https://www.tel-mond.muni.il/%D7%A0%D7%95%D7%A1%D7%97-%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "הסבר + אופן הפניה",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%91%D7%A8-%D7%90%D7%95%D7%A4%D7%9F-%D7%94%D7%A4%D7%A0%D7%99%D7%94/"
+   ],
+   [
+    "דוח חופש המידע",
+    "https://tel-mond.muni.il/63/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "רשימת חוקי עזר",
+    "https://tel-mond.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8/"
+   ],
+   [
+    "מידע כללי",
+    "https://www.tel-mond.muni.il/0-1739286168-%D7%9E%D7%99%D7%93%D7%A2-%D7%9B%D7%9C%D7%9C%D7%99/"
+   ],
+   [
+    "מבנה ארגוני",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "תכניות עבודה",
+    "https://www.tel-mond.muni.il/duplicated-1766406524/"
+   ],
+   [
+    "הסכמי פשרה בתביעות יצוגיות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%9B%D7%9E%D7%99-%D7%A4%D7%A9%D7%A8%D7%94-%D7%91%D7%AA%D7%91%D7%99%D7%A2%D7%95%D7%AA-%D7%99%D7%A6%D7%95%D7%92%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים והתקשרויות",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים פומביים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "שמות חברי ועדת מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%9E%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+   ],
+   [
+    "פרסומי מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "התקשרויות בפטור ממכרז",
+    "https://tel-mond.muni.il/bids/#bids_4"
+   ],
+   [
+    "פרטי קשר",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%A7%D7%A9%D7%A8/"
+   ],
+   [
+    "ביטחון וחירום",
+    "https://www.tel-mond.muni.il/0-1720616677-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%95%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מכשירי החייאה - דפיברילטורים",
+    "https://www.tel-mond.muni.il/313/"
+   ],
+   [
+    "מיקומי עמדות לחלוקת מים בחירום",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%A7%D7%95%D7%9E%D7%99-%D7%A2%D7%9E%D7%93%D7%95%D7%AA-%D7%9C%D7%97%D7%9C%D7%95%D7%A7%D7%AA-%D7%9E%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מקלטים",
+    "https://www.tel-mond.muni.il/121/"
+   ],
+   [
+    "מצלמות",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A6%D7%9C%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "פריסת מצלמות",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%99%D7%A1%D7%AA-%D7%9E%D7%A6%D7%9C%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "חוק הפרטיות",
+    "https://www.gov.il/he/pages/privacy_law"
+   ],
+   [
+    "ועדת מל\"ח",
+    "https://www.tel-mond.muni.il/0-1720616693-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9C-%D7%97/"
+   ],
+   [
+    "חברי הועדה",
+    "https://www.tel-mond.muni.il/0-1738584424-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+   ],
+   [
+    "פרוטוקולים ועדת מל\"ח",
+    "https://www.tel-mond.muni.il/171/"
+   ],
+   [
+    "פרוטוקולים ועדת ביטחון",
+    "https://tel-mond.muni.il/protocols/?year=0&type=-1&category=19&order=date-desc"
+   ],
+   [
+    "כוח אדם",
+    "https://www.tel-mond.muni.il/%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D/"
+   ],
+   [
+    "מכרזי כח אדם",
+    "https://tel-mond.muni.il/bids/#bids_2"
+   ],
+   [
+    "דף קשר עובדים לפי יחידות",
+    "https://tel-mond.muni.il/127/"
+   ],
+   [
+    "עסקים בתל מונד",
+    "https://www.tel-mond.muni.il/%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-%D7%91%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "מרכז העסקים של תל מונד",
+    "https://tel-mond.muni.il/564/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "רישוי עסקים ושילוט",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-%D7%95%D7%A9%D7%99%D7%9C%D7%95%D7%98/"
+   ],
+   [
+    "שילוט",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99%D7%9C%D7%95%D7%98/"
+   ],
+   [
+    "נוהל לוחות מודעות ושילוט",
+    "https://www.tel-mond.muni.il/0-1713090558-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%A9%D7%99%D7%9C%D7%95%D7%98/"
+   ],
+   [
+    "חוק עזר לתל מונד (מודעות ושלטים), התשל\"ה - 1975",
+    "https://tel-mond.muni.il/uploads/n/1676961435.5510.pdf"
+   ],
+   [
+    "טופס מקוון - בקשה לרישיון שילוט",
+    "https://www.tel-mond.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%9E%D7%A7%D7%95%D7%95%D7%9F-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%9F-%D7%A9%D7%99%D7%9C%D7%95%D7%98/"
+   ],
+   [
+    "רישוי עסקים",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "מפרט רשותי",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A4%D7%A8%D7%98-%D7%A8%D7%A9%D7%95%D7%AA%D7%99/"
+   ],
+   [
+    "מדיניות, חוקים, מפרטים ורפורמות ברישוי עסקים",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7%D7%99%D7%9D-%D7%91%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "מדיניות הוצאת שולחנות וכיסאות בתל מונד",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%95%D7%A6%D7%90%D7%AA-%D7%A9%D7%95%D7%9C%D7%97%D7%A0%D7%95%D7%AA-%D7%95%D7%9B%D7%99%D7%A1%D7%90%D7%95%D7%AA-%D7%91%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "מדיניות הוצאת סחורה במועצה המקומית תל מונד",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%95%D7%A6%D7%90%D7%AA-%D7%A1%D7%97%D7%95%D7%A8%D7%94-%D7%91%D7%9E%D7%95%D7%A2%D7%A6%D7%94-%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%AA-%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "מפרטים אחידים ומפרטים שפורסמו - משרד הפנים",
+    "https://www.gov.il/he/departments/units/reform1/govil-landing-page"
+   ],
+   [
+    "חוק תקנות וצו רישוי עסקים",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7-%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%95%D7%A6%D7%95-%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "טיוב הרגולציה ברישוי עסקים – מדריכים ומידע",
+    "https://www.gov.il/he/collectors/informationtype?officeId=a4558f18-657b-450e-87c3-32d70f6e07b5&TopicId=4e5a3e07-2579-434f-885f-df319ae0f597"
+   ],
+   [
+    "יישום הרפורמה בחוק רישוי עסקים – תיקון 34",
+    "https://www.tel-mond.muni.il/%D7%99%D7%99%D7%A9%D7%95%D7%9D-%D7%94%D7%A8%D7%A4%D7%95%D7%A8%D7%9E%D7%94-%D7%91%D7%97%D7%95%D7%A7-%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-%D7%AA%D7%99%D7%A7%D7%95%D7%9F-34/"
+   ],
+   [
+    "בקשה לרישיון עסק",
+    "https://www.tel-mond.muni.il/%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%9F-%D7%A2%D7%A1%D7%A7/"
+   ],
+   [
+    "הגשת בקשה לרישיון בטופס מקוון לאחר צפיה בסרטון הסבר",
+    "https://www.gov.il/he/service/application-for-new-business-license#utm_source=%D7%9E%D7%97%D7%95%D7%96+%D7%9E%D7%A8%D7%9B%D7%96&utm_medium=%D7%9E%D7%97%D7%95%D7%96+%D7%9E%D7%A8%D7%9B%D7%96"
+   ],
+   [
+    "בדיקת סטטוס הבקשה לרישיון",
+    "https://status-display.citysys.co.il/tel_mond/login"
+   ],
+   [
+    "טפסים שימושיים",
+    "https://www.tel-mond.muni.il/%D7%98%D7%A4%D7%A1%D7%99%D7%9D-%D7%A9%D7%99%D7%9E%D7%95%D7%A9%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת ערר",
+    "https://www.tel-mond.muni.il/0-1751373610-%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "קול קורא לוועדת ערר",
+    "https://www.tel-mond.muni.il/%D7%A7%D7%95%D7%9C-%D7%A7%D7%95%D7%A8%D7%90-%D7%9C%D7%95%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "שאלון למועמד/ת לוועדת ערר",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%90%D7%9C%D7%95%D7%9F-%D7%9C%D7%9E%D7%95%D7%A2%D7%9E%D7%93-%D7%AA-%D7%9C%D7%95%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "פרוטוקולים של ועדת ערר",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=24&order=date-desc"
+   ],
+   [
+    "תכנית מתאר",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%AA%D7%90%D7%A8/"
+   ],
+   [
+    "שיתופי ציבור ינואר-פברואר 2023",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99%D7%AA%D7%95%D7%A4%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%99%D7%A0%D7%95%D7%90%D7%A8-%D7%A4%D7%91%D7%A8%D7%95%D7%90%D7%A8-2023/"
+   ],
+   [
+    "תכנית המתאר המתגבשת 2022",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%A8-%D7%94%D7%9E%D7%AA%D7%92%D7%91%D7%A9%D7%AA-2022/"
+   ],
+   [
+    "וידאו של הצגת תכנית המתאר 23.11.22",
+    "https://www.tel-mond.muni.il/%D7%95%D7%99%D7%93%D7%90%D7%95-%D7%A9%D7%9C-%D7%94%D7%A6%D7%92%D7%AA-%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%A8-23-11-22/"
+   ],
+   [
+    "מצגת תכנית המתאר",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A6%D7%92%D7%AA-%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%A8/"
+   ],
+   [
+    "רולאפים של תכנית המתאר",
+    "https://www.tel-mond.muni.il/%D7%97%D7%9C%D7%A7-3/"
+   ],
+   [
+    "תכנית מתאר משנת 2016",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%AA%D7%90%D7%A8-%D7%9E%D7%A9%D7%A0%D7%AA-2016/"
+   ],
+   [
+    "חוקי עזר",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8/"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/462/"
+   ],
+   [
+    "שיתוף ציבור",
+    "https://tel-mond.muni.il/621/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "דף הבית",
+    "https://www.tel-mond.muni.il/"
+   ],
+   [
+    "שקיפות מידע",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://www.tel-mond.muni.il/bids/"
+   ],
+   [
+    "מכרזים פומביים",
+    "https://www.tel-mond.muni.il/bids/"
+   ],
+   [
+    "דרושים דרושות כ\"א",
+    "https://www.tel-mond.muni.il/bids/"
+   ],
+   [
+    "מכרזים לחברה הכלכלית",
+    "https://www.tel-mond.muni.il/bids/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.tel-mond.muni.il/bids/"
+   ],
+   [
+    "התקשרויות פטורות ממכרז",
+    "https://www.tel-mond.muni.il/bids/"
+   ],
+   [
+    "טופס ניגוד עניינים",
+    "https://www.tel-mond.muni.il/uploads/n/1677074182.7891.pdf"
+   ],
+   [
+    "תכנית שנתית 2024 לקידום העסקת אנשים עם מוגבלות משמעותית",
+    "https://www.tel-mond.muni.il/uploads/n/1710747253.2079.pdf"
+   ],
+   [
+    "רשימת נציגי ציבור לוועדות בחינה",
+    "https://www.tel-mond.muni.il/bids/#q-50"
+   ],
+   [
+    "מכרז סימון כבישים 4-2026",
+    "https://www.tel-mond.muni.il/bids/?id=397"
+   ],
+   [
+    "ועדת התקשרויות 2019",
+    "https://www.tel-mond.muni.il/bids/?id=18"
+   ],
+   [
+    "וועדת התקשרויות 2020",
+    "https://www.tel-mond.muni.il/bids/?id=19"
+   ],
+   [
+    "וועדת התקשרויות 2021",
+    "https://www.tel-mond.muni.il/bids/?id=20"
+   ],
+   [
+    "עבור לארכיון",
+    "https://www.tel-mond.muni.il/bids/?archive=1"
+   ],
+   [
+    "רשימת ועדות המועצה ופרוטוקולים",
+    "https://www.tel-mond.muni.il/433/"
+   ],
+   [
+    "ועדת השקעות",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=25&order=date-desc"
+   ],
+   [
+    "פרוטוקולים ישיבת מליאה",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=3&order=date-desc"
+   ],
+   [
+    "מליאת המועצה",
+    "https://www.tel-mond.muni.il/429/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "הצהרת מדיניות פרטיות ותנאי שימוש באתר",
+    "https://www.tel-mond.muni.il/privacy-policy/"
+   ],
+   [
+    "פרטי ממונה הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%9E%D7%9E%D7%95%D7%A0%D7%94-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "תיקון 13 לחוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-13-%D7%9C%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "אתר רשות הגנת הפרטיות",
+    "https://did.li/tfimC"
+   ],
+   [
+    "חוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "טופס בקשה לעיון, תיקון או מחיקת מידע אישי בהתאם לחוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A2%D7%99%D7%95%D7%9F-%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%90%D7%95-%D7%9E%D7%97%D7%99%D7%A7%D7%AA-%D7%9E%D7%99%D7%93%D7%A2-%D7%90%D7%99%D7%A9%D7%99-%D7%91%D7%94%D7%AA%D7%90%D7%9D-%D7%9C%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מילוי טופס באופן מקוון",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%99-%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%90%D7%95%D7%A4%D7%9F-%D7%9E%D7%A7%D7%95%D7%95%D7%9F/"
+   ],
+   [
+    "מילוי טופס כהורדה ושליחה",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%99-%D7%98%D7%95%D7%A4%D7%A1-%D7%9B%D7%94%D7%95%D7%A8%D7%93%D7%94-%D7%95%D7%A9%D7%9C%D7%99%D7%97%D7%94/"
+   ],
+   [
+    "הסכם קואליציוני",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%9B%D7%9D-%D7%A7%D7%95%D7%90%D7%9C%D7%99%D7%A6%D7%99%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "חופש המידע ופניות הציבור",
+    "https://www.tel-mond.muni.il/465/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דוח רבעוני 1 לשנת 2023",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97-%D7%A8%D7%91%D7%A2%D7%95%D7%A0%D7%99-1-%D7%9C%D7%A9%D7%A0%D7%AA-2023/"
+   ],
+   [
+    "תמיכות",
+    "https://www.tel-mond.muni.il/479/"
+   ],
+   [
+    "תבחינים ופרוטוקולים",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=23&order=date-desc"
+   ],
+   [
+    "טופס בקשה לקבלת הקצבה למתן תמיכות",
+    "https://www.tel-mond.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%94%D7%A7%D7%A6%D7%91%D7%94-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA/"
+   ],
+   [
+    "תבחינים למתן תמיכות לשנת 2025",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%91%D7%97%D7%99%D7%A0%D7%99%D7%9D-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA-%D7%9C%D7%A9%D7%A0%D7%AA-2023/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/475/"
+   ],
+   [
+    "צווי ארנונה",
+    "https://www.tel-mond.muni.il/%D7%A6%D7%95%D7%95%D7%99-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הקצאות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "תבחינים",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%91%D7%97%D7%99%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "פרוגרמת הקצאות",
+    "https://www.tel-mond.muni.il/0-1744033627-%D7%A4%D7%A8%D7%95%D7%92%D7%A8%D7%9E%D7%AA-%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "זירת השקיפות",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-2024/"
+   ],
+   [
+    "תכניות עבודה, דוחות כספיים, תקציב וארנונה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-%D7%95%D7%AA%D7%A7%D7%A6%D7%99%D7%91/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://www.tel-mond.muni.il/837/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/0-1720616213-%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "לפי שנים",
+    "https://www.tel-mond.muni.il/260/"
+   ],
+   [
+    "פרוטוקולים אישורי תקציב 2021-2024",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%9C%D7%90%D7%99%D7%A9%D7%95%D7%A8/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/56/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/0-1720616275-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הנחות ופטורים מארנונה",
+    "https://www.tel-mond.muni.il/0-1720616308-%D7%94%D7%A1%D7%91%D7%A8/"
    ]
   ],
   "frames": [
-   "https://www.tel-mond.muni.il/"
+   "https://www.tel-mond.muni.il/bids/"
   ],
-  "text": "דלג לתוכן העמוד\nדבר ראש המועצה\nעל המועצה\nשקיפות מידע\nצור קשר\nמדיניות תכנון מרכז היישוב\nהשכרת מבני המועצה\n\"יזכור\"\nזימון תורים\nלעמוד האינסטגרם שלנו\nלדף הפייסבוק שלנו\nלעמוד היוטיוב שלנו\nאפליקציה ישובית להורדה\nלחיפוש באתר\nנגישות\nהודעות\n01.02.2025 רכישת פח אשפה ירוק במסגרת שירות לתושבים\n26.11.2025 מדיניות תכנון מרכז היישוב\n27.04.2026 מידע לגבי סקר נכסים\n26.10.2026 מדיניות הוצאת סחורה במועצה המקומית תל מונד\n26.10.2026 מדיניות הוצאת שולחנות וכיסאות בתל מונד\n04.11.2026 להגשת השגה למדידות ארנונה באופן מקוון באתר המועצה לאחר סקר נכסים\n18.11.2026 לחצו לתאום פגישה עם המודדים במחלקת הגביה ימי ג' אחה\"צ\n01.07.2025 להצטרפות לרשימת התפוצה שלנו לקבלת עדכונים, ניוזלטר והודעות חשובות\nהקודם\nעצור\nהבא\nמועצה מקומית תל מונד\nשירותים בקליק\nדיווח למוקד\nקהילה\nמחלקות ואגפי המועצה\n ניווט חכם\n חירום\n ניווט חכם\n חירום\nשירותים בקליק\nPrevious\nאשפה, מיחזור גזם ואיכות סביבה\nפיקוח ודוחות\nדרושים ומכרזים\nתשלומים\nהחברה הכלכלית\nמחלקת גביה טפסים ותשלומים\nרישוי עסקים ושילוט\nמרכז עסקים וצעירים\nביטחון וחירום\nמקום של חינוך\nאשפה, מיחזור גזם ואיכות סביבה\nפיקוח ודוחות\nדרושים ומכרזים\nתשלומים\nהחברה הכלכלית\nמחלקת גביה טפסים ותשלומים\nרישוי עסקים ושילוט\nמרכז עסקים וצעירים\nביטחון וחירום\nמקום של חינוך\nאשפה, מיחזור גזם ואיכות סביבה\nפיקוח ודוחות\nדרושים ומכרזים\nתשלומים\nהחברה הכלכלית\nמחלקת גביה טפסים ותשלומים\nרישוי עסקים ושילוט\nNext\nמפת האתר\n  ▪  \nהצהרת נגישות\n  © כל הזכויות שמורות ל-מועצה מקומית תל מונד.\nהאתר פותח על ידי א.ש בינה \nנפתח בחלון חדש\nכותרת תחתונה של האתר. לחץ לדילוג על איזור זה\nלידיעתך, באתר זה נעשה שימוש בקבצי Cookies של צדדים שלישיים בהם אנו נעזרים לניתוח השימוש באתר ו/או לצרכי פרסום מותאם. המשך גלישה באתר מהווה הסכמה לשימוש זה.\nעיון במדיניות הפרטיות >\nהבנתי",
-  "seconds": 14.9
+  "text": "פרסומת\nסגור פרסומת ו\nדלג לאתר \nדלג לתוכן העמוד\nדבר ראש המועצה\nעל המועצה\nשקיפות מידע\nצור קשר\nמדיניות תכנון מרכז היישוב\nהשכרת מבני המועצה\n\"יזכור\"\nזימון תורים\nלעמוד האינסטגרם שלנו\nלדף הפייסבוק שלנו\nלעמוד היוטיוב שלנו\nאפליקציה ישובית להורדה\nלחיפוש באתר\nנגישות\nתפריט צדדי. לחץ לדילוג על איזור זה\nשקיפות מידע\nרשימת ועדות המועצה ופרוטוקולים\n \nפרוטוקולים ישיבת מליאה\n \nמליאת המועצה\n \nתקציב המועצה\nהגנת הפרטיות\n \nהסכם קואליציוני\n \nחופש המידע ופניות הציבור\nדוחות כספיים\nתמיכות\nארנונה\nהקצאות\nזירת השקיפות\nועדת ערר\nתכנית מתאר\n \nחוקי עזר\n \nמבקר המועצה\n \nשיתוף ציבור\nדף הבית  שקיפות מידע  דרושים ומכרזים \nמכרזים\nמכרזים פומביים\nדרושים דרושות כ\"א\nמכרזים לחברה הכלכלית\nקולות קוראים\nהתקשרויות פטורות ממכרז\nמכרזים פומביים\nאין פרסומים פעילים נכון לתאריך 06/12/2026\n\n עבור לארכיון\n\nהאם דף זה עזר לך?\n כן \n לא\nשתף את העמוד\nהדפס עמוד\n \nשתף ב-Whatsapp\n \nשתף בפייסבוק\n \nשתף בטוויטר\n \nשתף באימייל\nכותרת תחתונה של האתר. לחץ לדילוג על איזור זה\nמפת האתר\n  ▪  \nהצהרת נגישות\n  © כל הזכויות שמורות ל-מועצה מקומית תל מונד.\nהאתר פותח על ידי א.ש בינה \nנפתח בחלון חדש\nלידיעתך, באתר זה נעשה שימוש בקבצי Cookies של צדדים שלישיים בהם אנו נעזרים לניתוח השימוש באתר ו/או לצרכי פרסום מותאם. המשך גלישה באתר מהווה הסכמה לשימוש זה.\nעיון במדיניות הפרטיות >\nהבנתי",
+  "seconds": 5.1
+ },
+ {
+  "url": "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+  "status": 200,
+  "final": "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+  "title": "פרסומי מכרזים | מועצה מקומית תל מונד",
+  "raw_rows": 0,
+  "raw_sample": [],
+  "items": [],
+  "n_items": 0,
+  "links": [
+   [
+    "דלג לתוכן העמוד",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/#content"
+   ],
+   [
+    "פרטי התקשרות וטלפונים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%AA-%D7%95%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "פרטי התקשרות וטלפונים",
+    "https://www.tel-mond.muni.il/%D7%90%D7%92%D7%A4%D7%99-%D7%95%D7%9E%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "אגף רכש תאום ובקרה",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%9B%D7%A9-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%97%D7%95%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים והתקשרויות",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים פומביים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "שמות חברי ועדת מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%9E%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+   ],
+   [
+    "פרסומי מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "התקשרויות בפטור ממכרז",
+    "https://tel-mond.muni.il/bids/#bids_4"
+   ],
+   [
+    "מכרזי כח אדם",
+    "https://tel-mond.muni.il/bids/#bids_2"
+   ],
+   [
+    "שתף ב-Whatsapp",
+    "https://api.whatsapp.com/send?text=%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99%20%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "שתף בפייסבוק",
+    "https://www.facebook.com/sharer/sharer.php?u=https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "שתף בטוויטר",
+    "https://twitter.com/intent/tweet?text=%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99%20%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ]
+  ],
+  "all_links": [
+   [
+    "דלג לתוכן העמוד",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/#content"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.tel-mond.muni.il/accessibility/"
+   ],
+   [
+    "א.ש. בינה",
+    "http://binaa.co.il/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/0-1767868005-%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/%D7%A2%D7%9C-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "תל מונד שלנו",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93-%D7%A9%D7%9C%D7%A0%D7%95/"
+   ],
+   [
+    "מפת התמצאות",
+    "https://www.tel-mond.muni.il/107/"
+   ],
+   [
+    "המנון תל מונד",
+    "https://www.tel-mond.muni.il/%D7%94%D7%9E%D7%A0%D7%95%D7%9F-%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "שירותים למען הקהילה",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9C%D7%9E%D7%A2%D7%9F-%D7%94%D7%A7%D7%94%D7%99%D7%9C%D7%94/"
+   ],
+   [
+    "השכרת מבני המועצה",
+    "https://www.tel-mond.muni.il/829/"
+   ],
+   [
+    "ספרייה ציבורית",
+    "https://www.tel-mond.muni.il/%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%AA/"
+   ],
+   [
+    "אתר הספרייה",
+    "https://telmond.libraries.co.il/BuildaGate5library/general2/company_search_tree.php?mc=100396"
+   ],
+   [
+    "פרסומים בספרייה",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99%D7%9D-%D7%91%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "מתנ\"ס - המרכז הקהילתי",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%AA%D7%A0-%D7%A1-%D7%94%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99/"
+   ],
+   [
+    "פרטי התקשרות וטלפונים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%AA-%D7%95%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "אתר המתנ\"ס",
+    "https://telmond.smarticket.co.il/"
+   ],
+   [
+    "שומרות הסף תל-מונד",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%AA-%D7%94%D7%A1%D7%A3-%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "מה זה שומרות הסף?",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%94-%D7%96%D7%94-%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%AA-%D7%94%D7%A1%D7%A3/"
+   ],
+   [
+    "הגדרת 'שומרי סף' ושמירת סף",
+    "https://www.tel-mond.muni.il/%D7%94%D7%92%D7%93%D7%A8%D7%AA-%D7%A9%D7%95%D7%9E%D7%A8%D7%99-%D7%A1%D7%A3-%D7%95%D7%A9%D7%9E%D7%99%D7%A8%D7%AA-%D7%A1%D7%A3/"
+   ],
+   [
+    "יצירת קשר",
+    "https://www.tel-mond.muni.il/%D7%99%D7%A6%D7%99%D7%A8%D7%AA-%D7%A7%D7%A9%D7%A8/"
+   ],
+   [
+    "קהילה תומכת",
+    "https://www.tel-mond.muni.il/%D7%A7%D7%94%D7%99%D7%9C%D7%94-%D7%AA%D7%95%D7%9E%D7%9B%D7%AA/"
+   ],
+   [
+    "ג'וב מונד – מיזם תעסוקה",
+    "https://www.tel-mond.muni.il/%D7%A2%D7%9C-%D7%A9%D7%99-%D7%9C-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%99%D7%99%D7%A2%D7%95%D7%A5-%D7%9C%D7%90%D7%96%D7%A8%D7%97-%D7%92-%D7%95%D7%91-%D7%9E%D7%95%D7%A0%D7%93-%D7%9E%D7%99%D7%96%D7%9D-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94/"
+   ],
+   [
+    "מה זה ג'וב מונד?",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%94-%D7%96%D7%94-%D7%92-%D7%95%D7%91-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "הכירו את הצוות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%9B%D7%99%D7%A8%D7%95-%D7%90%D7%AA-%D7%94%D7%A6%D7%95%D7%95%D7%AA-%D7%A0%D7%A1%D7%99%D7%95%D7%9F/"
+   ],
+   [
+    "שי\"ל – שירות ייעוץ לאזרח",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99-%D7%9C-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%99%D7%99%D7%A2%D7%95%D7%A5-%D7%9C%D7%90%D7%96%D7%A8%D7%97/"
+   ],
+   [
+    "טופס פניה מקוון לשי\"ל",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfOzKHqAh7wToIEMvYdA1wSiyqyH4MtmQcqF_lRa8xuDy424w/viewform?pli=1"
+   ],
+   [
+    "דף הפייסבוק של תחנת שי\"ל אזורית השרון",
+    "https://www.facebook.com/profile.php?id=100080914622327"
+   ],
+   [
+    "פרטי התקשרות וטלפונים",
+    "https://www.tel-mond.muni.il/%D7%90%D7%92%D7%A4%D7%99-%D7%95%D7%9E%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "לשכת ראש המועצה",
+    "https://www.tel-mond.muni.il/%D7%9C%D7%A9%D7%9B%D7%AA-%D7%A8%D7%90%D7%A9-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "לשכת מנכ\"ל המועצה",
+    "https://www.tel-mond.muni.il/%D7%9C%D7%A9%D7%9B%D7%AA-%D7%9E%D7%A0%D7%9B-%D7%9C%D7%99%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "מוקד \"קשובים לך\"",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%95%D7%A7%D7%93-%D7%A7%D7%A9%D7%95%D7%91%D7%99%D7%9D-%D7%9C%D7%9A/"
+   ],
+   [
+    "מחלקת ביטחון וחירום",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%95%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מחלקת דוברות",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%A7%D7%93-%D7%A7%D7%A9%D7%95%D7%91%D7%99%D7%9D-%D7%9C%D7%9A/"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/0-1677047995-%D7%9E%D7%91%D7%A7%D7%A8-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "אגף חינוך",
+    "https://www.tel-mond.muni.il/%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "מחלקת פרט וחינוך מיוחד",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A4%D7%A8%D7%98-%D7%95%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%9E%D7%99%D7%95%D7%97%D7%93/"
+   ],
+   [
+    "מחלקת הגיל הרך והגנים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%94%D7%92%D7%99%D7%9C-%D7%94%D7%A8%D7%9A-%D7%95%D7%94%D7%92%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "היחידה לגילי לידה עד 3",
+    "https://www.tel-mond.muni.il/330/"
+   ],
+   [
+    "השירות הפסיכולוגי החינוכי",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%A4%D7%A1%D7%99%D7%9B%D7%95%D7%9C%D7%95%D7%92%D7%99-%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9B%D7%99/"
+   ],
+   [
+    "הספרייה הציבורית",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%AA/"
+   ],
+   [
+    "מחלקת נוער וצעירים",
+    "https://www.tel-mond.muni.il/%D7%A0%D7%95%D7%A2%D7%A8/"
+   ],
+   [
+    "אגף תפעול וחזות הישוב",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-%D7%95%D7%97%D7%96%D7%95%D7%AA-%D7%94%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "מחלקת גביה",
+    "https://www.tel-mond.muni.il/0-1738763866-%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%92%D7%91%D7%99%D7%94/"
+   ],
+   [
+    "המחלקה לשירותים חברתיים - רווחה",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%95%D7%95%D7%97%D7%94/"
+   ],
+   [
+    "מחלקת הנדסה",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A0%D7%93%D7%A1%D7%94/"
+   ],
+   [
+    "אגף רכש תאום ובקרה",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%9B%D7%A9-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%97%D7%95%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "מחלקת גזברות והנהלת חשבונות",
+    "https://www.tel-mond.muni.il/%D7%92%D7%96%D7%91%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "הנהלת חשבונות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A0%D7%94%D7%9C%D7%AA-%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%95%D7%AA/"
+   ],
+   [
+    "מחלקת ביטחון קהילתי",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99/"
+   ],
+   [
+    "מחלקת משאבי אנוש",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D/"
+   ],
+   [
+    "אירועים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/"
+   ],
+   [
+    "החברה הכלכלית",
+    "https://www.tel-mond.muni.il/0-1677054034-%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA/"
+   ],
+   [
+    "מחלקת רישוי עסקים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "קידום עסקים",
+    "https://www.tel-mond.muni.il/%D7%A7%D7%99%D7%93%D7%95%D7%9D-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "וטרינרית רשותית",
+    "https://www.tel-mond.muni.il/0-1677054222-%D7%95%D7%98%D7%A8%D7%99%D7%A0%D7%A8/"
+   ],
+   [
+    "רשימת חברי המועצה",
+    "https://www.tel-mond.muni.il/526/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://tel-mond.muni.il/837/"
+   ],
+   [
+    "חוברות עשייה",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%A2%D7%A9%D7%99%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99/"
+   ],
+   [
+    "מפת הישוב",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "רשימת ועדות המועצה ופרוטוקולים",
+    "https://www.tel-mond.muni.il/433/"
+   ],
+   [
+    "ועדת השקעות",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=25&order=date-desc"
+   ],
+   [
+    "פרוטוקולים ישיבת מליאה",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=3&order=date-desc"
+   ],
+   [
+    "מליאת המועצה",
+    "https://www.tel-mond.muni.il/429/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "הצהרת מדיניות פרטיות ותנאי שימוש באתר",
+    "https://www.tel-mond.muni.il/privacy-policy/"
+   ],
+   [
+    "פרטי ממונה הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%9E%D7%9E%D7%95%D7%A0%D7%94-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "תיקון 13 לחוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-13-%D7%9C%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "אתר רשות הגנת הפרטיות",
+    "https://did.li/tfimC"
+   ],
+   [
+    "חוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "טופס בקשה לעיון, תיקון או מחיקת מידע אישי בהתאם לחוק הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A2%D7%99%D7%95%D7%9F-%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%90%D7%95-%D7%9E%D7%97%D7%99%D7%A7%D7%AA-%D7%9E%D7%99%D7%93%D7%A2-%D7%90%D7%99%D7%A9%D7%99-%D7%91%D7%94%D7%AA%D7%90%D7%9D-%D7%9C%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מילוי טופס באופן מקוון",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%99-%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%90%D7%95%D7%A4%D7%9F-%D7%9E%D7%A7%D7%95%D7%95%D7%9F/"
+   ],
+   [
+    "מילוי טופס כהורדה ושליחה",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%99-%D7%98%D7%95%D7%A4%D7%A1-%D7%9B%D7%94%D7%95%D7%A8%D7%93%D7%94-%D7%95%D7%A9%D7%9C%D7%99%D7%97%D7%94/"
+   ],
+   [
+    "הסכם קואליציוני",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%9B%D7%9D-%D7%A7%D7%95%D7%90%D7%9C%D7%99%D7%A6%D7%99%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "חופש המידע ופניות הציבור",
+    "https://www.tel-mond.muni.il/465/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דוח רבעוני 1 לשנת 2023",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97-%D7%A8%D7%91%D7%A2%D7%95%D7%A0%D7%99-1-%D7%9C%D7%A9%D7%A0%D7%AA-2023/"
+   ],
+   [
+    "תמיכות",
+    "https://www.tel-mond.muni.il/479/"
+   ],
+   [
+    "תבחינים ופרוטוקולים",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=23&order=date-desc"
+   ],
+   [
+    "טופס בקשה לקבלת הקצבה למתן תמיכות",
+    "https://www.tel-mond.muni.il/%D7%98%D7%95%D7%A4%D7%A1-%D7%91%D7%A7%D7%A9%D7%94-%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%94%D7%A7%D7%A6%D7%91%D7%94-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA/"
+   ],
+   [
+    "תבחינים למתן תמיכות לשנת 2025",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%91%D7%97%D7%99%D7%A0%D7%99%D7%9D-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA-%D7%9C%D7%A9%D7%A0%D7%AA-2023/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/475/"
+   ],
+   [
+    "צווי ארנונה",
+    "https://www.tel-mond.muni.il/%D7%A6%D7%95%D7%95%D7%99-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הקצאות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "תבחינים",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%91%D7%97%D7%99%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "פרוגרמת הקצאות",
+    "https://www.tel-mond.muni.il/0-1744033627-%D7%A4%D7%A8%D7%95%D7%92%D7%A8%D7%9E%D7%AA-%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "זירת השקיפות",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-2024/"
+   ],
+   [
+    "תכניות עבודה, דוחות כספיים, תקציב וארנונה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-%D7%95%D7%AA%D7%A7%D7%A6%D7%99%D7%91/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://www.tel-mond.muni.il/837/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/0-1720616213-%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "לפי שנים",
+    "https://www.tel-mond.muni.il/260/"
+   ],
+   [
+    "פרוטוקולים אישורי תקציב 2021-2024",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%9C%D7%90%D7%99%D7%A9%D7%95%D7%A8/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/56/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/0-1720616275-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "הנחות ופטורים מארנונה",
+    "https://www.tel-mond.muni.il/0-1720616308-%D7%94%D7%A1%D7%91%D7%A8/"
+   ],
+   [
+    "צו ארנונה לפי שנים",
+    "https://www.tel-mond.muni.il/51/"
+   ],
+   [
+    "מדיניות חיוב ארנונה במרתפים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%97%D7%99%D7%95%D7%91-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%91%D7%9E%D7%A8%D7%AA%D7%A4%D7%99%D7%9D/"
+   ],
+   [
+    "סקר נכסים - שאלות ותשובות",
+    "https://www.tel-mond.muni.il/%D7%A1%D7%A7%D7%A8-%D7%A0%D7%9B%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "חינוך",
+    "https://www.tel-mond.muni.il/0-1720615742-%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "רישום לקראת שנת הלימודים",
+    "https://www.tel-mond.muni.il/14/"
+   ],
+   [
+    "טפסים שימושיים",
+    "https://www.tel-mond.muni.il/615/"
+   ],
+   [
+    "מליאת המועצה",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9C%D7%99%D7%90%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "חברי המועצה",
+    "https://www.tel-mond.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "הזמנות למליאה",
+    "https://www.tel-mond.muni.il/%D7%94%D7%96%D7%9E%D7%A0%D7%95%D7%AA-%D7%9C%D7%9E%D7%9C%D7%99%D7%90%D7%94/"
+   ],
+   [
+    "הקלטות שידורי מליאה",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99-%D7%9E%D7%9C%D7%99%D7%90%D7%94/"
+   ],
+   [
+    "הקלטות שידורי מליאה שנת 2025",
+    "https://youtube.com/playlist?list=PLKM_BJQcXYjs&si=l7b1J8h-KHT8nDE6"
+   ],
+   [
+    "הקלטות שידורי מליאה שנת 2026",
+    "https://youtube.com/playlist?list=PLcxAnGG5ZZLls-TJT6y0zmWZmBgGPi3Fs&si=bJOjZSgh8-NfijvK"
+   ],
+   [
+    "קישור לצפייה ישירה",
+    "https://www.youtube.com/@-zm1yr/streams"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/0-1720615807-%D7%9E%D7%91%D7%A7%D7%A8-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "מידע",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "דוחות המבקר לפי שנים",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%91%D7%A7%D7%A8-%D7%9C%D7%A4%D7%99-%D7%A9%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "ועדות המועצה",
+    "https://www.tel-mond.muni.il/0-1720602536-%D7%95%D7%A2%D7%93%D7%95%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "פרוטוקולים של הועדות",
+    "https://www.tel-mond.muni.il/124/"
+   ],
+   [
+    "ועדת השלושה",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=22&order=date-desc"
+   ],
+   [
+    "חברי הועדות",
+    "https://www.tel-mond.muni.il/123/"
+   ],
+   [
+    "פניות הציבור וחופש המידע",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%95%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "פניות ציבור",
+    "https://www.tel-mond.muni.il/0-1741536034-%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "הסבר אודות פניות הציבור",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "חופש המידע",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "הגשת בקשה מקוונת לקבלת מידע + תשלום אגרה",
+    "https://govforms.gov.il/mw/forms/HofeshMeyda@justice.gov.il?gbxid=1"
+   ],
+   [
+    "חוק חופש המידע",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "דוח חופש המידע",
+    "https://tel-mond.muni.il/63/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "רשימת חוקי עזר",
+    "https://tel-mond.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8/"
+   ],
+   [
+    "מידע כללי",
+    "https://www.tel-mond.muni.il/0-1739286168-%D7%9E%D7%99%D7%93%D7%A2-%D7%9B%D7%9C%D7%9C%D7%99/"
+   ],
+   [
+    "מבנה ארגוני",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "תכניות עבודה",
+    "https://www.tel-mond.muni.il/duplicated-1766406524/"
+   ],
+   [
+    "הסכמי פשרה בתביעות יצוגיות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%9B%D7%9E%D7%99-%D7%A4%D7%A9%D7%A8%D7%94-%D7%91%D7%AA%D7%91%D7%99%D7%A2%D7%95%D7%AA-%D7%99%D7%A6%D7%95%D7%92%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים והתקשרויות",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים פומביים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "שמות חברי ועדת מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%9E%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+   ],
+   [
+    "פרסומי מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "התקשרויות בפטור ממכרז",
+    "https://tel-mond.muni.il/bids/#bids_4"
+   ],
+   [
+    "פרטי קשר",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%98%D7%99-%D7%A7%D7%A9%D7%A8/"
+   ],
+   [
+    "ביטחון וחירום",
+    "https://www.tel-mond.muni.il/0-1720616677-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%95%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מכשירי החייאה - דפיברילטורים",
+    "https://www.tel-mond.muni.il/313/"
+   ],
+   [
+    "מיקומי עמדות לחלוקת מים בחירום",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%99%D7%A7%D7%95%D7%9E%D7%99-%D7%A2%D7%9E%D7%93%D7%95%D7%AA-%D7%9C%D7%97%D7%9C%D7%95%D7%A7%D7%AA-%D7%9E%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מקלטים",
+    "https://www.tel-mond.muni.il/121/"
+   ],
+   [
+    "מצלמות",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A6%D7%9C%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "פריסת מצלמות",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%99%D7%A1%D7%AA-%D7%9E%D7%A6%D7%9C%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "חוק הפרטיות",
+    "https://www.gov.il/he/pages/privacy_law"
+   ],
+   [
+    "ועדת מל\"ח",
+    "https://www.tel-mond.muni.il/0-1720616693-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9C-%D7%97/"
+   ],
+   [
+    "חברי הועדה",
+    "https://www.tel-mond.muni.il/0-1738584424-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+   ],
+   [
+    "פרוטוקולים ועדת מל\"ח",
+    "https://www.tel-mond.muni.il/171/"
+   ],
+   [
+    "פרוטוקולים ועדת ביטחון",
+    "https://tel-mond.muni.il/protocols/?year=0&type=-1&category=19&order=date-desc"
+   ],
+   [
+    "כוח אדם",
+    "https://www.tel-mond.muni.il/%D7%9B%D7%95%D7%97-%D7%90%D7%93%D7%9D/"
+   ],
+   [
+    "מכרזי כח אדם",
+    "https://tel-mond.muni.il/bids/#bids_2"
+   ],
+   [
+    "דף קשר עובדים לפי יחידות",
+    "https://tel-mond.muni.il/127/"
+   ],
+   [
+    "עסקים בתל מונד",
+    "https://www.tel-mond.muni.il/%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-%D7%91%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/"
+   ],
+   [
+    "מרכז העסקים של תל מונד",
+    "https://tel-mond.muni.il/564/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "רישוי עסקים ושילוט",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-%D7%95%D7%A9%D7%99%D7%9C%D7%95%D7%98/"
+   ],
+   [
+    "שילוט",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99%D7%9C%D7%95%D7%98/"
+   ],
+   [
+    "רישוי עסקים",
+    "https://www.tel-mond.muni.il/%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת ערר",
+    "https://www.tel-mond.muni.il/0-1751373610-%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "קול קורא לוועדת ערר",
+    "https://www.tel-mond.muni.il/%D7%A7%D7%95%D7%9C-%D7%A7%D7%95%D7%A8%D7%90-%D7%9C%D7%95%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "שאלון למועמד/ת לוועדת ערר",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%90%D7%9C%D7%95%D7%9F-%D7%9C%D7%9E%D7%95%D7%A2%D7%9E%D7%93-%D7%AA-%D7%9C%D7%95%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "פרוטוקולים של ועדת ערר",
+    "https://forms.tel-mond.muni.il/protocols/?year=0&type=-1&category=24&order=date-desc"
+   ],
+   [
+    "תכנית מתאר",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%AA%D7%90%D7%A8/"
+   ],
+   [
+    "שיתופי ציבור ינואר-פברואר 2023",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%99%D7%AA%D7%95%D7%A4%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%99%D7%A0%D7%95%D7%90%D7%A8-%D7%A4%D7%91%D7%A8%D7%95%D7%90%D7%A8-2023/"
+   ],
+   [
+    "תכנית המתאר המתגבשת 2022",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%A8-%D7%94%D7%9E%D7%AA%D7%92%D7%91%D7%A9%D7%AA-2022/"
+   ],
+   [
+    "וידאו של הצגת תכנית המתאר 23.11.22",
+    "https://www.tel-mond.muni.il/%D7%95%D7%99%D7%93%D7%90%D7%95-%D7%A9%D7%9C-%D7%94%D7%A6%D7%92%D7%AA-%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%A8-23-11-22/"
+   ],
+   [
+    "מצגת תכנית המתאר",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A6%D7%92%D7%AA-%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%A8/"
+   ],
+   [
+    "רולאפים של תכנית המתאר",
+    "https://www.tel-mond.muni.il/%D7%97%D7%9C%D7%A7-3/"
+   ],
+   [
+    "תכנית מתאר משנת 2016",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%AA%D7%90%D7%A8-%D7%9E%D7%A9%D7%A0%D7%AA-2016/"
+   ],
+   [
+    "חוקי עזר",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8/"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/462/"
+   ],
+   [
+    "שיתוף ציבור",
+    "https://tel-mond.muni.il/621/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/phonebook/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%99%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/829/"
+   ],
+   [
+    "השכרה - מרכז עסקים וצעירים",
+    "https://www.tel-mond.muni.il/duplicated-1780399240/"
+   ],
+   [
+    "השכרה - מועדון הותיקים",
+    "https://www.tel-mond.muni.il/duplicated-1780835232/"
+   ],
+   [
+    "השכרה - חורשת האירועים",
+    "https://www.tel-mond.muni.il/duplicated-1780836244/"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/yizcor/"
+   ],
+   [
+    "זימון תורים",
+    "https://tel-mond.muni.il/appointments/?id=65"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/telmond.city/"
+   ],
+   [
+    "לדף הפייסבוק שלנו",
+    "https://www.facebook.com/telmond/"
+   ],
+   [
+    "לעמוד היוטיוב שלנו",
+    "https://www.youtube.com/channel/UCFru7RJPd4SjJXejIBEm_6w"
+   ],
+   [
+    "נגישות",
+    "https://tel-mond.muni.il/206/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "",
+    "https://www.tel-mond.muni.il/"
+   ],
+   [
+    "דבר ראש המועצה",
+    "https://www.tel-mond.muni.il/0-1767868005-%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "על המועצה",
+    "https://www.tel-mond.muni.il/%D7%A2%D7%9C-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "תל מונד שלנו",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93-%D7%A9%D7%9C%D7%A0%D7%95/"
+   ],
+   [
+    "פרטי התקשרות וטלפונים",
+    "https://www.tel-mond.muni.il/%D7%90%D7%92%D7%A4%D7%99-%D7%95%D7%9E%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "רשימת חברי המועצה",
+    "https://www.tel-mond.muni.il/526/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://tel-mond.muni.il/837/"
+   ],
+   [
+    "חוברות עשייה",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%A2%D7%A9%D7%99%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99/"
+   ],
+   [
+    "מפת הישוב",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "שקיפות מידע",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "רשימת ועדות המועצה ופרוטוקולים",
+    "https://www.tel-mond.muni.il/433/"
+   ],
+   [
+    "פרוטוקולים ישיבת מליאה",
+    "https://www.tel-mond.muni.il/protocols/?year=0&type=-1&category=3&order=date-desc"
+   ],
+   [
+    "מליאת המועצה",
+    "https://www.tel-mond.muni.il/429/"
+   ],
+   [
+    "תקציב המועצה",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "הגנת הפרטיות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "הסכם קואליציוני",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A1%D7%9B%D7%9D-%D7%A7%D7%95%D7%90%D7%9C%D7%99%D7%A6%D7%99%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "חופש המידע ופניות הציבור",
+    "https://www.tel-mond.muni.il/465/"
+   ],
+   [
+    "דוחות כספיים",
+    "https://www.tel-mond.muni.il/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "תמיכות",
+    "https://www.tel-mond.muni.il/479/"
+   ],
+   [
+    "ארנונה",
+    "https://www.tel-mond.muni.il/475/"
+   ],
+   [
+    "הקצאות",
+    "https://www.tel-mond.muni.il/%D7%94%D7%A7%D7%A6%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "זירת השקיפות",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-2024/"
+   ],
+   [
+    "ועדת ערר",
+    "https://www.tel-mond.muni.il/0-1751373610-%D7%95%D7%A2%D7%93%D7%AA-%D7%A2%D7%A8%D7%A8/"
+   ],
+   [
+    "תכנית מתאר",
+    "https://www.tel-mond.muni.il/%D7%AA%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%AA%D7%90%D7%A8/"
+   ],
+   [
+    "חוקי עזר",
+    "https://www.tel-mond.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8/"
+   ],
+   [
+    "מבקר המועצה",
+    "https://www.tel-mond.muni.il/462/"
+   ],
+   [
+    "שיתוף ציבור",
+    "https://tel-mond.muni.il/621/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "צור קשר",
+    "https://www.tel-mond.muni.il/phonebook/"
+   ],
+   [
+    "מדיניות תכנון מרכז היישוב",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%99%D7%99%D7%A9%D7%95%D7%91/"
+   ],
+   [
+    "השכרת מבני המועצה",
+    "https://www.tel-mond.muni.il/829/"
+   ],
+   [
+    "השכרה - מרכז עסקים וצעירים",
+    "https://www.tel-mond.muni.il/duplicated-1780399240/"
+   ],
+   [
+    "השכרה - מועדון הותיקים",
+    "https://www.tel-mond.muni.il/duplicated-1780835232/"
+   ],
+   [
+    "השכרה - חורשת האירועים",
+    "https://www.tel-mond.muni.il/duplicated-1780836244/"
+   ],
+   [
+    "\"יזכור\"",
+    "https://www.tel-mond.muni.il/yizcor/"
+   ],
+   [
+    "זימון תורים",
+    "https://tel-mond.muni.il/appointments/?id=65"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/telmond.city/"
+   ],
+   [
+    "לדף הפייסבוק שלנו",
+    "https://www.facebook.com/telmond/"
+   ],
+   [
+    "לעמוד היוטיוב שלנו",
+    "https://www.youtube.com/channel/UCFru7RJPd4SjJXejIBEm_6w"
+   ],
+   [
+    "אפליקציה ישובית להורדה",
+    "https://forms.tel-mond.muni.il/getApp/"
+   ],
+   [
+    "לחיפוש באתר",
+    "https://www.tel-mond.muni.il/"
+   ],
+   [
+    "נגישות",
+    "https://tel-mond.muni.il/206/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "תפריט",
+    "https://www.tel-mond.muni.il/sitemap/"
+   ],
+   [
+    "תפריט צדדי. לחץ לדילוג על איזור זה",
+    "https://www.tel-mond.muni.il/#"
+   ],
+   [
+    "שמות חברי ועדת מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%9E%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+   ],
+   [
+    "פרסומי מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "דף הבית",
+    "https://www.tel-mond.muni.il/"
+   ],
+   [
+    "שקיפות מידע",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "זירת השקיפות",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-2024/"
+   ],
+   [
+    "מכרזים והתקשרויות",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים פומביים",
+    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "פרסומי מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "שמות חברי ועדת מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A9%D7%9E%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+   ],
+   [
+    "פרסומי מכרזים",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "הדפס עמוד",
+    "https://www.tel-mond.muni.il/#"
+   ],
+   [
+    "שתף ב-Whatsapp",
+    "https://api.whatsapp.com/send?text=%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99%20%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "שתף בפייסבוק",
+    "https://www.facebook.com/sharer/sharer.php?u=https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "שתף בטוויטר",
+    "https://twitter.com/intent/tweet?text=%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99%20%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "כותרת תחתונה של האתר. לחץ לדילוג על איזור זה",
+    "https://www.tel-mond.muni.il/#"
+   ],
+   [
+    "מפת האתר",
+    "https://www.tel-mond.muni.il/sitemap/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.tel-mond.muni.il/accessibility/"
+   ],
+   [
+    "א.ש בינה נפתח בחלון חדש",
+    "http://binaa.co.il/"
+   ],
+   [
+    "עיון במדיניות הפרטיות >",
+    "https://www.tel-mond.muni.il/privacy-policy/"
+   ]
+  ],
+  "frames": [
+   "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+  ],
+  "text": "דלג לתוכן העמוד\nדבר ראש המועצה\nעל המועצה\nשקיפות מידע\nצור קשר\nמדיניות תכנון מרכז היישוב\nהשכרת מבני המועצה\n\"יזכור\"\nזימון תורים\nלעמוד האינסטגרם שלנו\nלדף הפייסבוק שלנו\nלעמוד היוטיוב שלנו\nאפליקציה ישובית להורדה\nלחיפוש באתר\nנגישות\nתפריט צדדי. לחץ לדילוג על איזור זה\nמכרזים פומביים\n \nשמות חברי ועדת מכרזים\n \nפרסומי מכרזים\nדף הבית  שקיפות מידע  זירת השקיפות  מכרזים והתקשרויות  מכרזים פומביים  פרסומי מכרזים \nפרסומי מכרזים\nהאם דף זה עזר לך?\n כן \n לא\nשתף את העמוד\nהדפס עמוד\n \nשתף ב-Whatsapp\n \nשתף בפייסבוק\n \nשתף בטוויטר\n \nשתף באימייל\nכותרת תחתונה של האתר. לחץ לדילוג על איזור זה\nמפת האתר\n  ▪  \nהצהרת נגישות\n  © כל הזכויות שמורות ל-מועצה מקומית תל מונד.\nהאתר פותח על ידי א.ש בינה \nנפתח בחלון חדש\nלידיעתך, באתר זה נעשה שימוש בקבצי Cookies של צדדים שלישיים בהם אנו נעזרים לניתוח השימוש באתר ו/או לצרכי פרסום מותאם. המשך גלישה באתר מהווה הסכמה לשימוש זה.\nעיון במדיניות הפרטיות >\nהבנתי",
+  "seconds": 3.7
  }
 ]
