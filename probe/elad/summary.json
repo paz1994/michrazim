@@ -4,13 +4,35 @@
  "tried": [
   {
    "url": "https://www.elad.muni.il/",
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.elad.muni.il/\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-   "url": "https://elad.org.il/",
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://elad.org.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.elad.muni.il/Pages/default.aspx",
+   "title": "עיריית אלעד - דף הבית",
+   "text_len": 1127,
+   "html_len": 649741,
+   "date_count": 1,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.elad.muni.il/FreedomOfInformation/Pages/BidsAndJobs.aspx",
+   "title": "עיריית אלעד - מכרזים",
+   "text_len": 1852,
+   "html_len": 682188,
+   "date_count": 7,
+   "michraz_count": 7,
+   "from_link": "מכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.elad.muni.il/FreedomOfInformation/Pages/BidsAndJobs.aspx"
+  }
+ ],
+ "deeper_links": []
 }
