@@ -4,7 +4,7 @@
  "tried": [
   {
    "url": "https://www.ness-ziona.muni.il/",
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.ness-ziona.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "error": "Page.goto: net::ERR_CONNECTION_RESET at https://www.ness-ziona.muni.il/\nCall log:\nnavigating to \"https://www.ness-ziona.muni.il/\", waiting until \"domcontentloaded\"\n"
   },
   {
    "url": "https://www.nz.co.il/",
