@@ -4,13 +4,66 @@
  "tried": [
   {
    "url": "https://www.kiryatono.muni.il/",
-   "status": 403
-  },
-  {
-   "url": "https://www.kiryat-ono.muni.il/",
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kiryat-ono.muni.il/\nCall log:\nnavigating to \"https://www.kiryat-ono.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.kiryatono.muni.il/",
+   "title": "עיריית קריית אונו",
+   "text_len": 3283,
+   "html_len": 259174,
+   "date_count": 16,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.kiryatono.muni.il/bids/#bids_3",
+   "title": "מכרזים ודרושים | עיריית קריית אונו",
+   "text_len": 3141,
+   "html_len": 237468,
+   "date_count": 21,
+   "michraz_count": 23,
+   "from_link": "מחלקת מכרזים חוזים התקשרויות וביטוחים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.kiryatono.muni.il/%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%94-%D7%9C%D7%A8%D7%9B%D7%A9/",
+   "title": "המחלקה לרכש | עיריית קריית אונו",
+   "text_len": 2011,
+   "html_len": 231397,
+   "date_count": 0,
+   "michraz_count": 1,
+   "from_link": "המחלקה לרכש"
+  }
+ ],
+ "links": [
+  {
+   "text": "מחלקת מכרזים חוזים התקשרויות וביטוחים",
+   "href": "https://www.kiryatono.muni.il/bids/#bids_3"
+  },
+  {
+   "text": "המחלקה לרכש",
+   "href": "https://www.kiryatono.muni.il/%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%94-%D7%9C%D7%A8%D7%9B%D7%A9/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים פעילים",
+   "href": "https://www.kiryatono.muni.il/bids/?category=0"
+  },
+  {
+   "text": "חברה כלכלית מכרזים/קולות קוראים",
+   "href": "https://www.kiryatono.muni.il/bids/?archive=0&category=4"
+  },
+  {
+   "text": "קולות קוראים",
+   "href": "https://www.kiryatono.muni.il/bids/?archive=0&category=14"
+  },
+  {
+   "text": "מכרז פומבי 98/2026 –מנהל/ת מחלקת איכות הסביבה",
+   "href": "https://www.kiryatono.muni.il/bids/1025/"
+  }
+ ]
 }
