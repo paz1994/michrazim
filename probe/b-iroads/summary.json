@@ -4,9 +4,67 @@
  "tried": [
   {
    "url": "https://www.iroads.co.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.iroads.co.il/",
+   "title": "נתיבי ישראל - עמוד הבית",
+   "text_len": 1978,
+   "html_len": 115951,
+   "date_count": 0,
+   "michraz_count": 2
+  },
+  {
+   "n": 1,
+   "url": "https://www.iroads.co.il/#supply",
+   "title": "נתיבי ישראל - עמוד הבית",
+   "text_len": 1978,
+   "html_len": 115951,
+   "date_count": 0,
+   "michraz_count": 2,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+   "title": "נתיבי ישראל מכרזים",
+   "text_len": 3159,
+   "html_len": 1132900,
+   "date_count": 10,
+   "michraz_count": 31,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.iroads.co.il/#itemThree",
+   "title": "נתיבי ישראל - עמוד הבית",
+   "text_len": 1978,
+   "html_len": 115806,
+   "date_count": 0,
+   "michraz_count": 2,
+   "from_link": "מידע לספקים ומכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.iroads.co.il/#supply"
+  },
+  {
+   "text": "מכרזים",
+   "href": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+  },
+  {
+   "text": "מידע לספקים ומכרזים",
+   "href": "https://www.iroads.co.il/#itemThree"
+  },
+  {
+   "text": "תנאי שימוש - מכרזים",
+   "href": "https://www.iroads.co.il/%D7%93%D7%A4%D7%99-footer/%D7%AA%D7%A0%D7%90%D7%99-%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+  }
+ ],
+ "deeper_links": []
 }
