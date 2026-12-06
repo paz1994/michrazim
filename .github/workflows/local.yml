@@ -27,15 +27,28 @@ jobs:
         shell: cmd
         run: powershell -NoProfile -ExecutionPolicy Bypass -Command "Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force; Get-ExecutionPolicy -List"
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Install
+      # No admin rights for the service account, so no Python installer: use uv, which keeps
+      # its own portable Python inside the runner's work folder.
+      - name: Install Python, Playwright (portable)
+        shell: powershell
         run: |
-          python -m pip install --quiet playwright==1.48.0 pypdf==5.1.0
-          python -m playwright install chromium
+          $ErrorActionPreference = "Stop"
+          $tools = "$env:RUNNER_TOOL_CACHE\uv"
+          if (-not (Test-Path "$tools\uv.exe")) {
+            New-Item -ItemType Directory -Force $tools | Out-Null
+            Invoke-WebRequest "https://github.com/astral-sh/uv/releases/latest/download/uv-x86_64-pc-windows-msvc.zip" -OutFile "$tools\uv.zip"
+            Expand-Archive "$tools\uv.zip" $tools -Force
+          }
+          $env:UV_PYTHON_INSTALL_DIR = "$env:RUNNER_TOOL_CACHE\uv-python"
+          & "$tools\uv.exe" venv "$env:RUNNER_TOOL_CACHE\venv" --python 3.12 --allow-existing
+          & "$tools\uv.exe" pip install --python "$env:RUNNER_TOOL_CACHE\venv\Scripts\python.exe" playwright==1.48.0 pypdf==5.1.0
+          $env:PLAYWRIGHT_BROWSERS_PATH = "$env:RUNNER_TOOL_CACHE\ms-playwright"
+          & "$env:RUNNER_TOOL_CACHE\venv\Scripts\python.exe" -m playwright install chromium
       - name: Collect blocked municipalities
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PYTHONIOENCODING: utf-8
-        run: python scraper/local.py
+        shell: powershell
+        run: |
+          $env:PLAYWRIGHT_BROWSERS_PATH = "$env:RUNNER_TOOL_CACHE\ms-playwright"
+          & "$env:RUNNER_TOOL_CACHE\venv\Scripts\python.exe" scraper/local.py
