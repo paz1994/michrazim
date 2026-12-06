@@ -46,6 +46,7 @@ def visit(page, url):
         r["items"] = [{k: v for k, v in i.items() if k != "_text"} for i in items[:40]]
         r["n_items"] = len(items)
         r["links"] = page.evaluate(LINKS_JS)
+        r["all_links"] = page.evaluate("() => [...document.querySelectorAll('a[href]')].map(a => [(a.innerText||a.title||'').replace(/\\s+/g,' ').trim().slice(0,80), a.href]).filter(x => x[1].startsWith('http')).slice(0, 400)")
         r["frames"] = [f.url for f in page.frames][:10]
         r["text"] = page.evaluate("() => document.body ? document.body.innerText : ''")[:15000]
     except Exception as e:

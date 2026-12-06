@@ -59,24 +59,12 @@
  ],
  "manual": [
   [
-   "באר יעקב",
-   "https://www.google.com/search?q=%D7%9E%D7%95%D7%A2%D7%A6%D7%94+%D7%91%D7%90%D7%A8+%D7%99%D7%A2%D7%A7%D7%91+%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
-  ],
-  [
    "כוכב יאיר-צור יגאל",
    "https://www.google.com/search?q=%D7%9B%D7%95%D7%9B%D7%91+%D7%99%D7%90%D7%99%D7%A8+%D7%A6%D7%95%D7%A8+%D7%99%D7%92%D7%90%D7%9C+%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
   ],
   [
-   "נס ציונה",
-   "https://www.ness-ziona.muni.il/"
-  ],
-  [
    "פרדס חנה-כרכור",
    "https://www.google.com/search?q=%D7%A4%D7%A8%D7%93%D7%A1+%D7%97%D7%A0%D7%94+%D7%9B%D7%A8%D7%9B%D7%95%D7%A8+%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
-  ],
-  [
-   "רמלה",
-   "https://www.ramle.org.il/"
   ],
   [
    "רעננה",
@@ -104,14 +92,14 @@
    "even-yehuda",
    "אבן יהודה",
    [
-    "https://www.even-yehuda.muni.il/"
+    "https://www.even-yehuda.muni.il/bids/"
    ]
   ],
   [
    "or-yehuda",
    "אור יהודה",
    [
-    "https://www.oryehuda.muni.il/"
+    "https://www.oryehuda.muni.il/bids/"
    ]
   ],
   [
@@ -126,6 +114,13 @@
    "אלעד",
    [
     "https://www.elad.muni.il/FreedomOfInformation/Pages/BidsAndJobs.aspx"
+   ]
+  ],
+  [
+   "beer-yaakov",
+   "באר יעקב",
+   [
+    "https://www.b-y.org.il/bids/"
    ]
   ],
   [
@@ -146,14 +141,14 @@
    "givat-shmuel",
    "גבעת שמואל",
    [
-    "https://www.givat-shmuel.muni.il/"
+    "https://www.givat-shmuel.muni.il/bids/"
    ]
   ],
   [
    "givatayim",
    "גבעתיים",
    [
-    "https://www.givatayim.muni.il/502/"
+    "https://www.givatayim.muni.il/bids/"
    ]
   ],
   [
@@ -174,7 +169,7 @@
    "hod-hasharon",
    "הוד השרון",
    [
-    "https://www.hod-hasharon.muni.il/duplicated-1660726060/"
+    "https://www.hod-hasharon.muni.il/502/"
    ]
   ],
   [
@@ -188,14 +183,14 @@
    "hadera",
    "חדרה",
    [
-    "https://www.hadera.muni.il/"
+    "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
    ]
   ],
   [
    "holon",
    "חולון",
    [
-    "https://www.holon.muni.il/Pages/default.aspx"
+    "https://www.holon.muni.il/CityHall/Bids"
    ]
   ],
   [
@@ -216,7 +211,8 @@
    "kfar-saba",
    "כפר סבא",
    [
-    "https://www.kfar-saba.muni.il/"
+    "https://www.kfar-saba.muni.il/bids/",
+    "https://kfar-saba.metropolinet.co.il/"
    ]
   ],
   [
@@ -234,10 +230,18 @@
    ]
   ],
   [
+   "ness-ziona",
+   "נס ציונה",
+   [
+    "https://www.nzc.org.il/bids/"
+   ]
+  ],
+  [
    "netanya",
    "נתניה",
    [
-    "https://www.netanya.muni.il/Business/BLTS/Pages/default.aspx"
+    "https://www.netanya.muni.il/CityHall/transparency/Tenders/Pages/default.aspx",
+    "https://www.netanya.muni.il/tenders/Pages/tenderLists.aspx"
    ]
   ],
   [
@@ -255,6 +259,13 @@
    ]
   ],
   [
+   "rosh-haayin",
+   "ראש העין",
+   [
+    "https://www.rosh-haayin.muni.il/bids/"
+   ]
+  ],
+  [
    "rishon",
    "ראשון לציון",
    [
@@ -269,38 +280,39 @@
    ]
   ],
   [
+   "ramla",
+   "רמלה",
+   [
+    "https://www.ramle.org.il/bids/"
+   ]
+  ],
+  [
    "ramat-gan",
    "רמת גן",
    [
-    "https://www.ramat-gan.muni.il/"
+    "https://www.ramat-gan.muni.il/michrazim-and-jobs-lobby/"
    ]
   ],
   [
    "shoham",
    "שוהם",
    [
-    "https://www.shoham.muni.il/25-10-2017-25-10-2017-%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D/"
+    "https://www.shoham.muni.il/bids/"
    ]
   ],
   [
    "tel-mond",
    "תל מונד",
    [
-    "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
+    "https://www.tel-mond.muni.il/bids/",
+    "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
    ]
   ],
   [
-   "rosh-haayin",
-   "ראש העין",
+   "b-post",
+   "דואר ישראל",
    [
-    "https://www.rosh-haayin.muni.il/"
-   ]
-  ],
-  [
-   "b-iroads",
-   "נתיבי ישראל",
-   [
-    "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+    "https://israelpost.co.il/"
    ],
    null
   ],
@@ -313,10 +325,10 @@
    null
   ],
   [
-   "b-post",
-   "דואר ישראל",
+   "b-iroads",
+   "נתיבי ישראל",
    [
-    "https://israelpost.co.il/"
+    "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
    ],
    null
   ],
