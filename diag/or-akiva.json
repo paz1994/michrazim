@@ -1,0 +1,120 @@
+[
+ {
+  "url": "https://www.orakiva.muni.il/bids/category/contractual-tender/",
+  "status": 200,
+  "final": "https://www.orakiva.muni.il/bids/category/contractual-tender/",
+  "title": "ארכיון מכרז קבלנים - עיריית אור עקיבא",
+  "raw_rows": 2,
+  "raw_sample": [
+   {
+    "title": "מכרז פומבי 18/2026 לביצוע עבודות לבניית מקווה טהרה לנשים באור עקיבא",
+    "href": "https://www.orakiva.muni.il/?post_type=product&p=21044&preview=true",
+    "text": "מכרז פומבי 18/2026 לביצוע עבודות לבניית מקווה טהרה לנשים באור עקיבא מספר מכרז: 18/2026 תאריך פרסום: 26/11/2026 תאריך אחרון להגשה: 14/12/2026 עד השעה:12:00 להגשת מועמדותנפתח בחלון חדש לפרטי המכרז מסמכי המכרזנפתח בחלון חדש",
+    "deadline_hint": "",
+    "number": "",
+    "kind": "block"
+   },
+   {
+    "title": "מכרז פומבי 17/2026 לביצוע עבודות שיפוצים, אחזקה ובינוי מבני ציבור וחינוך באור עקיבא",
+    "href": "https://www.orakiva.muni.il/?post_type=product&p=21057&preview=true",
+    "text": "מכרז פומבי 17/2026 לביצוע עבודות שיפוצים, אחזקה ובינוי מבני ציבור וחינוך באור עקיבא מספר מכרז: 17/2026 תאריך פרסום: 26/11/2026 תאריך אחרון להגשה: 21/12/2026 עד השעה:12:00 להגשת מועמדותנפתח בחלון חדש לפרטי המכרז מסמכי המכרזנפתח בחלון חדש",
+    "deadline_hint": "",
+    "number": "",
+    "kind": "block"
+   }
+  ],
+  "items": [
+   {
+    "title": "מכרז פומבי 18/2026 לביצוע עבודות לבניית מקווה טהרה לנשים באור עקיבא",
+    "number": "",
+    "url": "https://www.orakiva.muni.il/?post_type=product&p=21044&preview=true",
+    "deadline": "2026-12-14",
+    "deadline_time": "12:00"
+   },
+   {
+    "title": "מכרז פומבי 17/2026 לביצוע עבודות שיפוצים, אחזקה ובינוי מבני ציבור וחינוך באור עקיבא",
+    "number": "",
+    "url": "https://www.orakiva.muni.il/?post_type=product&p=21057&preview=true",
+    "deadline": "2026-12-21",
+    "deadline_time": "12:00"
+   }
+  ],
+  "n_items": 2,
+  "links": [
+   [
+    "דלג לתוכן מרכזי",
+    "https://www.orakiva.muni.il/bids/category/contractual-tender/#ACCcontent"
+   ],
+   [
+    "אישור התקשרויות עם משכ”ל",
+    "https://www.orakiva.muni.il/info/resident_report/"
+   ],
+   [
+    "מכרזים",
+    "https://www.orakiva.muni.il/tenders/"
+   ],
+   [
+    "מכרזי הון אנושי ודרושים",
+    "https://www.orakiva.muni.il/tenders/drushiim/"
+   ],
+   [
+    "מכרזים בחברות עירוניות",
+    "https://www.orakiva.muni.il/bids/category/municipal-company/"
+   ],
+   [
+    "מכרזי קבלנים",
+    "https://www.orakiva.muni.il/bids/category/contractual-tender/"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.orakiva.muni.il/tenders/nagar_yotziim/"
+   ],
+   [
+    "ארכיון מכרזים",
+    "https://www.orakiva.muni.il/tenders/tender_archive/"
+   ],
+   [
+    "קול קורא",
+    "https://www.orakiva.muni.il/bids/category/kollkore/"
+   ],
+   [
+    "",
+    "https://www.orakiva.muni.il/bids/category/contractual-tender/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEwNDAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+   ],
+   [
+    "",
+    "https://www.orakiva.muni.il/bids/category/contractual-tender/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEwNDIiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+   ],
+   [
+    "לפרטי המכרז",
+    "https://www.orakiva.muni.il/gd_bids/%d7%94%d7%95%d7%93%d7%a2%d7%94-%d7%a2%d7%9c-%d7%9b%d7%95%d7%95%d7%a0%d7%aa-%d7%a2%d7%99%d7%a8%d7%99%d7%99%d7%aa-%d7%90%d7%95%d7%a8-%d7%a2%d7%a7%d7%99%d7%91%d7%90-%d7%9c%d7%94%d7%aa%d7%a7%d7%a9%d7%a8/"
+   ],
+   [
+    "מסמכי המכרז נפתח בחלון חדש",
+    "https://www.orakiva.muni.il/wp-content/uploads/2026/11/%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%9E%D7%95%D7%93%D7%A2%D7%94-%D7%91%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA-%D7%91%D7%93%D7%91%D7%A8-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%AA-%D7%A2%D7%9D-%D7%A2%D7%9E%D7%95%D7%AA%D7%AA-%D7%92%D7%99%D7%9C-%D7%94%D7%96%D7%94%D7%91-%D7%91%D7%A4%D7%98%D7%95%D7%A8-%D7%9E%D7%9E%D7%9B%D7%A8%D7%96-30.11.26.pdf"
+   ],
+   [
+    "לפרטי המכרז",
+    "https://www.orakiva.muni.il/gd_bids/%d7%9e%d7%9b%d7%a8%d7%96-18-2026-%d7%9c%d7%91%d7%99%d7%a6%d7%95%d7%a2-%d7%a2%d7%91%d7%95%d7%93%d7%95%d7%aa-%d7%9c%d7%91%d7%a0%d7%99%d7%99%d7%aa-%d7%9e%d7%a7%d7%95%d7%95%d7%94-%d7%98%d7%94%d7%a8%d7%94/"
+   ],
+   [
+    "מסמכי המכרז נפתח בחלון חדש",
+    "https://www.orakiva.muni.il/wp-content/uploads/2026/11/5%D7%9E%D7%9B%D7%A8%D7%96-%D7%A4%D7%95%D7%9E%D7%91%D7%99-%D7%9C%D7%94%D7%A7%D7%9E%D7%AA-%D7%9E%D7%A7%D7%95%D7%95%D7%94-%D7%98%D7%94%D7%A8%D7%94-%D7%9C%D7%A0%D7%A9%D7%99%D7%9D-%D7%91%D7%90%D7%95%D7%A8-%D7%A2%D7%A7%D7%99%D7%91%D7%90-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf"
+   ],
+   [
+    "לפרטי המכרז",
+    "https://www.orakiva.muni.il/gd_bids/%d7%9e%d7%9b%d7%a8%d7%96-%d7%a4%d7%95%d7%9e%d7%91%d7%99-17-2026-%d7%9c%d7%91%d7%99%d7%a6%d7%95%d7%a2-%d7%a2%d7%91%d7%95%d7%93%d7%95%d7%aa-%d7%a9%d7%99%d7%a4%d7%95%d7%a6%d7%99%d7%9d-%d7%90%d7%97%d7%96/"
+   ],
+   [
+    "מסמכי המכרז נפתח בחלון חדש",
+    "https://www.orakiva.muni.il/wp-content/uploads/2026/11/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A9%D7%99%D7%A4%D7%95%D7%A5-%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%95%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-17.26_%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf"
+   ]
+  ],
+  "frames": [
+   "https://www.orakiva.muni.il/bids/category/contractual-tender/",
+   "about:blank"
+  ],
+  "text": "דלג לתוכן מרכזי\nמרכז השירות לתושב\nתושבים\nהעיר והעירייה\nמידע ושקיפות\nמכרזים\n-------------\nתוצאות חיפוש של מכרזים\nדף הבית | מכרז קבלנים\nשנה\n2017\n2018\n2019\n2020\n2020\n2021\n2022\n2023\n2024\n2025\n2026\nקטגוריה\nקטגוריה\nקטגוריה\nארכיון מכרזים\nכח אדם ודרושים\nמכרז קבלנים\nקול קורא\nהקלד מילת חיפוש\nבחר לנווט התוצאות, יש ללחוץ לבחירה, מעבר ל פריט הבא עלידי Tab. ניתן לפתוח את התוצאות עלידי חץ למטה\nחיפוש\nהודעה על כוונת עיריית אור עקיבא להתקשר בפטור ממכרז עם עמותת גיל הזהב באור עקיבא\nמספר מכרז: התקשרות בפטור ממכרז\n תאריך פרסום: 30/11/2026\n תאריך אחרון להגשה: 20/12/2026\nעד השעה:12:00\nלפרטי המכרז\n מסמכי המכרז\nנפתח בחלון חדש\nמכרז פומבי 18/2026 לביצוע עבודות לבניית מקווה טהרה לנשים באור עקיבא\nמספר מכרז: 18/2026\n תאריך פרסום: 26/11/2026\n תאריך אחרון להגשה: 14/12/2026\nעד השעה:12:00\n להגשת מועמדות\nנפתח בחלון חדש\nלפרטי המכרז\n מסמכי המכרז\nנפתח בחלון חדש\nמכרז פומבי 17/2026 לביצוע עבודות שיפוצים, אחזקה ובינוי מבני ציבור וחינוך באור עקיבא\nמספר מכרז: 17/2026\n תאריך פרסום: 26/11/2026\n תאריך אחרון להגשה: 21/12/2026\nעד השעה:12:00\n להגשת מועמדות\nנפתח בחלון חדש\nלפרטי המכרז\n מסמכי המכרז\nנפתח בחלון חדש\n\nדרכי יצירת קשר\n\nמרכז השירות לתושב | *2106 \n(כוכבית 2106)\n \nמרכזייה | 04-6108800\n \nכתובת רח' רוטשילד 1, אור עקיבא\n\n\n\n\n\n\nמענה טלפוני בגבייה\nבימים א'-ה' |  08:00-20:00\nבטלפונים 04-6108834/38\n \nשעות קבלת קהל בגבייה \nבימים א', ב', ד', ה' | 08:00-13:00\nביום ב' | 15:30-18:00\nביום ג' אין קבלת קהל\nכתובת רח' הנשיא ויצמן 23, אור עקיבא\nעוקבים אחרינו ברשתות?\nנפתח בחלון חדש\nנפתח בחלון חדש\nמפת אתר\nהצהרת נגישות\nנפתח בחלון חדש\nהצהרת מדיניות פרטיות ותנאי שימוש באתר\nלהצהרה\nאישור",
+  "seconds": 13.4
+ }
+]
