@@ -4,13 +4,35 @@
  "tried": [
   {
    "url": "https://www.givat-shmuel.muni.il/",
-   "status": 403
-  },
-  {
-   "url": "https://www.givatshmuel.muni.il/",
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.givatshmuel.muni.il/\nCall log:\nnavigating to \"https://www.givatshmuel.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.givat-shmuel.muni.il/",
+   "title": "עיריית גבעת שמואל | עמוד בית",
+   "text_len": 4989,
+   "html_len": 446535,
+   "date_count": 1,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.givat-shmuel.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9/",
+   "title": "מחלקת רכש | עיריית גבעת שמואל",
+   "text_len": 908,
+   "html_len": 442307,
+   "date_count": 0,
+   "michraz_count": 1,
+   "from_link": "מחלקת רכש"
+  }
+ ],
+ "links": [
+  {
+   "text": "מחלקת רכש",
+   "href": "https://www.givat-shmuel.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9/"
+  }
+ ],
+ "deeper_links": []
 }
