@@ -4,9 +4,49 @@
  "tried": [
   {
    "url": "https://www.givatayim.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.givatayim.muni.il/",
+   "title": "עיריית גבעתיים",
+   "text_len": 4381,
+   "html_len": 200947,
+   "date_count": 16,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.givatayim.muni.il/502/",
+   "title": "מכרזים בחברות עירוניות | עיריית גבעתיים",
+   "text_len": 1302,
+   "html_len": 183594,
+   "date_count": 0,
+   "michraz_count": 9,
+   "from_link": "מכרזים בחברות עירוניות"
+  },
+  {
+   "n": 2,
+   "url": "https://www.givatayim.muni.il/%D7%A8%D7%9B%D7%A9-%D7%95%D7%90%D7%A4%D7%A1%D7%A0%D7%90%D7%95%D7%AA/",
+   "title": "רכש ואפסנאות | עיריית גבעתיים",
+   "text_len": 958,
+   "html_len": 183417,
+   "date_count": 0,
+   "michraz_count": 0,
+   "from_link": "רכש ואפסנאות"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים בחברות עירוניות",
+   "href": "https://www.givatayim.muni.il/502/"
+  },
+  {
+   "text": "רכש ואפסנאות",
+   "href": "https://www.givatayim.muni.il/%D7%A8%D7%9B%D7%A9-%D7%95%D7%90%D7%A4%D7%A1%D7%A0%D7%90%D7%95%D7%AA/"
+  }
+ ],
+ "deeper_links": []
 }
