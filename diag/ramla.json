@@ -1,0 +1,2021 @@
+[
+ {
+  "url": "https://www.ramle.org.il/bids/",
+  "status": 200,
+  "final": "https://www.ramle.org.il/bids/",
+  "title": "מכרזי כוח אדם ודרושים | עיריית רמלה",
+  "raw_rows": 6,
+  "raw_sample": [
+   {
+    "title": "מכרז חיצוני 40/26 מידען/ית תכנוני באגף ההנדסה",
+    "href": "https://www.ramle.org.il/bids/593/",
+    "text": "69/26 מכרז חיצוני 40/26 מידען/ית תכנוני באגף ההנדסה 25/11/2026 21:43 10/12/2026 12:00 כח אדם חיצוני",
+    "deadline_hint": "00",
+    "number": "69/26",
+    "kind": "table"
+   },
+   {
+    "title": "מפקח/ית לתכנון ובניה",
+    "href": "https://www.ramle.org.il/bids/586/",
+    "text": "44/26 מפקח/ית לתכנון ובניה 25/11/2026 21:41 10/12/2026 12:00 כח אדם חיצוני",
+    "deadline_hint": "00",
+    "number": "44/26",
+    "kind": "table"
+   },
+   {
+    "title": "פקח/ית עירוני/ית",
+    "href": "https://www.ramle.org.il/bids/587/",
+    "text": "76/26 פקח/ית עירוני/ית 25/11/2026 21:39 10/12/2026 12:00 כח אדם חיצוני",
+    "deadline_hint": "00",
+    "number": "76/26",
+    "kind": "table"
+   },
+   {
+    "title": "מכרז חיצוני מס' 55/25 מנהל אגף כבישים ותשתיות - הארכה",
+    "href": "https://www.ramle.org.il/bids/575/",
+    "text": "55/25 מכרז חיצוני מס' 55/25 מנהל אגף כבישים ותשתיות - הארכה 25/11/2026 21:36 10/12/2026 12:00 כח אדם חיצוני",
+    "deadline_hint": "00",
+    "number": "55/25",
+    "kind": "table"
+   },
+   {
+    "title": "מכרז חיצוני מס' 75/26 מנהל/ת מחלקת החינוך הקדם יסודי",
+    "href": "https://www.ramle.org.il/bids/607/",
+    "text": "75/26 מכרז חיצוני מס' 75/26 מנהל/ת מחלקת החינוך הקדם יסודי 25/11/2026 21:26 10/12/2026 12:00 כח אדם חיצוני",
+    "deadline_hint": "00",
+    "number": "75/26",
+    "kind": "table"
+   },
+   {
+    "title": "אם בית במועדוניות חינוך ורווחה",
+    "href": "https://www.ramle.org.il/bids/595/",
+    "text": "אם בית במועדוניות חינוך ורווחה כח אדם דרושים",
+    "deadline_hint": "",
+    "number": "",
+    "kind": "table"
+   }
+  ],
+  "items": [
+   {
+    "title": "מכרז חיצוני 40/26 מידען/ית תכנוני באגף ההנדסה",
+    "number": "69/26",
+    "url": "https://www.ramle.org.il/bids/593/",
+    "deadline": "2026-12-10",
+    "deadline_time": ""
+   },
+   {
+    "title": "מכרז חיצוני מס' 55/25 מנהל אגף כבישים ותשתיות - הארכה",
+    "number": "55/25",
+    "url": "https://www.ramle.org.il/bids/575/",
+    "deadline": "2026-12-10",
+    "deadline_time": ""
+   },
+   {
+    "title": "מכרז חיצוני מס' 75/26 מנהל/ת מחלקת החינוך הקדם יסודי",
+    "number": "75/26",
+    "url": "https://www.ramle.org.il/bids/607/",
+    "deadline": "2026-12-10",
+    "deadline_time": ""
+   }
+  ],
+  "n_items": 3,
+  "links": [
+   [
+    "דלג לתוכן העמוד",
+    "https://www.ramle.org.il/bids/#content"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://ramle.org.il/446/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://ramla.metropolinet.co.il/he-il/%d7%90%d7%aa%d7%a8-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%a4%d7%a2%d7%99%d7%9c%d7%99%d7%9d/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?categoryId=4"
+   ],
+   [
+    "רישום לספר ספקים",
+    "https://ramle.org.il/642/"
+   ],
+   [
+    "מכרזים - קרן רמלה",
+    "https://www.ramle-foundation.org/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים - החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+   ],
+   [
+    "להגשת מכרז כח אדם לעיריית רמלה, יש למלא את השאלון הבא (לחצו כאן) נפתח בחלון חדש",
+    "https://www.ramle.org.il/uploads/n/1687875785.6090.pdf"
+   ],
+   [
+    "כל הקטגוריות",
+    "https://www.ramle.org.il/bids/?archive=0"
+   ],
+   [
+    "החברה הכלכלית לרמלה בע\"מ",
+    "https://www.ramle.org.il/bids/?archive=0&category=6"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://www.ramle.org.il/bids/?archive=0&category=5"
+   ],
+   [
+    "כללי",
+    "https://www.ramle.org.il/bids/?archive=0&category=1"
+   ],
+   [
+    "כח אדם",
+    "https://www.ramle.org.il/bids/?archive=0&category=3"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?archive=0&category=4"
+   ],
+   [
+    "מכרז חיצוני 40/26 מידען/ית תכנוני באגף ההנדסה",
+    "https://www.ramle.org.il/bids/593/"
+   ],
+   [
+    "מפקח/ית לתכנון ובניה",
+    "https://www.ramle.org.il/bids/586/"
+   ],
+   [
+    "פקח/ית עירוני/ית",
+    "https://www.ramle.org.il/bids/587/"
+   ],
+   [
+    "מכרז חיצוני מס' 55/25 מנהל אגף כבישים ותשתיות - הארכה",
+    "https://www.ramle.org.il/bids/575/"
+   ],
+   [
+    "מכרז חיצוני מס' 75/26 מנהל/ת מחלקת החינוך הקדם יסודי",
+    "https://www.ramle.org.il/bids/607/"
+   ],
+   [
+    "אם בית במועדוניות חינוך ורווחה",
+    "https://www.ramle.org.il/bids/595/"
+   ],
+   [
+    "לארכיון מכרזים",
+    "https://www.ramle.org.il/bids/?category=0&archive=1"
+   ],
+   [
+    "שתף ב-Whatsapp",
+    "https://api.whatsapp.com/send?text=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%20%D7%9B%D7%95%D7%97%20%D7%90%D7%93%D7%9D%20%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D%20https://www.ramle.org.il/bids/"
+   ],
+   [
+    "שתף בפייסבוק",
+    "https://www.facebook.com/sharer/sharer.php?u=https://www.ramle.org.il/bids/"
+   ],
+   [
+    "שתף בטוויטר",
+    "https://twitter.com/intent/tweet?text=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%20%D7%9B%D7%95%D7%97%20%D7%90%D7%93%D7%9D%20%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D%20https://www.ramle.org.il/bids/"
+   ]
+  ],
+  "all_links": [
+   [
+    "דלג לתוכן העמוד",
+    "https://www.ramle.org.il/bids/#content"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.ramle.org.il/accessibility/"
+   ],
+   [
+    "א.ש. בינה",
+    "http://binaa.co.il/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "דבר ראש העיר",
+    "https://www.ramle.org.il/%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "מפת העיר",
+    "https://www.ramle.org.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "ערים תאומות",
+    "https://www.ramle.org.il/%D7%A2%D7%A8%D7%99%D7%9D-%D7%AA%D7%90%D7%95%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "רמלה זוכרת",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "תיירות ברמלה",
+    "https://www.ramle.org.il/%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%91%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "אודות לוגו העירייה",
+    "https://www.ramle.org.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%9C%D7%95%D7%92%D7%95-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "מפת העיר GIS",
+    "https://ramle.gis-net.co.il/v5/ramle"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%91%D7%A9%D7%91%D7%99%D7%9C%D7%99/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.ramle.org.il/%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "שקיפות המידע",
+    "https://ramle.org.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "יחידות העירייה",
+    "https://www.ramle.org.il/66/"
+   ],
+   [
+    "חזון ותכנית אסטרטגית \"רמלה 2030\"",
+    "https://www.ramle.org.il/455/"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://ramle.org.il/446/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "התחדשות עירונית",
+    "https://www.haminhelet.org.il/"
+   ],
+   [
+    "קרן רמלה",
+    "https://www.ramle.org.il/%D7%A7%D7%A8%D7%9F-%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "רשת המתנ\"סים רמלה",
+    "https://www.ramle.org.il/%D7%A8%D7%A9%D7%AA-%D7%94%D7%9E%D7%AA%D7%A0-%D7%A1%D7%99%D7%9D-%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "מהיר לעיר",
+    "https://www.ramle.org.il/%D7%9E%D7%94%D7%99%D7%A8-%D7%9C%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "תאגיד המים ת.מ.ר",
+    "https://www.ramle.org.il/%D7%AA%D7%90%D7%92%D7%99%D7%93-%D7%94%D7%9E%D7%99%D7%9D-%D7%AA-%D7%9E-%D7%A8/"
+   ],
+   [
+    "החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9C%D7%AA%D7%95%D7%A9%D7%91/"
+   ],
+   [
+    "תשלומים",
+    "https://ramle.org.il/0-1624275887-%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D/"
+   ],
+   [
+    "חינוך",
+    "https://www.ramle.org.il/68/"
+   ],
+   [
+    "פינוי אשפה וגזם",
+    "https://www.ramle.org.il/247/"
+   ],
+   [
+    "פינוי מוצרי חשמל ואלקטרוניקה",
+    "https://www.ramle.org.il/627/"
+   ],
+   [
+    "תנועה וחניה",
+    "https://www.ramle.org.il/%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%95%D7%97%D7%A0%D7%99%D7%94/"
+   ],
+   [
+    "ארנונה",
+    "https://www.ramle.org.il/144/"
+   ],
+   [
+    "הנדסה",
+    "https://handasa.ramla.muni.il/"
+   ],
+   [
+    "השירות הווטרינרי העירוני",
+    "https://www.ramle.org.il/196/"
+   ],
+   [
+    "עמדות הטענה ותשתיות לרכבים חשמליים",
+    "https://www.ramle.org.il/%D7%A2%D7%9E%D7%93%D7%95%D7%AA-%D7%94%D7%98%D7%A2%D7%A0%D7%94-%D7%95%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%9D-%D7%97%D7%A9%D7%9E%D7%9C%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "שירותים בקליק",
+    "https://www.ramle.org.il/%D7%98%D7%A4%D7%A1%D7%99%D7%9D-%D7%91%D7%A7%D7%9C%D7%99%D7%A7-%D7%9E%D7%A7%D7%95%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "ספורט וחוגים",
+    "https://ramle.org.il/%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%95%D7%97%D7%95%D7%92%D7%99%D7%9D/"
+   ],
+   [
+    "קאנטרי רמלה",
+    "https://ramle.org.il/812/"
+   ],
+   [
+    "מפיצים טוב - מתנדבים ברמלה ❤️",
+    "https://www.ramle.org.il/%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%94-%D7%9C%D7%94%D7%AA%D7%A0%D7%93%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "יחידת סע\"ר (צוות חילוץ) עירונית",
+    "https://www.ramle.org.il/%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA-%D7%94%D7%A1%D7%A2%D7%A8-%D7%A6%D7%95%D7%95%D7%AA%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A5-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "יוזמות התנדבות אזרחיות ברמלה",
+    "https://www.ramle.org.il/%D7%99%D7%95%D7%96%D7%9E%D7%95%D7%AA-%D7%94%D7%AA%D7%A0%D7%93%D7%91%D7%95%D7%AA-%D7%90%D7%96%D7%A8%D7%97%D7%99%D7%95%D7%AA-%D7%91%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "טפסים להורדה",
+    "https://www.ramle.org.il/forms/"
+   ],
+   [
+    "שירות תרבות הדיור ברמלה – כאן בשבילכם!",
+    "https://ramle.org.il/news/109"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://ramla.metropolinet.co.il/he-il/%d7%90%d7%aa%d7%a8-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%a4%d7%a2%d7%99%d7%9c%d7%99%d7%9d/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?categoryId=4"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.ramle.org.il/%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "רישום לספר ספקים",
+    "https://ramle.org.il/642/"
+   ],
+   [
+    "מכרזים - קרן רמלה",
+    "https://www.ramle-foundation.org/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "רשימת נותני שירות - מאגר יועצים",
+    "https://www.ramle.org.il/0-1723528310-/"
+   ],
+   [
+    "מכרזים - החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/contuct-us/"
+   ],
+   [
+    "מוקד 108 - 24/7",
+    "https://www.ramle.org.il/%D7%9E%D7%95%D7%A7%D7%93-108-24-7/"
+   ],
+   [
+    "לפנייה מקוונת למוקד",
+    "https://www.ramle.org.il/%D7%9C%D7%A4%D7%A0%D7%99%D7%99%D7%94-%D7%9E%D7%A7%D7%95%D7%95%D7%A0%D7%AA-%D7%9C%D7%9E%D7%95%D7%A7%D7%93/"
+   ],
+   [
+    "לפנייה באמצעות הוואטסאפ",
+    "https://api.whatsapp.com/send/?phone=972528510300"
+   ],
+   [
+    "מבקר וממונה תלונות הציבור",
+    "https://ramle.org.il/154/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "ספר טלפונים עיריית רמלה",
+    "https://www.ramle.org.il/phonebook/"
+   ],
+   [
+    "פנייה למנהל האתר העירוני",
+    "https://www.ramle.org.il/0-1692256658-%D7%A4%D7%A0%D7%99%D7%99%D7%94-%D7%9C%D7%9E%D7%A0%D7%94%D7%9C-%D7%94%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/herum/"
+   ],
+   [
+    "תושבי רמלה – כך תשמרו על שגרה רגשית גם בשעת חירום",
+    "https://www.ramle.org.il/%D7%AA%D7%95%D7%A9%D7%91%D7%99-%D7%A8%D7%9E%D7%9C%D7%94-%D7%9B%D7%9A-%D7%AA%D7%A9%D7%9E%D7%A8%D7%95-%D7%A2%D7%9C-%D7%A9%D7%92%D7%A8%D7%94-%D7%A8%D7%92%D7%A9%D7%99%D7%AA-%D7%92%D7%9D-%D7%91%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מידע לשעת חירום",
+    "https://www.ramle.org.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "התנהגות בעת הישמע אזעקה (ירי רקטות)",
+    "https://www.oref.org.il/12487-15894-he/Pakar.aspx"
+   ],
+   [
+    "בחירת המרחב המוגן",
+    "https://www.ramle.org.il/420/"
+   ],
+   [
+    "התנהגות נכונה בעת רעידת אדמה",
+    "https://www.ramle.org.il/422/"
+   ],
+   [
+    "מדרכי התגוננות בשפות שונות",
+    "https://www.ramle.org.il/419/"
+   ],
+   [
+    "הנחיות לבעלי צרכים מיוחדים",
+    "https://www.ramle.org.il/423/"
+   ],
+   [
+    "רשימת מקלטים",
+    "https://ramle.org.il/165/"
+   ],
+   [
+    "הנחיות במקרה של שריפה",
+    "https://www.ramle.org.il/426/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/herum/"
+   ],
+   [
+    "",
+    "https://ar.ramle.org.il/"
+   ],
+   [
+    "לוואסטאפ שלנו",
+    "https://ramle.toshavil.co.il/group?g=info"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/ramlecity/?hl=he"
+   ],
+   [
+    "לעמוד היוטוב שלנו",
+    "https://www.youtube.com/channel/UCif9jhjz6gq55yTYsLBFDUg"
+   ],
+   [
+    "לעמוד הטיק טוק שלנו",
+    "https://www.tiktok.com/@ramle.city"
+   ],
+   [
+    "לעמוד הפייסבוק שלנו",
+    "https://www.facebook.com/ramlemuni"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/"
+   ],
+   [
+    "אודות העיר",
+    "https://www.ramle.org.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "דבר ראש העיר",
+    "https://www.ramle.org.il/%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "מפת העיר",
+    "https://www.ramle.org.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "ערים תאומות",
+    "https://www.ramle.org.il/%D7%A2%D7%A8%D7%99%D7%9D-%D7%AA%D7%90%D7%95%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "רמלה זוכרת",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "תיירות ברמלה",
+    "https://www.ramle.org.il/%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%91%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "אודות לוגו העירייה",
+    "https://www.ramle.org.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%9C%D7%95%D7%92%D7%95-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "מפת העיר GIS",
+    "https://ramle.gis-net.co.il/v5/ramle"
+   ],
+   [
+    "העירייה בשבילי",
+    "https://www.ramle.org.il/%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%91%D7%A9%D7%91%D7%99%D7%9C%D7%99/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.ramle.org.il/%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "שקיפות המידע",
+    "https://ramle.org.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "יחידות העירייה",
+    "https://www.ramle.org.il/66/"
+   ],
+   [
+    "חזון ותכנית אסטרטגית \"רמלה 2030\"",
+    "https://www.ramle.org.il/455/"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://ramle.org.il/446/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "התחדשות עירונית",
+    "https://www.haminhelet.org.il/"
+   ],
+   [
+    "קרן רמלה",
+    "https://www.ramle.org.il/%D7%A7%D7%A8%D7%9F-%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "רשת המתנ\"סים רמלה",
+    "https://www.ramle.org.il/%D7%A8%D7%A9%D7%AA-%D7%94%D7%9E%D7%AA%D7%A0-%D7%A1%D7%99%D7%9D-%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "מהיר לעיר",
+    "https://www.ramle.org.il/%D7%9E%D7%94%D7%99%D7%A8-%D7%9C%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "תאגיד המים ת.מ.ר",
+    "https://www.ramle.org.il/%D7%AA%D7%90%D7%92%D7%99%D7%93-%D7%94%D7%9E%D7%99%D7%9D-%D7%AA-%D7%9E-%D7%A8/"
+   ],
+   [
+    "החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/"
+   ],
+   [
+    "שירותים לתושב",
+    "https://www.ramle.org.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9C%D7%AA%D7%95%D7%A9%D7%91/"
+   ],
+   [
+    "תשלומים",
+    "https://ramle.org.il/0-1624275887-%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D/"
+   ],
+   [
+    "חינוך",
+    "https://www.ramle.org.il/68/"
+   ],
+   [
+    "פינוי אשפה וגזם",
+    "https://www.ramle.org.il/247/"
+   ],
+   [
+    "תנועה וחניה",
+    "https://www.ramle.org.il/%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%95%D7%97%D7%A0%D7%99%D7%94/"
+   ],
+   [
+    "ארנונה",
+    "https://www.ramle.org.il/144/"
+   ],
+   [
+    "הנדסה",
+    "https://handasa.ramla.muni.il/"
+   ],
+   [
+    "השירות הווטרינרי העירוני",
+    "https://www.ramle.org.il/196/"
+   ],
+   [
+    "עמדות הטענה ותשתיות לרכבים חשמליים",
+    "https://www.ramle.org.il/%D7%A2%D7%9E%D7%93%D7%95%D7%AA-%D7%94%D7%98%D7%A2%D7%A0%D7%94-%D7%95%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%9D-%D7%97%D7%A9%D7%9E%D7%9C%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "שירותים בקליק",
+    "https://www.ramle.org.il/%D7%98%D7%A4%D7%A1%D7%99%D7%9D-%D7%91%D7%A7%D7%9C%D7%99%D7%A7-%D7%9E%D7%A7%D7%95%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "ספורט וחוגים",
+    "https://ramle.org.il/%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%95%D7%97%D7%95%D7%92%D7%99%D7%9D/"
+   ],
+   [
+    "קאנטרי רמלה",
+    "https://ramle.org.il/812/"
+   ],
+   [
+    "מפיצים טוב - מתנדבים ברמלה ❤️",
+    "https://www.ramle.org.il/%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%94-%D7%9C%D7%94%D7%AA%D7%A0%D7%93%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "טפסים להורדה",
+    "https://www.ramle.org.il/forms/"
+   ],
+   [
+    "שירות תרבות הדיור ברמלה – כאן בשבילכם!",
+    "https://ramle.org.il/news/109"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.ramle.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://ramla.metropolinet.co.il/he-il/%d7%90%d7%aa%d7%a8-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%a4%d7%a2%d7%99%d7%9c%d7%99%d7%9d/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?categoryId=4"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.ramle.org.il/%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "רישום לספר ספקים",
+    "https://ramle.org.il/642/"
+   ],
+   [
+    "מכרזים - קרן רמלה",
+    "https://www.ramle-foundation.org/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "רשימת נותני שירות - מאגר יועצים",
+    "https://www.ramle.org.il/0-1723528310-/"
+   ],
+   [
+    "מכרזים - החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+   ],
+   [
+    "דברו איתנו",
+    "https://www.ramle.org.il/contuct-us/"
+   ],
+   [
+    "מוקד 108 - 24/7",
+    "https://www.ramle.org.il/%D7%9E%D7%95%D7%A7%D7%93-108-24-7/"
+   ],
+   [
+    "מבקר וממונה תלונות הציבור",
+    "https://ramle.org.il/154/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "ספר טלפונים עיריית רמלה",
+    "https://www.ramle.org.il/phonebook/"
+   ],
+   [
+    "פנייה למנהל האתר העירוני",
+    "https://www.ramle.org.il/0-1692256658-%D7%A4%D7%A0%D7%99%D7%99%D7%94-%D7%9C%D7%9E%D7%A0%D7%94%D7%9C-%D7%94%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "יזכור",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "חירום",
+    "https://www.ramle.org.il/herum/"
+   ],
+   [
+    "תושבי רמלה – כך תשמרו על שגרה רגשית גם בשעת חירום",
+    "https://www.ramle.org.il/%D7%AA%D7%95%D7%A9%D7%91%D7%99-%D7%A8%D7%9E%D7%9C%D7%94-%D7%9B%D7%9A-%D7%AA%D7%A9%D7%9E%D7%A8%D7%95-%D7%A2%D7%9C-%D7%A9%D7%92%D7%A8%D7%94-%D7%A8%D7%92%D7%A9%D7%99%D7%AA-%D7%92%D7%9D-%D7%91%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מידע לשעת חירום",
+    "https://www.ramle.org.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "התנהגות בעת הישמע אזעקה (ירי רקטות)",
+    "https://www.oref.org.il/12487-15894-he/Pakar.aspx"
+   ],
+   [
+    "בחירת המרחב המוגן",
+    "https://www.ramle.org.il/420/"
+   ],
+   [
+    "התנהגות נכונה בעת רעידת אדמה",
+    "https://www.ramle.org.il/422/"
+   ],
+   [
+    "מדרכי התגוננות בשפות שונות",
+    "https://www.ramle.org.il/419/"
+   ],
+   [
+    "הנחיות לבעלי צרכים מיוחדים",
+    "https://www.ramle.org.il/423/"
+   ],
+   [
+    "רשימת מקלטים",
+    "https://ramle.org.il/165/"
+   ],
+   [
+    "הנחיות במקרה של שריפה",
+    "https://www.ramle.org.il/426/"
+   ],
+   [
+    "عربي",
+    "https://ar.ramle.org.il/"
+   ],
+   [
+    "חיפוש",
+    "https://www.ramle.org.il/"
+   ],
+   [
+    "לוואסטאפ שלנו",
+    "https://ramle.toshavil.co.il/group?g=info"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/ramlecity/?hl=he"
+   ],
+   [
+    "לעמוד היוטוב שלנו",
+    "https://www.youtube.com/channel/UCif9jhjz6gq55yTYsLBFDUg"
+   ],
+   [
+    "לעמוד הטיק טוק שלנו",
+    "https://www.tiktok.com/@ramle.city"
+   ],
+   [
+    "לעמוד הפייסבוק שלנו",
+    "https://www.facebook.com/ramlemuni"
+   ],
+   [
+    "תפריט",
+    "https://www.ramle.org.il/sitemap/"
+   ],
+   [
+    "عربي",
+    "https://ar.ramle.org.il/"
+   ],
+   [
+    "כל המבזקים",
+    "https://www.ramle.org.il/news/"
+   ],
+   [
+    "אתר פיקוד-העורף",
+    "https://www.oref.org.il/"
+   ],
+   [
+    "הסדרי פינוי גזם, גרוטאות ואשפה ביתית - סוכות תשפ\"ז 2026",
+    "https://www.ramle.org.il/news/50/"
+   ],
+   [
+    "עיקור וסירוס חתולי רחוב",
+    "https://www.ramle.org.il/news/65/"
+   ],
+   [
+    "מצטרפים לקבוצות הוואטסאפ של עיריית רמלה",
+    "https://ramle.org.il/886/"
+   ],
+   [
+    "גיוס משפחות קלט בקהילה",
+    "https://ramle.org.il/856"
+   ],
+   [
+    "רישום עסקים מקוון",
+    "https://ramle.org.il/928"
+   ],
+   [
+    "קאנטרי רמלה",
+    "https://ramle.org.il/812/"
+   ],
+   [
+    "הנחיות והסדרי תנועה וחנייה בפסטיבל עיר עולם 2026",
+    "https://www.ramle.org.il/news/131/"
+   ],
+   [
+    "חנייה חינם לפניך - לתושבי רמלה בלבד",
+    "https://www.ramle.org.il/news/138/"
+   ],
+   [
+    "מקלטים ציבוריים ומיגוניות",
+    "https://ramle.org.il/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%94%D7%9E%D7%A7%D7%9C%D7%98%D7%99%D7%9D-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דף הבית",
+    "https://www.ramle.org.il/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.ramle.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "דף הבית",
+    "https://www.ramle.org.il/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.ramle.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "תפריט צדדי. לחץ לדילוג על איזור זה",
+    "https://www.ramle.org.il/#"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://ramla.metropolinet.co.il/he-il/%d7%90%d7%aa%d7%a8-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%a4%d7%a2%d7%99%d7%9c%d7%99%d7%9d/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?categoryId=4"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.ramle.org.il/%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "רישום לספר ספקים",
+    "https://ramle.org.il/642/"
+   ],
+   [
+    "מכרזים - קרן רמלה",
+    "https://www.ramle-foundation.org/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "רשימת נותני שירות - מאגר יועצים",
+    "https://www.ramle.org.il/0-1723528310-/"
+   ],
+   [
+    "מכרזים - החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+   ],
+   [
+    "להגשת מכרז כח אדם לעיריית רמלה, יש למלא את השאלון הבא (לחצו כאן) נפתח בחלון חדש",
+    "https://www.ramle.org.il/uploads/n/1687875785.6090.pdf"
+   ],
+   [
+    "סינון וחיפוש",
+    "https://www.ramle.org.il/#filter"
+   ],
+   [
+    "כל הקטגוריות",
+    "https://www.ramle.org.il/bids/?archive=0"
+   ],
+   [
+    "החברה הכלכלית לרמלה בע\"מ",
+    "https://www.ramle.org.il/bids/?archive=0&category=6"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://www.ramle.org.il/bids/?archive=0&category=5"
+   ],
+   [
+    "כללי",
+    "https://www.ramle.org.il/bids/?archive=0&category=1"
+   ],
+   [
+    "כח אדם",
+    "https://www.ramle.org.il/bids/?archive=0&category=3"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?archive=0&category=4"
+   ],
+   [
+    "מכרז חיצוני 40/26 מידען/ית תכנוני באגף ההנדסה",
+    "https://www.ramle.org.il/bids/593/"
+   ],
+   [
+    "מפקח/ית לתכנון ובניה",
+    "https://www.ramle.org.il/bids/586/"
+   ],
+   [
+    "פקח/ית עירוני/ית",
+    "https://www.ramle.org.il/bids/587/"
+   ],
+   [
+    "מכרז חיצוני מס' 55/25 מנהל אגף כבישים ותשתיות - הארכה",
+    "https://www.ramle.org.il/bids/575/"
+   ],
+   [
+    "מכרז חיצוני מס' 75/26 מנהל/ת מחלקת החינוך הקדם יסודי",
+    "https://www.ramle.org.il/bids/607/"
+   ],
+   [
+    "אם בית במועדוניות חינוך ורווחה",
+    "https://www.ramle.org.il/bids/595/"
+   ],
+   [
+    "לארכיון מכרזים",
+    "https://www.ramle.org.il/bids/?category=0&archive=1"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://ramla.metropolinet.co.il/he-il/%d7%90%d7%aa%d7%a8-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%a4%d7%a2%d7%99%d7%9c%d7%99%d7%9d/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?categoryId=4"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.ramle.org.il/%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "רישום לספר ספקים",
+    "https://ramle.org.il/642/"
+   ],
+   [
+    "מכרזים - קרן רמלה",
+    "https://www.ramle-foundation.org/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "רשימת נותני שירות - מאגר יועצים",
+    "https://www.ramle.org.il/0-1723528310-/"
+   ],
+   [
+    "מכרזים - החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+   ],
+   [
+    "הדפס עמוד",
+    "https://www.ramle.org.il/#"
+   ],
+   [
+    "שתף ב-Whatsapp",
+    "https://api.whatsapp.com/send?text=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%20%D7%9B%D7%95%D7%97%20%D7%90%D7%93%D7%9D%20%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D%20https://www.ramle.org.il/bids/"
+   ],
+   [
+    "שתף בפייסבוק",
+    "https://www.facebook.com/sharer/sharer.php?u=https://www.ramle.org.il/bids/"
+   ],
+   [
+    "שתף בטוויטר",
+    "https://twitter.com/intent/tweet?text=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%20%D7%9B%D7%95%D7%97%20%D7%90%D7%93%D7%9D%20%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D%20https://www.ramle.org.il/bids/"
+   ],
+   [
+    "כותרת תחתונה של האתר. לחץ לדילוג על איזור זה",
+    "https://www.ramle.org.il/#"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/"
+   ],
+   [
+    "לוואסטאפ שלנו",
+    "https://ramle.toshavil.co.il/group?g=info"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/ramlecity/?hl=he"
+   ],
+   [
+    "לעמוד היוטוב שלנו",
+    "https://www.youtube.com/channel/UCif9jhjz6gq55yTYsLBFDUg"
+   ],
+   [
+    "לעמוד הטיק טוק שלנו",
+    "https://www.tiktok.com/@ramle.city"
+   ],
+   [
+    "לעמוד הפייסבוק שלנו",
+    "https://www.facebook.com/ramlemuni"
+   ],
+   [
+    "פניה למוקד העירוני 108",
+    "https://www.ramle.org.il/566/"
+   ],
+   [
+    "צרו קשר עם מחלקות ואגפי העירייה",
+    "https://www.ramle.org.il/phonebook/"
+   ],
+   [
+    "מועדי פינוי אשפה וגזם",
+    "https://www.ramle.org.il/247/"
+   ],
+   [
+    "המנהלת - התחדשות עירונית",
+    "https://www.haminhelet.org.il/"
+   ],
+   [
+    "שירותים בקליק",
+    "https://www.ramle.org.il/572/"
+   ],
+   [
+    "רדיו קול רמלה",
+    "https://www.ramle.org.il/605/"
+   ],
+   [
+    "קיבלתם שירות טוב? ספרו לנו!",
+    "https://www.ramle.org.il/536/"
+   ],
+   [
+    "נוער",
+    "https://www.ramle.org.il/90/"
+   ],
+   [
+    "צעירים וסטודנטים",
+    "https://kshatot.co.il/"
+   ],
+   [
+    "נשים",
+    "https://www.ramle.org.il/110/"
+   ],
+   [
+    "תושבים ותיקים",
+    "https://www.ramle.org.il/501/"
+   ],
+   [
+    "עולים חדשים",
+    "https://www.ramle.org.il/538/"
+   ],
+   [
+    "החברה הכלכלית לרמלה בע\"מ",
+    "http://www.r-d-c.co.il/"
+   ],
+   [
+    "קרן רמלה לחינוך, תרבות ופיתוח",
+    "https://www.ramla-foundation.org/"
+   ],
+   [
+    "רשת המתנ\"סים רמלה",
+    "https://www.matnas-ramla.co.il/"
+   ],
+   [
+    "תאגיד המים ת.מ.ר",
+    "https://tamarwater.co.il/"
+   ],
+   [
+    "קמפוס נבון",
+    "https://kampus.org.il/"
+   ],
+   [
+    "מועצה דתית רמלה",
+    "https://www.mod-ramla.org.il/"
+   ],
+   [
+    "מפת האתר",
+    "https://www.ramle.org.il/sitemap/"
+   ],
+   [
+    "תנאי שימוש והגנת הפרטיות",
+    "https://www.ramle.org.il/privacy-policy/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.ramle.org.il/accessibility/"
+   ],
+   [
+    "בינה",
+    "https://binaa.co.il/"
+   ],
+   [
+    "97289771898",
+    "https://api.whatsapp.com/send?phone=97289771898"
+   ],
+   [
+    "",
+    "https://www.glassix.co.il/whatsapp-widget-for-website?utm_source=www.ramle.org.il&utm_medium=web_whatsapp_widget&utm_campaign=whatsapp_widget_referral"
+   ],
+   [
+    "עיון במדיניות הפרטיות >",
+    "https://www.ramle.org.il/privacy-policy/"
+   ]
+  ],
+  "frames": [
+   "https://www.ramle.org.il/bids/",
+   "https://static.glassix.com/widget/conversations/cdfbfe3a-2ed3-43f0-89ec-4ad8859d48ff?conversational-flow-id=846e9f55-ab24-422b-8b3c-2081cff4a1d5&culture=he-IL&default-department-id=44c4503b-ce79-4c85-a20b-a0936c4678c3&h=&has-had-conversations=false&host-origin=https%3A%2F%2Fwww.ramle.org.il&host-page-title=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%20%D7%9B%D7%95%D7%97%20%D7%90%D7%93%D7%9D%20%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D%20%7C%20%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA%20%D7%A8%D7%9E%D7%9C%D7%94&is-embedded=true&loaderBg=%23FFFFFF&snippet-id=eiUuJ3NKs8NKUVzPpmXY&unique-identifier=cbaacc9e-d096-4958-abb1-99d42da3cb8f&w=&was-unique-identifier-provided=false&handled-widget=1"
+  ],
+  "text": "דלג לתוכן העמוד\nאודות העיר\nהעירייה בשבילי\nשירותים לתושב\nמכרזים ודרושים\nדברו איתנו\nיזכור\nחירום\nعربي\nחיפוש\nלוואסטאפ שלנו\nלעמוד האינסטגרם שלנו\nלעמוד היוטוב שלנו\nלעמוד הטיק טוק שלנו\nלעמוד הפייסבוק שלנו\nנגישות\nדף הבית  מכרזים ודרושים  מכרזי כוח אדם ודרושים \nמכרזי כוח אדם ודרושים\nתפריט צדדי. לחץ לדילוג על איזור זה\nמכרזים ודרושים\n \nמכרזי כוח אדם ודרושים\n \nמכרזי שירותים ותשתיות\n \nקולות קוראים\n \nמאגר יועצים\n \nרישום לספר ספקים\n \nמכרזים - קרן רמלה\n \nרשימת נותני שירות - מאגר יועצים\n \nמכרזים - החברה הכלכלית לרמלה בע\"מ\n \n להגשת מכרז כח אדם לעיריית רמלה, יש למלא את השאלון הבא (לחצו כאן)\nנפתח בחלון חדש\nבקשה שתשלח לאגף ההון האנושי לאחר המועד הקבוע במכרז, לא תובא בחשבון.\nרק פניות מתאימות תענינה.\nככל שלא יוגשו המסמכים הנדרשים להוכחת עמידה בתנאי הסף, יראו את המועמד/ת כמי שלא עמד/ה בתנאי הסף.\nהמכרזים/מודעות הדרושים פונים לגברים ולנשים כאחד ומנוסחים בלשון זכר לצורך הנוחות בלבד.\nבהצלחה!\n \n סינון וחיפוש\nכל הקטגוריות\nהחברה הכלכלית לרמלה בע\"מ\nמכרזי שירותים ותשתיות\nכללי\nכח אדם\nקולות קוראים\nמספר מכרז\tשם המכרז\tמועד פרסום המכרז\tמועד סיום המכרז\tקטגוריה\tסוג\n69/26\tמכרז חיצוני 40/26 מידען/ית תכנוני באגף ההנדסה\t25/11/2026 21:43\t10/12/2026 12:00\tכח אדם\tחיצוני\n44/26\tמפקח/ית לתכנון ובניה\t25/11/2026 21:41\t10/12/2026 12:00\tכח אדם\tחיצוני\n76/26\tפקח/ית עירוני/ית\t25/11/2026 21:39\t10/12/2026 12:00\tכח אדם\tחיצוני\n55/25\tמכרז חיצוני מס' 55/25 מנהל אגף כבישים ותשתיות - הארכה\t25/11/2026 21:36\t10/12/2026 12:00\tכח אדם\tחיצוני\n75/26\tמכרז חיצוני מס' 75/26 מנהל/ת מחלקת החינוך הקדם יסודי\t25/11/2026 21:26\t10/12/2026 12:00\tכח אדם\tחיצוני\n\tאם בית במועדוניות חינוך ורווחה\t\t\tכח אדם\tדרושים\n לארכיון מכרזים\nהאם דף זה עזר לך?\n כן \n לא\nשתף את העמוד\nהדפס עמוד\n \nשתף ב-Whatsapp\n \nשתף בפייסבוק\n \nשתף בטוויטר\n \nשתף באימייל\nכותרת תחתונה של האתר. לחץ לדילוג על איזור זה\nכתובתנו: ויצמן 1, רמלה\nלוואסטאפ שלנו\nלעמוד האינסטגרם שלנו\nלעמוד היוטוב שלנו\nלעמוד הטיק טוק שלנו\nלעמוד הפייסבוק שלנו\nשירותים מהירים\nפניה למוקד העירוני 108\nצרו קשר עם מחלקות ואגפי העירייה\nמועדי פינוי אשפה וגזם\nהמנהלת - התחדשות עירונית\nשירותים בקליק\nרדיו קול רמלה\nקיבלתם שירות טוב? ספרו לנו!\nתושבים\nנוער\nצעירים וסטודנטים\nנשים\nתושבים ותיקים\nעולים חדשים\nחברות ותאגידים עירוניים\nהחברה הכלכלית לרמלה בע\"מ\nקרן רמלה לחינוך, תרבות ופיתוח\nרשת המתנ\"סים רמלה\nתאגיד המים ת.מ.ר\nקמפוס נבון\nמועצה דתית רמלה\nמפת האתר • תנאי שימוש והגנת הפרטיות  • הצהרת נגישות\nהאתר הוקם ע\"י אגף דוברות והסברה בעיריית רמלה, באמצעות חברת בינה © כל הזכויות שמורות\nהיי 👋,\nכיצד נוכל לסייע לך?\nזקוקים לעזרה?\nהתכתבו איתנו בוואטסאפ\nלידיעתך, באתר זה נעשה שימוש בקבצי Cookies של צדדים שלישיים בהם אנו נעזרים לניתוח השימוש באתר ו/או לצרכי פרסום מותאם. המשך גלישה באתר מהווה הסכמה לשימוש זה.\nעיון במדיניות הפרטיות >\nהבנתי",
+  "seconds": 7.8
+ },
+ {
+  "url": "https://www.ramle.org.il/",
+  "status": 200,
+  "final": "https://www.ramle.org.il/",
+  "title": "רמלה - עיר עולם",
+  "raw_rows": 0,
+  "raw_sample": [],
+  "items": [],
+  "n_items": 0,
+  "links": [
+   [
+    "דרושים ומכרזים",
+    "https://ramle.org.il/446/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://ramla.metropolinet.co.il/he-il/%d7%90%d7%aa%d7%a8-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%a4%d7%a2%d7%99%d7%9c%d7%99%d7%9d/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?categoryId=4"
+   ],
+   [
+    "רישום לספר ספקים",
+    "https://ramle.org.il/642/"
+   ],
+   [
+    "מכרזים - קרן רמלה",
+    "https://www.ramle-foundation.org/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים - החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.ramle.org.il/446/"
+   ]
+  ],
+  "all_links": [
+   [
+    "דלג לתוכן העמוד",
+    "https://www.ramle.org.il/#content"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.ramle.org.il/accessibility/"
+   ],
+   [
+    "א.ש. בינה",
+    "http://binaa.co.il/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "דבר ראש העיר",
+    "https://www.ramle.org.il/%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "מפת העיר",
+    "https://www.ramle.org.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "ערים תאומות",
+    "https://www.ramle.org.il/%D7%A2%D7%A8%D7%99%D7%9D-%D7%AA%D7%90%D7%95%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "רמלה זוכרת",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "תיירות ברמלה",
+    "https://www.ramle.org.il/%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%91%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "אודות לוגו העירייה",
+    "https://www.ramle.org.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%9C%D7%95%D7%92%D7%95-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "מפת העיר GIS",
+    "https://ramle.gis-net.co.il/v5/ramle"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%91%D7%A9%D7%91%D7%99%D7%9C%D7%99/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.ramle.org.il/%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "שקיפות המידע",
+    "https://ramle.org.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "יחידות העירייה",
+    "https://www.ramle.org.il/66/"
+   ],
+   [
+    "חזון ותכנית אסטרטגית \"רמלה 2030\"",
+    "https://www.ramle.org.il/455/"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://ramle.org.il/446/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "התחדשות עירונית",
+    "https://www.haminhelet.org.il/"
+   ],
+   [
+    "קרן רמלה",
+    "https://www.ramle.org.il/%D7%A7%D7%A8%D7%9F-%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "רשת המתנ\"סים רמלה",
+    "https://www.ramle.org.il/%D7%A8%D7%A9%D7%AA-%D7%94%D7%9E%D7%AA%D7%A0-%D7%A1%D7%99%D7%9D-%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "מהיר לעיר",
+    "https://www.ramle.org.il/%D7%9E%D7%94%D7%99%D7%A8-%D7%9C%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "תאגיד המים ת.מ.ר",
+    "https://www.ramle.org.il/%D7%AA%D7%90%D7%92%D7%99%D7%93-%D7%94%D7%9E%D7%99%D7%9D-%D7%AA-%D7%9E-%D7%A8/"
+   ],
+   [
+    "החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9C%D7%AA%D7%95%D7%A9%D7%91/"
+   ],
+   [
+    "תשלומים",
+    "https://ramle.org.il/0-1624275887-%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D/"
+   ],
+   [
+    "חינוך",
+    "https://www.ramle.org.il/68/"
+   ],
+   [
+    "פינוי אשפה וגזם",
+    "https://www.ramle.org.il/247/"
+   ],
+   [
+    "פינוי מוצרי חשמל ואלקטרוניקה",
+    "https://www.ramle.org.il/627/"
+   ],
+   [
+    "תנועה וחניה",
+    "https://www.ramle.org.il/%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%95%D7%97%D7%A0%D7%99%D7%94/"
+   ],
+   [
+    "ארנונה",
+    "https://www.ramle.org.il/144/"
+   ],
+   [
+    "הנדסה",
+    "https://handasa.ramla.muni.il/"
+   ],
+   [
+    "השירות הווטרינרי העירוני",
+    "https://www.ramle.org.il/196/"
+   ],
+   [
+    "עמדות הטענה ותשתיות לרכבים חשמליים",
+    "https://www.ramle.org.il/%D7%A2%D7%9E%D7%93%D7%95%D7%AA-%D7%94%D7%98%D7%A2%D7%A0%D7%94-%D7%95%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%9D-%D7%97%D7%A9%D7%9E%D7%9C%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "שירותים בקליק",
+    "https://www.ramle.org.il/%D7%98%D7%A4%D7%A1%D7%99%D7%9D-%D7%91%D7%A7%D7%9C%D7%99%D7%A7-%D7%9E%D7%A7%D7%95%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "ספורט וחוגים",
+    "https://ramle.org.il/%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%95%D7%97%D7%95%D7%92%D7%99%D7%9D/"
+   ],
+   [
+    "קאנטרי רמלה",
+    "https://ramle.org.il/812/"
+   ],
+   [
+    "מפיצים טוב - מתנדבים ברמלה ❤️",
+    "https://www.ramle.org.il/%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%94-%D7%9C%D7%94%D7%AA%D7%A0%D7%93%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "יחידת סע\"ר (צוות חילוץ) עירונית",
+    "https://www.ramle.org.il/%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA-%D7%94%D7%A1%D7%A2%D7%A8-%D7%A6%D7%95%D7%95%D7%AA%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A5-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "יוזמות התנדבות אזרחיות ברמלה",
+    "https://www.ramle.org.il/%D7%99%D7%95%D7%96%D7%9E%D7%95%D7%AA-%D7%94%D7%AA%D7%A0%D7%93%D7%91%D7%95%D7%AA-%D7%90%D7%96%D7%A8%D7%97%D7%99%D7%95%D7%AA-%D7%91%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "טפסים להורדה",
+    "https://www.ramle.org.il/forms/"
+   ],
+   [
+    "שירות תרבות הדיור ברמלה – כאן בשבילכם!",
+    "https://ramle.org.il/news/109"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://ramla.metropolinet.co.il/he-il/%d7%90%d7%aa%d7%a8-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%a4%d7%a2%d7%99%d7%9c%d7%99%d7%9d/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?categoryId=4"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.ramle.org.il/%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "רישום לספר ספקים",
+    "https://ramle.org.il/642/"
+   ],
+   [
+    "מכרזים - קרן רמלה",
+    "https://www.ramle-foundation.org/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "רשימת נותני שירות - מאגר יועצים",
+    "https://www.ramle.org.il/0-1723528310-/"
+   ],
+   [
+    "מכרזים - החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/contuct-us/"
+   ],
+   [
+    "מוקד 108 - 24/7",
+    "https://www.ramle.org.il/%D7%9E%D7%95%D7%A7%D7%93-108-24-7/"
+   ],
+   [
+    "לפנייה מקוונת למוקד",
+    "https://www.ramle.org.il/%D7%9C%D7%A4%D7%A0%D7%99%D7%99%D7%94-%D7%9E%D7%A7%D7%95%D7%95%D7%A0%D7%AA-%D7%9C%D7%9E%D7%95%D7%A7%D7%93/"
+   ],
+   [
+    "לפנייה באמצעות הוואטסאפ",
+    "https://api.whatsapp.com/send/?phone=972528510300"
+   ],
+   [
+    "מבקר וממונה תלונות הציבור",
+    "https://ramle.org.il/154/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "ספר טלפונים עיריית רמלה",
+    "https://www.ramle.org.il/phonebook/"
+   ],
+   [
+    "פנייה למנהל האתר העירוני",
+    "https://www.ramle.org.il/0-1692256658-%D7%A4%D7%A0%D7%99%D7%99%D7%94-%D7%9C%D7%9E%D7%A0%D7%94%D7%9C-%D7%94%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/herum/"
+   ],
+   [
+    "תושבי רמלה – כך תשמרו על שגרה רגשית גם בשעת חירום",
+    "https://www.ramle.org.il/%D7%AA%D7%95%D7%A9%D7%91%D7%99-%D7%A8%D7%9E%D7%9C%D7%94-%D7%9B%D7%9A-%D7%AA%D7%A9%D7%9E%D7%A8%D7%95-%D7%A2%D7%9C-%D7%A9%D7%92%D7%A8%D7%94-%D7%A8%D7%92%D7%A9%D7%99%D7%AA-%D7%92%D7%9D-%D7%91%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מידע לשעת חירום",
+    "https://www.ramle.org.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "התנהגות בעת הישמע אזעקה (ירי רקטות)",
+    "https://www.oref.org.il/12487-15894-he/Pakar.aspx"
+   ],
+   [
+    "בחירת המרחב המוגן",
+    "https://www.ramle.org.il/420/"
+   ],
+   [
+    "התנהגות נכונה בעת רעידת אדמה",
+    "https://www.ramle.org.il/422/"
+   ],
+   [
+    "מדרכי התגוננות בשפות שונות",
+    "https://www.ramle.org.il/419/"
+   ],
+   [
+    "הנחיות לבעלי צרכים מיוחדים",
+    "https://www.ramle.org.il/423/"
+   ],
+   [
+    "רשימת מקלטים",
+    "https://ramle.org.il/165/"
+   ],
+   [
+    "הנחיות במקרה של שריפה",
+    "https://www.ramle.org.il/426/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/herum/"
+   ],
+   [
+    "",
+    "https://ar.ramle.org.il/"
+   ],
+   [
+    "לוואסטאפ שלנו",
+    "https://ramle.toshavil.co.il/group?g=info"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/ramlecity/?hl=he"
+   ],
+   [
+    "לעמוד היוטוב שלנו",
+    "https://www.youtube.com/channel/UCif9jhjz6gq55yTYsLBFDUg"
+   ],
+   [
+    "לעמוד הטיק טוק שלנו",
+    "https://www.tiktok.com/@ramle.city"
+   ],
+   [
+    "לעמוד הפייסבוק שלנו",
+    "https://www.facebook.com/ramlemuni"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/"
+   ],
+   [
+    "אודות העיר",
+    "https://www.ramle.org.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "דבר ראש העיר",
+    "https://www.ramle.org.il/%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "מפת העיר",
+    "https://www.ramle.org.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "ערים תאומות",
+    "https://www.ramle.org.il/%D7%A2%D7%A8%D7%99%D7%9D-%D7%AA%D7%90%D7%95%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "רמלה זוכרת",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "תיירות ברמלה",
+    "https://www.ramle.org.il/%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%91%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "אודות לוגו העירייה",
+    "https://www.ramle.org.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%9C%D7%95%D7%92%D7%95-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "מפת העיר GIS",
+    "https://ramle.gis-net.co.il/v5/ramle"
+   ],
+   [
+    "העירייה בשבילי",
+    "https://www.ramle.org.il/%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%91%D7%A9%D7%91%D7%99%D7%9C%D7%99/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.ramle.org.il/%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "שקיפות המידע",
+    "https://ramle.org.il/%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "יחידות העירייה",
+    "https://www.ramle.org.il/66/"
+   ],
+   [
+    "חזון ותכנית אסטרטגית \"רמלה 2030\"",
+    "https://www.ramle.org.il/455/"
+   ],
+   [
+    "דרושים ומכרזים",
+    "https://ramle.org.il/446/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "התחדשות עירונית",
+    "https://www.haminhelet.org.il/"
+   ],
+   [
+    "קרן רמלה",
+    "https://www.ramle.org.il/%D7%A7%D7%A8%D7%9F-%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "רשת המתנ\"סים רמלה",
+    "https://www.ramle.org.il/%D7%A8%D7%A9%D7%AA-%D7%94%D7%9E%D7%AA%D7%A0-%D7%A1%D7%99%D7%9D-%D7%A8%D7%9E%D7%9C%D7%94/"
+   ],
+   [
+    "מהיר לעיר",
+    "https://www.ramle.org.il/%D7%9E%D7%94%D7%99%D7%A8-%D7%9C%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "תאגיד המים ת.מ.ר",
+    "https://www.ramle.org.il/%D7%AA%D7%90%D7%92%D7%99%D7%93-%D7%94%D7%9E%D7%99%D7%9D-%D7%AA-%D7%9E-%D7%A8/"
+   ],
+   [
+    "החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/"
+   ],
+   [
+    "שירותים לתושב",
+    "https://www.ramle.org.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%9C%D7%AA%D7%95%D7%A9%D7%91/"
+   ],
+   [
+    "תשלומים",
+    "https://ramle.org.il/0-1624275887-%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D/"
+   ],
+   [
+    "חינוך",
+    "https://www.ramle.org.il/68/"
+   ],
+   [
+    "פינוי אשפה וגזם",
+    "https://www.ramle.org.il/247/"
+   ],
+   [
+    "תנועה וחניה",
+    "https://www.ramle.org.il/%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%95%D7%97%D7%A0%D7%99%D7%94/"
+   ],
+   [
+    "ארנונה",
+    "https://www.ramle.org.il/144/"
+   ],
+   [
+    "הנדסה",
+    "https://handasa.ramla.muni.il/"
+   ],
+   [
+    "השירות הווטרינרי העירוני",
+    "https://www.ramle.org.il/196/"
+   ],
+   [
+    "עמדות הטענה ותשתיות לרכבים חשמליים",
+    "https://www.ramle.org.il/%D7%A2%D7%9E%D7%93%D7%95%D7%AA-%D7%94%D7%98%D7%A2%D7%A0%D7%94-%D7%95%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%9D-%D7%97%D7%A9%D7%9E%D7%9C%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "שירותים בקליק",
+    "https://www.ramle.org.il/%D7%98%D7%A4%D7%A1%D7%99%D7%9D-%D7%91%D7%A7%D7%9C%D7%99%D7%A7-%D7%9E%D7%A7%D7%95%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "ספורט וחוגים",
+    "https://ramle.org.il/%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%95%D7%97%D7%95%D7%92%D7%99%D7%9D/"
+   ],
+   [
+    "קאנטרי רמלה",
+    "https://ramle.org.il/812/"
+   ],
+   [
+    "מפיצים טוב - מתנדבים ברמלה ❤️",
+    "https://www.ramle.org.il/%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%94-%D7%9C%D7%94%D7%AA%D7%A0%D7%93%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "טפסים להורדה",
+    "https://www.ramle.org.il/forms/"
+   ],
+   [
+    "שירות תרבות הדיור ברמלה – כאן בשבילכם!",
+    "https://ramle.org.il/news/109"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.ramle.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזי כוח אדם ודרושים",
+    "https://www.ramle.org.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי שירותים ותשתיות",
+    "https://ramla.metropolinet.co.il/he-il/%d7%90%d7%aa%d7%a8-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%a4%d7%a2%d7%99%d7%9c%d7%99%d7%9d/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.ramle.org.il/bids/?categoryId=4"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.ramle.org.il/%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "רישום לספר ספקים",
+    "https://ramle.org.il/642/"
+   ],
+   [
+    "מכרזים - קרן רמלה",
+    "https://www.ramle-foundation.org/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "רשימת נותני שירות - מאגר יועצים",
+    "https://www.ramle.org.il/0-1723528310-/"
+   ],
+   [
+    "מכרזים - החברה הכלכלית לרמלה בע\"מ",
+    "https://r-d-c.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+   ],
+   [
+    "דברו איתנו",
+    "https://www.ramle.org.il/contuct-us/"
+   ],
+   [
+    "מוקד 108 - 24/7",
+    "https://www.ramle.org.il/%D7%9E%D7%95%D7%A7%D7%93-108-24-7/"
+   ],
+   [
+    "מבקר וממונה תלונות הציבור",
+    "https://ramle.org.il/154/?preview=d5ew6s16a41w15"
+   ],
+   [
+    "ספר טלפונים עיריית רמלה",
+    "https://www.ramle.org.il/phonebook/"
+   ],
+   [
+    "פנייה למנהל האתר העירוני",
+    "https://www.ramle.org.il/0-1692256658-%D7%A4%D7%A0%D7%99%D7%99%D7%94-%D7%9C%D7%9E%D7%A0%D7%94%D7%9C-%D7%94%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "יזכור",
+    "https://www.ramle.org.il/yizcor/"
+   ],
+   [
+    "חירום",
+    "https://www.ramle.org.il/herum/"
+   ],
+   [
+    "תושבי רמלה – כך תשמרו על שגרה רגשית גם בשעת חירום",
+    "https://www.ramle.org.il/%D7%AA%D7%95%D7%A9%D7%91%D7%99-%D7%A8%D7%9E%D7%9C%D7%94-%D7%9B%D7%9A-%D7%AA%D7%A9%D7%9E%D7%A8%D7%95-%D7%A2%D7%9C-%D7%A9%D7%92%D7%A8%D7%94-%D7%A8%D7%92%D7%A9%D7%99%D7%AA-%D7%92%D7%9D-%D7%91%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "מידע לשעת חירום",
+    "https://www.ramle.org.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D/"
+   ],
+   [
+    "התנהגות בעת הישמע אזעקה (ירי רקטות)",
+    "https://www.oref.org.il/12487-15894-he/Pakar.aspx"
+   ],
+   [
+    "בחירת המרחב המוגן",
+    "https://www.ramle.org.il/420/"
+   ],
+   [
+    "התנהגות נכונה בעת רעידת אדמה",
+    "https://www.ramle.org.il/422/"
+   ],
+   [
+    "מדרכי התגוננות בשפות שונות",
+    "https://www.ramle.org.il/419/"
+   ],
+   [
+    "הנחיות לבעלי צרכים מיוחדים",
+    "https://www.ramle.org.il/423/"
+   ],
+   [
+    "רשימת מקלטים",
+    "https://ramle.org.il/165/"
+   ],
+   [
+    "הנחיות במקרה של שריפה",
+    "https://www.ramle.org.il/426/"
+   ],
+   [
+    "عربي",
+    "https://ar.ramle.org.il/"
+   ],
+   [
+    "חיפוש",
+    "https://www.ramle.org.il/"
+   ],
+   [
+    "לוואסטאפ שלנו",
+    "https://ramle.toshavil.co.il/group?g=info"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/ramlecity/?hl=he"
+   ],
+   [
+    "לעמוד היוטוב שלנו",
+    "https://www.youtube.com/channel/UCif9jhjz6gq55yTYsLBFDUg"
+   ],
+   [
+    "לעמוד הטיק טוק שלנו",
+    "https://www.tiktok.com/@ramle.city"
+   ],
+   [
+    "לעמוד הפייסבוק שלנו",
+    "https://www.facebook.com/ramlemuni"
+   ],
+   [
+    "תפריט",
+    "https://www.ramle.org.il/sitemap/"
+   ],
+   [
+    "عربي",
+    "https://ar.ramle.org.il/"
+   ],
+   [
+    "כל המבזקים",
+    "https://www.ramle.org.il/news/"
+   ],
+   [
+    "הסדרי פינוי גזם, גרוטאות ואשפה ביתית - סוכות תשפ\"ז 2026",
+    "https://www.ramle.org.il/news/50/"
+   ],
+   [
+    "עיקור וסירוס חתולי רחוב",
+    "https://www.ramle.org.il/news/65/"
+   ],
+   [
+    "מצטרפים לקבוצות הוואטסאפ של עיריית רמלה",
+    "https://ramle.org.il/886/"
+   ],
+   [
+    "גיוס משפחות קלט בקהילה",
+    "https://ramle.org.il/856"
+   ],
+   [
+    "רישום עסקים מקוון",
+    "https://ramle.org.il/928"
+   ],
+   [
+    "קאנטרי רמלה",
+    "https://ramle.org.il/812/"
+   ],
+   [
+    "הנחיות והסדרי תנועה וחנייה בפסטיבל עיר עולם 2026",
+    "https://www.ramle.org.il/news/131/"
+   ],
+   [
+    "חנייה חינם לפניך - לתושבי רמלה בלבד",
+    "https://www.ramle.org.il/news/138/"
+   ],
+   [
+    "מקלטים ציבוריים ומיגוניות",
+    "https://ramle.org.il/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%94%D7%9E%D7%A7%D7%9C%D7%98%D7%99%D7%9D-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "אתר פיקוד-העורף",
+    "https://www.oref.org.il/"
+   ],
+   [
+    "חודש המודעות למניעת אלימות במשפחה לחצו לפנייה למרכז לשלום המשפחה",
+    "https://www.ramle.org.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%9C%D7%A9%D7%9C%D7%95%D7%9D-%D7%94%D7%9E%D7%A9%D7%A4%D7%97%D7%94/"
+   ],
+   [
+    "עדכוני רמלה בוואטסאפ לחצו להצטרפות לקבוצות",
+    "https://ramle.org.il/886/"
+   ],
+   [
+    "אירועים בעיר",
+    "https://www.ramle.org.il/events/"
+   ],
+   [
+    "פנייה למוקד",
+    "https://www.ramle.org.il/566/"
+   ],
+   [
+    "052-8510300",
+    "https://api.whatsapp.com/send/?phone=972528510300"
+   ],
+   [
+    "תשלומים",
+    "https://www.ramle.org.il/379/"
+   ],
+   [
+    "ארנונה",
+    "https://www.ramle.org.il/144/"
+   ],
+   [
+    "חינוך",
+    "https://www.ramle.org.il/68/"
+   ],
+   [
+    "תנועה וחניה",
+    "https://www.ramle.org.il/393/"
+   ],
+   [
+    "זימון תורים",
+    "https://zimun.ramle.org.il/#/"
+   ],
+   [
+    "השירות הווטרינרי",
+    "https://www.ramle.org.il/196/"
+   ],
+   [
+    "טפסים ואישורים",
+    "https://www.ramle.org.il/forms/"
+   ],
+   [
+    "הנדסה",
+    "https://handasa.ramla.muni.il/"
+   ],
+   [
+    "רמלה מעל הממוצע הארצי: 85% זכאות לבגרות - שיפור משמעותי בתוך פחות מעשור",
+    "https://www.ramle.org.il/articles/item/853/"
+   ],
+   [
+    "רמלה זוכרת: שלוש שנים לשבעה באוקטובר",
+    "https://www.ramle.org.il/articles/item/851/"
+   ],
+   [
+    "פסטיבל \"רמלה עיר עולם\" 10 סיכם עשור של הצלחות",
+    "https://www.ramle.org.il/articles/item/850/"
+   ],
+   [
+    "לכל הכתבות",
+    "https://www.ramle.org.il/articles/"
+   ],
+   [
+    "שקיפות המידע",
+    "https://www.ramle.org.il/358/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.ramle.org.il/446/"
+   ],
+   [
+    "פרוטוקולים",
+    "https://www.ramle.org.il/protocols/"
+   ],
+   [
+    "עסקים",
+    "https://www.ramle.org.il/274/"
+   ],
+   [
+    "שירותים חברתיים",
+    "https://www.ramle.org.il/571/"
+   ],
+   [
+    "כותרת תחתונה של האתר. לחץ לדילוג על איזור זה",
+    "https://www.ramle.org.il/#"
+   ],
+   [
+    "",
+    "https://www.ramle.org.il/"
+   ],
+   [
+    "לוואסטאפ שלנו",
+    "https://ramle.toshavil.co.il/group?g=info"
+   ],
+   [
+    "לעמוד האינסטגרם שלנו",
+    "https://www.instagram.com/ramlecity/?hl=he"
+   ],
+   [
+    "לעמוד היוטוב שלנו",
+    "https://www.youtube.com/channel/UCif9jhjz6gq55yTYsLBFDUg"
+   ],
+   [
+    "לעמוד הטיק טוק שלנו",
+    "https://www.tiktok.com/@ramle.city"
+   ],
+   [
+    "לעמוד הפייסבוק שלנו",
+    "https://www.facebook.com/ramlemuni"
+   ],
+   [
+    "פניה למוקד העירוני 108",
+    "https://www.ramle.org.il/566/"
+   ],
+   [
+    "צרו קשר עם מחלקות ואגפי העירייה",
+    "https://www.ramle.org.il/phonebook/"
+   ],
+   [
+    "מועדי פינוי אשפה וגזם",
+    "https://www.ramle.org.il/247/"
+   ],
+   [
+    "המנהלת - התחדשות עירונית",
+    "https://www.haminhelet.org.il/"
+   ],
+   [
+    "שירותים בקליק",
+    "https://www.ramle.org.il/572/"
+   ],
+   [
+    "רדיו קול רמלה",
+    "https://www.ramle.org.il/605/"
+   ],
+   [
+    "קיבלתם שירות טוב? ספרו לנו!",
+    "https://www.ramle.org.il/536/"
+   ],
+   [
+    "נוער",
+    "https://www.ramle.org.il/90/"
+   ],
+   [
+    "צעירים וסטודנטים",
+    "https://kshatot.co.il/"
+   ],
+   [
+    "נשים",
+    "https://www.ramle.org.il/110/"
+   ],
+   [
+    "תושבים ותיקים",
+    "https://www.ramle.org.il/501/"
+   ],
+   [
+    "עולים חדשים",
+    "https://www.ramle.org.il/538/"
+   ],
+   [
+    "החברה הכלכלית לרמלה בע\"מ",
+    "http://www.r-d-c.co.il/"
+   ],
+   [
+    "קרן רמלה לחינוך, תרבות ופיתוח",
+    "https://www.ramla-foundation.org/"
+   ],
+   [
+    "רשת המתנ\"סים רמלה",
+    "https://www.matnas-ramla.co.il/"
+   ],
+   [
+    "תאגיד המים ת.מ.ר",
+    "https://tamarwater.co.il/"
+   ],
+   [
+    "קמפוס נבון",
+    "https://kampus.org.il/"
+   ],
+   [
+    "מועצה דתית רמלה",
+    "https://www.mod-ramla.org.il/"
+   ],
+   [
+    "מפת האתר",
+    "https://www.ramle.org.il/sitemap/"
+   ],
+   [
+    "תנאי שימוש והגנת הפרטיות",
+    "https://www.ramle.org.il/privacy-policy/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.ramle.org.il/accessibility/"
+   ],
+   [
+    "בינה",
+    "https://binaa.co.il/"
+   ],
+   [
+    "97289771898",
+    "https://api.whatsapp.com/send?phone=97289771898"
+   ],
+   [
+    "",
+    "https://www.glassix.co.il/whatsapp-widget-for-website?utm_source=www.ramle.org.il&utm_medium=web_whatsapp_widget&utm_campaign=whatsapp_widget_referral"
+   ],
+   [
+    "עיון במדיניות הפרטיות >",
+    "https://www.ramle.org.il/privacy-policy/"
+   ]
+  ],
+  "frames": [
+   "https://www.ramle.org.il/",
+   "https://static.glassix.com/widget/conversations/cdfbfe3a-2ed3-43f0-89ec-4ad8859d48ff?conversational-flow-id=846e9f55-ab24-422b-8b3c-2081cff4a1d5&culture=he-IL&default-department-id=44c4503b-ce79-4c85-a20b-a0936c4678c3&h=&has-had-conversations=false&host-origin=https%3A%2F%2Fwww.ramle.org.il&host-page-title=%D7%A8%D7%9E%D7%9C%D7%94%20-%20%D7%A2%D7%99%D7%A8%20%D7%A2%D7%95%D7%9C%D7%9D&is-embedded=true&loaderBg=%23FFFFFF&snippet-id=eiUuJ3NKs8NKUVzPpmXY&unique-identifier=cbaacc9e-d096-4958-abb1-99d42da3cb8f&w=&was-unique-identifier-provided=false&handled-widget=1"
+  ],
+  "text": "דלג לתוכן העמוד\nאודות העיר\nהעירייה בשבילי\nשירותים לתושב\nמכרזים ודרושים\nדברו איתנו\nיזכור\nחירום\nعربي\nחיפוש\nלוואסטאפ שלנו\nלעמוד האינסטגרם שלנו\nלעמוד היוטוב שלנו\nלעמוד הטיק טוק שלנו\nלעמוד הפייסבוק שלנו\nנגישות\nכל המבזקים\nהבא\nעצור\nהסדרי פינוי גזם, גרוטאות ואשפה ביתית - סוכות תשפ\"ז 2026\nעיקור וסירוס חתולי רחוב\nמצטרפים לקבוצות הוואטסאפ של עיריית רמלה\nגיוס משפחות קלט בקהילה\nרישום עסקים מקוון\nקאנטרי רמלה\nהנחיות והסדרי תנועה וחנייה בפסטיבל עיר עולם 2026\nחנייה חינם לפניך - לתושבי רמלה בלבד\nמקלטים ציבוריים ומיגוניות\nאתר פיקוד-העורף\nרמלה - עיר עולם\n\nחודש המודעות למניעת אלימות במשפחה\nלחצו לפנייה למרכז לשלום המשפחה\n\nעדכוני רמלה בוואטסאפ\nלחצו להצטרפות לקבוצות\nעצור סליידר תמונות\nעצור / הפעל וידיאו\n מוקד 108\n ניווט חכם\n אירועים בעיר\nשירותים נפוצים\nתשלומים\nארנונה\nחינוך\nתנועה וחניה\nזימון תורים\nהשירות הווטרינרי\nטפסים ואישורים\nהנדסה\nמה קורה בעיר\nרמלה מעל הממוצע הארצי: 85% זכאות לבגרות - שיפור משמעותי בתוך פחות מעשור\nרמלה זוכרת: שלוש שנים לשבעה באוקטובר\nפסטיבל \"רמלה עיר עולם\" 10 סיכם עשור של הצלחות\nלכל הכתבות\nשקיפות המידע\nמכרזים ודרושים\nפרוטוקולים\nעסקים\nשירותים חברתיים\nכותרת תחתונה של האתר. לחץ לדילוג על איזור זה\nכתובתנו: ויצמן 1, רמלה\nלוואסטאפ שלנו\nלעמוד האינסטגרם שלנו\nלעמוד היוטוב שלנו\nלעמוד הטיק טוק שלנו\nלעמוד הפייסבוק שלנו\nשירותים מהירים\nפניה למוקד העירוני 108\nצרו קשר עם מחלקות ואגפי העירייה\nמועדי פינוי אשפה וגזם\nהמנהלת - התחדשות עירונית\nשירותים בקליק\nרדיו קול רמלה\nקיבלתם שירות טוב? ספרו לנו!\nתושבים\nנוער\nצעירים וסטודנטים\nנשים\nתושבים ותיקים\nעולים חדשים\nחברות ותאגידים עירוניים\nהחברה הכלכלית לרמלה בע\"מ\nקרן רמלה לחינוך, תרבות ופיתוח\nרשת המתנ\"סים רמלה\nתאגיד המים ת.מ.ר\nקמפוס נבון\nמועצה דתית רמלה\nמפת האתר • תנאי שימוש והגנת הפרטיות  • הצהרת נגישות\nהאתר הוקם ע\"י אגף דוברות והסברה בעיריית רמלה, באמצעות חברת בינה © כל הזכויות שמורות\nזקוקים לעזרה?\nהתכתבו איתנו בוואטסאפ\nהיי 👋,\nכיצד נוכל לסייע לך?\nלידיעתך, באתר זה נעשה שימוש בקבצי Cookies של צדדים שלישיים בהם אנו נעזרים לניתוח השימוש באתר ו/או לצרכי פרסום מותאם. המשך גלישה באתר מהווה הסכמה לשימוש זה.\nעיון במדיניות הפרטיות >\nהבנתי",
+  "seconds": 5.2
+ }
+]
