@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scraper/muni_sources.json", ".github/workflows/local.yml", "scraper/local.py"]
+    paths: ["scraper/muni_sources.json", ".github/workflows/local.yml", "scraper/local.py", "scraper/diag_urls.json", "scraper/diag.py"]
 
 permissions:
   contents: write
@@ -44,6 +44,15 @@ jobs:
           & "$tools\uv.exe" pip install --python "$env:RUNNER_TOOL_CACHE\venv\Scripts\python.exe" playwright==1.48.0 pypdf==5.1.0
           $env:PLAYWRIGHT_BROWSERS_PATH = "$env:RUNNER_TOOL_CACHE\ms-playwright"
           & "$env:RUNNER_TOOL_CACHE\venv\Scripts\python.exe" -m playwright install chromium
+      - name: Diagnose candidate tender pages
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONIOENCODING: utf-8
+        shell: powershell
+        run: |
+          $env:PLAYWRIGHT_BROWSERS_PATH = "$env:RUNNER_TOOL_CACHE\ms-playwright"
+          & "$env:RUNNER_TOOL_CACHE\venv\Scripts\python.exe" scraper/diag.py
       - name: Collect blocked municipalities
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
