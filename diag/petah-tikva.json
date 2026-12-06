@@ -9,60 +9,217 @@
   "items": [],
   "n_items": 0,
   "links": [],
-  "frames": [
-   "https://www.petah-tikva.muni.il/"
-  ],
-  "text": "עבור לתוכן העמוד\nעבור לתפריט ראשי\nתפריט\nהעיר והעירייה\nעסקים והייטק\nתרבות בילוי ופנאי\nעברית\n\nPT-AI\n\nפעולות בקליק\nעיריית פתח תקווה\nעיריית פתח תקווה\nאנחנו כאן לשירותך\nאירועים בעיר\nארנונה\nחניה\nחינוך\nהנדסה\nפנייה למוקד\nחירום\nפעולות בקליק\nוטרינריה ובעלי חיים\nביטחון חירום ופיקוח\nשירותים חברתיים ובריאות\nסביבה\nאירועים בעיר\nאירועים בעיר\nחיפוש אירועים\nאירועים בעיר\nזמני אירוע\nתחום עניין\nזמן ביום\nחיפוש\n07/12/2026\nהקוביה הקווירית וגיימינג קוויר בחג החנוכה\n08/12/2026\nריבועים של שמחה- מפגש סריגה עירוני\n17/12/2026\nסדנת הכנת נרות בחממה\n20/12/2026\nסדנת חיתוך פירות בחממה\n21/12/2026\nהנס שבהורות עם גל שלו\n07/12/2026\nהקוביה הקווירית וגיימינג קוויר בחג החנוכה\nלכל האירועים\nקליק והגענו !\nקליק והגענו !\nצור קשר\nרישום ושיבוץ למסגרות החינוך\nהצטרפו לקבוצות WhatsApp\nחדשות ועדכונים בעיר\nפתח תקווה בדיגיטל\nINSTAGRAM\nX\nYOUTUBE\nTELEGRAM\ntiktok\nFACEBOOK\nפנייה למוקד עירוני\nהעיר והעירייה\nדף הבית עיריית פתח תקווה\nהצהרת נגישות ♿️\nמדיניות פרטיות\nהגנת הפרטיות - זכויות עיון\nדיווח תקלה באתר\nתנאי שימוש\nעסקים והייטק\nרישוי עסקים\nסטטוס רישוי עסק\nסוגי רישיונות והיתרים\nשילוט\nתרבות בילוי ופנאי\nאירועי העיר\nמרכזי תרבות\nמוזיאונים וגלריות\nמוסיקה\n\nכל הזכויות שמורות לעיריית פתח תקווה, \nהעלייה השניה 1, טלפון: 03-9053000. \nהאתר מספק מידע כללי בלבד. \nהנוסח המחייב הוא זה הקבוע בהוראות הדין הרלוונטיות.",
-  "seconds": 15.6
- },
- {
-  "url": "https://www.petah-tikva.muni.il/tenders/",
-  "status": 500,
-  "final": "https://www.petah-tikva.muni.il/tenders",
-  "title": "",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
-  "links": [
+  "all_links": [
    [
     "עבור לתוכן העמוד",
-    "https://www.petah-tikva.muni.il/tenders#main-content"
+    "https://www.petah-tikva.muni.il/#main-content"
    ],
    [
     "עבור לתפריט ראשי",
-    "https://www.petah-tikva.muni.il/tenders#main-menu-btn"
-   ]
-  ],
-  "frames": [
-   "https://www.petah-tikva.muni.il/tenders"
-  ],
-  "text": "עבור לתוכן העמוד\nעבור לתפריט ראשי\nתפריט\nהעיר והעירייה\nעסקים והייטק\nתרבות בילוי ופנאי\nעברית\n\nPT-AI\n\nפעולות בקליק\nפנייה למוקד עירוני\nהעיר והעירייה\nדף הבית עיריית פתח תקווה\nהצהרת נגישות ♿️\nמדיניות פרטיות\nהגנת הפרטיות - זכויות עיון\nדיווח תקלה באתר\nתנאי שימוש\nעסקים והייטק\nרישוי עסקים\nסטטוס רישוי עסק\nסוגי רישיונות והיתרים\nשילוט\nתרבות בילוי ופנאי\nאירועי העיר\nמרכזי תרבות\nמוזיאונים וגלריות\nמוסיקה\n\nכל הזכויות שמורות לעיריית פתח תקווה, \nהעלייה השניה 1, טלפון: 03-9053000. \nהאתר מספק מידע כללי בלבד. \nהנוסח המחייב הוא זה הקבוע בהוראות הדין הרלוונטיות.",
-  "seconds": 15.6
- },
- {
-  "url": "https://www.petah-tikva.muni.il/bids/",
-  "status": 500,
-  "final": "https://www.petah-tikva.muni.il/bids",
-  "title": "",
-  "raw_rows": 0,
-  "raw_sample": [],
-  "items": [],
-  "n_items": 0,
-  "links": [
-   [
-    "עבור לתוכן העמוד",
-    "https://www.petah-tikva.muni.il/bids#main-content"
+    "https://www.petah-tikva.muni.il/#main-menu-btn"
    ],
    [
-    "עבור לתפריט ראשי",
-    "https://www.petah-tikva.muni.il/bids#main-menu-btn"
+    "",
+    "https://www.petah-tikva.muni.il/"
+   ],
+   [
+    "העיר והעירייה",
+    "https://www.petah-tikva.muni.il/city-and-municipality/"
+   ],
+   [
+    "עסקים והייטק",
+    "https://www.petah-tikva.muni.il/businesshitech/"
+   ],
+   [
+    "תרבות בילוי ופנאי",
+    "https://www.petah-tikva.muni.il/events/"
+   ],
+   [
+    "Translate",
+    "https://translate.google.com/"
+   ],
+   [
+    "פעולות בקליק",
+    "https://www.petah-tikva.muni.il/pt-personalzone"
+   ],
+   [
+    "אירועים בעיר",
+    "https://www.petah-tikva.muni.il/events/all-events"
+   ],
+   [
+    "ארנונה",
+    "https://www.petah-tikva.muni.il/arnona"
+   ],
+   [
+    "חניה",
+    "https://www.petah-tikva.muni.il/parking"
+   ],
+   [
+    "חינוך",
+    "https://www.petah-tikva.muni.il/education"
+   ],
+   [
+    "הנדסה",
+    "https://www.petah-tikva.muni.il/engineering"
+   ],
+   [
+    "פנייה למוקד",
+    "https://www.petah-tikva.muni.il/new-contact_moked106"
+   ],
+   [
+    "חירום",
+    "https://www.petah-tikva.muni.il/city-and-municipality/emergency"
+   ],
+   [
+    "פעולות בקליק",
+    "https://www.petah-tikva.muni.il/pt-personalzone"
+   ],
+   [
+    "וטרינריה ובעלי חיים",
+    "https://www.petah-tikva.muni.il/veterinary"
+   ],
+   [
+    "ביטחון חירום ופיקוח",
+    "https://www.petah-tikva.muni.il/emergency-and-security"
+   ],
+   [
+    "שירותים חברתיים ובריאות",
+    "https://www.petah-tikva.muni.il/health"
+   ],
+   [
+    "סביבה",
+    "https://www.petah-tikva.muni.il/environment"
+   ],
+   [
+    "07/12/2026 הקוביה הקווירית וגיימינג קוויר בחג החנוכה",
+    "https://www.petah-tikva.muni.il/events/all-events/pride-game-7-12-26"
+   ],
+   [
+    "לכל האירועים",
+    "https://www.petah-tikva.muni.il/events/all-events"
+   ],
+   [
+    "צור קשר",
+    "https://www.petah-tikva.muni.il/city-and-municipality/departments"
+   ],
+   [
+    "רישום ושיבוץ למסגרות החינוך",
+    "https://www.petah-tikva.muni.il/education/rishum_ansqus"
+   ],
+   [
+    "הצטרפו לקבוצות WhatsApp",
+    "https://www.petah-tikva.muni.il/news/municipal-whatsapp-groups"
+   ],
+   [
+    "לכל החדשות",
+    "https://www.petah-tikva.muni.il/news"
+   ],
+   [
+    "INSTAGRAM",
+    "https://www.instagram.com/petah_tikva_muni/?hl=he"
+   ],
+   [
+    "X",
+    "https://x.com/PtMuni?s=08"
+   ],
+   [
+    "YOUTUBE",
+    "https://www.youtube.com/user/ptmunicipality"
+   ],
+   [
+    "TELEGRAM",
+    "https://t.me/pt_telegram"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@petachtikva_city"
+   ],
+   [
+    "FACEBOOK",
+    "https://www.facebook.com/Petah.Tikva.Muni/?ref=bookmarks"
+   ],
+   [
+    "פנייה למוקד עירוני",
+    "https://www.petah-tikva.muni.il/new-contact_moked106"
+   ],
+   [
+    "דף הבית עיריית פתח תקווה",
+    "https://www.petah-tikva.muni.il/"
+   ],
+   [
+    "הצהרת נגישות ♿️",
+    "https://www.petah-tikva.muni.il/accessibilitydeclaration"
+   ],
+   [
+    "מדיניות פרטיות",
+    "https://www.petah-tikva.muni.il/privacy_policy"
+   ],
+   [
+    "הגנת הפרטיות - זכויות עיון",
+    "https://www.petah-tikva.muni.il/pt-personalzone/privacy-protection-amendment-13"
+   ],
+   [
+    "דיווח תקלה באתר",
+    "https://www.petah-tikva.muni.il/report-error"
+   ],
+   [
+    "תנאי שימוש",
+    "https://www.petah-tikva.muni.il/terms-of-use"
+   ],
+   [
+    "רישוי עסקים",
+    "https://www.petah-tikva.muni.il/businesshitech/new_business"
+   ],
+   [
+    "סטטוס רישוי עסק",
+    "https://www.petah-tikva.muni.il/businesshitech/business-permit/Business_licensing-_status"
+   ],
+   [
+    "סוגי רישיונות והיתרים",
+    "https://www.petah-tikva.muni.il/businesshitech/new_business/types-of-licenses-and-permits"
+   ],
+   [
+    "שילוט",
+    "https://www.petah-tikva.muni.il/businesshitech/noticeboards"
+   ],
+   [
+    "אירועי העיר",
+    "https://www.petah-tikva.muni.il/events/all-events"
+   ],
+   [
+    "מרכזי תרבות",
+    "https://www.petah-tikva.muni.il/events/culturecenters"
+   ],
+   [
+    "מוזיאונים וגלריות",
+    "https://www.petah-tikva.muni.il/events/museums-and-galleries"
+   ],
+   [
+    "מוסיקה",
+    "https://www.petah-tikva.muni.il/events/music"
+   ],
+   [
+    "",
+    "https://www.facebook.com/Petah.Tikva.Muni/?ref=bookmarks"
+   ],
+   [
+    "",
+    "https://x.com/i/flow/login?redirect_after_login=%2FPtMuni"
+   ],
+   [
+    "",
+    "https://www.tiktok.com/@petachtikva_city"
+   ],
+   [
+    "",
+    "https://www.instagram.com/petah_tikva_muni/?hl=he"
    ]
   ],
   "frames": [
-   "https://www.petah-tikva.muni.il/bids"
+   "https://www.petah-tikva.muni.il/",
+   "about:blank"
   ],
-  "text": "עבור לתוכן העמוד\nעבור לתפריט ראשי\nתפריט\nהעיר והעירייה\nעסקים והייטק\nתרבות בילוי ופנאי\nעברית\n\nPT-AI\n\nפעולות בקליק\nפנייה למוקד עירוני\nהעיר והעירייה\nדף הבית עיריית פתח תקווה\nהצהרת נגישות ♿️\nמדיניות פרטיות\nהגנת הפרטיות - זכויות עיון\nדיווח תקלה באתר\nתנאי שימוש\nעסקים והייטק\nרישוי עסקים\nסטטוס רישוי עסק\nסוגי רישיונות והיתרים\nשילוט\nתרבות בילוי ופנאי\nאירועי העיר\nמרכזי תרבות\nמוזיאונים וגלריות\nמוסיקה\n\nכל הזכויות שמורות לעיריית פתח תקווה, \nהעלייה השניה 1, טלפון: 03-9053000. \nהאתר מספק מידע כללי בלבד. \nהנוסח המחייב הוא זה הקבוע בהוראות הדין הרלוונטיות.",
-  "seconds": 15.5
+  "text": "עבור לתוכן העמוד\nעבור לתפריט ראשי\nתפריט\nהעיר והעירייה\nעסקים והייטק\nתרבות בילוי ופנאי\nעברית\n\nPT-AI\n\nפעולות בקליק\nעיריית פתח תקווה\nעיריית פתח תקווה\nאנחנו כאן לשירותך\nאירועים בעיר\nארנונה\nחניה\nחינוך\nהנדסה\nפנייה למוקד\nחירום\nפעולות בקליק\nוטרינריה ובעלי חיים\nביטחון חירום ופיקוח\nשירותים חברתיים ובריאות\nסביבה\nאירועים בעיר\nאירועים בעיר\nחיפוש אירועים\nאירועים בעיר\nזמני אירוע\nתחום עניין\nזמן ביום\nחיפוש\n07/12/2026\nהקוביה הקווירית וגיימינג קוויר בחג החנוכה\n08/12/2026\nריבועים של שמחה- מפגש סריגה עירוני\n17/12/2026\nסדנת הכנת נרות בחממה\n20/12/2026\nסדנת חיתוך פירות בחממה\n21/12/2026\nהנס שבהורות עם גל שלו\n07/12/2026\nהקוביה הקווירית וגיימינג קוויר בחג החנוכה\nלכל האירועים\nקליק והגענו !\nקליק והגענו !\nצור קשר\nרישום ושיבוץ למסגרות החינוך\nהצטרפו לקבוצות WhatsApp\nחדשות ועדכונים בעיר\nחדשות ועדכונים בעיר\n31/05/2026\nשפע של חניה ב - ♥ המושבה\n\nשכונת לב המושבה, מחדשת בשנים האחרונות פניה ומציעה לכם מגוון של בתי קפה, ברים, חנויות, אירועים ושוק ססגוני.\nלצד נגישות לאזור עם תחבורה ציבורית...\n\n16/10/2025\nשילוב אנשים עם מוגבלויות בחברה – אינה רק אמירה אלא תפיסה עירונית\n\nפתח תקווה מקדמת קהילה רב גונית ומאוחדת\nשילוב אנשים עם מוגבלויות בחברה – אינה רק אמירה אלא תפיסה עירונית\n\n26/08/2025\nשירות וואטסאפ לתושבים\n\nחדש במוקד העירוני פתח תקווה: שירות וואטסאפ יעיל לתושבים\nשדרוג טכנולוגי משמעותי במוקד העירוני: מהיום מופעל שירות...\n\nלכל החדשות\nפתח תקווה בדיגיטל\nINSTAGRAM\nX\nYOUTUBE\nTELEGRAM\ntiktok\nFACEBOOK\nפנייה למוקד עירוני\nהעיר והעירייה\nדף הבית עיריית פתח תקווה\nהצהרת נגישות ♿️\nמדיניות פרטיות\nהגנת הפרטיות - זכויות עיון\nדיווח תקלה באתר\nתנאי שימוש\nעסקים והייטק\nרישוי עסקים\nסטטוס רישוי עסק\nסוגי רישיונות והיתרים\nשילוט\nתרבות בילוי ופנאי\nאירועי העיר\nמרכזי תרבות\nמוזיאונים וגלריות\nמוסיקה\n\nכל הזכויות שמורות לעיריית פתח תקווה, \nהעלייה השניה 1, טלפון: 03-9053000. \nהאתר מספק מידע כללי בלבד. \nהנוסח המחייב הוא זה הקבוע בהוראות הדין הרלוונטיות.",
+  "seconds": 10.4
  }
 ]
