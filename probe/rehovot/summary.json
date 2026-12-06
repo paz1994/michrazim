@@ -4,9 +4,75 @@
  "tried": [
   {
    "url": "https://www.rehovot.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.rehovot.muni.il/",
+   "title": "עיריית רחובות - עיר המדע והתרבות",
+   "text_len": 10662,
+   "html_len": 260093,
+   "date_count": 83,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+   "title": "חברי ועדת מכרזים | עיריית רחובות",
+   "text_len": 4668,
+   "html_len": 201928,
+   "date_count": 0,
+   "michraz_count": 5,
+   "from_link": "ועדת מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.rehovot.muni.il/bids/?categoryId=3",
+   "title": "רשימת המכרזים | עיריית רחובות",
+   "text_len": 4269,
+   "html_len": 207569,
+   "date_count": 10,
+   "michraz_count": 22,
+   "from_link": "מכרזים כלליים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.rehovot.muni.il/bids/?categoryId=7",
+   "title": "רשימת המכרזים | עיריית רחובות",
+   "text_len": 3452,
+   "html_len": 203576,
+   "date_count": 1,
+   "michraz_count": 11,
+   "from_link": "מכרזים משותפים"
+  }
+ ],
+ "links": [
+  {
+   "text": "ועדת מכרזים",
+   "href": "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+  },
+  {
+   "text": "מכרזים כלליים",
+   "href": "https://www.rehovot.muni.il/bids/?categoryId=3"
+  },
+  {
+   "text": "מכרזים משותפים",
+   "href": "https://www.rehovot.muni.il/bids/?categoryId=7"
+  },
+  {
+   "text": "ועדת מכרזים לבחירת עובדים בכירים",
+   "href": "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%9C%D7%91%D7%97%D7%99%D7%A8%D7%AA-%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D-%D7%91%D7%9B%D7%99%D7%A8%D7%99%D7%9D/"
+  },
+  {
+   "text": "מכרזי זוטא",
+   "href": "https://www.rehovot.muni.il/bids/?categoryId=4"
+  },
+  {
+   "text": "קולות קוראים",
+   "href": "https://www.rehovot.muni.il/%D7%A7%D7%95%D7%9C%D7%95%D7%AA-%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D/"
+  }
+ ],
+ "deeper_links": []
 }
