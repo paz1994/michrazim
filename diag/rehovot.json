@@ -1,0 +1,17 @@
+[
+ {
+  "url": "https://www.rehovot.muni.il/bids/?categoryId=3",
+  "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.rehovot.muni.il/bids/?categoryId=3\nCall log:\nnavigating to \"https://www.rehovot.muni.il/bids/?categoryId=3\", waiting until \"domcontentloaded\"\n",
+  "seconds": 0.0
+ },
+ {
+  "url": "https://www.rehovot.muni.il/bids/?categoryId=7",
+  "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.rehovot.muni.il/bids/?categoryId=7\nCall log:\nnavigating to \"https://www.rehovot.muni.il/bids/?categoryId=7\", waiting until \"domcontentloaded\"\n",
+  "seconds": 0.0
+ },
+ {
+  "url": "https://www.rehovot.muni.il/bids/",
+  "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.rehovot.muni.il/bids/\nCall log:\nnavigating to \"https://www.rehovot.muni.il/bids/\", waiting until \"domcontentloaded\"\n",
+  "seconds": 0.0
+ }
+]
