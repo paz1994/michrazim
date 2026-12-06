@@ -576,5 +576,145 @@
     }
    ]
   }
+ },
+ "95cd5dd5d65b": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 194,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "27bfb84848df": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 690,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "6a09ba588396": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 51,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "a391a689ce73": {
+  "license": null,
+  "tour": null,
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List/CustomDispForm.aspx?ID=1"
+ },
+ "d83e703dd788": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "09c5d6fd3914": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "9b5b0734ef6d": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "04453ab830aa": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "486d2fedfc0b": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "48828544adcd": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "62afcabf1da3": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "be0d5d6f20a2": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "8910fcd853fa": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "bde5cf3ac8b5": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "94ec73876476": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "a2aeb25d601a": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
  }
 }
