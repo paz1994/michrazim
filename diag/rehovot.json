@@ -1,17 +1,3263 @@
 [
  {
   "url": "https://www.rehovot.muni.il/bids/?categoryId=3",
-  "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.rehovot.muni.il/bids/?categoryId=3\nCall log:\nnavigating to \"https://www.rehovot.muni.il/bids/?categoryId=3\", waiting until \"domcontentloaded\"\n",
-  "seconds": 0.0
+  "status": 200,
+  "final": "https://www.rehovot.muni.il/bids/?categoryId=3",
+  "title": "רשימת המכרזים | עיריית רחובות",
+  "raw_rows": 5,
+  "raw_sample": [
+   {
+    "title": "28/2026",
+    "href": "https://www.rehovot.muni.il/bids/?id=971",
+    "text": "28/2026 מכרז 28/2026 מתן שירותי תברואן עיריית רחובות 03/12/2026 05/01/2027",
+    "deadline_hint": "05/01/2027",
+    "number": "28/2026",
+    "kind": "table"
+   },
+   {
+    "title": "27/2026",
+    "href": "https://www.rehovot.muni.il/bids/?id=969",
+    "text": "27/2026 מכרז 27/2026 טיפול בפסולת אריזות (תכולת כלי אצירה כתומים) עיריית רחובות 26/11/2026 , 08:00 14/01/2027",
+    "deadline_hint": "14/01/2027",
+    "number": "27/2026",
+    "kind": "table"
+   },
+   {
+    "title": "26/2026",
+    "href": "https://www.rehovot.muni.il/bids/?id=968",
+    "text": "26/2026 מכרז 26/2026 למתן שירותי אדריכלות מוסדות חינוך ובניה ציבורית עיריית רחובות 16/11/2026 22/12/2026",
+    "deadline_hint": "22/12/2026",
+    "number": "26/2026",
+    "kind": "table"
+   },
+   {
+    "title": "25/2026",
+    "href": "https://www.rehovot.muni.il/bids/?id=963",
+    "text": "25/2026 מכרז 25/2026 לאספקה ותחזוקה של מערכת ממוחשבת לניהול המוקד העירוני עיריית רחובות 02/11/2026 , 08:00 08/12/2026",
+    "deadline_hint": "08/12/2026",
+    "number": "25/2026",
+    "kind": "table"
+   },
+   {
+    "title": "18/2026",
+    "href": "https://www.rehovot.muni.il/bids/?id=939",
+    "text": "18/2026 מכרז 18/2026 לאספקה התקנה ותחזוקה של מערך שליטה ובקרה לצורך ניהול, ניטור ופיקוח מערך מנהל תפעול: אגף שפע ומערך גינון בעיר רחובות עיריית רחובות 10/09/2026 , 08:00 15/12/2026",
+    "deadline_hint": "15/12/2026",
+    "number": "18/2026",
+    "kind": "table"
+   }
+  ],
+  "items": [],
+  "n_items": 0,
+  "links": [
+   [
+    "דלג לתוכן העמוד",
+    "https://www.rehovot.muni.il/bids/?categoryId=3#content"
+   ],
+   [
+    "ועדת התקשרויות",
+    "https://www.rehovot.muni.il/54/"
+   ],
+   [
+    "ועדת מכרזים",
+    "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת מכרזים לבחירת עובדים בכירים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%9C%D7%91%D7%97%D7%99%D7%A8%D7%AA-%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D-%D7%91%D7%9B%D7%99%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים כלליים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי כוח אדם",
+    "https://www.rehovot.muni.il/bids/?categoryId=1"
+   ],
+   [
+    "מכרזים משותפים",
+    "https://www.rehovot.muni.il/bids/?categoryId=7"
+   ],
+   [
+    "מכרזי זוטא",
+    "https://www.rehovot.muni.il/bids/?categoryId=4"
+   ],
+   [
+    "חברי ועדת מכרזים",
+    "https://www.rehovot.muni.il/967/"
+   ],
+   [
+    "מכרז 28/2026 מתן שירותי תברואן",
+    "https://www.rehovot.muni.il/bids/?id=971"
+   ],
+   [
+    "מכרז 27/2026 טיפול בפסולת אריזות (תכולת כלי אצירה כתומים)",
+    "https://www.rehovot.muni.il/bids/?id=969"
+   ],
+   [
+    "מכרז 26/2026 למתן שירותי אדריכלות מוסדות חינוך ובניה ציבורית",
+    "https://www.rehovot.muni.il/bids/?id=968"
+   ],
+   [
+    "מכרז 25/2026 לאספקה ותחזוקה של מערכת ממוחשבת לניהול המוקד העירוני",
+    "https://www.rehovot.muni.il/bids/?id=963"
+   ],
+   [
+    "מכרז 18/2026 לאספקה התקנה ותחזוקה של מערך שליטה ובקרה לצורך ניהול, ניטור ופיקוח מערך מנהל תפעול: אגף שפע ומערך גינון בעי",
+    "https://www.rehovot.muni.il/bids/?id=939"
+   ],
+   [
+    "לצפייה בתוצאות המכרזים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3&archive=1"
+   ],
+   [
+    "שתף ב-Whatsapp",
+    "https://api.whatsapp.com/send?text=%D7%A8%D7%A9%D7%99%D7%9E%D7%AA%20%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "שתף בפייסבוק",
+    "https://www.facebook.com/sharer/sharer.php?u=https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "שתף בטוויטר",
+    "https://twitter.com/intent/tweet?text=%D7%A8%D7%A9%D7%99%D7%9E%D7%AA%20%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.rehovot.muni.il/bids/?categoryId=3"
+   ]
+  ],
+  "all_links": [
+   [
+    "דלג לתוכן העמוד",
+    "https://www.rehovot.muni.il/bids/?categoryId=3#content"
+   ],
+   [
+    "מידע'לה - מידע לציבור הרחובותי",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%A6%D7%90%D7%A4/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.rehovot.muni.il/accessibility/"
+   ],
+   [
+    "א.ש. בינה",
+    "http://binaa.co.il/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/toshav-center/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/accessibility/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%A9%D7%91%D7%99%D7%9D-%D7%95%D7%AA%D7%99%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "סיירת תיקונים",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%99%D7%A8%D7%AA-%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "עזרה ראשונה נפשית",
+    "https://www.eran.org.il/"
+   ],
+   [
+    "תעסוקה לגיל השלישי",
+    "https://hizdamnut-rehovot.org.il/"
+   ],
+   [
+    "קבוצות וואטסאפ",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4/"
+   ],
+   [
+    "התנדבות",
+    "https://www.rehovot.muni.il/0-1778073138-/"
+   ],
+   [
+    "מדריכים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D/"
+   ],
+   [
+    "תרבות ופנאי",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%95%D7%A4%D7%A0%D7%90%D7%99/"
+   ],
+   [
+    "פעילות ומועדונים בקהילה",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%9D-%D7%91%D7%A7%D7%94%D7%99%D7%9C%D7%94/"
+   ],
+   [
+    "עמותות וארגונים",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA-%D7%95%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "יד שרה",
+    "https://www.rehovot.muni.il/0-1779183952-%D7%99%D7%93-%D7%A9%D7%A8%D7%94/"
+   ],
+   [
+    "נתיב החסד",
+    "https://www.rehovot.muni.il/0-1779183494-%D7%A0%D7%AA%D7%99%D7%91-%D7%94%D7%97%D7%A1%D7%93/"
+   ],
+   [
+    "השכנים של רוני",
+    "https://www.rehovot.muni.il/%D7%94%D7%A9%D7%9B%D7%A0%D7%99%D7%9D-%D7%A9%D7%9C-%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "עמותת ג'סטה",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%AA-%D7%92-%D7%A1%D7%98%D7%94/"
+   ],
+   [
+    "על\"ה העמותה למען המבוגר ברחובות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A2%D7%9E%D7%95%D7%AA%D7%94-%D7%9C%D7%9E%D7%A2%D7%9F-%D7%94%D7%9E%D7%91%D7%95%D7%92%D7%A8-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "\"עמך\" המרכז לתמיכה נפשית וחברתית בניצולי שואה ובני משפחותיהם",
+    "https://www.rehovot.muni.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%95%D7%A1%D7%99%D7%95%D7%A2-%D7%A9%D7%95%D7%90%D7%94/"
+   ],
+   [
+    "שי\"ל שירות יעוץ לאזרח",
+    "https://www.rehovot.muni.il/%D7%A9%D7%99-%D7%9C-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%99%D7%A2%D7%95%D7%A5-%D7%9C%D7%90%D7%96%D7%A8%D7%97/"
+   ],
+   [
+    "נעמת רחובות",
+    "https://www.rehovot.muni.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%95%D7%A1%D7%99%D7%95%D7%A2-%D7%A0%D7%A2%D7%9E%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "רשת חוויות רחובות",
+    "https://www.rehovot.muni.il/%D7%A9%D7%9C-%D7%9E-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9C%D7%9E%D7%91%D7%95%D7%92%D7%A8/"
+   ],
+   [
+    "עמותת מט\"ב",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%AA-%D7%9E%D7%98%D7%91/"
+   ],
+   [
+    "מרכז הזדמנות רחובות – המרכז העירוני לקידום תעסוקה",
+    "https://www.rehovot.muni.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%95%D7%A1%D7%99%D7%95%D7%A2-%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%96%D7%93%D7%9E%D7%A0%D7%95%D7%AA/"
+   ],
+   [
+    "מרכז ויצ\"ו רחובות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%95%D7%99%D7%A6-%D7%95-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "מכבי שירותי בריאות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9B%D7%91%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%95%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "דבר ראש העיר",
+    "https://www.rehovot.muni.il/%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "על רחובות",
+    "https://www.rehovot.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%95%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%A2%D7%9C-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "מועדי רישום ושיבוץ חינוך על יסודי תשפ\"ו",
+    "https://www.rehovot.muni.il/%D7%9E%D7%95%D7%A2%D7%93%D7%99-%D7%A8%D7%99%D7%A9%D7%95%D7%9D-%D7%95%D7%A9%D7%99%D7%91%D7%95%D7%A5-%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%A2%D7%9C-%D7%99%D7%A1%D7%95%D7%93%D7%99-%D7%AA%D7%A9%D7%A4-%D7%95-%D7%9E%D7%9E%D7%9C%D7%9B%D7%AA%D7%99-%D7%93%D7%AA%D7%99/"
+   ],
+   [
+    "בנות ובני רחובות שנפלו במערכות ישראל ובפעולות האיבה",
+    "https://www.rehovot.muni.il/%D7%91%D7%A0%D7%95%D7%AA-%D7%95%D7%91%D7%A0%D7%99-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%A9%D7%A0%D7%A4%D7%9C%D7%95-%D7%91%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%95%D7%91%D7%A4%D7%A2%D7%95%D7%9C%D7%95%D7%AA-%D7%94%D7%90%D7%99%D7%91%D7%94-%D7%99%D7%95%D7%9D-%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F-%D7%AA%D7%A9%D7%A4-%D7%95/"
+   ],
+   [
+    "מפות העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "העתיד של רחובות כבר כאן!",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%AA-%D7%97%D7%96%D7%95%D7%9F-%D7%A2%D7%AA%D7%99%D7%93%D7%99%D7%AA/"
+   ],
+   [
+    "מפת העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "Rehovot City Map",
+    "https://www.rehovot.muni.il/rehovot-map/"
+   ],
+   [
+    "מפת אתרי תרבות ותיירות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%AA-%D7%90%D7%AA%D7%A8%D7%99-%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%95%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "רחובות ב-3D",
+    "https://simplex-smart3d.com/ces/rehovot/app/"
+   ],
+   [
+    "GIS",
+    "https://v5.gis-net.co.il/v5/Rechovot"
+   ],
+   [
+    "מפה דיגיטלית",
+    "https://www.rehovot.muni.il/map/"
+   ],
+   [
+    "אתרי מורשת והיסטוריה",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8%D7%99-%D7%9E%D7%95%D7%A8%D7%A9%D7%AA-%D7%95%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94/"
+   ],
+   [
+    "בית העם",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%94%D7%A2%D7%9D/"
+   ],
+   [
+    "בית הכנסת הגדול אהל שרה",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%94%D7%9B%D7%A0%D7%A1%D7%AA-%D7%94%D7%92%D7%93%D7%95%D7%9C-%D7%90%D7%94%D7%9C-%D7%A9%D7%A8%D7%94/"
+   ],
+   [
+    "בית חיים וייצמן",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%97%D7%99%D7%99%D7%9D-%D7%95%D7%99%D7%99%D7%A6%D7%9E%D7%9F/"
+   ],
+   [
+    "בית יוספזון",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%99%D7%95%D7%A1%D7%A4%D7%96%D7%95%D7%9F/"
+   ],
+   [
+    "בית דונדיקוב",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%93%D7%95%D7%A0%D7%93%D7%99%D7%A7%D7%95%D7%91/"
+   ],
+   [
+    "בית סלוצקין",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%A1%D7%9C%D7%95%D7%A6%D7%A7%D7%99%D7%9F/"
+   ],
+   [
+    "היקב",
+    "https://www.rehovot.muni.il/%D7%94%D7%99%D7%A7%D7%91/"
+   ],
+   [
+    "אתר הפרדסנות ע\"ש מינקוב",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A4%D7%A8%D7%93%D7%A1%D7%A0%D7%95%D7%AA-%D7%A2-%D7%A9-%D7%9E%D7%99%D7%A0%D7%A7%D7%95%D7%91/"
+   ],
+   [
+    "בית הבאר",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%94%D7%91%D7%90%D7%A8/"
+   ],
+   [
+    "הארמון - בית קועטה",
+    "https://www.rehovot.muni.il/%D7%94%D7%90%D7%A8%D7%9E%D7%95%D7%9F-%D7%91%D7%99%D7%AA-%D7%A7%D7%95%D7%A2%D7%98%D7%94/"
+   ],
+   [
+    "ראשי העיר",
+    "https://www.rehovot.muni.il/223-1626245527-%D7%A8%D7%90%D7%A9%D7%99-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "יקירי העיר",
+    "https://www.rehovot.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "מדע, מחקר והשכלה גבוהה",
+    "https://www.rehovot.muni.il/%D7%9E%D7%93%D7%A2-%D7%9E%D7%97%D7%A7%D7%A8-%D7%95%D7%94%D7%A9%D7%9B%D7%9C%D7%94-%D7%92%D7%91%D7%95%D7%94%D7%94/"
+   ],
+   [
+    "מכון ויצמן",
+    "https://www.weizmann.ac.il/pages/he"
+   ],
+   [
+    "הפקולטה לחקלאות, מזון וסביבה של האוניברסיטה העברית",
+    "https://hafakulta.agri.huji.ac.il/"
+   ],
+   [
+    "האוניברסיטה הפתוחה",
+    "https://www.openu.ac.il/diploma/branches/branch_rehovot.html"
+   ],
+   [
+    "אורות ישראל",
+    "https://orot.ac.il/"
+   ],
+   [
+    "בית הספר לסיעוד של המרכז הרפואי קפלן",
+    "https://hospitals.clalit.co.il/kaplan/he/academy_and_research/nursing_school/Pages/study_in_nursing_school.aspx"
+   ],
+   [
+    "המכללה העירונית",
+    "https://www.rehovot.muni.il/%D7%94%D7%9E%D7%9B%D7%9C%D7%9C%D7%94-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "המרכז האקדמי פרס",
+    "https://www.pac.ac.il/"
+   ],
+   [
+    "מכללת אורט",
+    "https://crehovot.ort.org.il/"
+   ],
+   [
+    "נגישות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "ועדת נגישות",
+    "https://www.rehovot.muni.il/1438/"
+   ],
+   [
+    "נגישות בעיריית רחובות",
+    "https://www.rehovot.muni.il/%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "הסדרי נגישות בעיריית רחובות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "הסדרי נגישות בלשכה המשפטית",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%9C%D7%A9%D7%9B%D7%94-%D7%94%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA/"
+   ],
+   [
+    "הסדרי נגישות באגף החינוך",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "הסדרי נגישות במינהל הנדסה",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%9E%D7%99%D7%A0%D7%94%D7%9C-%D7%94%D7%A0%D7%93%D7%A1%D7%94/"
+   ],
+   [
+    "הסדרי נגישות באגף המיסים",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%94%D7%9E%D7%99%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "הסדרי נגישות באגף נכסים ושכירויות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%A0%D7%9B%D7%A1%D7%99%D7%9D-%D7%95%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "הסדרי נגישות באגף משאבי אנוש",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9/"
+   ],
+   [
+    "הסדרי נגישות באגף הרווחה",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%94%D7%A8%D7%95%D7%95%D7%97%D7%94/"
+   ],
+   [
+    "הסדרי נגישות באגף התנועה",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%94%D7%AA%D7%A0%D7%95%D7%A2%D7%94/"
+   ],
+   [
+    "הודעה בדבר מקום ציבורי שחלה לגביו חובת ביצוע התאמות הנגישות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A0%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%A0%D7%92%D7%99%D7%A9%D7%99%D7%9D-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "נגישות פרטנית במוסדות החינוך בעיר",
+    "https://www.rehovot.muni.il/925/"
+   ],
+   [
+    "מקלטים נגישים",
+    "https://www.rehovot.muni.il/959/"
+   ],
+   [
+    "חניונים ציבוריים",
+    "https://www.rehovot.muni.il/%D7%97%D7%A0%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "משרדי ממשלה בעיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A9%D7%A8%D7%93%D7%99-%D7%9E%D7%9E%D7%A9%D7%9C%D7%94-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "ארגונים ועמותות בעיר",
+    "https://www.rehovot.muni.il/%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%9D-%D7%95%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "דת ומסורת",
+    "https://www.rehovot.muni.il/%D7%93%D7%AA-%D7%95%D7%9E%D7%A1%D7%95%D7%A8%D7%AA/"
+   ],
+   [
+    "בתי כנסת",
+    "https://www.dat-rehovot.co.il/synagogues-1"
+   ],
+   [
+    "כשרות",
+    "https://www.dat-rehovot.co.il/%D7%9B%D7%A9%D7%A8%D7%95%D7%AA"
+   ],
+   [
+    "נישואין",
+    "https://www.dat-rehovot.co.il/marriage"
+   ],
+   [
+    "מקוואות",
+    "https://www.dat-rehovot.co.il/mikves"
+   ],
+   [
+    "חברה קדישא",
+    "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%94-%D7%A7%D7%93%D7%99%D7%A9%D7%90/"
+   ],
+   [
+    "הארכיון לתולדות רחובות",
+    "https://www.rehovot.muni.il/%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F-%D7%9C%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "הארכיון והקהילה",
+    "https://www.rehovot.muni.il/%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F-%D7%95%D7%94%D7%A7%D7%94%D7%99%D7%9C%D7%94/"
+   ],
+   [
+    "מצאי הארכיון",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A6%D7%90%D7%99-%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F/"
+   ],
+   [
+    "תולדות הארכיון",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F/"
+   ],
+   [
+    "קשרי חוץ וערים תאומות",
+    "https://www.rehovot.muni.il/%D7%A7%D7%A9%D7%A8%D7%99-%D7%97%D7%95%D7%A5-%D7%95%D7%A2%D7%A8%D7%99%D7%9D-%D7%AA%D7%90%D7%95%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "תקנון למניעת הטרדה מינית",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9C%D7%9E%D7%A0%D7%99%D7%A2%D7%AA-%D7%94%D7%98%D7%A8%D7%93%D7%94-%D7%9E%D7%99%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "מבנה ארגוני וקוד אתי",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99-%D7%95%D7%A7%D7%95%D7%93-%D7%90%D7%AA%D7%99/"
+   ],
+   [
+    "מבנה הארגוני של הרשות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%94%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99-%D7%A9%D7%9C-%D7%94%D7%A8%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "קוד אתי",
+    "https://www.rehovot.muni.il/%D7%A7%D7%95%D7%93-%D7%90%D7%AA%D7%99/"
+   ],
+   [
+    "נכסי העירייה",
+    "https://www.rehovot.muni.il/197/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%95%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "חברות וחברי מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "שידורים חיים מישיבות מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D-%D7%97%D7%99%D7%99%D7%9D-%D7%9E%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "שנת 2026",
+    "https://www.rehovot.muni.il/%D7%A9%D7%A0%D7%AA-2026/"
+   ],
+   [
+    "שנת 2025",
+    "https://www.rehovot.muni.il/%D7%A9%D7%A0%D7%AA-2025/"
+   ],
+   [
+    "הקלטות אודיו מישיבות מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%90%D7%95%D7%93%D7%99%D7%95-%D7%9E%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "הקלטות אודיו ישיבות מועצה משנת 2026",
+    "https://www.rehovot.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%90%D7%95%D7%93%D7%99%D7%95-%D7%9E%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%9C%D7%A9%D7%A0%D7%AA-2026/"
+   ],
+   [
+    "הקלטות אודיו ישיבות מועצה משנת 2024",
+    "https://www.rehovot.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%90%D7%95%D7%93%D7%99%D7%95-%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%94-%D7%9E%D7%A9%D7%A0%D7%AA-2024/"
+   ],
+   [
+    "הקלטות אודיו ישיבות מועצה משנת 2025",
+    "https://www.rehovot.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%90%D7%95%D7%93%D7%99%D7%95-%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%94-%D7%9E%D7%A9%D7%A0%D7%AA-2025/"
+   ],
+   [
+    "פרוטוקולים ישיבות מועצה",
+    "https://www.rehovot.muni.il/protocols/?year=0&type=1&category=-1&order=date-desc"
+   ],
+   [
+    "הסכמים קואליציוניים",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%9B%D7%9E%D7%99%D7%9D-%D7%A7%D7%95%D7%90%D7%9C%D7%99%D7%A6%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "כתבי מינוי חברות וחברי המועצה",
+    "https://www.rehovot.muni.il/%D7%9B%D7%AA%D7%91%D7%99-%D7%9E%D7%99%D7%A0%D7%95%D7%99-%D7%97%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "זימוני ישיבות מועצת העיר וחומרים נלווים",
+    "https://www.rehovot.muni.il/protocols/?year=0&type=9&category=-1&order=date-desc"
+   ],
+   [
+    "אנטנות סלולריות",
+    "https://www.rehovot.muni.il/%D7%90%D7%A0%D7%98%D7%A0%D7%95%D7%AA-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "פריסת אנטנות סלולריות ברחבי העיר",
+    "https://www.govmap.gov.il/?c=204000,595000&z=0&lay=CELL_ACTIVE"
+   ],
+   [
+    "רשימת אנטנות סלולריות ברחובות",
+    "https://www.rehovot.muni.il/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%90%D7%A0%D7%98%D7%A0%D7%95%D7%AA-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%95%D7%AA-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "חוקי עזר עירוניים",
+    "https://www.rehovot.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "תאגידים וחברות בעיר",
+    "https://www.rehovot.muni.il/%D7%AA%D7%90%D7%92%D7%99%D7%93%D7%99%D7%9D-%D7%95%D7%97%D7%91%D7%A8%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "החברה העירונית לתרבות ספורט ונופש",
+    "https://www.rehovot.muni.il/%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%95%D7%A0%D7%95%D7%A4%D7%A9/"
+   ],
+   [
+    "ה.ל.ר - החברה לפיתוח רחובות",
+    "https://www.rehovot.muni.il/%D7%94-%D7%9C-%D7%A8-%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%9C%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "תאגיד המים הבאר השלישית",
+    "https://www.rehovot.muni.il/985/"
+   ],
+   [
+    "חוק חופש המידע",
+    "https://www.rehovot.muni.il/%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "נוהל דוברות ופרסום",
+    "https://www.rehovot.muni.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%A1%D7%95%D7%9D/"
+   ],
+   [
+    "תקציב ודוחות כספיים",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%95%D7%93%D7%95-%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "ועדות ופרוטוקולים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת רישוי עסקים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת שמות",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A9%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "ועדת איכות הסביבה",
+    "https://www.rehovot.muni.il/1426-1765709833-%D7%95%D7%A2%D7%93%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94/"
+   ],
+   [
+    "ועדה לבטיחות בדרכים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA-%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D/"
+   ],
+   [
+    "פרוטוקולים ועדת מל\"ח",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9C-%D7%97/"
+   ],
+   [
+    "ועדת ביקורת",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%91%D7%99%D7%A7%D7%95%D7%A8%D7%AA/"
+   ],
+   [
+    "ועדת ביטחון",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F/"
+   ],
+   [
+    "ועדת מלגות",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9C%D7%92%D7%95%D7%AA/"
+   ],
+   [
+    "ועדה לקידום מעמד הילד",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D-%D7%9E%D7%A2%D7%9E%D7%93-%D7%94%D7%99%D7%9C%D7%93/"
+   ],
+   [
+    "ועדת התקשרויות",
+    "https://www.rehovot.muni.il/54/"
+   ],
+   [
+    "פרוטוקולים ועדת איכות הסביבה",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%95%D7%A2%D7%93%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94/"
+   ],
+   [
+    "וועדות תכנון ובנייה",
+    "https://www.rehovot.muni.il/%D7%95%D7%95%D7%A2%D7%93%D7%95%D7%AA-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%A0%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "ועדה מקומית לתכנון ובנייה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%AA-%D7%9C%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%A0%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "ועדת משנה לתכנון ובנייה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%A9%D7%A0%D7%94-%D7%9C%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%A0%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "תמיכות ומענקים",
+    "https://www.rehovot.muni.il/protocols/?year=0&type=4&category=-1&order=date-desc"
+   ],
+   [
+    "ועדת איכות הסביבה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94/"
+   ],
+   [
+    "ועדת כספים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת מל\"ח",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9C-%D7%97/"
+   ],
+   [
+    "פרוטוקולים ועדת מל\"ח",
+    "https://www.rehovot.muni.il/protocols/?year=0&type=10&category=-1&order=date-desc"
+   ],
+   [
+    "ועדת מכרזים",
+    "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת תחבורה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94/"
+   ],
+   [
+    "וועדת משנה להקצאות קרקע",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A0%D7%9B%D7%A1%D7%99%D7%9D-%D7%95%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "ועדת משנה לתמיכות ומענקים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%A9%D7%A0%D7%94-%D7%9C%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA-%D7%95%D7%9E%D7%A2%D7%A0%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת הנהלה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%94%D7%A0%D7%94%D7%9C%D7%94/"
+   ],
+   [
+    "ועדת מכרזים לבחירת עובדים בכירים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%9C%D7%91%D7%97%D7%99%D7%A8%D7%AA-%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D-%D7%91%D7%9B%D7%99%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת שימור אתרים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A9%D7%99%D7%9E%D7%95%D7%A8-%D7%90%D7%AA%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "ועדה חקלאית",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%97%D7%A7%D7%9C%D7%90%D7%99%D7%AA/"
+   ],
+   [
+    "ועדה למאבק בנגע הסמים המסוכנים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%9E%D7%90%D7%91%D7%A7-%D7%91%D7%A0%D7%92%D7%A2-%D7%94%D7%A1%D7%9E%D7%99%D7%9D-%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת חינוך",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "ועדה לקליטת עליה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%A7%D7%9C%D7%99%D7%98%D7%AA-%D7%A2%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "ועדת הנחות ארנונה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%94%D7%A0%D7%97%D7%95%D7%AA-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "פרוטוקולים ועדת תמרורים",
+    "https://www.rehovot.muni.il/0-1763018294-%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%95%D7%A2%D7%93%D7%AA-%D7%AA%D7%9E%D7%A8%D7%95%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת קשרי חוץ",
+    "https://www.rehovot.muni.il/1-%D7%95%D7%A2%D7%93%D7%AA-%D7%A7%D7%A9%D7%A8%D7%99-%D7%97%D7%95%D7%A5/"
+   ],
+   [
+    "ועדת נגישות",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "דו\"ח שנתי לתושבים",
+    "https://www.rehovot.muni.il/%D7%93%D7%95-%D7%97-%D7%A9%D7%A0%D7%AA%D7%99-%D7%9C%D7%AA%D7%95%D7%A9%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94/"
+   ],
+   [
+    "פרסום הסדרים מותנים",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D-%D7%9E%D7%95%D7%AA%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "דו\"ח נתוני שכר ברשויות המקומיות",
+    "https://www.gov.il/he/Departments/DynamicCollectors/salary-supervisor-reports?skip=0&utm_source=go.gov.il&utm_medium=referral"
+   ],
+   [
+    "מבקר העירייה ונציב תלונות הציבור",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A7%D7%A8-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%95%D7%A0%D7%A6%D7%99%D7%91-%D7%AA%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "תמיכות ומענקים",
+    "https://www.rehovot.muni.il/198/"
+   ],
+   [
+    "נהלים",
+    "https://www.rehovot.muni.il/%D7%A0%D7%94%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "נתוני שכר",
+    "https://www.rehovot.muni.il/%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%A9%D7%9B%D7%A8/"
+   ],
+   [
+    "מאגרי מידע",
+    "https://www.rehovot.muni.il/%D7%9E%D7%90%D7%92%D7%A8%D7%99-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "שונות",
+    "https://www.rehovot.muni.il/%D7%A9%D7%95%D7%A0%D7%95%D7%AA/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים כלליים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי כוח אדם",
+    "https://www.rehovot.muni.il/bids/?categoryId=1"
+   ],
+   [
+    "מכרזים משותפים",
+    "https://www.rehovot.muni.il/bids/?categoryId=7"
+   ],
+   [
+    "מכרזי זוטא",
+    "https://www.rehovot.muni.il/bids/?categoryId=4"
+   ],
+   [
+    "דרושים",
+    "https://www.rehovot.muni.il/wanted/"
+   ],
+   [
+    "דרושים/ות לאגף לשירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%95%D7%AA-%D7%9C%D7%90%D7%92%D7%A3-%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דרוש/ה מ\"מ עו\"ס ניצוץ -בני נוער לקראת גיוס",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%9E-%D7%9E-%D7%A2%D7%95-%D7%A1-%D7%A0%D7%99%D7%A6%D7%95%D7%A5-%D7%91%D7%A0%D7%99-%D7%A0%D7%95%D7%A2%D7%A8-%D7%9C%D7%A7%D7%A8%D7%90%D7%AA-%D7%92%D7%99%D7%95%D7%A1/"
+   ],
+   [
+    "דרוש/ה עו\"ס לטיפול בנפגעי תקיפה מינית",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%A0%D7%A4%D7%92%D7%A2%D7%99-%D7%AA%D7%A7%D7%99%D7%A4%D7%94-%D7%9E%D7%99%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "דרוש/ה עו\"ס משפחה לאגף שירותים חברתיים",
+    "https://www.rehovot.muni.il/1028-1699789186-%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%9C%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דרושה עו\"ס משפחה ומועדונית לילדות בסיכון מהמגזר החרדי",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9C%D7%93%D7%95%D7%AA-%D7%91%D7%A1%D7%99%D7%9B%D7%95%D7%9F-%D7%9E%D7%94%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%97%D7%A8%D7%93%D7%99-%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "דרוש/ה עו\"ס לרווחת האזרח הוותיק",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9C%D7%A8%D7%95%D7%95%D7%97%D7%AA-%D7%94%D7%90%D7%96%D7%A8%D7%97-%D7%94%D7%95%D7%95%D7%AA%D7%99%D7%A7/"
+   ],
+   [
+    "דרוש/ה עו\"ס משפחה ומועדונית לילדים בסיכון",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D-%D7%91%D7%A1%D7%99%D7%9B%D7%95%D7%9F/"
+   ],
+   [
+    "עובד/ת סוציאלי קהילתי לאגף שירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%A2%D7%95%D7%91%D7%93-%D7%AA-%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99-%D7%9C%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.rehovot.muni.il/1-%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "נוהל מאגר היועצים",
+    "https://www.rehovot.muni.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%9E%D7%90%D7%92%D7%A8-%D7%94%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "מערכת הרישום למאגר היועצים",
+    "https://app.vendors.co.il/rehovot"
+   ],
+   [
+    "מאגר יועצים",
+    "https://tables.arma.co.il/grid/6319b5675ba0f179a762554c"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.rehovot.muni.il/%D7%A7%D7%95%D7%9C%D7%95%D7%AA-%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "הצעת מדף להקמת מתקני שידור סלולארים",
+    "https://www.rehovot.muni.il/%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%93%D7%A3-%D7%9C%D7%94%D7%A7%D7%9E%D7%AA-%D7%9E%D7%AA%D7%A7%D7%A0%D7%99-%D7%A9%D7%99%D7%93%D7%95%D7%A8-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/phonebook/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%9E%D7%A6%D7%93%D7%99%D7%A2%D7%94-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "הטבה בארנונה למשרתות ומשרתי המילואים",
+    "https://www.rehovot.muni.il/%D7%94%D7%98%D7%91%D7%94-%D7%91%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%9C%D7%9E%D7%A9%D7%A8%D7%AA%D7%95%D7%AA-%D7%95%D7%9E%D7%A9%D7%A8%D7%AA%D7%99-%D7%94%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "מלגות עירוניות לסטודנטיות וסטודנטים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%95%D7%AA-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%95%D7%AA-%D7%95%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D/"
+   ],
+   [
+    "סיוע ריגשי למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%A8%D7%99%D7%92%D7%A9%D7%99-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "תעסוקה",
+    "https://www.rehovot.muni.il/0-1744175516-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94/"
+   ],
+   [
+    "הטבות תרבות, פנאי ואירועים למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%94%D7%98%D7%91%D7%95%D7%AA-%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%A4%D7%A0%D7%90%D7%99-%D7%95%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "סדנאות רפואת יער",
+    "https://www.rehovot.muni.il/%D7%A1%D7%93%D7%A0%D7%90%D7%95%D7%AA-%D7%A8%D7%A4%D7%95%D7%90%D7%AA-%D7%99%D7%A2%D7%A8/"
+   ],
+   [
+    "תוכנית שנתית \"צו כושר\" 3.5.26",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%A9%D7%A0%D7%AA%D7%99%D7%AA-%D7%A6%D7%95-%D7%9B%D7%95%D7%A9%D7%A8/"
+   ],
+   [
+    "בוקר פינוק לנשות המגויסות 29.5.26",
+    "https://www.rehovot.muni.il/%D7%91%D7%95%D7%A7%D7%A8-%D7%A4%D7%99%D7%A0%D7%95%D7%A7-%D7%9C%D7%A0%D7%A9%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA-29-5-26/"
+   ],
+   [
+    "סיור בעקבות משוררים וסופרים ברחובות 4.6.26",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A8-%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%9E%D7%A9%D7%95%D7%A8%D7%A8%D7%99%D7%9D-%D7%95%D7%A1%D7%95%D7%A4%D7%A8%D7%99%D7%9D-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-4-6-26/"
+   ],
+   [
+    "סיור שישי נשי 5.6.26",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A8-%D7%A9%D7%99%D7%A9%D7%99-%D7%A0%D7%A9%D7%99-5-6-26/"
+   ],
+   [
+    "ליל הארכיונים - ארכיון לתולדות רחובות - הבית האדום חושף את סודותיו 10.6.26",
+    "https://www.rehovot.muni.il/%D7%9C%D7%99%D7%9C-%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F-%D7%9C%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%94%D7%91%D7%99%D7%AA-%D7%94%D7%90%D7%93%D7%95%D7%9D-%D7%97%D7%95%D7%A9%D7%A3-%D7%90%D7%AA-%D7%A1%D7%95%D7%93%D7%95%D7%AA%D7%99%D7%95-10-6-26/"
+   ],
+   [
+    "מסע בלשי בעקבות סודות כתבי היד של יהודי תימן ב\"ארמון קועטה\" 11.6.26",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A1%D7%A2-%D7%91%D7%9C%D7%A9%D7%99-%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%A1%D7%95%D7%93%D7%95%D7%AA-%D7%9B%D7%AA%D7%91%D7%99-%D7%94%D7%99%D7%93-%D7%A9%D7%9C-%D7%99%D7%94%D7%95%D7%93%D7%99-%D7%AA%D7%99%D7%9E%D7%9F-%D7%91-%D7%90%D7%A8%D7%9E%D7%95%D7%9F-%D7%A7%D7%95%D7%A2%D7%98%D7%94-11-6-26/"
+   ],
+   [
+    "בעקבות נחום גוטמן - \"החופש הגדול או תעלומת הארגזים\" 11.6.26",
+    "https://www.rehovot.muni.il/%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%A0%D7%97%D7%95%D7%9D-%D7%92%D7%95%D7%98%D7%9E%D7%9F-%D7%94%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%92%D7%93%D7%95%D7%9C-%D7%90%D7%95-%D7%AA%D7%A2%D7%9C%D7%95%D7%9E%D7%AA-%D7%94%D7%90%D7%A8%D7%92%D7%96%D7%99%D7%9D-11-6-26/"
+   ],
+   [
+    "תוכנית זמן אבא 11.6.26",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%96%D7%9E%D7%9F-%D7%90%D7%91%D7%90-11-6-26/"
+   ],
+   [
+    "ערב של הפוגה ויופי לנשות המגוייסים 11.6.26",
+    "https://www.rehovot.muni.il/%D7%A2%D7%A8%D7%91-%D7%A9%D7%9C-%D7%94%D7%A4%D7%95%D7%92%D7%94-%D7%95%D7%99%D7%95%D7%A4%D7%99-%D7%9C%D7%A0%D7%A9%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%99%D7%A1%D7%99%D7%9D-11-6-26/"
+   ],
+   [
+    "\"על כנפי נשארים\" בעקבות התיבה האבודה 16.6.26",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9C-%D7%9B%D7%A0%D7%A4%D7%99-%D7%A0%D7%A9%D7%90%D7%A8%D7%99%D7%9D-%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%94%D7%AA%D7%99%D7%91%D7%94-%D7%94%D7%90%D7%91%D7%95%D7%93%D7%94-16-6-26/"
+   ],
+   [
+    "סיור אל המנוחה והנחלה - מן הבאר אל היקב 18.6",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A8-%D7%90%D7%9C-%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%94-%D7%95%D7%94%D7%A0%D7%97%D7%9C%D7%94-%D7%9E%D7%9F-%D7%94%D7%91%D7%90%D7%A8-%D7%90%D7%9C-%D7%94%D7%99%D7%A7%D7%91-18-6/"
+   ],
+   [
+    "מילואים – זה טוב לעסקים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%96%D7%94-%D7%98%D7%95%D7%91-%D7%9C%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "סיוע למשפחות המגויסות בשגרת היום יום",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA-%D7%91%D7%A9%D7%92%D7%A8%D7%AA-%D7%94%D7%99%D7%95%D7%9D-%D7%99%D7%95%D7%9D/"
+   ],
+   [
+    "קבוצות וואטסאפ למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "אתרים וקישורים חשובים",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8%D7%99%D7%9D-%D7%95%D7%A7%D7%99%D7%A9%D7%95%D7%A8%D7%99%D7%9D-%D7%97%D7%A9%D7%95%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/map/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/"
+   ],
+   [
+    "תושבים ותיקים",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%A9%D7%91%D7%99%D7%9D-%D7%95%D7%AA%D7%99%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "סיירת תיקונים",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%99%D7%A8%D7%AA-%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "עזרה ראשונה נפשית",
+    "https://www.eran.org.il/"
+   ],
+   [
+    "תעסוקה לגיל השלישי",
+    "https://hizdamnut-rehovot.org.il/"
+   ],
+   [
+    "קבוצות וואטסאפ",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4/"
+   ],
+   [
+    "התנדבות",
+    "https://www.rehovot.muni.il/0-1778073138-/"
+   ],
+   [
+    "מדריכים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D/"
+   ],
+   [
+    "תרבות ופנאי",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%95%D7%A4%D7%A0%D7%90%D7%99/"
+   ],
+   [
+    "פעילות ומועדונים בקהילה",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%9D-%D7%91%D7%A7%D7%94%D7%99%D7%9C%D7%94/"
+   ],
+   [
+    "עמותות וארגונים",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA-%D7%95%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "אודות העיר והעירייה",
+    "https://www.rehovot.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%95%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "דבר ראש העיר",
+    "https://www.rehovot.muni.il/%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "על רחובות",
+    "https://www.rehovot.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%95%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%A2%D7%9C-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "בנות ובני רחובות שנפלו במערכות ישראל ובפעולות האיבה",
+    "https://www.rehovot.muni.il/%D7%91%D7%A0%D7%95%D7%AA-%D7%95%D7%91%D7%A0%D7%99-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%A9%D7%A0%D7%A4%D7%9C%D7%95-%D7%91%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%95%D7%91%D7%A4%D7%A2%D7%95%D7%9C%D7%95%D7%AA-%D7%94%D7%90%D7%99%D7%91%D7%94-%D7%99%D7%95%D7%9D-%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F-%D7%AA%D7%A9%D7%A4-%D7%95/"
+   ],
+   [
+    "מפות העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "אתרי מורשת והיסטוריה",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8%D7%99-%D7%9E%D7%95%D7%A8%D7%A9%D7%AA-%D7%95%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94/"
+   ],
+   [
+    "ראשי העיר",
+    "https://www.rehovot.muni.il/223-1626245527-%D7%A8%D7%90%D7%A9%D7%99-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "יקירי העיר",
+    "https://www.rehovot.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "מדע, מחקר והשכלה גבוהה",
+    "https://www.rehovot.muni.il/%D7%9E%D7%93%D7%A2-%D7%9E%D7%97%D7%A7%D7%A8-%D7%95%D7%94%D7%A9%D7%9B%D7%9C%D7%94-%D7%92%D7%91%D7%95%D7%94%D7%94/"
+   ],
+   [
+    "נגישות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "משרדי ממשלה בעיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A9%D7%A8%D7%93%D7%99-%D7%9E%D7%9E%D7%A9%D7%9C%D7%94-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "ארגונים ועמותות בעיר",
+    "https://www.rehovot.muni.il/%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%9D-%D7%95%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "דת ומסורת",
+    "https://www.rehovot.muni.il/%D7%93%D7%AA-%D7%95%D7%9E%D7%A1%D7%95%D7%A8%D7%AA/"
+   ],
+   [
+    "הארכיון לתולדות רחובות",
+    "https://www.rehovot.muni.il/%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F-%D7%9C%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "קשרי חוץ וערים תאומות",
+    "https://www.rehovot.muni.il/%D7%A7%D7%A9%D7%A8%D7%99-%D7%97%D7%95%D7%A5-%D7%95%D7%A2%D7%A8%D7%99%D7%9D-%D7%AA%D7%90%D7%95%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "תקנון למניעת הטרדה מינית",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9C%D7%9E%D7%A0%D7%99%D7%A2%D7%AA-%D7%94%D7%98%D7%A8%D7%93%D7%94-%D7%9E%D7%99%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "מבנה ארגוני וקוד אתי",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99-%D7%95%D7%A7%D7%95%D7%93-%D7%90%D7%AA%D7%99/"
+   ],
+   [
+    "נכסי העירייה",
+    "https://www.rehovot.muni.il/197/"
+   ],
+   [
+    "מידע ושקיפות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%95%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "אנטנות סלולריות",
+    "https://www.rehovot.muni.il/%D7%90%D7%A0%D7%98%D7%A0%D7%95%D7%AA-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "חוקי עזר עירוניים",
+    "https://www.rehovot.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "תאגידים וחברות בעיר",
+    "https://www.rehovot.muni.il/%D7%AA%D7%90%D7%92%D7%99%D7%93%D7%99%D7%9D-%D7%95%D7%97%D7%91%D7%A8%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "חוק חופש המידע",
+    "https://www.rehovot.muni.il/%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "נוהל דוברות ופרסום",
+    "https://www.rehovot.muni.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%A1%D7%95%D7%9D/"
+   ],
+   [
+    "תקציב ודוחות כספיים",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%95%D7%93%D7%95-%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "ועדות ופרוטוקולים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "דו\"ח שנתי לתושבים",
+    "https://www.rehovot.muni.il/%D7%93%D7%95-%D7%97-%D7%A9%D7%A0%D7%AA%D7%99-%D7%9C%D7%AA%D7%95%D7%A9%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "פרסום הסדרים מותנים",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D-%D7%9E%D7%95%D7%AA%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "דו\"ח נתוני שכר ברשויות המקומיות",
+    "https://www.gov.il/he/Departments/DynamicCollectors/salary-supervisor-reports?skip=0&utm_source=go.gov.il&utm_medium=referral"
+   ],
+   [
+    "מבקר העירייה ונציב תלונות הציבור",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A7%D7%A8-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%95%D7%A0%D7%A6%D7%99%D7%91-%D7%AA%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "תמיכות ומענקים",
+    "https://www.rehovot.muni.il/198/"
+   ],
+   [
+    "נהלים",
+    "https://www.rehovot.muni.il/%D7%A0%D7%94%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "נתוני שכר",
+    "https://www.rehovot.muni.il/%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%A9%D7%9B%D7%A8/"
+   ],
+   [
+    "מאגרי מידע",
+    "https://www.rehovot.muni.il/%D7%9E%D7%90%D7%92%D7%A8%D7%99-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "שונות",
+    "https://www.rehovot.muni.il/%D7%A9%D7%95%D7%A0%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים כלליים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי כוח אדם",
+    "https://www.rehovot.muni.il/bids/?categoryId=1"
+   ],
+   [
+    "מכרזים משותפים",
+    "https://www.rehovot.muni.il/bids/?categoryId=7"
+   ],
+   [
+    "מכרזי זוטא",
+    "https://www.rehovot.muni.il/bids/?categoryId=4"
+   ],
+   [
+    "דרושים",
+    "https://www.rehovot.muni.il/wanted/"
+   ],
+   [
+    "דרושים/ות לאגף לשירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%95%D7%AA-%D7%9C%D7%90%D7%92%D7%A3-%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.rehovot.muni.il/1-%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.rehovot.muni.il/%D7%A7%D7%95%D7%9C%D7%95%D7%AA-%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "דברו איתנו",
+    "https://www.rehovot.muni.il/phonebook/"
+   ],
+   [
+    "הטבות למילואים",
+    "https://www.rehovot.muni.il/%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%9E%D7%A6%D7%93%D7%99%D7%A2%D7%94-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "הטבה בארנונה למשרתות ומשרתי המילואים",
+    "https://www.rehovot.muni.il/%D7%94%D7%98%D7%91%D7%94-%D7%91%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%9C%D7%9E%D7%A9%D7%A8%D7%AA%D7%95%D7%AA-%D7%95%D7%9E%D7%A9%D7%A8%D7%AA%D7%99-%D7%94%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "מלגות עירוניות לסטודנטיות וסטודנטים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%95%D7%AA-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%95%D7%AA-%D7%95%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D/"
+   ],
+   [
+    "סיוע ריגשי למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%A8%D7%99%D7%92%D7%A9%D7%99-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "תעסוקה",
+    "https://www.rehovot.muni.il/0-1744175516-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94/"
+   ],
+   [
+    "הטבות תרבות, פנאי ואירועים למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%94%D7%98%D7%91%D7%95%D7%AA-%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%A4%D7%A0%D7%90%D7%99-%D7%95%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "מילואים – זה טוב לעסקים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%96%D7%94-%D7%98%D7%95%D7%91-%D7%9C%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "סיוע למשפחות המגויסות בשגרת היום יום",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA-%D7%91%D7%A9%D7%92%D7%A8%D7%AA-%D7%94%D7%99%D7%95%D7%9D-%D7%99%D7%95%D7%9D/"
+   ],
+   [
+    "קבוצות וואטסאפ למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "אתרים וקישורים חשובים",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8%D7%99%D7%9D-%D7%95%D7%A7%D7%99%D7%A9%D7%95%D7%A8%D7%99%D7%9D-%D7%97%D7%A9%D7%95%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "השכונה שלי",
+    "https://www.rehovot.muni.il/map/"
+   ],
+   [
+    "Русский",
+    "https://www.rehovot.muni.il/983/"
+   ],
+   [
+    "אזור אישי",
+    "https://www.rehovot.muni.il/toshav-center/"
+   ],
+   [
+    "נגישות",
+    "https://www.rehovot.muni.il/accessibility/"
+   ],
+   [
+    "Translate",
+    "https://translate.google.com/"
+   ],
+   [
+    "חיפוש",
+    "https://www.rehovot.muni.il/search/"
+   ],
+   [
+    "תפריט",
+    "https://www.rehovot.muni.il/site-map/"
+   ],
+   [
+    "שירותים בקליק",
+    "https://www.rehovot.muni.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%91%D7%A7%D7%9C%D7%99%D7%A7/"
+   ],
+   [
+    "תפריט צדדי. לחץ לדילוג על איזור זה",
+    "https://www.rehovot.muni.il/#"
+   ],
+   [
+    "מכרזים כלליים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי כוח אדם",
+    "https://www.rehovot.muni.il/bids/?categoryId=1"
+   ],
+   [
+    "מכרזים משותפים",
+    "https://www.rehovot.muni.il/bids/?categoryId=7"
+   ],
+   [
+    "מכרזי זוטא",
+    "https://www.rehovot.muni.il/bids/?categoryId=4"
+   ],
+   [
+    "דרושים",
+    "https://www.rehovot.muni.il/wanted/"
+   ],
+   [
+    "דרושים/ות לאגף לשירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%95%D7%AA-%D7%9C%D7%90%D7%92%D7%A3-%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דרוש/ה מ\"מ עו\"ס ניצוץ -בני נוער לקראת גיוס",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%9E-%D7%9E-%D7%A2%D7%95-%D7%A1-%D7%A0%D7%99%D7%A6%D7%95%D7%A5-%D7%91%D7%A0%D7%99-%D7%A0%D7%95%D7%A2%D7%A8-%D7%9C%D7%A7%D7%A8%D7%90%D7%AA-%D7%92%D7%99%D7%95%D7%A1/"
+   ],
+   [
+    "דרוש/ה עו\"ס לטיפול בנפגעי תקיפה מינית",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%A0%D7%A4%D7%92%D7%A2%D7%99-%D7%AA%D7%A7%D7%99%D7%A4%D7%94-%D7%9E%D7%99%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "דרוש/ה עו\"ס משפחה לאגף שירותים חברתיים",
+    "https://www.rehovot.muni.il/1028-1699789186-%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%9C%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דרושה עו\"ס משפחה ומועדונית לילדות בסיכון מהמגזר החרדי",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9C%D7%93%D7%95%D7%AA-%D7%91%D7%A1%D7%99%D7%9B%D7%95%D7%9F-%D7%9E%D7%94%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%97%D7%A8%D7%93%D7%99-%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "דרוש/ה עו\"ס לרווחת האזרח הוותיק",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9C%D7%A8%D7%95%D7%95%D7%97%D7%AA-%D7%94%D7%90%D7%96%D7%A8%D7%97-%D7%94%D7%95%D7%95%D7%AA%D7%99%D7%A7/"
+   ],
+   [
+    "דרוש/ה עו\"ס משפחה ומועדונית לילדים בסיכון",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D-%D7%91%D7%A1%D7%99%D7%9B%D7%95%D7%9F/"
+   ],
+   [
+    "עובד/ת סוציאלי קהילתי לאגף שירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%A2%D7%95%D7%91%D7%93-%D7%AA-%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99-%D7%9C%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.rehovot.muni.il/1-%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "נוהל מאגר היועצים",
+    "https://www.rehovot.muni.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%9E%D7%90%D7%92%D7%A8-%D7%94%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "מערכת הרישום למאגר היועצים",
+    "https://app.vendors.co.il/rehovot"
+   ],
+   [
+    "מאגר יועצים",
+    "https://tables.arma.co.il/grid/6319b5675ba0f179a762554c"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.rehovot.muni.il/%D7%A7%D7%95%D7%9C%D7%95%D7%AA-%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "הצעת מדף להקמת מתקני שידור סלולארים",
+    "https://www.rehovot.muni.il/%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%93%D7%A3-%D7%9C%D7%94%D7%A7%D7%9E%D7%AA-%D7%9E%D7%AA%D7%A7%D7%A0%D7%99-%D7%A9%D7%99%D7%93%D7%95%D7%A8-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "דף הבית",
+    "https://www.rehovot.muni.il/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים כלליים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "חברי ועדת מכרזים",
+    "https://www.rehovot.muni.il/967/"
+   ],
+   [
+    "תצהיר בדבר היעדר קרבה לעובד/ת עירייה ו/או חבר/ת מועצת העיר",
+    "https://www.rehovot.muni.il/uploads/n/1651134648.1129.pdf"
+   ],
+   [
+    "מכרז 28/2026 מתן שירותי תברואן",
+    "https://www.rehovot.muni.il/bids/?id=971"
+   ],
+   [
+    "מכרז 27/2026 טיפול בפסולת אריזות (תכולת כלי אצירה כתומים)",
+    "https://www.rehovot.muni.il/bids/?id=969"
+   ],
+   [
+    "מכרז 26/2026 למתן שירותי אדריכלות מוסדות חינוך ובניה ציבורית",
+    "https://www.rehovot.muni.il/bids/?id=968"
+   ],
+   [
+    "מכרז 25/2026 לאספקה ותחזוקה של מערכת ממוחשבת לניהול המוקד העירוני",
+    "https://www.rehovot.muni.il/bids/?id=963"
+   ],
+   [
+    "מכרז 18/2026 לאספקה התקנה ותחזוקה של מערך שליטה ובקרה לצורך ניהול, ניטור ופיקוח ",
+    "https://www.rehovot.muni.il/bids/?id=939"
+   ],
+   [
+    "לצפייה בתוצאות המכרזים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3&archive=1"
+   ],
+   [
+    "הדפס עמוד",
+    "https://www.rehovot.muni.il/#"
+   ],
+   [
+    "שתף ב-Whatsapp",
+    "https://api.whatsapp.com/send?text=%D7%A8%D7%A9%D7%99%D7%9E%D7%AA%20%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "שתף בפייסבוק",
+    "https://www.facebook.com/sharer/sharer.php?u=https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "שתף בטוויטר",
+    "https://twitter.com/intent/tweet?text=%D7%A8%D7%A9%D7%99%D7%9E%D7%AA%20%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%20https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזים כלליים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי כוח אדם",
+    "https://www.rehovot.muni.il/bids/?categoryId=1"
+   ],
+   [
+    "מכרזים משותפים",
+    "https://www.rehovot.muni.il/bids/?categoryId=7"
+   ],
+   [
+    "מכרזי זוטא",
+    "https://www.rehovot.muni.il/bids/?categoryId=4"
+   ],
+   [
+    "דרושים",
+    "https://www.rehovot.muni.il/wanted/"
+   ],
+   [
+    "דרושים/ות לאגף לשירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%95%D7%AA-%D7%9C%D7%90%D7%92%D7%A3-%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דרוש/ה מ\"מ עו\"ס ניצוץ -בני נוער לקראת גיוס",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%9E-%D7%9E-%D7%A2%D7%95-%D7%A1-%D7%A0%D7%99%D7%A6%D7%95%D7%A5-%D7%91%D7%A0%D7%99-%D7%A0%D7%95%D7%A2%D7%A8-%D7%9C%D7%A7%D7%A8%D7%90%D7%AA-%D7%92%D7%99%D7%95%D7%A1/"
+   ],
+   [
+    "דרוש/ה עו\"ס לטיפול בנפגעי תקיפה מינית",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%A0%D7%A4%D7%92%D7%A2%D7%99-%D7%AA%D7%A7%D7%99%D7%A4%D7%94-%D7%9E%D7%99%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "דרוש/ה עו\"ס משפחה לאגף שירותים חברתיים",
+    "https://www.rehovot.muni.il/1028-1699789186-%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%9C%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דרושה עו\"ס משפחה ומועדונית לילדות בסיכון מהמגזר החרדי",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9C%D7%93%D7%95%D7%AA-%D7%91%D7%A1%D7%99%D7%9B%D7%95%D7%9F-%D7%9E%D7%94%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%97%D7%A8%D7%93%D7%99-%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "דרוש/ה עו\"ס לרווחת האזרח הוותיק",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9C%D7%A8%D7%95%D7%95%D7%97%D7%AA-%D7%94%D7%90%D7%96%D7%A8%D7%97-%D7%94%D7%95%D7%95%D7%AA%D7%99%D7%A7/"
+   ],
+   [
+    "דרוש/ה עו\"ס משפחה ומועדונית לילדים בסיכון",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D-%D7%91%D7%A1%D7%99%D7%9B%D7%95%D7%9F/"
+   ],
+   [
+    "עובד/ת סוציאלי קהילתי לאגף שירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%A2%D7%95%D7%91%D7%93-%D7%AA-%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99-%D7%9C%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.rehovot.muni.il/1-%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "נוהל מאגר היועצים",
+    "https://www.rehovot.muni.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%9E%D7%90%D7%92%D7%A8-%D7%94%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "מערכת הרישום למאגר היועצים",
+    "https://app.vendors.co.il/rehovot"
+   ],
+   [
+    "מאגר יועצים",
+    "https://tables.arma.co.il/grid/6319b5675ba0f179a762554c"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.rehovot.muni.il/%D7%A7%D7%95%D7%9C%D7%95%D7%AA-%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "הצעת מדף להקמת מתקני שידור סלולארים",
+    "https://www.rehovot.muni.il/%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%93%D7%A3-%D7%9C%D7%94%D7%A7%D7%9E%D7%AA-%D7%9E%D7%AA%D7%A7%D7%A0%D7%99-%D7%A9%D7%99%D7%93%D7%95%D7%A8-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "כותרת תחתונה של האתר. לחץ לדילוג על איזור זה",
+    "https://www.rehovot.muni.il/#"
+   ],
+   [
+    "פניה למוקד העירוני 106",
+    "https://www.rehovot.muni.il/371/"
+   ],
+   [
+    "צרו קשר עם מחלקות ואגפי העירייה",
+    "https://www.rehovot.muni.il/phonebook/"
+   ],
+   [
+    "מועדי פינוי אשפה וגזם",
+    "https://www.rehovot.muni.il/254/"
+   ],
+   [
+    "הרשמה לניוזלטר",
+    "https://www.rehovot.muni.il/newsletter/"
+   ],
+   [
+    "קיבלתם שירות טוב? ספרו לנו!",
+    "https://www.rehovot.muni.il/709/"
+   ],
+   [
+    "נוער",
+    "https://www.rehovot.muni.il/323/"
+   ],
+   [
+    "צעירים וסטודנטים",
+    "https://www.rehovot.muni.il/161/"
+   ],
+   [
+    "נשים",
+    "https://www.rehovot.muni.il/164/"
+   ],
+   [
+    "תושבים ותיקים",
+    "https://www.rehovot.muni.il/331/"
+   ],
+   [
+    "עולים חדשים",
+    "https://www.rehovot.muni.il/183/"
+   ],
+   [
+    "החברה העירונית לתרבות ספורט ונופש",
+    "http://www.ironit-rehovot.co.il/"
+   ],
+   [
+    "ה.ל.ר- החברה לפיתוח רחובות",
+    "http://www.hlr.co.il/"
+   ],
+   [
+    "תאגיד המים \"הבאר השלישית",
+    "https://www.habeer3.co.il/"
+   ],
+   [
+    "\"בית העם\" - היכל התרבות העירוני",
+    "https://www.beithaam.co.il/"
+   ],
+   [
+    "רשת חוויות",
+    "https://www.havayot.org.il/"
+   ],
+   [
+    "הצטרפו אלינו ברשתות החברתיות",
+    "https://www.rehovot.muni.il/911/"
+   ],
+   [
+    "פייסבוק",
+    "https://www.facebook.com/Rehovot"
+   ],
+   [
+    "אינסטגרם",
+    "https://www.instagram.com/rehovotcity/"
+   ],
+   [
+    "טלגרם",
+    "https://t.me/rehovotinfo"
+   ],
+   [
+    "להצטרפות לעדכונים שלנו בוואטסאפ",
+    "https://www.rehovot.muni.il/728/"
+   ],
+   [
+    "יוטיוב",
+    "https://www.youtube.com/channel/UCVL8Q8KL3Rlgq-Qzdo0g0nA"
+   ],
+   [
+    "טיקטוק",
+    "https://www.tiktok.com/@rehovot_city?_t=8Zeo9QiXPG5&_r=1"
+   ],
+   [
+    "מפת האתר",
+    "https://www.rehovot.muni.il/sitemap/"
+   ],
+   [
+    "תנאי שימוש והגנת הפרטיות",
+    "https://www.rehovot.muni.il/terms/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.rehovot.muni.il/accessibility/"
+   ],
+   [
+    "בינה",
+    "https://binaa.co.il/"
+   ]
+  ],
+  "frames": [
+   "https://www.rehovot.muni.il/bids/?categoryId=3",
+   "about:blank"
+  ],
+  "text": "דלג לתוכן העמוד\nX\nתושבים ותיקים\nאודות העיר והעירייה\nמידע ושקיפות\nמכרזים ודרושים\nדברו איתנו\nהטבות למילואים\nהשכונה שלי\nРусский\nאזור אישי\nנגישות\nשפות\nבחר שפה\nעברית\nאבחזית\nאודיה (אוריה)\nאודמורטית\nאווארית\nאוודהית\nאווה\nאוזבקית\nאויגורית\nאוסטית\nאוקסיטנית\nאוקראינית\nאורדו\nאורומו\nאזרית\nאיבן\nאיגבו\nאיטלקית\nאיימרה\nאילוקאנו\nאינדונזית\nאינוקטוט (כתב הברות)\nאינוקטוט (כתב לטיני)\nאיסלנדית\nאירית\nאלבנית\nאלור\nאמהרית\nאנגלית\nאנדומבה\nאנקו\nאסאמית\nאסטונית\nאספרנטו\nאפריקאנס\nאצ'אית\nאקולית\nארמנית\nבאולה\nבאטאק טובא\nבאטאק סימאלונגון\nבאטאק קארו\nבאלינזית\nבאמבארה\nבאסקית\nבוג'פורית\nבולגרית\nבוסנית\nבוריאטית\nבורמזית\nבטאווי\nביקול\nבלארוסית\nבלוצ'ית\nבמבה\nבנגלית\nברטונית\nבשקירית\nג'אווה\nג'ינגפו\nגא\nגאורגית\nגאלית סקוטית\nגוארני\nגוג'ראטית\nגליציאנית\nגרמנית\nדארית\nדוגרי\nדזונגקה\nדיבהית\nדיולה\nדינקה\nדנית\nהאוסה\nהאקה צ'ין\nהוואית\nהולנדית\nהונגרית\nהונסריק\nהיליגאינון\nהינדי\nהמונג\nוואראי\nוולופית\nוולשית\nוייטנאמית\nונדה\nונטית\nזולו\nזפוטק\nחאסית\nחמרית\nטאמזיט\nטג'יקית\nטהיטית\nטובאנית\nטווי\nטולו\nטומבוקה\nטונגאית\nטוק פיסין\nטורקית\nטורקמנית\nטטום\nטטרית\nטטרית של קרים (כתב לטיני)\nטטרית של קרים (כתב קירילי)\nטיב\nטיבטית\nטלוגו\nטמילית\nטסוואנה\nטסונגה\nיוונית\nיורובה\nיידיש\nיפנית\nכורדית (כורמנג'ית)\nכורדית (סורנית)\nכלשיסוט\nלאו\nלואו\nלוגנדה\nלומברדית\nלוקסמבורגית\nלטבית\nלטגלית\nלטינית\nליגורית\nליטאית\nלימבורגית\nלינגאלה\nמאדורית\nמאורית\nמאיה של יוקטן\nמאיטילית\nמאם\nמאנית\nמאקאסאר\nמארית מזרחית\nמונגולית\nמיזו\nמייטילון (מניפורית)\nמינאנקבאו\nמלאית\nמלאית (ג'אווי)\nמלגשית\nמלטית\nמליאלאם\nמקדונית\nמראטהית\nמרוואדית\nמרשלית\nנאוואטל (וואסטקה המזרחית)\nנדאו\nנדבלה (דרום)\nנואר\nנורווגית\nנפאל בהאסה (נווארית)\nנפאלית\nסאחה\nסאמית (צפון)\nסאנטאלי (כתב אול צ'יקי)\nסאנטאלי (כתב לטיני)\nסבואנו\nסוואהילית\nסוואזית\nסומלית\nסונדנזית\nסוסו\nסינדהי\nסינהלית\nסינית (מסורתית)\n‏סינית (פשוטה)\nסיציליאנית\nסלובנית\nסלובקית\nסמואית\nסנגו\nסנסקריט\nססוטו\nספדית\nספרדית\nסרבית\nעפרית\nערבית\nפארואזית\nפולאנית\nפולנית\nפון\nפורטוגזית (ברזיל)\nפורטוגזית (פורטוגל)\nפורלן\nפטואה ג'מייקנית\nפיג'ית\nפיליפינית\nפינית\nפנג'אבי (גורמוקי)\nפנג'אבי (שאהמוקי)\nפנגסינן\nפפיאמנטו\nפריזית\nפרסית\nפשטו\nצ'ובשית\nצ'וקזית\nצ'ילובה\nצ'יצ'ווה\nצ'כית\nצ'מורו\nצ'צ'נית\nצרפתית\nצרפתית (קנדה)\nקאנאדה\nקאקצ'יאית\nקומי\nקונקאנית\nקוסה\nקוקבורוק\nקוריאנית\nקורסיקאית\nקזאחית\nקטלאנית\nקיג'ה\nקיטובה\nקינירואנדה\nקיקונגו\nקירגיזית\nקנורי\nקנטונזית\nקפמפנגנית\nקצ'ואה\nקרואטית\nקריאולית האיטית\nקריאולית סיישלית\nקריאולית של מאוריציוס\nקריו\nרומאני\nרומנית\nרונדית\nרוסית\nשאן\nשוודית\nשונה\nשלזית\nתאית\nתיגרינית\nתמזיגת (טיפינאג)\nPowered by\nTranslate\nחיפוש\nשירותים בקליק\nתפריט צדדי. לחץ לדילוג על איזור זה\nמכרזים ודרושים\n \nמכרזים כלליים\n \nמכרזי כוח אדם\n \nמכרזים משותפים\n \nמכרזי זוטא\n \nדרושים\nתפריט משנה\nדרושים/ות לאגף לשירותים חברתיים\nתפריט משנה\nמאגר יועצים\nתפריט משנה\nקולות קוראים\nדף הבית  מכרזים ודרושים  מכרזים כלליים \nמכרזים כלליים\n\nחברי ועדת מכרזים\n\nתצהיר בדבר היעדר קרבה לעובד/ת עירייה ו/או חבר/ת מועצת העיר\n\nלפניות בנוגע להחלטות ותוצאות מכרזים ניתן לפנות לרכזת ועדת מכרזים, הגב' שגית חובשי בדוא\"ל:   shagit@rehovot.muni.il\nמס מכרז\tתיאור מכרז\tמכרז מטעם\tתאריך פרסום\tתאריך אחרון להגשה\tתוצאות המכרז\n28/2026\tמכרז 28/2026 מתן שירותי תברואן\tעיריית רחובות\t03/12/2026\t05/01/2027\t\n27/2026\tמכרז 27/2026 טיפול בפסולת אריזות (תכולת כלי אצירה כתומים)\tעיריית רחובות\t26/11/2026 , 08:00\t14/01/2027\t\n26/2026\tמכרז 26/2026 למתן שירותי אדריכלות מוסדות חינוך ובניה ציבורית\tעיריית רחובות\t16/11/2026\t22/12/2026\t\n25/2026\tמכרז 25/2026 לאספקה ותחזוקה של מערכת ממוחשבת לניהול המוקד העירוני\tעיריית רחובות\t02/11/2026 , 08:00\t08/12/2026\t\n18/2026\tמכרז 18/2026 לאספקה התקנה ותחזוקה של מערך שליטה ובקרה לצורך ניהול, ניטור ופיקוח מערך מנהל תפעול: אגף שפע ומערך גינון בעיר רחובות\tעיריית רחובות\t10/09/2026 , 08:00\t15/12/2026\t\n\n לצפייה בתוצאות המכרזים\n\nשתף את העמוד\nהדפס עמוד\n \nשתף ב-Whatsapp\n \nשתף בפייסבוק\n \nשתף בטוויטר\n \nשתף באימייל\nכותרת תחתונה של האתר. לחץ לדילוג על איזור זה\nשירותים מהירים\nפניה למוקד העירוני 106\nצרו קשר עם מחלקות ואגפי העירייה\nמועדי פינוי אשפה וגזם\nהרשמה לניוזלטר\nקיבלתם שירות טוב? ספרו לנו!\n\n \n\nתושבים\nנוער\nצעירים וסטודנטים\nנשים\nתושבים ותיקים\nעולים חדשים\nחברות ותאגידים עירוניים\nהחברה העירונית לתרבות ספורט ונופש\nה.ל.ר- החברה לפיתוח רחובות\nתאגיד המים \"הבאר השלישית\"\n\"בית העם\" - היכל התרבות העירוני\nרשת חוויות\nהצטרפו אלינו ברשתות החברתיות\nפייסבוק\nאינסטגרם\nטלגרם\nלהצטרפות לעדכונים שלנו בוואטסאפ \nיוטיוב\nטיקטוק\nמפת האתר | תנאי שימוש והגנת הפרטיות | הצהרת נגישות\nהאתר הוקם ע\"י אגף דוברות והסברה ואגף מערכות מידע בעיריית רחובות, באמצעות חברת בינה © כל הזכויות שמורות\nכתובתנו: רחוב ביל\"ו 2, רחובות, ת.ד 1111",
+  "seconds": 8.1
  },
  {
-  "url": "https://www.rehovot.muni.il/bids/?categoryId=7",
-  "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.rehovot.muni.il/bids/?categoryId=7\nCall log:\nnavigating to \"https://www.rehovot.muni.il/bids/?categoryId=7\", waiting until \"domcontentloaded\"\n",
-  "seconds": 0.0
- },
- {
-  "url": "https://www.rehovot.muni.il/bids/",
-  "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.rehovot.muni.il/bids/\nCall log:\nnavigating to \"https://www.rehovot.muni.il/bids/\", waiting until \"domcontentloaded\"\n",
-  "seconds": 0.0
+  "url": "https://www.rehovot.muni.il/",
+  "status": 200,
+  "final": "https://www.rehovot.muni.il/",
+  "title": "עיריית רחובות - עיר המדע והתרבות",
+  "raw_rows": 0,
+  "raw_sample": [],
+  "items": [],
+  "n_items": 0,
+  "links": [
+   [
+    "ועדת התקשרויות",
+    "https://www.rehovot.muni.il/54/"
+   ],
+   [
+    "ועדת מכרזים",
+    "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת מכרזים לבחירת עובדים בכירים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%9C%D7%91%D7%97%D7%99%D7%A8%D7%AA-%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D-%D7%91%D7%9B%D7%99%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים כלליים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי כוח אדם",
+    "https://www.rehovot.muni.il/bids/?categoryId=1"
+   ],
+   [
+    "מכרזים משותפים",
+    "https://www.rehovot.muni.il/bids/?categoryId=7"
+   ],
+   [
+    "מכרזי זוטא",
+    "https://www.rehovot.muni.il/bids/?categoryId=4"
+   ]
+  ],
+  "all_links": [
+   [
+    "דלג לתוכן העמוד",
+    "https://www.rehovot.muni.il/#content"
+   ],
+   [
+    "מידע'לה - מידע לציבור הרחובותי",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%A6%D7%90%D7%A4/"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.rehovot.muni.il/accessibility/"
+   ],
+   [
+    "א.ש. בינה",
+    "http://binaa.co.il/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/toshav-center/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/accessibility/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%A9%D7%91%D7%99%D7%9D-%D7%95%D7%AA%D7%99%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "סיירת תיקונים",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%99%D7%A8%D7%AA-%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "עזרה ראשונה נפשית",
+    "https://www.eran.org.il/"
+   ],
+   [
+    "תעסוקה לגיל השלישי",
+    "https://hizdamnut-rehovot.org.il/"
+   ],
+   [
+    "קבוצות וואטסאפ",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4/"
+   ],
+   [
+    "התנדבות",
+    "https://www.rehovot.muni.il/0-1778073138-/"
+   ],
+   [
+    "מדריכים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D/"
+   ],
+   [
+    "תרבות ופנאי",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%95%D7%A4%D7%A0%D7%90%D7%99/"
+   ],
+   [
+    "פעילות ומועדונים בקהילה",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%9D-%D7%91%D7%A7%D7%94%D7%99%D7%9C%D7%94/"
+   ],
+   [
+    "עמותות וארגונים",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA-%D7%95%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "יד שרה",
+    "https://www.rehovot.muni.il/0-1779183952-%D7%99%D7%93-%D7%A9%D7%A8%D7%94/"
+   ],
+   [
+    "נתיב החסד",
+    "https://www.rehovot.muni.il/0-1779183494-%D7%A0%D7%AA%D7%99%D7%91-%D7%94%D7%97%D7%A1%D7%93/"
+   ],
+   [
+    "השכנים של רוני",
+    "https://www.rehovot.muni.il/%D7%94%D7%A9%D7%9B%D7%A0%D7%99%D7%9D-%D7%A9%D7%9C-%D7%A8%D7%95%D7%A0%D7%99/"
+   ],
+   [
+    "עמותת ג'סטה",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%AA-%D7%92-%D7%A1%D7%98%D7%94/"
+   ],
+   [
+    "על\"ה העמותה למען המבוגר ברחובות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A2%D7%9E%D7%95%D7%AA%D7%94-%D7%9C%D7%9E%D7%A2%D7%9F-%D7%94%D7%9E%D7%91%D7%95%D7%92%D7%A8-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "\"עמך\" המרכז לתמיכה נפשית וחברתית בניצולי שואה ובני משפחותיהם",
+    "https://www.rehovot.muni.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%95%D7%A1%D7%99%D7%95%D7%A2-%D7%A9%D7%95%D7%90%D7%94/"
+   ],
+   [
+    "שי\"ל שירות יעוץ לאזרח",
+    "https://www.rehovot.muni.il/%D7%A9%D7%99-%D7%9C-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%99%D7%A2%D7%95%D7%A5-%D7%9C%D7%90%D7%96%D7%A8%D7%97/"
+   ],
+   [
+    "נעמת רחובות",
+    "https://www.rehovot.muni.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%95%D7%A1%D7%99%D7%95%D7%A2-%D7%A0%D7%A2%D7%9E%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "רשת חוויות רחובות",
+    "https://www.rehovot.muni.il/%D7%A9%D7%9C-%D7%9E-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9C%D7%9E%D7%91%D7%95%D7%92%D7%A8/"
+   ],
+   [
+    "עמותת מט\"ב",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%AA-%D7%9E%D7%98%D7%91/"
+   ],
+   [
+    "מרכז הזדמנות רחובות – המרכז העירוני לקידום תעסוקה",
+    "https://www.rehovot.muni.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%95%D7%A1%D7%99%D7%95%D7%A2-%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%96%D7%93%D7%9E%D7%A0%D7%95%D7%AA/"
+   ],
+   [
+    "מרכז ויצ\"ו רחובות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%95%D7%99%D7%A6-%D7%95-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "מכבי שירותי בריאות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9B%D7%91%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%95%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "דבר ראש העיר",
+    "https://www.rehovot.muni.il/%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "על רחובות",
+    "https://www.rehovot.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%95%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%A2%D7%9C-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "מועדי רישום ושיבוץ חינוך על יסודי תשפ\"ו",
+    "https://www.rehovot.muni.il/%D7%9E%D7%95%D7%A2%D7%93%D7%99-%D7%A8%D7%99%D7%A9%D7%95%D7%9D-%D7%95%D7%A9%D7%99%D7%91%D7%95%D7%A5-%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%A2%D7%9C-%D7%99%D7%A1%D7%95%D7%93%D7%99-%D7%AA%D7%A9%D7%A4-%D7%95-%D7%9E%D7%9E%D7%9C%D7%9B%D7%AA%D7%99-%D7%93%D7%AA%D7%99/"
+   ],
+   [
+    "בנות ובני רחובות שנפלו במערכות ישראל ובפעולות האיבה",
+    "https://www.rehovot.muni.il/%D7%91%D7%A0%D7%95%D7%AA-%D7%95%D7%91%D7%A0%D7%99-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%A9%D7%A0%D7%A4%D7%9C%D7%95-%D7%91%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%95%D7%91%D7%A4%D7%A2%D7%95%D7%9C%D7%95%D7%AA-%D7%94%D7%90%D7%99%D7%91%D7%94-%D7%99%D7%95%D7%9D-%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F-%D7%AA%D7%A9%D7%A4-%D7%95/"
+   ],
+   [
+    "מפות העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "העתיד של רחובות כבר כאן!",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%AA-%D7%97%D7%96%D7%95%D7%9F-%D7%A2%D7%AA%D7%99%D7%93%D7%99%D7%AA/"
+   ],
+   [
+    "מפת העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "Rehovot City Map",
+    "https://www.rehovot.muni.il/rehovot-map/"
+   ],
+   [
+    "מפת אתרי תרבות ותיירות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%AA-%D7%90%D7%AA%D7%A8%D7%99-%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%95%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA/"
+   ],
+   [
+    "רחובות ב-3D",
+    "https://simplex-smart3d.com/ces/rehovot/app/"
+   ],
+   [
+    "GIS",
+    "https://v5.gis-net.co.il/v5/Rechovot"
+   ],
+   [
+    "מפה דיגיטלית",
+    "https://www.rehovot.muni.il/map/"
+   ],
+   [
+    "אתרי מורשת והיסטוריה",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8%D7%99-%D7%9E%D7%95%D7%A8%D7%A9%D7%AA-%D7%95%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94/"
+   ],
+   [
+    "בית העם",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%94%D7%A2%D7%9D/"
+   ],
+   [
+    "בית הכנסת הגדול אהל שרה",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%94%D7%9B%D7%A0%D7%A1%D7%AA-%D7%94%D7%92%D7%93%D7%95%D7%9C-%D7%90%D7%94%D7%9C-%D7%A9%D7%A8%D7%94/"
+   ],
+   [
+    "בית חיים וייצמן",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%97%D7%99%D7%99%D7%9D-%D7%95%D7%99%D7%99%D7%A6%D7%9E%D7%9F/"
+   ],
+   [
+    "בית יוספזון",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%99%D7%95%D7%A1%D7%A4%D7%96%D7%95%D7%9F/"
+   ],
+   [
+    "בית דונדיקוב",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%93%D7%95%D7%A0%D7%93%D7%99%D7%A7%D7%95%D7%91/"
+   ],
+   [
+    "בית סלוצקין",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%A1%D7%9C%D7%95%D7%A6%D7%A7%D7%99%D7%9F/"
+   ],
+   [
+    "היקב",
+    "https://www.rehovot.muni.il/%D7%94%D7%99%D7%A7%D7%91/"
+   ],
+   [
+    "אתר הפרדסנות ע\"ש מינקוב",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A4%D7%A8%D7%93%D7%A1%D7%A0%D7%95%D7%AA-%D7%A2-%D7%A9-%D7%9E%D7%99%D7%A0%D7%A7%D7%95%D7%91/"
+   ],
+   [
+    "בית הבאר",
+    "https://www.rehovot.muni.il/%D7%91%D7%99%D7%AA-%D7%94%D7%91%D7%90%D7%A8/"
+   ],
+   [
+    "הארמון - בית קועטה",
+    "https://www.rehovot.muni.il/%D7%94%D7%90%D7%A8%D7%9E%D7%95%D7%9F-%D7%91%D7%99%D7%AA-%D7%A7%D7%95%D7%A2%D7%98%D7%94/"
+   ],
+   [
+    "ראשי העיר",
+    "https://www.rehovot.muni.il/223-1626245527-%D7%A8%D7%90%D7%A9%D7%99-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "יקירי העיר",
+    "https://www.rehovot.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "מדע, מחקר והשכלה גבוהה",
+    "https://www.rehovot.muni.il/%D7%9E%D7%93%D7%A2-%D7%9E%D7%97%D7%A7%D7%A8-%D7%95%D7%94%D7%A9%D7%9B%D7%9C%D7%94-%D7%92%D7%91%D7%95%D7%94%D7%94/"
+   ],
+   [
+    "מכון ויצמן",
+    "https://www.weizmann.ac.il/pages/he"
+   ],
+   [
+    "הפקולטה לחקלאות, מזון וסביבה של האוניברסיטה העברית",
+    "https://hafakulta.agri.huji.ac.il/"
+   ],
+   [
+    "האוניברסיטה הפתוחה",
+    "https://www.openu.ac.il/diploma/branches/branch_rehovot.html"
+   ],
+   [
+    "אורות ישראל",
+    "https://orot.ac.il/"
+   ],
+   [
+    "בית הספר לסיעוד של המרכז הרפואי קפלן",
+    "https://hospitals.clalit.co.il/kaplan/he/academy_and_research/nursing_school/Pages/study_in_nursing_school.aspx"
+   ],
+   [
+    "המכללה העירונית",
+    "https://www.rehovot.muni.il/%D7%94%D7%9E%D7%9B%D7%9C%D7%9C%D7%94-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "המרכז האקדמי פרס",
+    "https://www.pac.ac.il/"
+   ],
+   [
+    "מכללת אורט",
+    "https://crehovot.ort.org.il/"
+   ],
+   [
+    "נגישות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "ועדת נגישות",
+    "https://www.rehovot.muni.il/1438/"
+   ],
+   [
+    "נגישות בעיריית רחובות",
+    "https://www.rehovot.muni.il/%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "הסדרי נגישות בעיריית רחובות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "הסדרי נגישות בלשכה המשפטית",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%9C%D7%A9%D7%9B%D7%94-%D7%94%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA/"
+   ],
+   [
+    "הסדרי נגישות באגף החינוך",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "הסדרי נגישות במינהל הנדסה",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%9E%D7%99%D7%A0%D7%94%D7%9C-%D7%94%D7%A0%D7%93%D7%A1%D7%94/"
+   ],
+   [
+    "הסדרי נגישות באגף המיסים",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%94%D7%9E%D7%99%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "הסדרי נגישות באגף נכסים ושכירויות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%A0%D7%9B%D7%A1%D7%99%D7%9D-%D7%95%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "הסדרי נגישות באגף משאבי אנוש",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9/"
+   ],
+   [
+    "הסדרי נגישות באגף הרווחה",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%94%D7%A8%D7%95%D7%95%D7%97%D7%94/"
+   ],
+   [
+    "הסדרי נגישות באגף התנועה",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%92%D7%A3-%D7%94%D7%AA%D7%A0%D7%95%D7%A2%D7%94/"
+   ],
+   [
+    "הודעה בדבר מקום ציבורי שחלה לגביו חובת ביצוע התאמות הנגישות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A0%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%A0%D7%92%D7%99%D7%A9%D7%99%D7%9D-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "נגישות פרטנית במוסדות החינוך בעיר",
+    "https://www.rehovot.muni.il/925/"
+   ],
+   [
+    "מקלטים נגישים",
+    "https://www.rehovot.muni.il/959/"
+   ],
+   [
+    "חניונים ציבוריים",
+    "https://www.rehovot.muni.il/%D7%97%D7%A0%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "משרדי ממשלה בעיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A9%D7%A8%D7%93%D7%99-%D7%9E%D7%9E%D7%A9%D7%9C%D7%94-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "ארגונים ועמותות בעיר",
+    "https://www.rehovot.muni.il/%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%9D-%D7%95%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "דת ומסורת",
+    "https://www.rehovot.muni.il/%D7%93%D7%AA-%D7%95%D7%9E%D7%A1%D7%95%D7%A8%D7%AA/"
+   ],
+   [
+    "בתי כנסת",
+    "https://www.dat-rehovot.co.il/synagogues-1"
+   ],
+   [
+    "כשרות",
+    "https://www.dat-rehovot.co.il/%D7%9B%D7%A9%D7%A8%D7%95%D7%AA"
+   ],
+   [
+    "נישואין",
+    "https://www.dat-rehovot.co.il/marriage"
+   ],
+   [
+    "מקוואות",
+    "https://www.dat-rehovot.co.il/mikves"
+   ],
+   [
+    "חברה קדישא",
+    "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%94-%D7%A7%D7%93%D7%99%D7%A9%D7%90/"
+   ],
+   [
+    "הארכיון לתולדות רחובות",
+    "https://www.rehovot.muni.il/%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F-%D7%9C%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "הארכיון והקהילה",
+    "https://www.rehovot.muni.il/%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F-%D7%95%D7%94%D7%A7%D7%94%D7%99%D7%9C%D7%94/"
+   ],
+   [
+    "מצאי הארכיון",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A6%D7%90%D7%99-%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F/"
+   ],
+   [
+    "תולדות הארכיון",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F/"
+   ],
+   [
+    "קשרי חוץ וערים תאומות",
+    "https://www.rehovot.muni.il/%D7%A7%D7%A9%D7%A8%D7%99-%D7%97%D7%95%D7%A5-%D7%95%D7%A2%D7%A8%D7%99%D7%9D-%D7%AA%D7%90%D7%95%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "תקנון למניעת הטרדה מינית",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9C%D7%9E%D7%A0%D7%99%D7%A2%D7%AA-%D7%94%D7%98%D7%A8%D7%93%D7%94-%D7%9E%D7%99%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "מבנה ארגוני וקוד אתי",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99-%D7%95%D7%A7%D7%95%D7%93-%D7%90%D7%AA%D7%99/"
+   ],
+   [
+    "מבנה הארגוני של הרשות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%94%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99-%D7%A9%D7%9C-%D7%94%D7%A8%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "קוד אתי",
+    "https://www.rehovot.muni.il/%D7%A7%D7%95%D7%93-%D7%90%D7%AA%D7%99/"
+   ],
+   [
+    "נכסי העירייה",
+    "https://www.rehovot.muni.il/197/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%95%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "חברות וחברי מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "שידורים חיים מישיבות מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D-%D7%97%D7%99%D7%99%D7%9D-%D7%9E%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "שנת 2026",
+    "https://www.rehovot.muni.il/%D7%A9%D7%A0%D7%AA-2026/"
+   ],
+   [
+    "שנת 2025",
+    "https://www.rehovot.muni.il/%D7%A9%D7%A0%D7%AA-2025/"
+   ],
+   [
+    "הקלטות אודיו מישיבות מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%90%D7%95%D7%93%D7%99%D7%95-%D7%9E%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "הקלטות אודיו ישיבות מועצה משנת 2026",
+    "https://www.rehovot.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%90%D7%95%D7%93%D7%99%D7%95-%D7%9E%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%9C%D7%A9%D7%A0%D7%AA-2026/"
+   ],
+   [
+    "הקלטות אודיו ישיבות מועצה משנת 2024",
+    "https://www.rehovot.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%90%D7%95%D7%93%D7%99%D7%95-%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%94-%D7%9E%D7%A9%D7%A0%D7%AA-2024/"
+   ],
+   [
+    "הקלטות אודיו ישיבות מועצה משנת 2025",
+    "https://www.rehovot.muni.il/%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA-%D7%90%D7%95%D7%93%D7%99%D7%95-%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%94-%D7%9E%D7%A9%D7%A0%D7%AA-2025/"
+   ],
+   [
+    "פרוטוקולים ישיבות מועצה",
+    "https://www.rehovot.muni.il/protocols/?year=0&type=1&category=-1&order=date-desc"
+   ],
+   [
+    "הסכמים קואליציוניים",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%9B%D7%9E%D7%99%D7%9D-%D7%A7%D7%95%D7%90%D7%9C%D7%99%D7%A6%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "כתבי מינוי חברות וחברי המועצה",
+    "https://www.rehovot.muni.il/%D7%9B%D7%AA%D7%91%D7%99-%D7%9E%D7%99%D7%A0%D7%95%D7%99-%D7%97%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94/"
+   ],
+   [
+    "זימוני ישיבות מועצת העיר וחומרים נלווים",
+    "https://www.rehovot.muni.il/protocols/?year=0&type=9&category=-1&order=date-desc"
+   ],
+   [
+    "אנטנות סלולריות",
+    "https://www.rehovot.muni.il/%D7%90%D7%A0%D7%98%D7%A0%D7%95%D7%AA-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "פריסת אנטנות סלולריות ברחבי העיר",
+    "https://www.govmap.gov.il/?c=204000,595000&z=0&lay=CELL_ACTIVE"
+   ],
+   [
+    "רשימת אנטנות סלולריות ברחובות",
+    "https://www.rehovot.muni.il/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%90%D7%A0%D7%98%D7%A0%D7%95%D7%AA-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%95%D7%AA-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "חוקי עזר עירוניים",
+    "https://www.rehovot.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "תאגידים וחברות בעיר",
+    "https://www.rehovot.muni.il/%D7%AA%D7%90%D7%92%D7%99%D7%93%D7%99%D7%9D-%D7%95%D7%97%D7%91%D7%A8%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "החברה העירונית לתרבות ספורט ונופש",
+    "https://www.rehovot.muni.il/%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%94%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%95%D7%A0%D7%95%D7%A4%D7%A9/"
+   ],
+   [
+    "ה.ל.ר - החברה לפיתוח רחובות",
+    "https://www.rehovot.muni.il/%D7%94-%D7%9C-%D7%A8-%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%9C%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "תאגיד המים הבאר השלישית",
+    "https://www.rehovot.muni.il/985/"
+   ],
+   [
+    "חוק חופש המידע",
+    "https://www.rehovot.muni.il/%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "נוהל דוברות ופרסום",
+    "https://www.rehovot.muni.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%A1%D7%95%D7%9D/"
+   ],
+   [
+    "תקציב ודוחות כספיים",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%95%D7%93%D7%95-%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "ועדות ופרוטוקולים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת רישוי עסקים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת שמות",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A9%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "ועדת איכות הסביבה",
+    "https://www.rehovot.muni.il/1426-1765709833-%D7%95%D7%A2%D7%93%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94/"
+   ],
+   [
+    "ועדה לבטיחות בדרכים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA-%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D/"
+   ],
+   [
+    "פרוטוקולים ועדת מל\"ח",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9C-%D7%97/"
+   ],
+   [
+    "ועדת ביקורת",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%91%D7%99%D7%A7%D7%95%D7%A8%D7%AA/"
+   ],
+   [
+    "ועדת ביטחון",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F/"
+   ],
+   [
+    "ועדת מלגות",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9C%D7%92%D7%95%D7%AA/"
+   ],
+   [
+    "ועדה לקידום מעמד הילד",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D-%D7%9E%D7%A2%D7%9E%D7%93-%D7%94%D7%99%D7%9C%D7%93/"
+   ],
+   [
+    "ועדת התקשרויות",
+    "https://www.rehovot.muni.il/54/"
+   ],
+   [
+    "פרוטוקולים ועדת איכות הסביבה",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%95%D7%A2%D7%93%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94/"
+   ],
+   [
+    "וועדות תכנון ובנייה",
+    "https://www.rehovot.muni.il/%D7%95%D7%95%D7%A2%D7%93%D7%95%D7%AA-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%A0%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "ועדה מקומית לתכנון ובנייה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%AA-%D7%9C%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%A0%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "ועדת משנה לתכנון ובנייה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%A9%D7%A0%D7%94-%D7%9C%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%A0%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "תמיכות ומענקים",
+    "https://www.rehovot.muni.il/protocols/?year=0&type=4&category=-1&order=date-desc"
+   ],
+   [
+    "ועדת איכות הסביבה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94/"
+   ],
+   [
+    "ועדת כספים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת מל\"ח",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9C-%D7%97/"
+   ],
+   [
+    "פרוטוקולים ועדת מל\"ח",
+    "https://www.rehovot.muni.il/protocols/?year=0&type=10&category=-1&order=date-desc"
+   ],
+   [
+    "ועדת מכרזים",
+    "https://www.rehovot.muni.il/%D7%97%D7%91%D7%A8%D7%99-%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת תחבורה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94/"
+   ],
+   [
+    "וועדת משנה להקצאות קרקע",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A0%D7%9B%D7%A1%D7%99%D7%9D-%D7%95%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "ועדת משנה לתמיכות ומענקים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%A9%D7%A0%D7%94-%D7%9C%D7%AA%D7%9E%D7%99%D7%9B%D7%95%D7%AA-%D7%95%D7%9E%D7%A2%D7%A0%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת הנהלה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%94%D7%A0%D7%94%D7%9C%D7%94/"
+   ],
+   [
+    "ועדת מכרזים לבחירת עובדים בכירים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%9C%D7%91%D7%97%D7%99%D7%A8%D7%AA-%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D-%D7%91%D7%9B%D7%99%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת שימור אתרים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A9%D7%99%D7%9E%D7%95%D7%A8-%D7%90%D7%AA%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "ועדה חקלאית",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%97%D7%A7%D7%9C%D7%90%D7%99%D7%AA/"
+   ],
+   [
+    "ועדה למאבק בנגע הסמים המסוכנים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%9E%D7%90%D7%91%D7%A7-%D7%91%D7%A0%D7%92%D7%A2-%D7%94%D7%A1%D7%9E%D7%99%D7%9D-%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת חינוך",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%97%D7%99%D7%A0%D7%95%D7%9A/"
+   ],
+   [
+    "ועדה לקליטת עליה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%A7%D7%9C%D7%99%D7%98%D7%AA-%D7%A2%D7%9C%D7%99%D7%94/"
+   ],
+   [
+    "ועדת הנחות ארנונה",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%94%D7%A0%D7%97%D7%95%D7%AA-%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94/"
+   ],
+   [
+    "פרוטוקולים ועדת תמרורים",
+    "https://www.rehovot.muni.il/0-1763018294-%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D-%D7%95%D7%A2%D7%93%D7%AA-%D7%AA%D7%9E%D7%A8%D7%95%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "ועדת קשרי חוץ",
+    "https://www.rehovot.muni.il/1-%D7%95%D7%A2%D7%93%D7%AA-%D7%A7%D7%A9%D7%A8%D7%99-%D7%97%D7%95%D7%A5/"
+   ],
+   [
+    "ועדת נגישות",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "דו\"ח שנתי לתושבים",
+    "https://www.rehovot.muni.il/%D7%93%D7%95-%D7%97-%D7%A9%D7%A0%D7%AA%D7%99-%D7%9C%D7%AA%D7%95%D7%A9%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "תוכניות עבודה",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94/"
+   ],
+   [
+    "פרסום הסדרים מותנים",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D-%D7%9E%D7%95%D7%AA%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "דו\"ח נתוני שכר ברשויות המקומיות",
+    "https://www.gov.il/he/Departments/DynamicCollectors/salary-supervisor-reports?skip=0&utm_source=go.gov.il&utm_medium=referral"
+   ],
+   [
+    "מבקר העירייה ונציב תלונות הציבור",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A7%D7%A8-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%95%D7%A0%D7%A6%D7%99%D7%91-%D7%AA%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "תמיכות ומענקים",
+    "https://www.rehovot.muni.il/198/"
+   ],
+   [
+    "נהלים",
+    "https://www.rehovot.muni.il/%D7%A0%D7%94%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "נתוני שכר",
+    "https://www.rehovot.muni.il/%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%A9%D7%9B%D7%A8/"
+   ],
+   [
+    "מאגרי מידע",
+    "https://www.rehovot.muni.il/%D7%9E%D7%90%D7%92%D7%A8%D7%99-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "שונות",
+    "https://www.rehovot.muni.il/%D7%A9%D7%95%D7%A0%D7%95%D7%AA/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים כלליים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי כוח אדם",
+    "https://www.rehovot.muni.il/bids/?categoryId=1"
+   ],
+   [
+    "מכרזים משותפים",
+    "https://www.rehovot.muni.il/bids/?categoryId=7"
+   ],
+   [
+    "מכרזי זוטא",
+    "https://www.rehovot.muni.il/bids/?categoryId=4"
+   ],
+   [
+    "דרושים",
+    "https://www.rehovot.muni.il/wanted/"
+   ],
+   [
+    "דרושים/ות לאגף לשירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%95%D7%AA-%D7%9C%D7%90%D7%92%D7%A3-%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דרוש/ה מ\"מ עו\"ס ניצוץ -בני נוער לקראת גיוס",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%9E-%D7%9E-%D7%A2%D7%95-%D7%A1-%D7%A0%D7%99%D7%A6%D7%95%D7%A5-%D7%91%D7%A0%D7%99-%D7%A0%D7%95%D7%A2%D7%A8-%D7%9C%D7%A7%D7%A8%D7%90%D7%AA-%D7%92%D7%99%D7%95%D7%A1/"
+   ],
+   [
+    "דרוש/ה עו\"ס לטיפול בנפגעי תקיפה מינית",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%A0%D7%A4%D7%92%D7%A2%D7%99-%D7%AA%D7%A7%D7%99%D7%A4%D7%94-%D7%9E%D7%99%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "דרוש/ה עו\"ס משפחה לאגף שירותים חברתיים",
+    "https://www.rehovot.muni.il/1028-1699789186-%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%9C%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "דרושה עו\"ס משפחה ומועדונית לילדות בסיכון מהמגזר החרדי",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9C%D7%93%D7%95%D7%AA-%D7%91%D7%A1%D7%99%D7%9B%D7%95%D7%9F-%D7%9E%D7%94%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%97%D7%A8%D7%93%D7%99-%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "דרוש/ה עו\"ס לרווחת האזרח הוותיק",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9C%D7%A8%D7%95%D7%95%D7%97%D7%AA-%D7%94%D7%90%D7%96%D7%A8%D7%97-%D7%94%D7%95%D7%95%D7%AA%D7%99%D7%A7/"
+   ],
+   [
+    "דרוש/ה עו\"ס משפחה ומועדונית לילדים בסיכון",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%A2%D7%95-%D7%A1-%D7%9E%D7%A9%D7%A4%D7%97%D7%94-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D-%D7%91%D7%A1%D7%99%D7%9B%D7%95%D7%9F/"
+   ],
+   [
+    "עובד/ת סוציאלי קהילתי לאגף שירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%A2%D7%95%D7%91%D7%93-%D7%AA-%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99-%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99-%D7%9C%D7%90%D7%92%D7%A3-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.rehovot.muni.il/1-%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "נוהל מאגר היועצים",
+    "https://www.rehovot.muni.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%9E%D7%90%D7%92%D7%A8-%D7%94%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "מערכת הרישום למאגר היועצים",
+    "https://app.vendors.co.il/rehovot"
+   ],
+   [
+    "מאגר יועצים",
+    "https://tables.arma.co.il/grid/6319b5675ba0f179a762554c"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.rehovot.muni.il/%D7%A7%D7%95%D7%9C%D7%95%D7%AA-%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "הצעת מדף להקמת מתקני שידור סלולארים",
+    "https://www.rehovot.muni.il/%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%93%D7%A3-%D7%9C%D7%94%D7%A7%D7%9E%D7%AA-%D7%9E%D7%AA%D7%A7%D7%A0%D7%99-%D7%A9%D7%99%D7%93%D7%95%D7%A8-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/phonebook/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%9E%D7%A6%D7%93%D7%99%D7%A2%D7%94-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "הטבה בארנונה למשרתות ומשרתי המילואים",
+    "https://www.rehovot.muni.il/%D7%94%D7%98%D7%91%D7%94-%D7%91%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%9C%D7%9E%D7%A9%D7%A8%D7%AA%D7%95%D7%AA-%D7%95%D7%9E%D7%A9%D7%A8%D7%AA%D7%99-%D7%94%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "מלגות עירוניות לסטודנטיות וסטודנטים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%95%D7%AA-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%95%D7%AA-%D7%95%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D/"
+   ],
+   [
+    "סיוע ריגשי למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%A8%D7%99%D7%92%D7%A9%D7%99-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "תעסוקה",
+    "https://www.rehovot.muni.il/0-1744175516-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94/"
+   ],
+   [
+    "הטבות תרבות, פנאי ואירועים למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%94%D7%98%D7%91%D7%95%D7%AA-%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%A4%D7%A0%D7%90%D7%99-%D7%95%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "סדנאות רפואת יער",
+    "https://www.rehovot.muni.il/%D7%A1%D7%93%D7%A0%D7%90%D7%95%D7%AA-%D7%A8%D7%A4%D7%95%D7%90%D7%AA-%D7%99%D7%A2%D7%A8/"
+   ],
+   [
+    "תוכנית שנתית \"צו כושר\" 3.5.26",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%A9%D7%A0%D7%AA%D7%99%D7%AA-%D7%A6%D7%95-%D7%9B%D7%95%D7%A9%D7%A8/"
+   ],
+   [
+    "בוקר פינוק לנשות המגויסות 29.5.26",
+    "https://www.rehovot.muni.il/%D7%91%D7%95%D7%A7%D7%A8-%D7%A4%D7%99%D7%A0%D7%95%D7%A7-%D7%9C%D7%A0%D7%A9%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA-29-5-26/"
+   ],
+   [
+    "סיור בעקבות משוררים וסופרים ברחובות 4.6.26",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A8-%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%9E%D7%A9%D7%95%D7%A8%D7%A8%D7%99%D7%9D-%D7%95%D7%A1%D7%95%D7%A4%D7%A8%D7%99%D7%9D-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-4-6-26/"
+   ],
+   [
+    "סיור שישי נשי 5.6.26",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A8-%D7%A9%D7%99%D7%A9%D7%99-%D7%A0%D7%A9%D7%99-5-6-26/"
+   ],
+   [
+    "ליל הארכיונים - ארכיון לתולדות רחובות - הבית האדום חושף את סודותיו 10.6.26",
+    "https://www.rehovot.muni.il/%D7%9C%D7%99%D7%9C-%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F-%D7%9C%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%94%D7%91%D7%99%D7%AA-%D7%94%D7%90%D7%93%D7%95%D7%9D-%D7%97%D7%95%D7%A9%D7%A3-%D7%90%D7%AA-%D7%A1%D7%95%D7%93%D7%95%D7%AA%D7%99%D7%95-10-6-26/"
+   ],
+   [
+    "מסע בלשי בעקבות סודות כתבי היד של יהודי תימן ב\"ארמון קועטה\" 11.6.26",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A1%D7%A2-%D7%91%D7%9C%D7%A9%D7%99-%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%A1%D7%95%D7%93%D7%95%D7%AA-%D7%9B%D7%AA%D7%91%D7%99-%D7%94%D7%99%D7%93-%D7%A9%D7%9C-%D7%99%D7%94%D7%95%D7%93%D7%99-%D7%AA%D7%99%D7%9E%D7%9F-%D7%91-%D7%90%D7%A8%D7%9E%D7%95%D7%9F-%D7%A7%D7%95%D7%A2%D7%98%D7%94-11-6-26/"
+   ],
+   [
+    "בעקבות נחום גוטמן - \"החופש הגדול או תעלומת הארגזים\" 11.6.26",
+    "https://www.rehovot.muni.il/%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%A0%D7%97%D7%95%D7%9D-%D7%92%D7%95%D7%98%D7%9E%D7%9F-%D7%94%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%92%D7%93%D7%95%D7%9C-%D7%90%D7%95-%D7%AA%D7%A2%D7%9C%D7%95%D7%9E%D7%AA-%D7%94%D7%90%D7%A8%D7%92%D7%96%D7%99%D7%9D-11-6-26/"
+   ],
+   [
+    "תוכנית זמן אבא 11.6.26",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%96%D7%9E%D7%9F-%D7%90%D7%91%D7%90-11-6-26/"
+   ],
+   [
+    "ערב של הפוגה ויופי לנשות המגוייסים 11.6.26",
+    "https://www.rehovot.muni.il/%D7%A2%D7%A8%D7%91-%D7%A9%D7%9C-%D7%94%D7%A4%D7%95%D7%92%D7%94-%D7%95%D7%99%D7%95%D7%A4%D7%99-%D7%9C%D7%A0%D7%A9%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%99%D7%A1%D7%99%D7%9D-11-6-26/"
+   ],
+   [
+    "\"על כנפי נשארים\" בעקבות התיבה האבודה 16.6.26",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9C-%D7%9B%D7%A0%D7%A4%D7%99-%D7%A0%D7%A9%D7%90%D7%A8%D7%99%D7%9D-%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%94%D7%AA%D7%99%D7%91%D7%94-%D7%94%D7%90%D7%91%D7%95%D7%93%D7%94-16-6-26/"
+   ],
+   [
+    "סיור אל המנוחה והנחלה - מן הבאר אל היקב 18.6",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A8-%D7%90%D7%9C-%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%94-%D7%95%D7%94%D7%A0%D7%97%D7%9C%D7%94-%D7%9E%D7%9F-%D7%94%D7%91%D7%90%D7%A8-%D7%90%D7%9C-%D7%94%D7%99%D7%A7%D7%91-18-6/"
+   ],
+   [
+    "מילואים – זה טוב לעסקים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%96%D7%94-%D7%98%D7%95%D7%91-%D7%9C%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "סיוע למשפחות המגויסות בשגרת היום יום",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA-%D7%91%D7%A9%D7%92%D7%A8%D7%AA-%D7%94%D7%99%D7%95%D7%9D-%D7%99%D7%95%D7%9D/"
+   ],
+   [
+    "קבוצות וואטסאפ למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "אתרים וקישורים חשובים",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8%D7%99%D7%9D-%D7%95%D7%A7%D7%99%D7%A9%D7%95%D7%A8%D7%99%D7%9D-%D7%97%D7%A9%D7%95%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/map/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/"
+   ],
+   [
+    "תושבים ותיקים",
+    "https://www.rehovot.muni.il/%D7%AA%D7%95%D7%A9%D7%91%D7%99%D7%9D-%D7%95%D7%AA%D7%99%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "סיירת תיקונים",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%99%D7%A8%D7%AA-%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "עזרה ראשונה נפשית",
+    "https://www.eran.org.il/"
+   ],
+   [
+    "תעסוקה לגיל השלישי",
+    "https://hizdamnut-rehovot.org.il/"
+   ],
+   [
+    "קבוצות וואטסאפ",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4/"
+   ],
+   [
+    "התנדבות",
+    "https://www.rehovot.muni.il/0-1778073138-/"
+   ],
+   [
+    "מדריכים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D/"
+   ],
+   [
+    "תרבות ופנאי",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%95%D7%A4%D7%A0%D7%90%D7%99/"
+   ],
+   [
+    "פעילות ומועדונים בקהילה",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%A0%D7%99%D7%9D-%D7%91%D7%A7%D7%94%D7%99%D7%9C%D7%94/"
+   ],
+   [
+    "עמותות וארגונים",
+    "https://www.rehovot.muni.il/%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA-%D7%95%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "אודות העיר והעירייה",
+    "https://www.rehovot.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%95%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94/"
+   ],
+   [
+    "דבר ראש העיר",
+    "https://www.rehovot.muni.il/%D7%93%D7%91%D7%A8-%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "על רחובות",
+    "https://www.rehovot.muni.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8-%D7%95%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%A2%D7%9C-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "בנות ובני רחובות שנפלו במערכות ישראל ובפעולות האיבה",
+    "https://www.rehovot.muni.il/%D7%91%D7%A0%D7%95%D7%AA-%D7%95%D7%91%D7%A0%D7%99-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%A9%D7%A0%D7%A4%D7%9C%D7%95-%D7%91%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%95%D7%91%D7%A4%D7%A2%D7%95%D7%9C%D7%95%D7%AA-%D7%94%D7%90%D7%99%D7%91%D7%94-%D7%99%D7%95%D7%9D-%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F-%D7%AA%D7%A9%D7%A4-%D7%95/"
+   ],
+   [
+    "מפות העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A4%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "אתרי מורשת והיסטוריה",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8%D7%99-%D7%9E%D7%95%D7%A8%D7%A9%D7%AA-%D7%95%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94/"
+   ],
+   [
+    "ראשי העיר",
+    "https://www.rehovot.muni.il/223-1626245527-%D7%A8%D7%90%D7%A9%D7%99-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "יקירי העיר",
+    "https://www.rehovot.muni.il/%D7%99%D7%A7%D7%99%D7%A8%D7%99-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "מדע, מחקר והשכלה גבוהה",
+    "https://www.rehovot.muni.il/%D7%9E%D7%93%D7%A2-%D7%9E%D7%97%D7%A7%D7%A8-%D7%95%D7%94%D7%A9%D7%9B%D7%9C%D7%94-%D7%92%D7%91%D7%95%D7%94%D7%94/"
+   ],
+   [
+    "נגישות",
+    "https://www.rehovot.muni.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+   ],
+   [
+    "משרדי ממשלה בעיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%A9%D7%A8%D7%93%D7%99-%D7%9E%D7%9E%D7%A9%D7%9C%D7%94-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "ארגונים ועמותות בעיר",
+    "https://www.rehovot.muni.il/%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%9D-%D7%95%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "דת ומסורת",
+    "https://www.rehovot.muni.il/%D7%93%D7%AA-%D7%95%D7%9E%D7%A1%D7%95%D7%A8%D7%AA/"
+   ],
+   [
+    "הארכיון לתולדות רחובות",
+    "https://www.rehovot.muni.il/%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%9F-%D7%9C%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/"
+   ],
+   [
+    "קשרי חוץ וערים תאומות",
+    "https://www.rehovot.muni.il/%D7%A7%D7%A9%D7%A8%D7%99-%D7%97%D7%95%D7%A5-%D7%95%D7%A2%D7%A8%D7%99%D7%9D-%D7%AA%D7%90%D7%95%D7%9E%D7%95%D7%AA/"
+   ],
+   [
+    "תקנון למניעת הטרדה מינית",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9C%D7%9E%D7%A0%D7%99%D7%A2%D7%AA-%D7%94%D7%98%D7%A8%D7%93%D7%94-%D7%9E%D7%99%D7%A0%D7%99%D7%AA/"
+   ],
+   [
+    "מבנה ארגוני וקוד אתי",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A0%D7%94-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99-%D7%95%D7%A7%D7%95%D7%93-%D7%90%D7%AA%D7%99/"
+   ],
+   [
+    "נכסי העירייה",
+    "https://www.rehovot.muni.il/197/"
+   ],
+   [
+    "מידע ושקיפות",
+    "https://www.rehovot.muni.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%95%D7%A9%D7%A7%D7%99%D7%A4%D7%95%D7%AA/"
+   ],
+   [
+    "מועצת העיר",
+    "https://www.rehovot.muni.il/%D7%9E%D7%95%D7%A2%D7%A6%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "אנטנות סלולריות",
+    "https://www.rehovot.muni.il/%D7%90%D7%A0%D7%98%D7%A0%D7%95%D7%AA-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%95%D7%AA/"
+   ],
+   [
+    "חוקי עזר עירוניים",
+    "https://www.rehovot.muni.il/%D7%97%D7%95%D7%A7%D7%99-%D7%A2%D7%96%D7%A8-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "תאגידים וחברות בעיר",
+    "https://www.rehovot.muni.il/%D7%AA%D7%90%D7%92%D7%99%D7%93%D7%99%D7%9D-%D7%95%D7%97%D7%91%D7%A8%D7%95%D7%AA-%D7%91%D7%A2%D7%99%D7%A8/"
+   ],
+   [
+    "חוק חופש המידע",
+    "https://www.rehovot.muni.il/%D7%97%D7%95%D7%A7-%D7%97%D7%95%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "נוהל דוברות ופרסום",
+    "https://www.rehovot.muni.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%A1%D7%95%D7%9D/"
+   ],
+   [
+    "תקציב ודוחות כספיים",
+    "https://www.rehovot.muni.il/%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%95%D7%93%D7%95-%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "ועדות ופרוטוקולים",
+    "https://www.rehovot.muni.il/%D7%95%D7%A2%D7%93%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "דו\"ח שנתי לתושבים",
+    "https://www.rehovot.muni.il/%D7%93%D7%95-%D7%97-%D7%A9%D7%A0%D7%AA%D7%99-%D7%9C%D7%AA%D7%95%D7%A9%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "פרסום הסדרים מותנים",
+    "https://www.rehovot.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D-%D7%9E%D7%95%D7%AA%D7%A0%D7%99%D7%9D/"
+   ],
+   [
+    "דו\"ח נתוני שכר ברשויות המקומיות",
+    "https://www.gov.il/he/Departments/DynamicCollectors/salary-supervisor-reports?skip=0&utm_source=go.gov.il&utm_medium=referral"
+   ],
+   [
+    "מבקר העירייה ונציב תלונות הציבור",
+    "https://www.rehovot.muni.il/%D7%9E%D7%91%D7%A7%D7%A8-%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%94-%D7%95%D7%A0%D7%A6%D7%99%D7%91-%D7%AA%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8/"
+   ],
+   [
+    "תמיכות ומענקים",
+    "https://www.rehovot.muni.il/198/"
+   ],
+   [
+    "נהלים",
+    "https://www.rehovot.muni.il/%D7%A0%D7%94%D7%9C%D7%99%D7%9D/"
+   ],
+   [
+    "נתוני שכר",
+    "https://www.rehovot.muni.il/%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%A9%D7%9B%D7%A8/"
+   ],
+   [
+    "מאגרי מידע",
+    "https://www.rehovot.muni.il/%D7%9E%D7%90%D7%92%D7%A8%D7%99-%D7%9E%D7%99%D7%93%D7%A2/"
+   ],
+   [
+    "שונות",
+    "https://www.rehovot.muni.il/%D7%A9%D7%95%D7%A0%D7%95%D7%AA/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/"
+   ],
+   [
+    "מכרזים כלליים",
+    "https://www.rehovot.muni.il/bids/?categoryId=3"
+   ],
+   [
+    "מכרזי כוח אדם",
+    "https://www.rehovot.muni.il/bids/?categoryId=1"
+   ],
+   [
+    "מכרזים משותפים",
+    "https://www.rehovot.muni.il/bids/?categoryId=7"
+   ],
+   [
+    "מכרזי זוטא",
+    "https://www.rehovot.muni.il/bids/?categoryId=4"
+   ],
+   [
+    "דרושים",
+    "https://www.rehovot.muni.il/wanted/"
+   ],
+   [
+    "דרושים/ות לאגף לשירותים חברתיים",
+    "https://www.rehovot.muni.il/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%95%D7%AA-%D7%9C%D7%90%D7%92%D7%A3-%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D/"
+   ],
+   [
+    "מאגר יועצים",
+    "https://www.rehovot.muni.il/1-%D7%9E%D7%90%D7%92%D7%A8-%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D/"
+   ],
+   [
+    "קולות קוראים",
+    "https://www.rehovot.muni.il/%D7%A7%D7%95%D7%9C%D7%95%D7%AA-%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "דברו איתנו",
+    "https://www.rehovot.muni.il/phonebook/"
+   ],
+   [
+    "הטבות למילואים",
+    "https://www.rehovot.muni.il/%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA-%D7%9E%D7%A6%D7%93%D7%99%D7%A2%D7%94-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%99%D7%9D/"
+   ],
+   [
+    "הטבה בארנונה למשרתות ומשרתי המילואים",
+    "https://www.rehovot.muni.il/%D7%94%D7%98%D7%91%D7%94-%D7%91%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94-%D7%9C%D7%9E%D7%A9%D7%A8%D7%AA%D7%95%D7%AA-%D7%95%D7%9E%D7%A9%D7%A8%D7%AA%D7%99-%D7%94%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D/"
+   ],
+   [
+    "מלגות עירוניות לסטודנטיות וסטודנטים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%95%D7%AA-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%95%D7%AA-%D7%95%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D/"
+   ],
+   [
+    "סיוע ריגשי למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%A8%D7%99%D7%92%D7%A9%D7%99-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "תעסוקה",
+    "https://www.rehovot.muni.il/0-1744175516-%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94/"
+   ],
+   [
+    "הטבות תרבות, פנאי ואירועים למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%94%D7%98%D7%91%D7%95%D7%AA-%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%A4%D7%A0%D7%90%D7%99-%D7%95%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "מילואים – זה טוב לעסקים",
+    "https://www.rehovot.muni.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%96%D7%94-%D7%98%D7%95%D7%91-%D7%9C%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/"
+   ],
+   [
+    "סיוע למשפחות המגויסות בשגרת היום יום",
+    "https://www.rehovot.muni.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA-%D7%91%D7%A9%D7%92%D7%A8%D7%AA-%D7%94%D7%99%D7%95%D7%9D-%D7%99%D7%95%D7%9D/"
+   ],
+   [
+    "קבוצות וואטסאפ למשפחות המגויסות",
+    "https://www.rehovot.muni.il/%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4-%D7%9C%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA-%D7%94%D7%9E%D7%92%D7%95%D7%99%D7%A1%D7%95%D7%AA/"
+   ],
+   [
+    "אתרים וקישורים חשובים",
+    "https://www.rehovot.muni.il/%D7%90%D7%AA%D7%A8%D7%99%D7%9D-%D7%95%D7%A7%D7%99%D7%A9%D7%95%D7%A8%D7%99%D7%9D-%D7%97%D7%A9%D7%95%D7%91%D7%99%D7%9D/"
+   ],
+   [
+    "השכונה שלי",
+    "https://www.rehovot.muni.il/map/"
+   ],
+   [
+    "Русский",
+    "https://www.rehovot.muni.il/983/"
+   ],
+   [
+    "אזור אישי",
+    "https://www.rehovot.muni.il/toshav-center/"
+   ],
+   [
+    "נגישות",
+    "https://www.rehovot.muni.il/accessibility/"
+   ],
+   [
+    "Translate",
+    "https://translate.google.com/"
+   ],
+   [
+    "חיפוש",
+    "https://www.rehovot.muni.il/search/"
+   ],
+   [
+    "תפריט",
+    "https://www.rehovot.muni.il/site-map/"
+   ],
+   [
+    "שירותים בקליק",
+    "https://www.rehovot.muni.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%91%D7%A7%D7%9C%D7%99%D7%A7/"
+   ],
+   [
+    "הודעות",
+    "https://www.rehovot.muni.il/news/"
+   ],
+   [
+    "05.12.2026הודעת עיריית רחובות | 5.12.26, שעה 23:25 >>",
+    "https://www.rehovot.muni.il/news/1941/"
+   ],
+   [
+    "01.12.2026שינויים בסדרי קבלת הקהל בעירייה ובתאגיד המים \"הבאר השלישית\" בחג החנוכה",
+    "https://www.rehovot.muni.il/news/1940/"
+   ],
+   [
+    "01.12.2026שינויים בהסדרי התנועה ברחוב משולם סרנגה לטובת החלפת תשתית מים ישנה לתש",
+    "https://www.rehovot.muni.il/news/1939/"
+   ],
+   [
+    "30.11.2026היערכות לאירוע גשם חריג ולשיטפונות משמעותיים במרכז הארץ >>",
+    "https://www.rehovot.muni.il/news/1937/"
+   ],
+   [
+    "29.11.2026המשך שינויים בהסדרי התנועה בשדרות ח\"ן לטובת שדרוג קו הביוב",
+    "https://www.rehovot.muni.il/news/1929/"
+   ],
+   [
+    "26.11.2026בעקבות התפרצות מחלת הכלבת בישראל: עיריית רחובות קוראת לציבור לגלות ערנ",
+    "https://www.rehovot.muni.il/news/1936/"
+   ],
+   [
+    "26.11.2026עדכון על עבודות שיקום ופיתוח ברחוב הגליל",
+    "https://www.rehovot.muni.il/news/1927/"
+   ],
+   [
+    "15.11.2026הודעה בדבר הגשת בקשה לאישור הסדר פשרה בתובענה ייצוגית >>",
+    "https://www.rehovot.muni.il/news/1925/"
+   ],
+   [
+    "05.11.2026שינויים בהסדרי התנועה ברחוב משולם סרנגה בשל עבודות תשתית",
+    "https://www.rehovot.muni.il/news/1919/"
+   ],
+   [
+    "03.11.2026הודעה בדבר הגשת בקשה לאישור הסדר פשרה בבקשות תובענות ייצוגית >>",
+    "https://www.rehovot.muni.il/news/1914/"
+   ],
+   [
+    "13.10.2026במיוחד בשבילכם: עיריית רחובות מקדמת הוזלה בתעריפי החניה לטובת תושבות ו",
+    "https://www.rehovot.muni.il/news/1896/"
+   ],
+   [
+    "26.07.2026שינוי הסדרי החנייה ברחוב דרך יבנה",
+    "https://www.rehovot.muni.il/news/1831/"
+   ],
+   [
+    "15.07.2026שינויים בהסדרי החנייה ברחוב דרך יבנה",
+    "https://www.rehovot.muni.il/news/1824/"
+   ],
+   [
+    "15.07.2026עדכון ימים ושעות פעילות המזרקות בפארק המייסדים",
+    "https://www.rehovot.muni.il/news/1821/"
+   ],
+   [
+    "25.06.2026הודעה לציבור - הגשת בקשות לרישיונות כריתה והעתקת עצים באמצעות מערכת \"י",
+    "https://www.rehovot.muni.il/news/1809/"
+   ],
+   [
+    "04.06.2026מטרונית הקו הכחול מגיעה לרחובות",
+    "https://www.rehovot.muni.il/news/1780/"
+   ],
+   [
+    "10.03.2026שדרוג מערך הפצת המידע העירוני בשגרה ובחירום: הצטרפו לקבוצות הווטסאפ הע",
+    "https://www.rehovot.muni.il/news/1650/"
+   ],
+   [
+    "25.02.2026עדכון הסדרי תנועה לתאריך 25.2.26",
+    "https://www.rehovot.muni.il/news/1684/"
+   ],
+   [
+    "25.02.2026 עדכון הסדרי תנועה לתאריך 25-26.2.26",
+    "https://www.rehovot.muni.il/news/1683/"
+   ],
+   [
+    "22.02.2026עדכון הסדרי תנועה לתאריך 22.2.26",
+    "https://www.rehovot.muni.il/news/1686/"
+   ],
+   [
+    "15.02.2026עדכון הסדרי תנועה לתאריך 15.02.26",
+    "https://www.rehovot.muni.il/news/1660/"
+   ],
+   [
+    "12.01.2026עדכון הסדרי תנועה לתאריך 23.12.25",
+    "https://www.rehovot.muni.il/news/1647/"
+   ],
+   [
+    "01.01.2026עדכון הסדרי תנועה לתאריך 01.01.26 >>",
+    "https://www.rehovot.muni.il/news/1648/"
+   ],
+   [
+    "14.12.2025עדכון הסדרי תנועה לתאריך 14.12.25",
+    "https://www.rehovot.muni.il/news/1638/"
+   ],
+   [
+    "07.12.2025עדכון הסדרי תנועה לתאריך 7.12.2025",
+    "https://www.rehovot.muni.il/news/1631/"
+   ],
+   [
+    "03.12.2025עדכון הסדרי תנועה לתאריך 30.11.25",
+    "https://www.rehovot.muni.il/news/1630/"
+   ],
+   [
+    "31.07.2025תחנה נוספת בדרך למהפכה התחבורתית ברחובות: המשך עבודות להקמת הקו הכחול ",
+    "https://www.rehovot.muni.il/news/1598/"
+   ],
+   [
+    "04.06.2025רחובות עולה על המסלול! | הקו הכחול - תחבורה קלה עם נתיב משלה",
+    "https://www.rehovot.muni.il/news/1566/"
+   ],
+   [
+    "אתר החירום",
+    "https://www.rehovot.muni.il/herum/"
+   ],
+   [
+    "ערוץ היוטיוב של העירייה",
+    "https://www.youtube.com/channel/UCVL8Q8KL3Rlgq-Qzdo0g0nA"
+   ],
+   [
+    "האפליקציה העירונית",
+    "https://www.rehovot.muni.il/getapp/"
+   ],
+   [
+    "עמוד האינסטגרם העירוני",
+    "https://www.instagram.com/rehovotcity/"
+   ],
+   [
+    "עמוד הפייסבוק העירוני",
+    "https://www.facebook.com/Rehovot"
+   ],
+   [
+    "הצטרפות לניוזלטר העירוני",
+    "https://www.rehovot.muni.il/newsletter/"
+   ],
+   [
+    "יצירת קשר עם העירייה באמצעות הווטסאפ",
+    "https://www.rehovot.muni.il/728/"
+   ],
+   [
+    "ערוץ הטלגרם העירוני",
+    "https://t.me/rehovotinfo"
+   ],
+   [
+    "עמוד הטיק טוק של רחובות",
+    "https://www.tiktok.com/@rehovot_city?_t=8Zeo9QiXPG5&_r=1"
+   ],
+   [
+    "בילוי ופנאי אירועים, פעילויות ותרבות בעיר",
+    "https://www.rehovot.muni.il/118/"
+   ],
+   [
+    "שירותים בקליק כל השירותים המקוונים לפי נושאים",
+    "https://www.rehovot.muni.il/services/"
+   ],
+   [
+    "עסקים כל המידע הרלוונטי בנושא עסקים בעיר רחובות",
+    "https://www.rehovot.muni.il/519/"
+   ],
+   [
+    "תושבות ותושבים המידע המלא ומגוון הנושאים והשירותים באתר",
+    "https://www.rehovot.muni.il/14/"
+   ],
+   [
+    "הקו הכחול",
+    "https://www.rehovot.muni.il/%D7%94%D7%A7%D7%95-%D7%94%D7%9B%D7%97%D7%95%D7%9C/"
+   ],
+   [
+    "המשך למטה",
+    "https://www.rehovot.muni.il/#news"
+   ],
+   [
+    "המרחב הציבורי הופך לגלריה חיה: עיריית רחובות הופכת את ארונות החשמל והתקשורת האפו",
+    "https://www.rehovot.muni.il/articles/item/7176/"
+   ],
+   [
+    "קולטני הניקוז נוקו, תשתיות נבדקו וצוותי החירום תוגברו: עיריית רחובות ערוכה לסוף ",
+    "https://www.rehovot.muni.il/articles/item/7175/"
+   ],
+   [
+    "גם פעם אחת היא יותר מדי! עיריית רחובות תציין את חודש המודעות למניעת אלימות כלפי ",
+    "https://www.rehovot.muni.il/articles/item/7174/"
+   ],
+   [
+    "\"מעבר לעתיד\": תערוכת אומני מידברן חוזרת לרחובות 02/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7173/"
+   ],
+   [
+    "\"תן לו לדבר\": פודקאסט חדש נותן במה לאומניות ולאומנים שצמחו ברחובות 04/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7172/"
+   ],
+   [
+    "אנחנו בונים, אתם בוחרים: עיריית רחובות מזמינה את תושבות ותושבי העיר לבחור את שם ",
+    "https://www.rehovot.muni.il/articles/item/7192/"
+   ],
+   [
+    "חנוכה מלא באור: מחזמר \"היפה והחיה\", מרוץ משפחות, הצגות, סדנאות, והדלקות נרות קהי",
+    "https://www.rehovot.muni.il/articles/item/7191/"
+   ],
+   [
+    "היערכות לאירוע גשם חריג ולשיטפונות משמעותיים במרכז הארץ: עיריית רחובות נערכה בהת",
+    "https://www.rehovot.muni.il/articles/item/7190/"
+   ],
+   [
+    "מיטל קופרברג מונתה לממלאת מקום מנכ״ל ה.ל.ר 30/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7189/"
+   ],
+   [
+    "\"נפגשים בשכונה\": עיריית רחובות השיקה מיזם חדש של מפגשים בשכונות - המפגש הראשון ה",
+    "https://www.rehovot.muni.il/articles/item/7188/"
+   ],
+   [
+    "עיריית רחובות למדינה - אל תפקירו את נפגעי הטיל האיראני: העירייה קוראת לתיקון חוק",
+    "https://www.rehovot.muni.il/articles/item/7187/"
+   ],
+   [
+    "עיריית רחובות שמה סוף לתופעת הרכבים הנטושים: 276 רכבים כבר פונו מהמרחב הציבורי 2",
+    "https://www.rehovot.muni.il/articles/item/7186/"
+   ],
+   [
+    "לראשונה ברחובות: \"פסטיבל ירוק\" יתקיים בעיר לרגל ט\"ו בשבט - הציבור מוזמן לקחת חלק",
+    "https://www.rehovot.muni.il/articles/item/7184/"
+   ],
+   [
+    "לקראת מרוץ הלילה של רחובות: הסדרי תנועה, חניה ונגישות 22/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7183/"
+   ],
+   [
+    "שומרים על בריאות הציבור: עיריית רחובות יוצאת למבצע הדברה נגד הזחל המזיק טוואי הת",
+    "https://www.rehovot.muni.il/articles/item/7182/"
+   ],
+   [
+    "אסיפת האזרחים הראשונה ברחובות יצאה לדרך 17/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7181/"
+   ],
+   [
+    "רחובות עוברת לירוק: חגיגת \"גרין נובמבר\" ברחבי העיר - שבוע של קיימות, יצירה וחיסכ",
+    "https://www.rehovot.muni.il/articles/item/7180/"
+   ],
+   [
+    "כמיטב המסורת: כ-200 עובדות ועובדי עיריית רחובות ציינו את חג הסגד באירוע חגיגי 10",
+    "https://www.rehovot.muni.il/articles/item/7179/"
+   ],
+   [
+    "מי שמשחית - ישלם: עיריית רחובות שלחה דרישות תשלום בגובה 62,564 ש\"ח להורי המעורבי",
+    "https://www.rehovot.muni.il/articles/item/7178/"
+   ],
+   [
+    "למעלה מעשירית מכמות הגשם השנתית בסופ\"ש אחד ברחובות: ההיערכות המוקדמת והתגובה המה",
+    "https://www.rehovot.muni.il/articles/item/7177/"
+   ],
+   [
+    "המרחב הציבורי הופך לגלריה חיה: עיריית רחובות הופכת את ארונות החשמל והתקשורת האפו",
+    "https://www.rehovot.muni.il/articles/item/7176/"
+   ],
+   [
+    "קולטני הניקוז נוקו, תשתיות נבדקו וצוותי החירום תוגברו: עיריית רחובות ערוכה לסוף ",
+    "https://www.rehovot.muni.il/articles/item/7175/"
+   ],
+   [
+    "גם פעם אחת היא יותר מדי! עיריית רחובות תציין את חודש המודעות למניעת אלימות כלפי ",
+    "https://www.rehovot.muni.il/articles/item/7174/"
+   ],
+   [
+    "\"מעבר לעתיד\": תערוכת אומני מידברן חוזרת לרחובות 02/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7173/"
+   ],
+   [
+    "\"תן לו לדבר\": פודקאסט חדש נותן במה לאומניות ולאומנים שצמחו ברחובות 04/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7172/"
+   ],
+   [
+    "אנחנו בונים, אתם בוחרים: עיריית רחובות מזמינה את תושבות ותושבי העיר לבחור את שם ",
+    "https://www.rehovot.muni.il/articles/item/7192/"
+   ],
+   [
+    "חנוכה מלא באור: מחזמר \"היפה והחיה\", מרוץ משפחות, הצגות, סדנאות, והדלקות נרות קהי",
+    "https://www.rehovot.muni.il/articles/item/7191/"
+   ],
+   [
+    "היערכות לאירוע גשם חריג ולשיטפונות משמעותיים במרכז הארץ: עיריית רחובות נערכה בהת",
+    "https://www.rehovot.muni.il/articles/item/7190/"
+   ],
+   [
+    "מיטל קופרברג מונתה לממלאת מקום מנכ״ל ה.ל.ר 30/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7189/"
+   ],
+   [
+    "\"נפגשים בשכונה\": עיריית רחובות השיקה מיזם חדש של מפגשים בשכונות - המפגש הראשון ה",
+    "https://www.rehovot.muni.il/articles/item/7188/"
+   ],
+   [
+    "עיריית רחובות למדינה - אל תפקירו את נפגעי הטיל האיראני: העירייה קוראת לתיקון חוק",
+    "https://www.rehovot.muni.il/articles/item/7187/"
+   ],
+   [
+    "עיריית רחובות שמה סוף לתופעת הרכבים הנטושים: 276 רכבים כבר פונו מהמרחב הציבורי 2",
+    "https://www.rehovot.muni.il/articles/item/7186/"
+   ],
+   [
+    "לראשונה ברחובות: \"פסטיבל ירוק\" יתקיים בעיר לרגל ט\"ו בשבט - הציבור מוזמן לקחת חלק",
+    "https://www.rehovot.muni.il/articles/item/7184/"
+   ],
+   [
+    "לקראת מרוץ הלילה של רחובות: הסדרי תנועה, חניה ונגישות 22/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7183/"
+   ],
+   [
+    "שומרים על בריאות הציבור: עיריית רחובות יוצאת למבצע הדברה נגד הזחל המזיק טוואי הת",
+    "https://www.rehovot.muni.il/articles/item/7182/"
+   ],
+   [
+    "אסיפת האזרחים הראשונה ברחובות יצאה לדרך 17/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7181/"
+   ],
+   [
+    "רחובות עוברת לירוק: חגיגת \"גרין נובמבר\" ברחבי העיר - שבוע של קיימות, יצירה וחיסכ",
+    "https://www.rehovot.muni.il/articles/item/7180/"
+   ],
+   [
+    "כמיטב המסורת: כ-200 עובדות ועובדי עיריית רחובות ציינו את חג הסגד באירוע חגיגי 10",
+    "https://www.rehovot.muni.il/articles/item/7179/"
+   ],
+   [
+    "מי שמשחית - ישלם: עיריית רחובות שלחה דרישות תשלום בגובה 62,564 ש\"ח להורי המעורבי",
+    "https://www.rehovot.muni.il/articles/item/7178/"
+   ],
+   [
+    "למעלה מעשירית מכמות הגשם השנתית בסופ\"ש אחד ברחובות: ההיערכות המוקדמת והתגובה המה",
+    "https://www.rehovot.muni.il/articles/item/7177/"
+   ],
+   [
+    "המרחב הציבורי הופך לגלריה חיה: עיריית רחובות הופכת את ארונות החשמל והתקשורת האפו",
+    "https://www.rehovot.muni.il/articles/item/7176/"
+   ],
+   [
+    "קולטני הניקוז נוקו, תשתיות נבדקו וצוותי החירום תוגברו: עיריית רחובות ערוכה לסוף ",
+    "https://www.rehovot.muni.il/articles/item/7175/"
+   ],
+   [
+    "גם פעם אחת היא יותר מדי! עיריית רחובות תציין את חודש המודעות למניעת אלימות כלפי ",
+    "https://www.rehovot.muni.il/articles/item/7174/"
+   ],
+   [
+    "\"מעבר לעתיד\": תערוכת אומני מידברן חוזרת לרחובות 02/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7173/"
+   ],
+   [
+    "\"תן לו לדבר\": פודקאסט חדש נותן במה לאומניות ולאומנים שצמחו ברחובות 04/11/2026",
+    "https://www.rehovot.muni.il/articles/item/7172/"
+   ],
+   [
+    "לכל העדכונים החמים",
+    "https://www.rehovot.muni.il/articles/"
+   ],
+   [
+    "",
+    "https://api.whatsapp.com/send?phone=972508806106"
+   ],
+   [
+    "לפנייה באמצעות הוואטסאפ 050-8806106",
+    "https://api.whatsapp.com/send?phone=972508806106"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/moked/"
+   ],
+   [
+    "לפנייה מקוונת באתר העירייה",
+    "https://www.rehovot.muni.il/moked/"
+   ],
+   [
+    "",
+    "https://www.rehovot.muni.il/getapp/"
+   ],
+   [
+    "לפנייה באמצעות אפליקציה העירונית",
+    "https://www.rehovot.muni.il/getapp/"
+   ],
+   [
+    "כותרת תחתונה של האתר. לחץ לדילוג על איזור זה",
+    "https://www.rehovot.muni.il/#"
+   ],
+   [
+    "פניה למוקד העירוני 106",
+    "https://www.rehovot.muni.il/371/"
+   ],
+   [
+    "צרו קשר עם מחלקות ואגפי העירייה",
+    "https://www.rehovot.muni.il/phonebook/"
+   ],
+   [
+    "מועדי פינוי אשפה וגזם",
+    "https://www.rehovot.muni.il/254/"
+   ],
+   [
+    "הרשמה לניוזלטר",
+    "https://www.rehovot.muni.il/newsletter/"
+   ],
+   [
+    "קיבלתם שירות טוב? ספרו לנו!",
+    "https://www.rehovot.muni.il/709/"
+   ],
+   [
+    "נוער",
+    "https://www.rehovot.muni.il/323/"
+   ],
+   [
+    "צעירים וסטודנטים",
+    "https://www.rehovot.muni.il/161/"
+   ],
+   [
+    "נשים",
+    "https://www.rehovot.muni.il/164/"
+   ],
+   [
+    "תושבים ותיקים",
+    "https://www.rehovot.muni.il/331/"
+   ],
+   [
+    "עולים חדשים",
+    "https://www.rehovot.muni.il/183/"
+   ],
+   [
+    "החברה העירונית לתרבות ספורט ונופש",
+    "http://www.ironit-rehovot.co.il/"
+   ],
+   [
+    "ה.ל.ר- החברה לפיתוח רחובות",
+    "http://www.hlr.co.il/"
+   ],
+   [
+    "תאגיד המים \"הבאר השלישית",
+    "https://www.habeer3.co.il/"
+   ],
+   [
+    "\"בית העם\" - היכל התרבות העירוני",
+    "https://www.beithaam.co.il/"
+   ],
+   [
+    "רשת חוויות",
+    "https://www.havayot.org.il/"
+   ],
+   [
+    "הצטרפו אלינו ברשתות החברתיות",
+    "https://www.rehovot.muni.il/911/"
+   ]
+  ],
+  "frames": [
+   "https://www.rehovot.muni.il/",
+   "about:blank"
+  ],
+  "text": "דלג לתוכן העמוד\nX\nתושבים ותיקים\nאודות העיר והעירייה\nמידע ושקיפות\nמכרזים ודרושים\nדברו איתנו\nהטבות למילואים\nהשכונה שלי\nРусский\nאזור אישי\nנגישות\nשפות\nבחר שפה\nעברית\nאבחזית\nאודיה (אוריה)\nאודמורטית\nאווארית\nאוודהית\nאווה\nאוזבקית\nאויגורית\nאוסטית\nאוקסיטנית\nאוקראינית\nאורדו\nאורומו\nאזרית\nאיבן\nאיגבו\nאיטלקית\nאיימרה\nאילוקאנו\nאינדונזית\nאינוקטוט (כתב הברות)\nאינוקטוט (כתב לטיני)\nאיסלנדית\nאירית\nאלבנית\nאלור\nאמהרית\nאנגלית\nאנדומבה\nאנקו\nאסאמית\nאסטונית\nאספרנטו\nאפריקאנס\nאצ'אית\nאקולית\nארמנית\nבאולה\nבאטאק טובא\nבאטאק סימאלונגון\nבאטאק קארו\nבאלינזית\nבאמבארה\nבאסקית\nבוג'פורית\nבולגרית\nבוסנית\nבוריאטית\nבורמזית\nבטאווי\nביקול\nבלארוסית\nבלוצ'ית\nבמבה\nבנגלית\nברטונית\nבשקירית\nג'אווה\nג'ינגפו\nגא\nגאורגית\nגאלית סקוטית\nגוארני\nגוג'ראטית\nגליציאנית\nגרמנית\nדארית\nדוגרי\nדזונגקה\nדיבהית\nדיולה\nדינקה\nדנית\nהאוסה\nהאקה צ'ין\nהוואית\nהולנדית\nהונגרית\nהונסריק\nהיליגאינון\nהינדי\nהמונג\nוואראי\nוולופית\nוולשית\nוייטנאמית\nונדה\nונטית\nזולו\nזפוטק\nחאסית\nחמרית\nטאמזיט\nטג'יקית\nטהיטית\nטובאנית\nטווי\nטולו\nטומבוקה\nטונגאית\nטוק פיסין\nטורקית\nטורקמנית\nטטום\nטטרית\nטטרית של קרים (כתב לטיני)\nטטרית של קרים (כתב קירילי)\nטיב\nטיבטית\nטלוגו\nטמילית\nטסוואנה\nטסונגה\nיוונית\nיורובה\nיידיש\nיפנית\nכורדית (כורמנג'ית)\nכורדית (סורנית)\nכלשיסוט\nלאו\nלואו\nלוגנדה\nלומברדית\nלוקסמבורגית\nלטבית\nלטגלית\nלטינית\nליגורית\nליטאית\nלימבורגית\nלינגאלה\nמאדורית\nמאורית\nמאיה של יוקטן\nמאיטילית\nמאם\nמאנית\nמאקאסאר\nמארית מזרחית\nמונגולית\nמיזו\nמייטילון (מניפורית)\nמינאנקבאו\nמלאית\nמלאית (ג'אווי)\nמלגשית\nמלטית\nמליאלאם\nמקדונית\nמראטהית\nמרוואדית\nמרשלית\nנאוואטל (וואסטקה המזרחית)\nנדאו\nנדבלה (דרום)\nנואר\nנורווגית\nנפאל בהאסה (נווארית)\nנפאלית\nסאחה\nסאמית (צפון)\nסאנטאלי (כתב אול צ'יקי)\nסאנטאלי (כתב לטיני)\nסבואנו\nסוואהילית\nסוואזית\nסומלית\nסונדנזית\nסוסו\nסינדהי\nסינהלית\nסינית (מסורתית)\n‏סינית (פשוטה)\nסיציליאנית\nסלובנית\nסלובקית\nסמואית\nסנגו\nסנסקריט\nססוטו\nספדית\nספרדית\nסרבית\nעפרית\nערבית\nפארואזית\nפולאנית\nפולנית\nפון\nפורטוגזית (ברזיל)\nפורטוגזית (פורטוגל)\nפורלן\nפטואה ג'מייקנית\nפיג'ית\nפיליפינית\nפינית\nפנג'אבי (גורמוקי)\nפנג'אבי (שאהמוקי)\nפנגסינן\nפפיאמנטו\nפריזית\nפרסית\nפשטו\nצ'ובשית\nצ'וקזית\nצ'ילובה\nצ'יצ'ווה\nצ'כית\nצ'מורו\nצ'צ'נית\nצרפתית\nצרפתית (קנדה)\nקאנאדה\nקאקצ'יאית\nקומי\nקונקאנית\nקוסה\nקוקבורוק\nקוריאנית\nקורסיקאית\nקזאחית\nקטלאנית\nקיג'ה\nקיטובה\nקינירואנדה\nקיקונגו\nקירגיזית\nקנורי\nקנטונזית\nקפמפנגנית\nקצ'ואה\nקרואטית\nקריאולית האיטית\nקריאולית סיישלית\nקריאולית של מאוריציוס\nקריו\nרומאני\nרומנית\nרונדית\nרוסית\nשאן\nשוודית\nשונה\nשלזית\nתאית\nתיגרינית\nתמזיגת (טיפינאג)\nPowered by\nTranslate\nחיפוש\nעצור / הפעל וידיאו\nהודעות\n05.12.2026הודעת עיריית רחובות | 5.12.26, שעה 23:25 >>\n01.12.2026שינויים בסדרי קבלת הקהל בעירייה ובתאגיד המים \"הבאר השלישית\" בחג החנוכה\n01.12.2026שינויים בהסדרי התנועה ברחוב משולם סרנגה לטובת החלפת תשתית מים ישנה לתשתית חדשה\n30.11.2026היערכות לאירוע גשם חריג ולשיטפונות משמעותיים במרכז הארץ >>\n29.11.2026המשך שינויים בהסדרי התנועה בשדרות ח\"ן לטובת שדרוג קו הביוב\n26.11.2026בעקבות התפרצות מחלת הכלבת בישראל: עיריית רחובות קוראת לציבור לגלות ערנות ולהקפיד על הנחיות למניעת הידבקות במחלה >>\n26.11.2026עדכון על עבודות שיקום ופיתוח ברחוב הגליל\n15.11.2026הודעה בדבר הגשת בקשה לאישור הסדר פשרה בתובענה ייצוגית >>\n05.11.2026שינויים בהסדרי התנועה ברחוב משולם סרנגה בשל עבודות תשתית\n03.11.2026הודעה בדבר הגשת בקשה לאישור הסדר פשרה בבקשות תובענות ייצוגית >>\n13.10.2026במיוחד בשבילכם: עיריית רחובות מקדמת הוזלה בתעריפי החניה לטובת תושבות ותושבי רחובות >>\n26.07.2026שינוי הסדרי החנייה ברחוב דרך יבנה\n15.07.2026שינויים בהסדרי החנייה ברחוב דרך יבנה\n15.07.2026עדכון ימים ושעות פעילות המזרקות בפארק המייסדים\n25.06.2026הודעה לציבור - הגשת בקשות לרישיונות כריתה והעתקת עצים באמצעות מערכת \"יעלה\" >>\n04.06.2026מטרונית הקו הכחול מגיעה לרחובות\n10.03.2026שדרוג מערך הפצת המידע העירוני בשגרה ובחירום: הצטרפו לקבוצות הווטסאפ העירוניות השקטות למידע בנושאי תחבורה, חירום, שכונות ועוד\n25.02.2026עדכון הסדרי תנועה לתאריך 25.2.26\n25.02.2026 עדכון הסדרי תנועה לתאריך 25-26.2.26\n22.02.2026עדכון הסדרי תנועה לתאריך 22.2.26\n15.02.2026עדכון הסדרי תנועה לתאריך 15.02.26\n12.01.2026עדכון הסדרי תנועה לתאריך 23.12.25\n01.01.2026עדכון הסדרי תנועה לתאריך 01.01.26 >>  \n14.12.2025עדכון הסדרי תנועה לתאריך 14.12.25\n07.12.2025עדכון הסדרי תנועה לתאריך 7.12.2025\n03.12.2025עדכון הסדרי תנועה לתאריך 30.11.25\n31.07.2025תחנה נוספת בדרך למהפכה התחבורתית ברחובות: המשך עבודות להקמת הקו הכחול במקטע חדש\n04.06.2025רחובות עולה על המסלול! | הקו הכחול - תחבורה קלה עם נתיב משלה\nהקודם\n עצור\nהבא\nאתר החירום     \n12°\n\t\nכעת ברחובות\nגשם כבד\n1 אני רוצה\nלקבל מידע\nלהגיש בקשה\nליצור קשר\nלתאם פגישה\nלשלם\n2 בנושא\nלצפות בישיבת מועצת העיר\nלשעת חירום\nהטבת שעתיים חניה חינם בכחול לבן\nשעות קבלת קהל\nביטוח תלמידות ותלמידים\nההתחדשות העירונית באושיות\nההתחדשות העירונית במילצ'ן\nההתחדשות העירונית במתחם האצ\"ל\nההתחדשות העירונית בקריית משה\nההתחדשות העירונית במתחם מרמורק\nההתחדשות העירונית בשעריים\n3 לקבל מידע\nלצפייה\nבצע \n       \nבילוי ופנאי\nאירועים, פעילויות ותרבות בעיר\n \nשירותים בקליק\nכל השירותים המקוונים לפי נושאים\n \nעסקים\nכל המידע הרלוונטי בנושא עסקים בעיר רחובות\n \nתושבות ותושבים\nהמידע המלא ומגוון הנושאים והשירותים באתר\n \nהקו הכחול\nהמשך למטה\nעדכונים חמים\nPrevious\nהמרחב הציבורי הופך לגלריה חיה: עיריית רחובות הופכת את ארונות החשמל והתקשורת האפורים ליצירות אמנות צבעוניות ברחבי העיר\n\n06/11/2026\nקולטני הניקוז נוקו, תשתיות נבדקו וצוותי החירום תוגברו: עיריית רחובות ערוכה לסוף השבוע הגשום, צוותי העירייה בכוננות מוגברת למתן מענה למפגעים ולהצפות\n\n06/11/2026\nגם פעם אחת היא יותר מדי! עיריית רחובות תציין את חודש המודעות למניעת אלימות כלפי נשים בשורת אירועים ופעילויות ברחבי העיר\n\n04/11/2026\n\"מעבר לעתיד\": תערוכת אומני מידברן חוזרת לרחובות\n\n02/11/2026\n\"תן לו לדבר\": פודקאסט חדש נותן במה לאומניות ולאומנים שצמחו ברחובות\n\n04/11/2026\nאנחנו בונים, אתם בוחרים: עיריית רחובות מזמינה את תושבות ותושבי העיר לבחור את שם הרובע המתחדש בקריית משה\n\n02/12/2026\nחנוכה מלא באור: מחזמר \"היפה והחיה\", מרוץ משפחות, הצגות, סדנאות, והדלקות נרות קהילתיות - כל פעילויות חנוכה ברחובות\n\n01/12/2026\nהיערכות לאירוע גשם חריג ולשיטפונות משמעותיים במרכז הארץ: עיריית רחובות נערכה בהתאם ובמקביל מפרסמת את רשימת המוקדים המועדים להצפות עד להשלמת תכנית האב לניקוז\n\n30/11/2026\nמיטל קופרברג מונתה לממלאת מקום מנכ״ל ה.ל.ר\n\n30/11/2026\n\"נפגשים בשכונה\": עיריית רחובות השיקה מיזם חדש של מפגשים בשכונות - המפגש הראשון התקיים בשכונת אושיות\n\n25/11/2026\nעיריית רחובות למדינה - אל תפקירו את נפגעי הטיל האיראני: העירייה קוראת לתיקון חוק השיקום המעכב את שיקומו של מתחם טלר-ביל\"ו-חרל\"פ בלב העיר\n\n24/11/2026\nעיריית רחובות שמה סוף לתופעת הרכבים הנטושים: 276 רכבים כבר פונו מהמרחב הציבורי\n\n23/11/2026\nלראשונה ברחובות:  \"פסטיבל ירוק\" יתקיים בעיר לרגל ט\"ו בשבט - הציבור מוזמן לקחת חלק בתכנון הפעילויות\n\n24/11/2026\nלקראת מרוץ הלילה של רחובות: הסדרי תנועה, חניה ונגישות\n\n22/11/2026\nשומרים על בריאות הציבור: עיריית רחובות יוצאת למבצע הדברה נגד הזחל המזיק טוואי התהלוכה\n\n17/11/2026\nאסיפת האזרחים הראשונה ברחובות יצאה לדרך\n\n17/11/2026\nרחובות עוברת לירוק: חגיגת \"גרין נובמבר\" ברחבי העיר - שבוע של קיימות, יצירה וחיסכון לכל המשפחה\n\n16/11/2026\nכמיטב המסורת: כ-200 עובדות ועובדי עיריית רחובות ציינו את חג הסגד באירוע חגיגי\n\n10/11/2026\nמי שמשחית - ישלם: עיריית רחובות שלחה דרישות תשלום בגובה 62,564 ש\"ח להורי המעורבים באירועי הוונדליזם בעיר\n\n09/11/2026\nלמעלה מעשירית מכמות הגשם השנתית בסופ\"ש אחד ברחובות: ההיערכות המוקדמת והתגובה המהירה בשטח - עיריית רחובות מסכמת סוף שבוע סוער במיוחד\n\n08/11/2026\nהמרחב הציבורי הופך לגלריה חיה: עיריית רחובות הופכת את ארונות החשמל והתקשורת האפורים ליצירות אמנות צבעוניות ברחבי העיר\n\n06/11/2026\nקולטני הניקוז נוקו, תשתיות נבדקו וצוותי החירום תוגברו: עיריית רחובות ערוכה לסוף השבוע הגשום, צוותי העירייה בכוננות מוגברת למתן מענה למפגעים ולהצפות\n\n06/11/2026\nגם פעם אחת היא יותר מדי! עיריית רחובות תציין את חודש המודעות למניעת אלימות כלפי נשים בשורת אירועים ופעילויות ברחבי העיר\n\n04/11/2026\n\"מעבר לעתיד\": תערוכת אומני מידברן חוזרת לרחובות\n\n02/11/2026\n\"תן לו לדבר\": פודקאסט חדש נותן במה לאומניות ולאומנים שצמחו ברחובות\n\n04/11/2026\nאנחנו בונים, אתם בוחרים: עיריית רחובות מזמינה את תושבות ותושבי העיר לבחור את שם הרובע המתחדש בקריית משה\n\n02/12/2026\nחנוכה מלא באור: מחזמר \"היפה והחיה\", מרוץ משפחות, הצגות, סדנאות, והדלקות נרות קהילתיות - כל פעילויות חנוכה ברחובות\n\n01/12/2026\nהיערכות לאירוע גשם חריג ולשיטפונות משמעותיים במרכז הארץ: עיריית רחובות נערכה בהתאם ובמקביל מפרסמת את רשימת המוקדים המועדים להצפות עד להשלמת תכנית האב לניקוז\n\n30/11/2026\nמיטל קופרברג מונתה לממלאת מקום מנכ״ל ה.ל.ר\n\n30/11/2026\n\"נפגשים בשכונה\": עיריית רחובות השיקה מיזם חדש של מפגשים בשכונות - המפגש הראשון התקיים בשכונת אושיות\n\n25/11/2026\nעיריית רחובות למדינה - אל תפקירו את נפגעי הטיל האיראני: העירייה קוראת לתיקון חוק השיקום המעכב את שיקומו של מתחם טלר-ביל\"ו-חרל\"פ בלב העיר\n\n24/11/2026\nעיריית רחובות שמה סוף לתופעת הרכבים הנטושים: 276 רכבים כבר פונו מהמרחב הציבורי\n\n23/11/2026\nלראשונה ברחובות:  \"פסטיבל ירוק\" יתקיים בעיר לרגל ט\"ו בשבט - הציבור מוזמן לקחת חלק בתכנון הפעילויות\n\n24/11/2026\nלקראת מרוץ הלילה של רחובות: הסדרי תנועה, חניה ונגישות\n\n22/11/2026\nשומרים על בריאות הציבור: עיריית רחובות יוצאת למבצע הדברה נגד הזחל המזיק טוואי התהלוכה\n\n17/11/2026\nאסיפת האזרחים הראשונה ברחובות יצאה לדרך\n\n17/11/2026\nרחובות עוברת לירוק: חגיגת \"גרין נובמבר\" ברחבי העיר - שבוע של קיימות, יצירה וחיסכון לכל המשפחה\n\n16/11/2026\nכמיטב המסורת: כ-200 עובדות ועובדי עיריית רחובות ציינו את חג הסגד באירוע חגיגי\n\n10/11/2026\nמי שמשחית - ישלם: עיריית רחובות שלחה דרישות תשלום בגובה 62,564 ש\"ח להורי המעורבים באירועי הוונדליזם בעיר\n\n09/11/2026\nלמעלה מעשירית מכמות הגשם השנתית בסופ\"ש אחד ברחובות: ההיערכות המוקדמת והתגובה המהירה בשטח - עיריית רחובות מסכמת סוף שבוע סוער במיוחד\n\n08/11/2026\nהמרחב הציבורי הופך לגלריה חיה: עיריית רחובות הופכת את ארונות החשמל והתקשורת האפורים ליצירות אמנות צבעוניות ברחבי העיר\n\n06/11/2026\nקולטני הניקוז נוקו, תשתיות נבדקו וצוותי החירום תוגברו: עיריית רחובות ערוכה לסוף השבוע הגשום, צוותי העירייה בכוננות מוגברת למתן מענה למפגעים ולהצפות\n\n06/11/2026\nגם פעם אחת היא יותר מדי! עיריית רחובות תציין את חודש המודעות למניעת אלימות כלפי נשים בשורת אירועים ופעילויות ברחבי העיר\n\n04/11/2026\n\"מעבר לעתיד\": תערוכת אומני מידברן חוזרת לרחובות\n\n02/11/2026\n\"תן לו לדבר\": פודקאסט חדש נותן במה לאומניות ולאומנים שצמחו ברחובות\n\n04/11/2026\nNext\nלכל העדכונים החמים \nצור איתנו קשר\nסגור\n\nלפנייה\nבאמצעות הוואטסאפ\n050-8806106\n\nלפנייה\nבאמצעות הטלפון\n08-9392106\n\nלפנייה מקוונת\nבאתר העירייה\n\n \n\nלפנייה\nבאמצעות הדוא\"ל\n\nלפנייה באמצעות\nאפליקציה העירונית\n\nלפנייה באמצעות הפקס\n08-9392340\n\nכותרת תחתונה של האתר. לחץ לדילוג על איזור זה\nשירותים מהירים\nפניה למוקד העירוני 106\nצרו קשר עם מחלקות ואגפי העירייה\nמועדי פינוי אשפה וגזם\nהרשמה לניוזלטר\nקיבלתם שירות טוב? ספרו לנו!\n\n \n\nתושבים\nנוער\nצעירים וסטודנטים\nנשים\nתושבים ותיקים\nעולים חדשים\nחברות ותאגידים עירוניים\nהחברה העירונית לתרבות ספורט ונופש\nה.ל.ר- החברה לפיתוח רחובות\nתאגיד המים \"הבאר השלישית\"\n\"בית העם\" - היכל התרבות העירוני\nרשת חוויות\nהצטרפו אלינו ברשתות החברתיות\nפייסבוק\nאינסטגרם\nטלגרם\nלהצטרפות לעדכונים שלנו בוואטסאפ \nיוטיוב\nטיקטוק\nמפת האתר | תנאי שימוש והגנת הפרטיות | הצהרת נגישות\nהאתר הוקם ע\"י אגף דוברות והסברה ואגף מערכות מידע בעיריית רחובות, באמצעות חברת בינה © כל הזכויות שמורות\nכתובתנו: רחוב ביל\"ו 2, רחובות, ת.ד 1111",
+  "seconds": 5.1
  }
 ]
