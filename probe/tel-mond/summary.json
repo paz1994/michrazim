@@ -4,13 +4,71 @@
  "tried": [
   {
    "url": "https://www.tel-mond.muni.il/",
-   "status": 403
-  },
-  {
-   "url": "https://www.telmond.org.il/",
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.telmond.org.il/\nCall log:\nnavigating to \"https://www.telmond.org.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.tel-mond.muni.il/",
+   "title": "מועצה מקומית תל מונד",
+   "text_len": 1671,
+   "html_len": 100447,
+   "date_count": 8,
+   "michraz_count": 3
+  },
+  {
+   "n": 1,
+   "url": "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+   "title": "פרסומי מכרזים | מועצה מקומית תל מונד",
+   "text_len": 871,
+   "html_len": 81027,
+   "date_count": 0,
+   "michraz_count": 7,
+   "from_link": "פרסומי מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/",
+   "title": "מכרזים פומביים | מועצה מקומית תל מונד",
+   "text_len": 948,
+   "html_len": 83081,
+   "date_count": 0,
+   "michraz_count": 10,
+   "from_link": "מכרזים פומביים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/",
+   "title": "מכרזים והתקשרויות | מועצה מקומית תל מונד",
+   "text_len": 1067,
+   "html_len": 132913,
+   "date_count": 0,
+   "michraz_count": 7,
+   "from_link": "מכרזים והתקשרויות"
+  }
+ ],
+ "links": [
+  {
+   "text": "פרסומי מכרזים",
+   "href": "https://www.tel-mond.muni.il/%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99-%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+  },
+  {
+   "text": "מכרזים פומביים",
+   "href": "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%A4%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%9D/"
+  },
+  {
+   "text": "מכרזים והתקשרויות",
+   "href": "https://www.tel-mond.muni.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/"
+  },
+  {
+   "text": "שמות חברי ועדת מכרזים",
+   "href": "https://www.tel-mond.muni.il/%D7%A9%D7%9E%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%95%D7%A2%D7%93%D7%94/"
+  },
+  {
+   "text": "אגף רכש תאום ובקרה",
+   "href": "https://www.tel-mond.muni.il/%D7%A8%D7%9B%D7%A9-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%97%D7%95%D7%96%D7%99%D7%9D/"
+  }
+ ],
+ "deeper_links": []
 }
