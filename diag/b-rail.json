@@ -1,0 +1,20 @@
+[
+ {
+  "url": "https://www.rail.co.il/",
+  "status": 403,
+  "final": "https://www.rail.co.il/",
+  "title": "רק רגע...",
+  "raw_rows": 0,
+  "raw_sample": [],
+  "items": [],
+  "n_items": 0,
+  "links": [],
+  "all_links": [],
+  "frames": [
+   "https://www.rail.co.il/",
+   "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/pfwu9/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto"
+  ],
+  "text": "תכנון נסיעה\nמידע\nפעילויות\nרב-קו\nשירות לקוחות\nקריירה\nHE\nלפני שנעביר אותך לאתר,\nחשוב לנו לוודא שאינך רובוט\n\n\n",
+  "seconds": 15.1
+ }
+]
