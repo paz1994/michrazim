@@ -4,9 +4,75 @@
  "tried": [
   {
    "url": "https://www.lod.muni.il/",
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.lod.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.lod.muni.il/he/",
+   "title": "עיריית לוד",
+   "text_len": 1627,
+   "html_len": 195432,
+   "date_count": 1,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.lod.muni.il/he/bids/",
+   "title": "מכרזים",
+   "text_len": 1224,
+   "html_len": 194863,
+   "date_count": 2,
+   "michraz_count": 13,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.lod.muni.il/he/bids/?archive=0&category=6",
+   "title": "מכרזים",
+   "text_len": 1240,
+   "html_len": 195336,
+   "date_count": 2,
+   "michraz_count": 14,
+   "from_link": "מכרזים פומביים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.lod.muni.il/he/521/",
+   "title": "מכרזים והתקשרויות",
+   "text_len": 1154,
+   "html_len": 204266,
+   "date_count": 0,
+   "michraz_count": 8,
+   "from_link": "מכרזים והתקשרויות"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.lod.muni.il/he/bids/"
+  },
+  {
+   "text": "מכרזים פומביים",
+   "href": "https://www.lod.muni.il/he/bids/?archive=0&category=6"
+  },
+  {
+   "text": "מכרזים והתקשרויות",
+   "href": "https://www.lod.muni.il/he/521/"
+  },
+  {
+   "text": "הנחיות כלליות למתעניינים במכרזים פומביים לעבודות ואספקת שירותים",
+   "href": "https://www.lod.muni.il/he/449/"
+  },
+  {
+   "text": "הארכת התקשרויות בהתאם לתקנות העיריות (מכרזים) (הוראת השעה) התשפ\"ד-2023",
+   "href": "https://www.lod.muni.il/he/protocols/?year=0&category=16&type=-1&order=date-desc"
+  },
+  {
+   "text": "קולות קוראים",
+   "href": "https://www.lod.muni.il/he/444/"
+  }
+ ],
+ "deeper_links": []
 }
