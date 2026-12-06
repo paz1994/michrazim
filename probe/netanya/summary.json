@@ -4,9 +4,58 @@
  "tried": [
   {
    "url": "https://www.netanya.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.netanya.muni.il/",
+   "title": "עיריית נתניה - האתר הרשמי | עיריית נתניה",
+   "text_len": 6480,
+   "html_len": 319908,
+   "date_count": 23,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.netanya.muni.il/Business/BLTS/Pages/default.aspx",
+   "title": "רישוי עסקים, מכרזים ושילוט | עיריית נתניה",
+   "text_len": 3527,
+   "html_len": 353119,
+   "date_count": 0,
+   "michraz_count": 8,
+   "from_link": "רישוי עסקים, מכרזים ושילוט"
+  },
+  {
+   "n": 2,
+   "url": "https://www.netanya.muni.il/CityHall/transparency/Tenders/Pages/CAD.aspx",
+   "title": "מכרזים, דרושים וקולות קוראים | עיריית נתניה",
+   "text_len": 4409,
+   "html_len": 291655,
+   "date_count": 7,
+   "michraz_count": 7,
+   "from_link": "מאגר יועצים עירוני"
+  }
+ ],
+ "links": [
+  {
+   "text": "רישוי עסקים, מכרזים ושילוט",
+   "href": "https://www.netanya.muni.il/Business/BLTS"
+  },
+  {
+   "text": "מאגר יועצים עירוני",
+   "href": "https://www.netanya.muni.il/CityHall/transparency/Tenders/Pages/CAD.aspx"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "רישוי עסקים, מכרזים ושילוט",
+   "href": "https://www.netanya.muni.il/Business/BLTS/Pages/default.aspx"
+  },
+  {
+   "text": "בעלי תפקידים באגף רישוי עסקים, מכרזים ושילוט",
+   "href": "https://www.netanya.muni.il/Business/BLTS/Pages/Staff.aspx"
+  }
+ ]
 }
