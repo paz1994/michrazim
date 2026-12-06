@@ -4,9 +4,19 @@
  "tried": [
   {
    "url": "https://www.oryehuda.muni.il/",
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.oryehuda.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.oryehuda.muni.il/",
+   "title": "אתר האינטרנט של עיריית אור יהודה",
+   "text_len": 4981,
+   "html_len": 87780,
+   "date_count": 57,
+   "michraz_count": 0
+  }
+ ],
  "links": []
 }
