@@ -4,9 +4,19 @@
  "tried": [
   {
    "url": "https://www.even-yehuda.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.even-yehuda.muni.il/",
+   "title": "ראשי - מועצה מקומית אבן יהודה",
+   "text_len": 2767,
+   "html_len": 1082833,
+   "date_count": 5,
+   "michraz_count": 1
+  }
+ ],
  "links": []
 }
