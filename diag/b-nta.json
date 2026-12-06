@@ -1,0 +1,29 @@
+[
+ {
+  "url": "https://www.nta.co.il/",
+  "status": 403,
+  "final": "https://www.nta.co.il/",
+  "title": "רק רגע...",
+  "raw_rows": 0,
+  "raw_sample": [],
+  "items": [],
+  "n_items": 0,
+  "links": [],
+  "all_links": [
+   [
+    "Cloudflare",
+    "https://www.cloudflare.com/?utm_source=challenge&utm_campaign=m"
+   ],
+   [
+    "פרטיות",
+    "https://www.cloudflare.com/privacypolicy/"
+   ]
+  ],
+  "frames": [
+   "https://www.nta.co.il/",
+   "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/6k6tv/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto"
+  ],
+  "text": "www.nta.co.il\nביצוע אימות אבטחה\n\nאתר זה משתמש בשירות אבטחה להגנה מפני בוטים זדוניים. דף זה מופיע בזמן שהאתר מוודא שאינך בוט.\n\nRay ID: a65b94fffaf9e8e7\nביצועים ואבטחה מבית Cloudflare\nפרטיות",
+  "seconds": 15.1
+ }
+]
