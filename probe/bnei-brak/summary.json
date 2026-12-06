@@ -4,13 +4,80 @@
  "tried": [
   {
    "url": "https://www.bnei-brak.muni.il/",
-   "status": 403
-  },
-  {
-   "url": "https://www.bbm.org.il/",
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.bbm.org.il/\nCall log:\nnavigating to \"https://www.bbm.org.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.bnei-brak.muni.il/",
+   "title": "ראשי - עיריית בני ברק",
+   "text_len": 2407,
+   "html_len": 1086536,
+   "date_count": 0,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.bnei-brak.muni.il/freedom-information/bids/bids-2/",
+   "title": "מכרזים - עיריית בני ברק",
+   "text_len": 4492,
+   "html_len": 1152045,
+   "date_count": 34,
+   "michraz_count": 71,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.bnei-brak.muni.il/contracts-and-tenders/",
+   "title": "אגף חוזים ומכרזים - עיריית בני ברק",
+   "text_len": 1213,
+   "html_len": 988062,
+   "date_count": 0,
+   "michraz_count": 12,
+   "from_link": "חוזים ומכרזים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.bnei-brak.muni.il/freedom-information/bids/kol-kpre/",
+   "title": "קולות קוראים - עיריית בני ברק",
+   "text_len": 1630,
+   "html_len": 1037939,
+   "date_count": 10,
+   "michraz_count": 19,
+   "from_link": "קולות קוראים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.bnei-brak.muni.il/freedom-information/bids/bids-2/"
+  },
+  {
+   "text": "חוזים ומכרזים",
+   "href": "https://www.bnei-brak.muni.il/contracts-and-tenders/"
+  },
+  {
+   "text": "קולות קוראים",
+   "href": "https://www.bnei-brak.muni.il/freedom-information/bids/kol-kpre/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.bnei-brak.muni.il/bids/category/mikhrazim/"
+  },
+  {
+   "text": "מסמכי המכרז",
+   "href": "https://www.bnei-brak.muni.il/156-26/"
+  },
+  {
+   "text": "מסמכי המכרז",
+   "href": "https://www.bnei-brak.muni.il/146-26/"
+  },
+  {
+   "text": "מסמכי המכרז",
+   "href": "https://www.bnei-brak.muni.il/149-26/"
+  }
+ ]
 }
