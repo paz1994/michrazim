@@ -4,9 +4,38 @@
  "tried": [
   {
    "url": "https://www.kfar-saba.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.kfar-saba.muni.il/",
+   "title": "אתר האינטרנט של עיריית כפר סבא",
+   "text_len": 6249,
+   "html_len": 369047,
+   "date_count": 4,
+   "michraz_count": 0
+  },
+  {
+   "n": 1,
+   "url": "https://www.kfar-saba.muni.il/973/",
+   "error": "Page.goto: net::ERR_ADDRESS_UNREACHABLE at https://www.kfar-saba.muni.il/973/\nCall log:\nnavigating to \"https://www.kfar-saba.muni.il/973/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "n": 2,
+   "url": "https://www.kfar-saba.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9-%D7%90%D7%A1%D7%A4%D7%A7%D7%94-%D7%95%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+   "error": "Page.goto: net::ERR_ADDRESS_UNREACHABLE at https://www.kfar-saba.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9-%D7%90%D7%A1%D7%A4%D7%A7%D7%94-%D7%95%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/\nCa"
+  }
+ ],
+ "links": [
+  {
+   "text": "מחלקת רכש אספקה ומכרזים",
+   "href": "https://www.kfar-saba.muni.il/973/"
+  },
+  {
+   "text": "מחלקת רכש אספקה ומכרזים",
+   "href": "https://www.kfar-saba.muni.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A8%D7%9B%D7%A9-%D7%90%D7%A1%D7%A4%D7%A7%D7%94-%D7%95%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/"
+  }
+ ]
 }
