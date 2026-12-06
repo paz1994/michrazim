@@ -4,9 +4,63 @@
  "tried": [
   {
    "url": "https://www.hod-hasharon.muni.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.hod-hasharon.muni.il/",
+   "title": "עיריית הוד השרון",
+   "text_len": 8494,
+   "html_len": 150306,
+   "date_count": 71,
+   "michraz_count": 1
+  },
+  {
+   "n": 1,
+   "url": "https://www.hod-hasharon.muni.il/duplicated-1730985907/",
+   "title": "ועדת מכרזים",
+   "text_len": 1517,
+   "html_len": 101906,
+   "date_count": 0,
+   "michraz_count": 3,
+   "from_link": "ועדת מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.hod-hasharon.muni.il/duplicated-1660726060/",
+   "title": "מחלקת חוזים ומכרזים",
+   "text_len": 1452,
+   "html_len": 191106,
+   "date_count": 0,
+   "michraz_count": 4,
+   "from_link": "מחלקת חוזים ומכרזים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hod-hasharon.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A8%D7%9B%D7%A9/",
+   "title": "ועדת רכש",
+   "text_len": 1293,
+   "html_len": 98543,
+   "date_count": 0,
+   "michraz_count": 1,
+   "from_link": "ועדת רכש"
+  }
+ ],
+ "links": [
+  {
+   "text": "ועדת מכרזים",
+   "href": "https://www.hod-hasharon.muni.il/duplicated-1730985907/"
+  },
+  {
+   "text": "מחלקת חוזים ומכרזים",
+   "href": "https://www.hod-hasharon.muni.il/duplicated-1660726060/"
+  },
+  {
+   "text": "ועדת רכש",
+   "href": "https://www.hod-hasharon.muni.il/%D7%95%D7%A2%D7%93%D7%AA-%D7%A8%D7%9B%D7%A9/"
+  }
+ ],
+ "deeper_links": []
 }
