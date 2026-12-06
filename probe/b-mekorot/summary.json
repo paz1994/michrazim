@@ -4,9 +4,56 @@
  "tried": [
   {
    "url": "https://www.mekorot.co.il/",
-   "status": 403
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.mekorot.co.il/",
+   "title": "מים חיים - מקורות",
+   "text_len": 5138,
+   "html_len": 137546,
+   "date_count": 2,
+   "michraz_count": 3
+  },
+  {
+   "n": 1,
+   "url": "https://www.mekorot.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/",
+   "title": "מכרזים - מקורות",
+   "text_len": 9328,
+   "html_len": 305094,
+   "date_count": 61,
+   "michraz_count": 33,
+   "from_link": "מכרזים"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.mekorot.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "רישום לקבלת דיוור מכרזים",
+   "href": "https://www.mekorot.co.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d/%d7%a8%d7%99%d7%a9%d7%95%d7%9d-%d7%9c%d7%a7%d7%91%d7%9c%d7%aa-%d7%93%d7%99%d7%95%d7%95%d7%a8-%d7%a4%d7%a8%d7%a1%d7%95%d7%9d-%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%a4%d7%98%d7%95%d7%a8%d7%99%d7%9d/"
+  },
+  {
+   "text": "פרטים נוספים 🠔",
+   "href": "https://www.mekorot.co.il/?tender=%d7%94%d7%a9%d7%9c%d7%9e%d7%aa-%d7%94%d7%aa%d7%9b%d7%a0%d7%95%d7%9f-%d7%94%d7%9e%d7%a4%d7%95%d7%a8%d7%98-%d7%91%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98-%d7%a7%d7%95-%d7%9e%d7%97%d7%91%d7%a8-%d7%93%d7%99"
+  },
+  {
+   "text": "פרטים נוספים 🠔",
+   "href": "https://www.mekorot.co.il/?tender=%d7%9e%d7%aa%d7%9f-%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%a4%d7%99%d7%a7%d7%95%d7%97"
+  },
+  {
+   "text": "פרטים נוספים 🠔",
+   "href": "https://www.mekorot.co.il/?tender=66-2026-%d7%a9-%d7%9e%d7%9b%d7%a8%d7%96-%d7%9c%d7%a9%d7%a8%d7%95%d7%aa%d7%99-%d7%91%d7%93%d7%99%d7%a7%d7%95%d7%aa-%d7%90%d7%99%d7%9b%d7%95%d7%aa-%d7%94%d7%a2%d7%98%d7%99%d7%a4%d7%94-%d7%94%d7%97"
+  },
+  {
+   "text": "פרטים נוספים 🠔",
+   "href": "https://www.mekorot.co.il/?tender=%d7%94%d7%95%d7%93%d7%a2%d7%94-%d7%a2%d7%9c-%d7%a4%d7%98%d7%95%d7%a8-%d7%9e%d7%9e%d7%9b%d7%a8%d7%96-%d7%94%d7%aa%d7%a7%d7%a9%d7%a8%d7%95%d7%aa-%d7%a2%d7%9d-%d7%97%d7%91%d7%a8%d7%aa-%d7%9e%d7%98-6"
+  }
+ ]
 }
