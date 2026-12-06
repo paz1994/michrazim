@@ -1,0 +1,20 @@
+[
+ {
+  "url": "https://www.iaa.org.il/page/bidding",
+  "status": 200,
+  "final": "https://www.iaa.org.il/page/bidding",
+  "title": "",
+  "raw_rows": 0,
+  "raw_sample": [],
+  "items": [],
+  "n_items": 0,
+  "links": [],
+  "all_links": [],
+  "frames": [
+   "https://www.iaa.org.il/page/bidding",
+   "https://www.googletagmanager.com/ns.html?id=GTM-PM79D9P"
+  ],
+  "text": "",
+  "seconds": 38.3
+ }
+]
