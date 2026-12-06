@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:20+02:00",
+ "updated": "2026-12-06T14:04+02:00",
  "count": 372,
  "tenders": [
   {
@@ -403,24 +403,6 @@
    "kind": "אחר",
    "area": "חדרה",
    "in_area": true,
-   "first_seen": "2026-12-01T16:31+02:00"
-  },
-  {
-   "source": "gov",
-   "source_name": "מערכת המכרזים הממשלתית",
-   "publisher": "משרד החינוך - המינהל לחינוך התיישבותי פנימייתי ועליית הנוער",
-   "title": "עבודות חקלאות מטע חוחובה",
-   "number": "11/2026",
-   "url": "https://mr.gov.il/ilgstorefront/he/p/4000624918",
-   "published": "2026-11-25",
-   "deadline": "2026-12-08",
-   "deadline_time": "15:00",
-   "status": "עודכן",
-   "type": "מכרז פומבי",
-   "id": "43b2377397db",
-   "kind": "אחר",
-   "area": "ארצי / לא צוין",
-   "in_area": null,
    "first_seen": "2026-12-01T16:31+02:00"
   },
   {
@@ -1506,6 +1488,24 @@
   {
    "source": "gov",
    "source_name": "מערכת המכרזים הממשלתית",
+   "publisher": "משרד החינוך - המינהל לחינוך התיישבותי פנימייתי ועליית הנוער",
+   "title": "עבודות חקלאות מטע חוחובה",
+   "number": "11/2026",
+   "url": "https://mr.gov.il/ilgstorefront/he/p/4000624918",
+   "published": "2026-11-25",
+   "deadline": "2026-12-14",
+   "deadline_time": "15:00",
+   "status": "עודכן",
+   "type": "מכרז פומבי",
+   "id": "43b2377397db",
+   "kind": "אחר",
+   "area": "ארצי / לא צוין",
+   "in_area": null,
+   "first_seen": "2026-12-01T16:31+02:00"
+  },
+  {
+   "source": "gov",
+   "source_name": "מערכת המכרזים הממשלתית",
    "publisher": "משרד החקלאות ובטחון המזון",
    "title": "מכרז 53/2026 לאחזקת מלאי חירום של גרעיני חיטה למאכל",
    "number": "53/2026",
@@ -2018,24 +2018,6 @@
    "status": "פורסם",
    "type": "מכרז פומבי",
    "id": "0576c0893ef6",
-   "kind": "אחר",
-   "area": "ארצי / לא צוין",
-   "in_area": null,
-   "first_seen": "2026-12-01T16:31+02:00"
-  },
-  {
-   "source": "gov",
-   "source_name": "מערכת המכרזים הממשלתית",
-   "publisher": "משרד האוצר - רשות המסים בישראל",
-   "title": "מערכת לחישוב מס ממימוש קריפטו",
-   "number": "2026\\7",
-   "url": "https://mr.gov.il/ilgstorefront/he/p/4000623700",
-   "published": "2026-11-03",
-   "deadline": "2026-12-15",
-   "deadline_time": "10:00",
-   "status": "פורסם",
-   "type": "מכרז פומבי",
-   "id": "3a27f95bcd99",
    "kind": "אחר",
    "area": "ארצי / לא צוין",
    "in_area": null,
@@ -2611,6 +2593,24 @@
    "area": "רמת השרון",
    "in_area": true,
    "first_seen": "2026-12-02T14:04+02:00"
+  },
+  {
+   "source": "gov",
+   "source_name": "מערכת המכרזים הממשלתית",
+   "publisher": "משרד האוצר - רשות המסים בישראל",
+   "title": "מערכת לחישוב מס ממימוש קריפטו",
+   "number": "2026\\7",
+   "url": "https://mr.gov.il/ilgstorefront/he/p/4000623700",
+   "published": "2026-11-03",
+   "deadline": "2026-12-20",
+   "deadline_time": "10:00",
+   "status": "עודכן",
+   "type": "מכרז פומבי",
+   "id": "3a27f95bcd99",
+   "kind": "אחר",
+   "area": "ארצי / לא צוין",
+   "in_area": null,
+   "first_seen": "2026-12-01T16:31+02:00"
   },
   {
    "source": "gov",
