@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:36+02:00",
+ "updated": "2026-12-06T13:10+02:00",
  "tenders": [
   {
    "title": "מספר מכרז",
@@ -1739,17 +1739,6 @@
    "number": "548/26",
    "url": "https://www.kfar-yona.muni.il/bids/787/",
    "deadline": "2026-12-09",
-   "deadline_time": "",
-   "source": "muni-kfar-yona",
-   "source_name": "עיריית כפר יונה",
-   "publisher": "כפר יונה",
-   "location": "כפר יונה"
-  },
-  {
-   "title": "מכרז מס' 517/26 לתפקיד עובד/ת קידום נוער",
-   "number": "517/26",
-   "url": "https://www.kfar-yona.muni.il/bids/786/",
-   "deadline": "2026-12-06",
    "deadline_time": "",
    "source": "muni-kfar-yona",
    "source_name": "עיריית כפר יונה",
@@ -8488,7 +8477,7 @@
    "name": "עיריית אבן יהודה",
    "ok": true,
    "found": 0,
-   "seconds": 15.6,
+   "seconds": 10.0,
    "via": "local"
   },
   {
@@ -8496,7 +8485,7 @@
    "name": "עיריית אור יהודה",
    "ok": true,
    "found": 0,
-   "seconds": 5.4,
+   "seconds": 3.9,
    "via": "local"
   },
   {
@@ -8504,7 +8493,7 @@
    "name": "עיריית אור עקיבא",
    "ok": true,
    "found": 0,
-   "seconds": 10.3,
+   "seconds": 17.2,
    "via": "local"
   },
   {
@@ -8512,7 +8501,7 @@
    "name": "עיריית אלעד",
    "ok": true,
    "found": 1,
-   "seconds": 6.7,
+   "seconds": 4.7,
    "via": "local"
   },
   {
@@ -8520,7 +8509,7 @@
    "name": "עיריית בני ברק",
    "ok": true,
    "found": 17,
-   "seconds": 5.1,
+   "seconds": 4.5,
    "via": "local"
   },
   {
@@ -8528,7 +8517,7 @@
    "name": "עיריית בת ים",
    "ok": true,
    "found": 53,
-   "seconds": 5.5,
+   "seconds": 5.1,
    "via": "local"
   },
   {
@@ -8536,7 +8525,7 @@
    "name": "עיריית גבעת שמואל",
    "ok": true,
    "found": 0,
-   "seconds": 6.4,
+   "seconds": 4.7,
    "via": "local"
   },
   {
@@ -8544,7 +8533,7 @@
    "name": "עיריית גבעתיים",
    "ok": true,
    "found": 0,
-   "seconds": 4.0,
+   "seconds": 3.7,
    "via": "local"
   },
   {
@@ -8552,7 +8541,7 @@
    "name": "עיריית גדרה",
    "ok": true,
    "found": 16,
-   "seconds": 4.1,
+   "seconds": 3.9,
    "via": "local"
   },
   {
@@ -8560,7 +8549,7 @@
    "name": "עיריית גן יבנה",
    "ok": true,
    "found": 60,
-   "seconds": 5.6,
+   "seconds": 5.0,
    "via": "local"
   },
   {
@@ -8568,7 +8557,7 @@
    "name": "עיריית הוד השרון",
    "ok": true,
    "found": 0,
-   "seconds": 7.8,
+   "seconds": 6.3,
    "via": "local"
   },
   {
@@ -8576,7 +8565,7 @@
    "name": "עיריית הרצליה",
    "ok": true,
    "found": 0,
-   "seconds": 6.9,
+   "seconds": 5.0,
    "via": "local"
   },
   {
@@ -8584,7 +8573,7 @@
    "name": "עיריית חדרה",
    "ok": true,
    "found": 1,
-   "seconds": 22.9,
+   "seconds": 59.9,
    "via": "local"
   },
   {
@@ -8592,7 +8581,7 @@
    "name": "עיריית חולון",
    "ok": true,
    "found": 0,
-   "seconds": 14.5,
+   "seconds": 9.7,
    "via": "local"
   },
   {
@@ -8600,15 +8589,15 @@
    "name": "עיריית יבנה",
    "ok": true,
    "found": 3,
-   "seconds": 10.0,
+   "seconds": 8.6,
    "via": "local"
   },
   {
    "key": "muni-kfar-yona",
    "name": "עיריית כפר יונה",
    "ok": true,
-   "found": 24,
-   "seconds": 4.5,
+   "found": 23,
+   "seconds": 3.8,
    "via": "local"
   },
   {
@@ -8616,7 +8605,7 @@
    "name": "עיריית כפר סבא",
    "ok": true,
    "found": 0,
-   "seconds": 17.9,
+   "seconds": 16.1,
    "via": "local"
   },
   {
@@ -8624,7 +8613,7 @@
    "name": "עיריית לוד",
    "ok": true,
    "found": 2,
-   "seconds": 4.4,
+   "seconds": 3.8,
    "via": "local"
   },
   {
@@ -8632,7 +8621,7 @@
    "name": "עיריית מזכרת בתיה",
    "ok": true,
    "found": 4,
-   "seconds": 6.1,
+   "seconds": 4.8,
    "via": "local"
   },
   {
@@ -8640,7 +8629,7 @@
    "name": "עיריית נתניה",
    "ok": true,
    "found": 0,
-   "seconds": 10.5,
+   "seconds": 13.1,
    "via": "local"
   },
   {
@@ -8648,7 +8637,7 @@
    "name": "עיריית פתח תקווה",
    "ok": true,
    "found": 0,
-   "seconds": 2.3,
+   "seconds": 2.4,
    "via": "local"
   },
   {
@@ -8656,7 +8645,7 @@
    "name": "עיריית קריית אונו",
    "ok": true,
    "found": 9,
-   "seconds": 7.3,
+   "seconds": 5.6,
    "via": "local"
   },
   {
@@ -8664,7 +8653,7 @@
    "name": "עיריית ראשון לציון",
    "ok": true,
    "found": 15,
-   "seconds": 7.5,
+   "seconds": 5.6,
    "via": "local"
   },
   {
@@ -8672,7 +8661,7 @@
    "name": "עיריית רחובות",
    "ok": true,
    "found": 0,
-   "seconds": 7.7,
+   "seconds": 7.0,
    "via": "local"
   },
   {
@@ -8680,7 +8669,7 @@
    "name": "עיריית רמת גן",
    "ok": true,
    "found": 0,
-   "seconds": 18.5,
+   "seconds": 10.1,
    "via": "local"
   },
   {
@@ -8688,7 +8677,7 @@
    "name": "עיריית שוהם",
    "ok": true,
    "found": 0,
-   "seconds": 4.4,
+   "seconds": 3.8,
    "via": "local"
   },
   {
@@ -8696,7 +8685,7 @@
    "name": "עיריית תל מונד",
    "ok": true,
    "found": 0,
-   "seconds": 7.0,
+   "seconds": 4.1,
    "via": "local"
   },
   {
@@ -8704,7 +8693,7 @@
    "name": "עיריית ראש העין",
    "ok": true,
    "found": 1,
-   "seconds": 10.3,
+   "seconds": 7.2,
    "via": "local"
   },
   {
@@ -8712,7 +8701,7 @@
    "name": "נתיבי ישראל",
    "ok": true,
    "found": 548,
-   "seconds": 74.1,
+   "seconds": 78.1,
    "via": "local"
   },
   {
@@ -8720,7 +8709,7 @@
    "name": "מקורות",
    "ok": true,
    "found": 11,
-   "seconds": 6.9,
+   "seconds": 4.8,
    "via": "local"
   },
   {
@@ -8736,7 +8725,7 @@
    "name": "עמידר",
    "ok": true,
    "found": 0,
-   "seconds": 16.3,
+   "seconds": 19.3,
    "via": "local"
   }
  ]
