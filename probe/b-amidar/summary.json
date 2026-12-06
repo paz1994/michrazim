@@ -4,9 +4,80 @@
  "tried": [
   {
    "url": "https://www.amidar.co.il/",
-   "status": 471
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.amidar.co.il/wps/portal",
+   "title": "דף בית - עמידר החדשה",
+   "text_len": 1800,
+   "html_len": 102200,
+   "date_count": 0,
+   "michraz_count": 4
+  },
+  {
+   "n": 1,
+   "url": "https://www.amidar.co.il/wps/portal/amidar/applications/tenders",
+   "title": "מכרזים - עמידר החדשה",
+   "text_len": 1322,
+   "html_len": 91512,
+   "date_count": 0,
+   "michraz_count": 8,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+   "title": "חיפוש - עמידר החדשה",
+   "text_len": 1049,
+   "html_len": 87080,
+   "date_count": 0,
+   "michraz_count": 1,
+   "from_link": "מכרזים"
+  },
+  {
+   "n": 3,
+   "url": "https://www.amidar.co.il/wps/portal/amidar/applications/tenders/registration",
+   "title": "רישום מנויים - עמידר החדשה",
+   "text_len": 1472,
+   "html_len": 201132,
+   "date_count": 0,
+   "michraz_count": 4,
+   "from_link": "רישום למכרזים הירשמו כמנויים למכרזי עמידר"
+  }
+ ],
+ "links": [
+  {
+   "text": "מכרזים",
+   "href": "https://www.amidar.co.il/wps/portal/amidar/applications/tenders"
+  },
+  {
+   "text": "מכרזים",
+   "href": "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
+  },
+  {
+   "text": "רישום למכרזים הירשמו כמנויים למכרזי עמידר",
+   "href": "https://www.amidar.co.il/wps/portal/amidar/applications/tenders/registration"
+  },
+  {
+   "text": "רכש למאגר הדיור הציבורי",
+   "href": "https://www.amidar.co.il/wps/portal/amidar/main-menu/national-missions/purchasing-end"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "הסטורית מכרזים",
+   "href": "https://www.amidar.co.il/wps/portal/amidar/applications/tenders/history"
+  },
+  {
+   "text": "נכסים",
+   "href": "https://www.amidar.co.il/wps/portal/amidar/applications/tenders/assets"
+  },
+  {
+   "text": "שירותים",
+   "href": "https://www.amidar.co.il/wps/portal/amidar/applications/tenders/services"
+  }
+ ]
 }
