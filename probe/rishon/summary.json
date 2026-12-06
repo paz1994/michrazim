@@ -4,9 +4,96 @@
  "tried": [
   {
    "url": "https://www.rishonlezion.muni.il/",
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.rishonlezion.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200
   }
  ],
- "pages": [],
- "links": []
+ "pages": [
+  {
+   "n": 0,
+   "url": "https://www.rishonlezion.muni.il/Pages/default.aspx",
+   "title": "עיריית ראשון לציון - דף הבית",
+   "text_len": 5440,
+   "html_len": 771368,
+   "date_count": 6,
+   "michraz_count": 7
+  },
+  {
+   "n": 1,
+   "url": "https://www.rishonlezion.muni.il/Activities/Tenders/Pages/Contracting_tenders.aspx",
+   "title": "עיריית ראשון לציון - מכרזי רכש, עבודות קבלניות, מכירה והשכרת נכסים",
+   "text_len": 6180,
+   "html_len": 689070,
+   "date_count": 15,
+   "michraz_count": 38,
+   "from_link": "לכל המכרזים"
+  },
+  {
+   "n": 2,
+   "url": "https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List1/CustomDispForm.aspx?ID=2341",
+   "title": "עיריית ראשון לציון - מכרזי כוח אדם ודרושים - מנהל מחלקת מכרזים והתקשרויות",
+   "text_len": 7030,
+   "html_len": 731534,
+   "date_count": 3,
+   "michraz_count": 23,
+   "from_link": "מנהל מחלקת מכרזים והתקשרויות"
+  },
+  {
+   "n": 3,
+   "url": "https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List/CustomDispForm.aspx?ID=1067",
+   "title": "עיריית ראשון לציון - מכרזים קבלניים - מכרז פומבי מס' 84/26- לבחירת זכיינים לביצוע...",
+   "text_len": 4670,
+   "html_len": 726380,
+   "date_count": 5,
+   "michraz_count": 30,
+   "from_link": "מכרז פומבי מס' 84/26- לבחירת זכיינים לביצוע עבודות קבלניות - שנתי – שיקום גשרים"
+  }
+ ],
+ "links": [
+  {
+   "text": "לכל המכרזים",
+   "href": "https://www.rishonlezion.muni.il/Activities/Tenders/Pages/Contracting_tenders.aspx"
+  },
+  {
+   "text": "מנהל מחלקת מכרזים והתקשרויות",
+   "href": "https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List1/CustomDispForm.aspx?ID=2341"
+  },
+  {
+   "text": "מכרז פומבי מס' 84/26- לבחירת זכיינים לביצוע עבודות קבלניות - שנתי – שיקום גשרים",
+   "href": "https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List/CustomDispForm.aspx?ID=1067"
+  },
+  {
+   "text": "קול קורא 15/26- הודעה על כוונה להתקשר עם עמותת \"קרן רמון\" כספק יחיד לצורך הפעלת תוכנית \"המירוץ לחלל\" בגני הילדים ברחבי העיר",
+   "href": "https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List/CustomDispForm.aspx?ID=1063"
+  },
+  {
+   "text": "מכרז מס' 85/26- למתן רשות שימוש במקרקעין לטובת הפעלת פודטראק (FOOD TRUCKS) מצפון לרחוב אבני החושן 3, פארק האקליפטוס, שכונת נווה ים ראשון לציון במקרקעין הידועים גם כגוש 3946 חלקות 160 ו-237",
+   "href": "https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List/CustomDispForm.aspx?ID=1066"
+  }
+ ],
+ "deeper_links": [
+  {
+   "text": "מידע על מכרזים קבלניים",
+   "href": "http://www.rishonlezion.muni.il/Activities/Tenders/Pages/Contracting_tenders.aspx"
+  },
+  {
+   "text": "סוגי מכרזים ופרטים נוספים",
+   "href": "http://www.rishonlezion.muni.il/Lists/List21/CustomDispForm.aspx?ID=103"
+  },
+  {
+   "text": "היכנס",
+   "href": "https://www.rishonlezion.muni.il/Activities/Tenders/_layouts/15/Authenticate.aspx?Source=%2FActivities%2FTenders%2FPages%2FContracting%5Ftenders%2Easpx"
+  },
+  {
+   "text": "ועדת השלושה",
+   "href": "https://www.rishonlezion.muni.il/Activities/Tenders/Pages/committeeShlosha.aspx"
+  },
+  {
+   "text": "חזור ללמעלה",
+   "href": "https://www.rishonlezion.muni.il/Activities/Tenders/Pages/Contracting_tenders.aspx#top"
+  },
+  {
+   "text": "פרטים נוספים",
+   "href": "https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List/CustomDispForm.aspx?ID=868"
+  }
+ ]
 }
