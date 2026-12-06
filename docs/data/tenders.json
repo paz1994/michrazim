@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T11:54+02:00",
- "count": 371,
+ "updated": "2026-12-06T12:04+02:00",
+ "count": 372,
  "tenders": [
   {
    "source": "gov",
@@ -3963,6 +3963,22 @@
    "area": "ארצי / לא צוין",
    "in_area": null,
    "first_seen": "2026-12-01T16:31+02:00"
+  },
+  {
+   "title": "מכרז פומבי מס' 09/26 להפעלת פרויקט רכב שיתופי ברחבי ראש העין",
+   "number": "09/26",
+   "url": "https://www.rosh-haayin.com/wp-content/uploads/2026/10/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9E%D7%A1-9.26-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A8%D7%9B%D7%91-%D7%A9%D7%99%D7%AA%D7%95%D7%A4%D7%99.pdf",
+   "deadline": "2026-12-31",
+   "deadline_time": "12:00",
+   "source": "muni-rosh-haayin-ec",
+   "source_name": "החברה הכלכלית ראש העין",
+   "publisher": "החברה הכלכלית ראש העין",
+   "location": "החברה הכלכלית ראש העין",
+   "id": "432cfabb8185",
+   "kind": "אחר",
+   "area": "ראש העין",
+   "in_area": true,
+   "first_seen": "2026-12-06T12:04+02:00"
   },
   {
    "title": "קול קורא למיזמים ירוקים",
