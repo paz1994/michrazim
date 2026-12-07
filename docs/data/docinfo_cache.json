@@ -716,5 +716,79 @@
    "links": 0,
    "docs": []
   }
+ },
+ "53b71df0bd53": {
+  "license": null,
+  "tour": {
+   "none": false,
+   "date": "2026-11-30",
+   "time": "12:00",
+   "mandatory": false,
+   "snippet": "מפגש מציעים (לא חובה) בתאריך 30.11.2026 בשעה 12:00 ברחוב חבצלת השרון, יש לתאם מראש את ההגעה בדוא\"ל:merav.habahil@orakiva.muni.il"
+  },
+  "debug": {
+   "page_len": 1605,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "8c54b036e244": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 656,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "f6a1d7ee7ed9": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 697,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "3fe9af755613": {
+  "license": null,
+  "tour": null,
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3655\", waiting"
+ },
+ "034f0e3d270e": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 193,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "3f1d3edb7afb": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 193,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "851aaab6659c": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 193,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "9b85995d484a": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 693,
+   "links": 0,
+   "docs": []
+  }
  }
 }
