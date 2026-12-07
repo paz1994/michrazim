@@ -3,9 +3,9 @@
   {
    "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
    "status": 200,
-   "rows": 12,
-   "items": 11,
-   "links": 28,
+   "rows": 11,
+   "items": 10,
+   "links": 27,
    "error": null
   }
  ],
@@ -13,9 +13,9 @@
   {
    "url": "https://www.holon.muni.il/CityHall/Bids",
    "status": 200,
-   "rows": 59,
+   "rows": 64,
    "items": 28,
-   "links": 79,
+   "links": 84,
    "error": null
   }
  ],
@@ -127,8 +127,8 @@
   {
    "url": "https://www.b-y.org.il/bids/",
    "status": 200,
-   "rows": 307,
-   "items": 171,
+   "rows": 299,
+   "items": 163,
    "links": 200,
    "error": null
   }
@@ -190,11 +190,11 @@
  "pardes-hanna": [
   {
    "url": "https://www.pardes-hanna-karkur.muni.il/",
-   "status": null,
-   "rows": null,
-   "items": null,
-   "links": 0,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.pardes-hanna-karkur.muni.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 3,
+   "error": null
   },
   {
    "url": "https://www.pardes-hanna-karkur.muni.il/tenders/",
@@ -239,7 +239,7 @@
    "status": 200,
    "rows": 0,
    "items": 0,
-   "links": 10,
+   "links": 9,
    "error": null
   }
  ],
@@ -289,7 +289,7 @@
    "status": 200,
    "rows": 10,
    "items": 0,
-   "links": 59,
+   "links": 60,
    "error": null
   }
  ],
@@ -309,18 +309,18 @@
    "status": 200,
    "rows": 0,
    "items": 0,
-   "links": 0,
+   "links": 3,
    "error": null
   }
  ],
  "b-parks": [
   {
    "url": "https://www.parks.org.il/tenders/",
-   "status": null,
-   "rows": null,
-   "items": null,
-   "links": 0,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.parks.org.il/tenders/\", waiting until \"domcontentloaded\"\n"
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 5,
+   "error": null
   }
  ]
 }
