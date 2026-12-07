@@ -3,18 +3,857 @@
   "url": "https://www.iaa.org.il/page/bidding",
   "status": 200,
   "final": "https://www.iaa.org.il/page/bidding",
-  "title": "",
+  "title": "מכרזים ברשות העתיקות | רשות העתיקות",
   "raw_rows": 0,
   "raw_sample": [],
   "items": [],
   "n_items": 0,
-  "links": [],
-  "all_links": [],
+  "links": [
+   [
+    "מכרזים",
+    "https://www.iaa.org.il/page/bidding"
+   ],
+   [
+    "מאגר ספקים",
+    "https://www.iaa.org.il/page/sup"
+   ],
+   [
+    "לכניסה למערכת המכרזים המקוונת",
+    "https://app.vendors.co.il/israntique/michrazim"
+   ]
+  ],
+  "all_links": [
+   [
+    "מכרזים",
+    "https://www.iaa.org.il/page/bidding"
+   ],
+   [
+    "דרושים",
+    "https://www.iaa.org.il/page/drushim"
+   ],
+   [
+    "מאגר ספקים",
+    "https://www.iaa.org.il/page/sup"
+   ],
+   [
+    "אספנים",
+    "https://www.iaa.org.il/page/asfanim"
+   ],
+   [
+    "יצירת קשר",
+    "https://www.iaa.org.il/page/contact-us"
+   ],
+   [
+    "ספריה",
+    "https://www.iaa.org.il/page/library"
+   ],
+   [
+    "חנות",
+    "https://www.iaa.org.il/page_ram/page/%D7%97%D7%A0%D7%95%D7%AA-%D7%94%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%99%D7%9D"
+   ],
+   [
+    "ﺍﻟﻌﺮﺑﻴﺔ",
+    "https://www.antiquities.org.il/arabic/"
+   ],
+   [
+    "",
+    "https://www.youtube.com/channel/UCVIIE7UK7W5Uri0V2Vn2Bgg"
+   ],
+   [
+    "",
+    "https://twitter.com/antiquitiesil"
+   ],
+   [
+    "",
+    "https://www.instagram.com/antiquities_il/"
+   ],
+   [
+    "",
+    "https://www.facebook.com/AntiquitiesIL/"
+   ],
+   [
+    "",
+    "https://www.tiktok.com/@antiquitiesauthority_il"
+   ],
+   [
+    "",
+    "https://www.whatsapp.com/channel/0029VaLGkgz7oQhURwVdlK3x"
+   ],
+   [
+    "",
+    "https://www.iaa.org.il/"
+   ],
+   [
+    "כל השירותים",
+    "https://www.iaa.org.il/page/allservices%20"
+   ],
+   [
+    "הגשת תוכנית לבדיקה",
+    "https://www.iaa.org.il/page/submit-planning"
+   ],
+   [
+    "תשלומי אגרות",
+    "https://www.iaa.org.il/page/payments"
+   ],
+   [
+    "בדיקת גוש וחלקה",
+    "https://www.iaa.org.il/page/sitechecks%20"
+   ],
+   [
+    "עבודות פיתוח",
+    "https://www.iaa.org.il/page/developmentpolicy"
+   ],
+   [
+    "רישוי חפירה או סקר",
+    "https://www.iaa.org.il/page/excalis"
+   ],
+   [
+    "מכרזים",
+    "https://www.iaa.org.il/page/bidding"
+   ],
+   [
+    "מאגר ספקים",
+    "https://www.iaa.org.il/page/sup"
+   ],
+   [
+    "מסחר בעתיקות",
+    "https://www.iaa.org.il/page/trade1"
+   ],
+   [
+    "אספנות עתיקות",
+    "https://www.iaa.org.il/page/asfanim-info"
+   ],
+   [
+    "ייבוא",
+    "https://www.iaa.org.il/page/import"
+   ],
+   [
+    "ייצוא",
+    "https://www.iaa.org.il/page/export"
+   ],
+   [
+    "משמרים מוכרים",
+    "https://www.iaa.org.il/page/meshamrim2025"
+   ],
+   [
+    "טפסים",
+    "https://www.iaa.org.il/page/forms"
+   ],
+   [
+    "המאגר הלאומי לארכיאולוגיה",
+    "https://discover.iaa.org.il/?entity_index=0"
+   ],
+   [
+    "חיפוש במאגר המידע",
+    "https://www.iaa.org.il/page/search-page"
+   ],
+   [
+    "כתב העת \"חדשות ארכיאולוגיות\"",
+    "https://www.hadashot-esi.org.il/"
+   ],
+   [
+    "כתבי העת \"עתיקות\" ו\"קדום\"",
+    "https://publications.iaa.org.il/"
+   ],
+   [
+    "הסקר הארכיאולוגי של ישראל",
+    "https://survey.antiquities.org.il/"
+   ],
+   [
+    "IAA REPORTS",
+    "https://publications.iaa.org.il/iaareports"
+   ],
+   [
+    "חנות הפרסומים",
+    "https://www.antiquities.org.il/EShopCategories.aspx?shop_id=7"
+   ],
+   [
+    "שימור ומורשת",
+    "https://www.iaa-conservation.org.il/"
+   ],
+   [
+    "אוצרות המדינה",
+    "https://discover.iaa.org.il/"
+   ],
+   [
+    "ארכיון",
+    "https://www.iaa.org.il/page/archives%20"
+   ],
+   [
+    "ארכיון צילומים",
+    "https://www.antiquities.org.il/t/"
+   ],
+   [
+    "ספרייה",
+    "https://www.iaa.org.il/page/library"
+   ],
+   [
+    "המעבדה האנליטית",
+    "https://www.iaa.org.il/images/Fittings/iaa/entity_pic/page_resinformation-667147258cd8d/%D7%94%D7%9E%D7%A2%D7%91%D7%93%D7%94_%D7%94%D7%90%D7%A0%D7%90%D7%9C%D7%99%D7%98%D7%99%D7%AA_2024.pdf"
+   ],
+   [
+    "סיורים",
+    "https://www.iaa.org.il/page/tour"
+   ],
+   [
+    "הרצאות וכנסים",
+    "https://www.iaa.org.il/page/VODlectures%20"
+   ],
+   [
+    "ממצאים נבחרים",
+    "https://discover.iaa.org.il/"
+   ],
+   [
+    "תערוכות בארץ",
+    "https://www.iaa.org.il/page/exhibition-israel"
+   ],
+   [
+    "תערוכות בחו\"ל",
+    "https://www.iaa.org.il/page/excavationsabroad%20"
+   ],
+   [
+    "מגילות מדבר יהודה",
+    "https://www.deadseascrolls.org.il/?locale=he_IL"
+   ],
+   [
+    "ספריית רשות העתיקות",
+    "https://www.iaa.org.il/page/library"
+   ],
+   [
+    "ארכיון",
+    "https://www.iaa.org.il/page/archives"
+   ],
+   [
+    "IAA V.O.D",
+    "https://www.iaa.org.il/page/rashutVOD%20"
+   ],
+   [
+    "חינוך וקהילה",
+    "https://www.iaa.org.il/page/community%20"
+   ],
+   [
+    "התנדבות ברשות",
+    "https://www.iaa.org.il/page/iaa-volunteer"
+   ],
+   [
+    "מלגות לסטודנטים",
+    "https://www.iaa.org.il/page/Melagot"
+   ],
+   [
+    "אימוץ אתר בקהילה",
+    "https://www.iaa.org.il/page/adopt-site"
+   ],
+   [
+    "שירותי לאומי",
+    "https://www.iaa.org.il/page/national-service%20"
+   ],
+   [
+    "חינוך וקהילה",
+    "https://www.iaa.org.il/page/community%20"
+   ],
+   [
+    "אירועים",
+    "https://www.iaa.org.il/page/event-list"
+   ],
+   [
+    "חדשות",
+    "https://www.iaa.org.il/page/news-index"
+   ],
+   [
+    "הודעות לציבור",
+    "https://www.iaa.org.il/page/announcements"
+   ],
+   [
+    "הסכת \"מתחת לפני השטח\"",
+    "https://www.iaa.org.il/page_podcasts/page/%D7%9E%D7%AA%D7%97%D7%AA-%D7%9C%D7%A4%D7%A0%D7%99-%D7%94%D7%A9%D7%98%D7%97---%D7%94%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%9C-%D7%A8%D7%A9%D7%95%D7%AA-%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%95%D7%AA"
+   ],
+   [
+    "הסכת \"שורשים עמוקים\"",
+    "https://www.iaa.org.il/page/podcast-roots"
+   ],
+   [
+    "תערוכת \"נצח ישראל\" בנתב\"ג",
+    "https://www.iaa.org.il/page_common_category_template/page/%D7%AA%D7%A2%D7%A8%D7%95%D7%9B%D7%AA-%D7%A0%D7%A6%D7%97-%D7%99%D7%A9%D7%A8%D7%90%D7%9C"
+   ],
+   [
+    "IAA V.O.D",
+    "https://www.iaa.org.il/page/rashutVOD%20"
+   ],
+   [
+    "דיוור הרשות (ניוזלטר)",
+    "https://www.iaa.org.il/page/newsletteriaa"
+   ],
+   [
+    "על הרשות",
+    "https://www.iaa.org.il/page/about"
+   ],
+   [
+    "יחידות הרשות",
+    "https://www.iaa.org.il/page/units"
+   ],
+   [
+    "הקריה הלאומית לארכיאולוגיה של א\"י",
+    "https://www.iaa.org.il/page/Beit-Harshut"
+   ],
+   [
+    "אגודת ידידי רשות העתיקות",
+    "https://www.friendsofiaa.org/"
+   ],
+   [
+    "מידע לפי חוק חופש המידע",
+    "https://www.iaa.org.il/page/freedomofinformation"
+   ],
+   [
+    "דבר מנהל הרשות",
+    "https://www.iaa.org.il/page/generaldirector"
+   ],
+   [
+    "מועצת הרשות",
+    "https://www.iaa.org.il/page/moeetzetharashut"
+   ],
+   [
+    "מנהלי הרשות",
+    "https://www.iaa.org.il/page/generaldirectors"
+   ],
+   [
+    "חיפוש",
+    "https://www.iaa.org.il/page/search-header"
+   ],
+   [
+    "",
+    "https://www.iaa.org.il/"
+   ],
+   [
+    "",
+    "https://www.iaa.org.il/"
+   ],
+   [
+    "למודעות דרושים ודרושות ברשות העתיקות לחצ/י כאן",
+    "https://www.iaa.org.il/page/drushim"
+   ],
+   [
+    "לכניסה למערכת המכרזים המקוונת",
+    "https://app.vendors.co.il/israntique/michrazim"
+   ],
+   [
+    "",
+    "https://www.iaa.org.il/"
+   ],
+   [
+    "",
+    "https://www.youtube.com/channel/UCVIIE7UK7W5Uri0V2Vn2Bgg"
+   ],
+   [
+    "",
+    "https://twitter.com/antiquitiesil"
+   ],
+   [
+    "",
+    "https://www.instagram.com/antiquities_il/"
+   ],
+   [
+    "",
+    "https://www.facebook.com/AntiquitiesIL/"
+   ],
+   [
+    "כל השירותים",
+    "https://www.iaa.org.il/page/allservices%20"
+   ],
+   [
+    "הגשת תוכנית לבדיקה",
+    "https://www.iaa.org.il/page/submit-planning"
+   ],
+   [
+    "תשלומי אגרות",
+    "https://www.iaa.org.il/page/payments"
+   ],
+   [
+    "בדיקת גוש וחלקה",
+    "https://www.iaa.org.il/page/sitechecks%20"
+   ],
+   [
+    "עבודות פיתוח",
+    "https://www.iaa.org.il/page/developmentpolicy"
+   ],
+   [
+    "רישוי חפירה או סקר",
+    "https://www.iaa.org.il/page/excalis"
+   ],
+   [
+    "מכרזים",
+    "https://www.iaa.org.il/page/bidding"
+   ],
+   [
+    "מאגר ספקים",
+    "https://www.iaa.org.il/page/sup"
+   ],
+   [
+    "מסחר בעתיקות",
+    "https://www.iaa.org.il/page/trade1"
+   ],
+   [
+    "אספנות עתיקות",
+    "https://www.iaa.org.il/page/asfanim-info"
+   ],
+   [
+    "ייבוא",
+    "https://www.iaa.org.il/page/import"
+   ],
+   [
+    "ייצוא",
+    "https://www.iaa.org.il/page/export"
+   ],
+   [
+    "משמרים מוכרים",
+    "https://www.iaa.org.il/page/meshamrim2025"
+   ],
+   [
+    "טפסים",
+    "https://www.iaa.org.il/page/forms"
+   ],
+   [
+    "המאגר הלאומי לארכיאולוגיה",
+    "https://discover.iaa.org.il/?entity_index=0"
+   ],
+   [
+    "חיפוש במאגר המידע",
+    "https://www.iaa.org.il/page/search-page"
+   ],
+   [
+    "כתב העת \"חדשות ארכיאולוגיות\"",
+    "https://www.hadashot-esi.org.il/"
+   ],
+   [
+    "כתבי העת \"עתיקות\" ו\"קדום\"",
+    "https://publications.iaa.org.il/"
+   ],
+   [
+    "הסקר הארכיאולוגי של ישראל",
+    "https://survey.antiquities.org.il/"
+   ],
+   [
+    "IAA REPORTS",
+    "https://publications.iaa.org.il/iaareports"
+   ],
+   [
+    "חנות הפרסומים",
+    "https://www.antiquities.org.il/EShopCategories.aspx?shop_id=7"
+   ],
+   [
+    "שימור ומורשת",
+    "https://www.iaa-conservation.org.il/"
+   ],
+   [
+    "אוצרות המדינה",
+    "https://discover.iaa.org.il/"
+   ],
+   [
+    "ארכיון",
+    "https://www.iaa.org.il/page/archives%20"
+   ],
+   [
+    "ארכיון צילומים",
+    "https://www.antiquities.org.il/t/"
+   ],
+   [
+    "ספרייה",
+    "https://www.iaa.org.il/page/library"
+   ],
+   [
+    "המעבדה האנליטית",
+    "https://www.iaa.org.il/images/Fittings/iaa/entity_pic/page_resinformation-667147258cd8d/%D7%94%D7%9E%D7%A2%D7%91%D7%93%D7%94_%D7%94%D7%90%D7%A0%D7%90%D7%9C%D7%99%D7%98%D7%99%D7%AA_2024.pdf"
+   ],
+   [
+    "סיורים",
+    "https://www.iaa.org.il/page/tour"
+   ],
+   [
+    "הרצאות וכנסים",
+    "https://www.iaa.org.il/page/VODlectures%20"
+   ],
+   [
+    "ממצאים נבחרים",
+    "https://discover.iaa.org.il/"
+   ],
+   [
+    "תערוכות בארץ",
+    "https://www.iaa.org.il/page/exhibition-israel"
+   ],
+   [
+    "תערוכות בחו\"ל",
+    "https://www.iaa.org.il/page/excavationsabroad%20"
+   ],
+   [
+    "מגילות מדבר יהודה",
+    "https://www.deadseascrolls.org.il/?locale=he_IL"
+   ],
+   [
+    "ספריית רשות העתיקות",
+    "https://www.iaa.org.il/page/library"
+   ],
+   [
+    "ארכיון",
+    "https://www.iaa.org.il/page/archives"
+   ],
+   [
+    "IAA V.O.D",
+    "https://www.iaa.org.il/page/rashutVOD%20"
+   ],
+   [
+    "חינוך וקהילה",
+    "https://www.iaa.org.il/page/community%20"
+   ],
+   [
+    "התנדבות ברשות",
+    "https://www.iaa.org.il/page/iaa-volunteer"
+   ],
+   [
+    "מלגות לסטודנטים",
+    "https://www.iaa.org.il/page/Melagot"
+   ],
+   [
+    "אימוץ אתר בקהילה",
+    "https://www.iaa.org.il/page/adopt-site"
+   ],
+   [
+    "שירותי לאומי",
+    "https://www.iaa.org.il/page/national-service%20"
+   ],
+   [
+    "חינוך וקהילה",
+    "https://www.iaa.org.il/page/community%20"
+   ],
+   [
+    "אירועים",
+    "https://www.iaa.org.il/page/event-list"
+   ],
+   [
+    "חדשות",
+    "https://www.iaa.org.il/page/news-index"
+   ],
+   [
+    "הודעות לציבור",
+    "https://www.iaa.org.il/page/announcements"
+   ],
+   [
+    "הסכת \"מתחת לפני השטח\"",
+    "https://www.iaa.org.il/page_podcasts/page/%D7%9E%D7%AA%D7%97%D7%AA-%D7%9C%D7%A4%D7%A0%D7%99-%D7%94%D7%A9%D7%98%D7%97---%D7%94%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%9C-%D7%A8%D7%A9%D7%95%D7%AA-%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%95%D7%AA"
+   ],
+   [
+    "הסכת \"שורשים עמוקים\"",
+    "https://www.iaa.org.il/page/podcast-roots"
+   ],
+   [
+    "תערוכת \"נצח ישראל\" בנתב\"ג",
+    "https://www.iaa.org.il/page_common_category_template/page/%D7%AA%D7%A2%D7%A8%D7%95%D7%9B%D7%AA-%D7%A0%D7%A6%D7%97-%D7%99%D7%A9%D7%A8%D7%90%D7%9C"
+   ],
+   [
+    "IAA V.O.D",
+    "https://www.iaa.org.il/page/rashutVOD%20"
+   ],
+   [
+    "דיוור הרשות (ניוזלטר)",
+    "https://www.iaa.org.il/page/newsletteriaa"
+   ],
+   [
+    "על הרשות",
+    "https://www.iaa.org.il/page/about"
+   ],
+   [
+    "יחידות הרשות",
+    "https://www.iaa.org.il/page/units"
+   ],
+   [
+    "הקריה הלאומית לארכיאולוגיה של א\"י",
+    "https://www.iaa.org.il/page/Beit-Harshut"
+   ],
+   [
+    "אגודת ידידי רשות העתיקות",
+    "https://www.friendsofiaa.org/"
+   ],
+   [
+    "מידע לפי חוק חופש המידע",
+    "https://www.iaa.org.il/page/freedomofinformation"
+   ],
+   [
+    "דבר מנהל הרשות",
+    "https://www.iaa.org.il/page/generaldirector"
+   ],
+   [
+    "מועצת הרשות",
+    "https://www.iaa.org.il/page/moeetzetharashut"
+   ],
+   [
+    "מנהלי הרשות",
+    "https://www.iaa.org.il/page/generaldirectors"
+   ],
+   [
+    "חיפוש",
+    "https://www.iaa.org.il/page/search-header"
+   ],
+   [
+    "כל השירותים",
+    "https://www.iaa.org.il/page/allservices%20"
+   ],
+   [
+    "הגשת תוכנית לבדיקה",
+    "https://www.iaa.org.il/page/submit-planning"
+   ],
+   [
+    "תשלומי אגרות",
+    "https://www.iaa.org.il/page/payments"
+   ],
+   [
+    "בדיקת גוש וחלקה",
+    "https://www.iaa.org.il/page/sitechecks%20"
+   ],
+   [
+    "עבודות פיתוח",
+    "https://www.iaa.org.il/page/developmentpolicy"
+   ],
+   [
+    "רישוי חפירה או סקר",
+    "https://www.iaa.org.il/page/excalis"
+   ],
+   [
+    "מכרזים",
+    "https://www.iaa.org.il/page/bidding"
+   ],
+   [
+    "מאגר ספקים",
+    "https://www.iaa.org.il/page/sup"
+   ],
+   [
+    "מסחר בעתיקות",
+    "https://www.iaa.org.il/page/trade1"
+   ],
+   [
+    "אספנות עתיקות",
+    "https://www.iaa.org.il/page/asfanim-info"
+   ],
+   [
+    "ייבוא",
+    "https://www.iaa.org.il/page/import"
+   ],
+   [
+    "ייצוא",
+    "https://www.iaa.org.il/page/export"
+   ],
+   [
+    "משמרים מוכרים",
+    "https://www.iaa.org.il/page/meshamrim2025"
+   ],
+   [
+    "טפסים",
+    "https://www.iaa.org.il/page/forms"
+   ],
+   [
+    "המאגר הלאומי לארכיאולוגיה",
+    "https://discover.iaa.org.il/?entity_index=0"
+   ],
+   [
+    "חיפוש במאגר המידע",
+    "https://www.iaa.org.il/page/search-page"
+   ],
+   [
+    "כתב העת \"חדשות ארכיאולוגיות\"",
+    "https://www.hadashot-esi.org.il/"
+   ],
+   [
+    "כתבי העת \"עתיקות\" ו\"קדום\"",
+    "https://publications.iaa.org.il/"
+   ],
+   [
+    "הסקר הארכיאולוגי של ישראל",
+    "https://survey.antiquities.org.il/"
+   ],
+   [
+    "IAA REPORTS",
+    "https://publications.iaa.org.il/iaareports"
+   ],
+   [
+    "חנות הפרסומים",
+    "https://www.antiquities.org.il/EShopCategories.aspx?shop_id=7"
+   ],
+   [
+    "שימור ומורשת",
+    "https://www.iaa-conservation.org.il/"
+   ],
+   [
+    "אוצרות המדינה",
+    "https://discover.iaa.org.il/"
+   ],
+   [
+    "ארכיון",
+    "https://www.iaa.org.il/page/archives%20"
+   ],
+   [
+    "ארכיון צילומים",
+    "https://www.antiquities.org.il/t/"
+   ],
+   [
+    "ספרייה",
+    "https://www.iaa.org.il/page/library"
+   ],
+   [
+    "המעבדה האנליטית",
+    "https://www.iaa.org.il/images/Fittings/iaa/entity_pic/page_resinformation-667147258cd8d/%D7%94%D7%9E%D7%A2%D7%91%D7%93%D7%94_%D7%94%D7%90%D7%A0%D7%90%D7%9C%D7%99%D7%98%D7%99%D7%AA_2024.pdf"
+   ],
+   [
+    "סיורים",
+    "https://www.iaa.org.il/page/tour"
+   ],
+   [
+    "הרצאות וכנסים",
+    "https://www.iaa.org.il/page/VODlectures%20"
+   ],
+   [
+    "ממצאים נבחרים",
+    "https://discover.iaa.org.il/"
+   ],
+   [
+    "תערוכות בארץ",
+    "https://www.iaa.org.il/page/exhibition-israel"
+   ],
+   [
+    "תערוכות בחו\"ל",
+    "https://www.iaa.org.il/page/excavationsabroad%20"
+   ],
+   [
+    "מגילות מדבר יהודה",
+    "https://www.deadseascrolls.org.il/?locale=he_IL"
+   ],
+   [
+    "ספריית רשות העתיקות",
+    "https://www.iaa.org.il/page/library"
+   ],
+   [
+    "ארכיון",
+    "https://www.iaa.org.il/page/archives"
+   ],
+   [
+    "IAA V.O.D",
+    "https://www.iaa.org.il/page/rashutVOD%20"
+   ],
+   [
+    "חינוך וקהילה",
+    "https://www.iaa.org.il/page/community%20"
+   ],
+   [
+    "התנדבות ברשות",
+    "https://www.iaa.org.il/page/iaa-volunteer"
+   ],
+   [
+    "מלגות לסטודנטים",
+    "https://www.iaa.org.il/page/Melagot"
+   ],
+   [
+    "אימוץ אתר בקהילה",
+    "https://www.iaa.org.il/page/adopt-site"
+   ],
+   [
+    "שירותי לאומי",
+    "https://www.iaa.org.il/page/national-service%20"
+   ],
+   [
+    "חינוך וקהילה",
+    "https://www.iaa.org.il/page/community%20"
+   ],
+   [
+    "אירועים",
+    "https://www.iaa.org.il/page/event-list"
+   ],
+   [
+    "חדשות",
+    "https://www.iaa.org.il/page/news-index"
+   ],
+   [
+    "הודעות לציבור",
+    "https://www.iaa.org.il/page/announcements"
+   ],
+   [
+    "הסכת \"מתחת לפני השטח\"",
+    "https://www.iaa.org.il/page_podcasts/page/%D7%9E%D7%AA%D7%97%D7%AA-%D7%9C%D7%A4%D7%A0%D7%99-%D7%94%D7%A9%D7%98%D7%97---%D7%94%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%9C-%D7%A8%D7%A9%D7%95%D7%AA-%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%95%D7%AA"
+   ],
+   [
+    "הסכת \"שורשים עמוקים\"",
+    "https://www.iaa.org.il/page/podcast-roots"
+   ],
+   [
+    "תערוכת \"נצח ישראל\" בנתב\"ג",
+    "https://www.iaa.org.il/page_common_category_template/page/%D7%AA%D7%A2%D7%A8%D7%95%D7%9B%D7%AA-%D7%A0%D7%A6%D7%97-%D7%99%D7%A9%D7%A8%D7%90%D7%9C"
+   ],
+   [
+    "IAA V.O.D",
+    "https://www.iaa.org.il/page/rashutVOD%20"
+   ],
+   [
+    "דיוור הרשות (ניוזלטר)",
+    "https://www.iaa.org.il/page/newsletteriaa"
+   ],
+   [
+    "על הרשות",
+    "https://www.iaa.org.il/page/about"
+   ],
+   [
+    "יחידות הרשות",
+    "https://www.iaa.org.il/page/units"
+   ],
+   [
+    "הקריה הלאומית לארכיאולוגיה של א\"י",
+    "https://www.iaa.org.il/page/Beit-Harshut"
+   ],
+   [
+    "אגודת ידידי רשות העתיקות",
+    "https://www.friendsofiaa.org/"
+   ],
+   [
+    "מידע לפי חוק חופש המידע",
+    "https://www.iaa.org.il/page/freedomofinformation"
+   ],
+   [
+    "דבר מנהל הרשות",
+    "https://www.iaa.org.il/page/generaldirector"
+   ],
+   [
+    "מועצת הרשות",
+    "https://www.iaa.org.il/page/moeetzetharashut"
+   ],
+   [
+    "מנהלי הרשות",
+    "https://www.iaa.org.il/page/generaldirectors"
+   ],
+   [
+    "חיפוש",
+    "https://www.iaa.org.il/page/search-header"
+   ],
+   [
+    "תנאי שימוש",
+    "https://www.iaa.org.il/page/usage"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://www.iaa.org.il/page/negishuttyuta"
+   ],
+   [
+    "תקנון הצטרפות לדיוור רשות העתיקות",
+    "https://www.iaa.org.il/page/newsletterusage"
+   ],
+   [
+    "מדיניות פרטיות",
+    "https://www.iaa.org.il/page/privacy"
+   ],
+   [
+    "",
+    "https://forms.gle/FrcGR4fydBwj4XfcA"
+   ]
+  ],
   "frames": [
    "https://www.iaa.org.il/page/bidding",
-   "https://www.googletagmanager.com/ns.html?id=GTM-PM79D9P"
+   "https://www.googletagmanager.com/ns.html?id=GTM-PM79D9P",
+   "https://l-p.site/clientpages/27072023154810sa12903.html"
   ],
-  "text": "",
-  "seconds": 38.3
+  "text": "מכרזים\nדרושים\nמאגר ספקים\nאספנים\nיצירת קשר ספריה חנות\nעברית\nEnglish\n| ﺍﻟﻌﺮﺑﻴﺔ\nשירותים ורישוי\nמידע לחוקרים\nללמוד\nלהתנדב\nלהתעדכן\nמי אנחנו\nחיפוש\n\n\nמכרזים ברשות העתיקות\n\nלרשותך מידע אודות מכרזי רשות העתיקות\n\nלידיעתך - למודעות דרושים ודרושות ברשות העתיקות לחצ/י כאן\n\nלבירורים נוספים ניתן לפנות לראש מדור חוזים והתקשרויות, הגב' אביטל מלכה בכתובת avitalm@israntique.org.il\n\n \n\nמערכת המכרזים המקוונת\n\nלרשותך מערכת מקוונת לצפיה במכרזי הרשות, הודעות על כוונה לביצוע התקשרות עם ספק יחיד, ספק חוץ וכוונה לביצוע שיתופי פעולה. במערכת זו ניתן לסנן מכרזים לפי סוג פרסום, לחפש ולהוריד את מסמכי המכרזים, להגיש שאלות הבהרה ולצפות בריכוז התשובות לשאלות אלו.\n\nלהלן פירוט על סוגי ההודעות המופיעות במערכת המקוונת:\n\nהודעה על כוונת התקשרות עם ספק יחיד או ספק חוץ\n\nרשימת ההודעות בהן רשות העתיקות מודיעה כי בכוונתה להתקשר עם מי שלפי דעתה הוא ספק יחיד, או עם ספק חוץ לרכישת טובי חוץ. אדם הסבור כי קיים ספק אחר המסוגל לבצע את ההתקשרות, רשאי לפנות לרשות העתיקות בתוך ארבעה עשר ימי עבודה, החל ממועד פרסום ההודעה, ולהודיע לה כי קיים ספק אחר או ספק ישראלי, לפי העניין, המסוגל לבצע את ההתקשרות.\n\nהודעה על מיזמים משותפים ושיתופי פעולה\n\nרשימת ההודעות בהן רשות העתיקות מודיעה כי בכוונתה לבצע מיזם משותף או שיתוף פעולה עם גורם אחר. אדם המבקש לבצע מיזם דומה למיזם שלגביו פורסמה הודעה כאמור בתקנת משנה (ב), רשאי לפנות לוועדת המכרזים במהלך 14 ימי עבודה מפרסום ההודעה.\n\nהודעות \"קול קורא\"\n\nRFI (Request For Information)\n\n \n\nלכניסה למערכת המכרזים המקוונת\n\n \n\nהקריה הלאומית לארכיאולוגיה של ארץ ישראל\nע”ש ג’יי וג’יני שוטנשטיין\nקריית המוזיאונים בירושלים\nת.ד. 586, ירושלים 9100402\nטלפון: 073-3507000\nפקס: 073-3507165\nשירותים ורישוי\nכל השירותים\nהגשת תוכנית לבדיקה\nתשלומי אגרות\nבדיקת גוש וחלקה\nעבודות פיתוח\nרישוי חפירה או סקר\nמכרזים\nמאגר ספקים\nמסחר בעתיקות\nאספנות עתיקות\nייבוא\nייצוא\nמשמרים מוכרים\nטפסים\nמידע לחוקרים\nהמאגר הלאומי לארכיאולוגיה\nכתב העת \"חדשות ארכיאולוגיות\"\nכתבי העת \"עתיקות\" ו\"קדום\"\nהסקר הארכיאולוגי של ישראל\nIAA REPORTS\nחנות הפרסומים\nשימור ומורשת\nאוצרות המדינה\nארכיון\nארכיון צילומים\nספרייה\nהמעבדה האנליטית\nללמוד\nסיורים\nהרצאות וכנסים\nממצאים נבחרים\nתערוכות בארץ\nתערוכות בחו\"ל\nמגילות מדבר יהודה\nספריית רשות העתיקות\nארכיון\nIAA V.O.D\nחינוך וקהילה\nלהתנדב\nהתנדבות ברשות\nמלגות לסטודנטים\nאימוץ אתר בקהילה\nשירותי לאומי\nחינוך וקהילה\nלהתעדכן\nאירועים\nחדשות\nהודעות לציבור\nהסכת \"מתחת לפני השטח\"\nהסכת \"שורשים עמוקים\"\nתערוכת \"נצח ישראל\" בנתב\"ג\nIAA V.O.D\nדיוור הרשות (ניוזלטר)\nמי אנחנו\nעל הרשות\nיחידות הרשות\nהקריה הלאומית לארכיאולוגיה של א\"י\nאגודת ידידי רשות העתיקות\nמידע לפי חוק חופש המידע\nדבר מנהל הרשות\nמועצת הרשות\nמנהלי הרשות\nחיפוש\n© כל הזכויות שמורות לרשות העתיקות 2024 |  תנאי שימוש  |  מפת האתר \nהצהרת נגישות | תקנון הצטרפות לדיוור רשות העתיקות | מדיניות פרטיות",
+  "seconds": 10.9
  }
 ]
