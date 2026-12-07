@@ -1,8 +1,791 @@
 [
  {
   "url": "https://www.pardes-hanna-karkur.muni.il/",
-  "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.pardes-hanna-karkur.muni.il/\", waiting until \"domcontentloaded\"\n",
-  "seconds": 45.0
+  "status": 200,
+  "final": "https://www.pardes-hanna-karkur.muni.il/",
+  "title": "ראשי - פרדס חנה כרכור",
+  "raw_rows": 0,
+  "raw_sample": [],
+  "items": [],
+  "n_items": 0,
+  "links": [
+   [
+    "מאגר ספקים",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/vendors/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/tenders-and-jobs/"
+   ],
+   [
+    "מחלקת מכרזים",
+    "https://www.pardes-hanna-karkur.muni.il/council/council-units/tenders-department/"
+   ]
+  ],
+  "all_links": [
+   [
+    "דלג לתוכן מרכזי",
+    "https://www.pardes-hanna-karkur.muni.il/#ACCcontent"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE2NDQ3IiwidG9nZ2xlIjpmYWxzZX0%3D"
+   ],
+   [
+    "המועצה",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "דבר ראש המועצה",
+    "https://pardes-hanna-karkur.muni.il/council/hanahala/mayors-speech/"
+   ],
+   [
+    "חברי המועצה",
+    "https://pardes-hanna-karkur.muni.il/council/council-members/"
+   ],
+   [
+    "פרוטוקולים",
+    "https://pardes-hanna-karkur.muni.il/council/protocols/"
+   ],
+   [
+    "ועדות המועצה",
+    "https://pardes-hanna-karkur.muni.il/council/committees/"
+   ],
+   [
+    "פרוטוקולי ועדות המועצה",
+    "https://pardes-hanna-karkur.muni.il/council/council-committee/"
+   ],
+   [
+    "שקיפות ושיתוף הציבור",
+    "https://www.pardes-hanna-karkur.muni.il/council/transparency/reports/"
+   ],
+   [
+    "דוחות ביקורת",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/audit-reports/"
+   ],
+   [
+    "חוקי עזר עירוניים",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/hukey-ezer/"
+   ],
+   [
+    "חוקי הגנת הסביבה",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/environmental-protection-laws/"
+   ],
+   [
+    "חופש המידע",
+    "https://pardes-hanna-karkur.muni.il/service-for-residents/freedom-of-information/"
+   ],
+   [
+    "מאגר ספקים",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/vendors/"
+   ],
+   [
+    "מליאה Live",
+    "https://pardes-hanna-karkur.muni.il/council/hanahala/live/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/tenders-and-jobs/"
+   ],
+   [
+    "פסקי דין לידיעת הציבור",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/judgments/"
+   ],
+   [
+    "צו ארנונה",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/arnona/"
+   ],
+   [
+    "תקציב ודוחות כספיים",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/budget-and-financial-reports/"
+   ],
+   [
+    "תמיכות",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/supports/"
+   ],
+   [
+    "תוכנית מתאר מקומית",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/local-plan/"
+   ],
+   [
+    "תוכניות פיתוח",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/development-plans/"
+   ],
+   [
+    "מלגות",
+    "https://www.pardes-hanna-karkur.muni.il/council/transparency/melgot/"
+   ],
+   [
+    "לשכת ראש המועצה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/mayor/"
+   ],
+   [
+    "לשכת מנכ”לית",
+    "https://pardes-hanna-karkur.muni.il/council/mankal/"
+   ],
+   [
+    "אגף הנדסה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/engineering/"
+   ],
+   [
+    "אגף כספים",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/finance/"
+   ],
+   [
+    "רישוי וקידום עסקים",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/business-licensing/"
+   ],
+   [
+    "אגף חינוך",
+    "https://pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "מבקר המועצה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/mevaker/"
+   ],
+   [
+    "אגף ההון האנושי",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/human-resources/"
+   ],
+   [
+    "שפ”ע ותברואה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/sanitation/"
+   ],
+   [
+    "תפעול טכני",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/operation/"
+   ],
+   [
+    "אגף ביטחון חירום ואכיפה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/security/"
+   ],
+   [
+    "מחלקת תרבות ואומנות",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/culture/"
+   ],
+   [
+    "אגף לשירותי רווחה וקהילה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/revaha/"
+   ],
+   [
+    "יועצת מעמד האישה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/women-advisor/"
+   ],
+   [
+    "קיימות וסביבה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/environmental-quality/"
+   ],
+   [
+    "אגף דוברות והסברה",
+    "https://pardes-hanna-karkur.muni.il/council/dovrut/"
+   ],
+   [
+    "המקפצה לתעסוקה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/employment/"
+   ],
+   [
+    "הפרדס – מרכז הצעירים",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/%d7%94%d7%a4%d7%a8%d7%93%d7%a1-%d7%9e%d7%a8%d7%9b%d7%96-%d7%94%d7%a6%d7%a2%d7%99%d7%a8%d7%99%d7%9d/"
+   ],
+   [
+    "מחלקת מכרזים",
+    "https://www.pardes-hanna-karkur.muni.il/council/council-units/tenders-department/"
+   ],
+   [
+    "התחדשות עירונית",
+    "https://www.pardes-hanna-karkur.muni.il/council/%d7%94%d7%a2%d7%99%d7%a8/renewal/"
+   ],
+   [
+    "חינוך",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "אגף החינוך",
+    "https://www.pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "טפסים והנחיות",
+    "https://www.pardes-hanna-karkur.muni.il/edu/forms-edu/"
+   ],
+   [
+    "שירות פסיכולוגי חינוכי",
+    "https://www.pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "ביקור סדיר",
+    "https://www.pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "הסעות תלמידים",
+    "https://profill.co.il/students/pardes-hanna-karkur/"
+   ],
+   [
+    "ביטוח תלמידים",
+    "https://insuranceagency.mashcal.co.il/authorities/pardes-hanna-karkur/"
+   ],
+   [
+    "מוסדות החינוך",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "המרכז לגיל הרך",
+    "https://www.pardes-hanna-karkur.muni.il/"
+   ],
+   [
+    "גני ילדים קדם יסודי",
+    "https://www.pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "יסודי",
+    "https://www.pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "על יסודי",
+    "https://www.pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "חינוך מיוחד",
+    "https://www.pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "המחלקה לקידום נוער",
+    "https://www.pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "מחלקת נוער יישובי",
+    "https://www.pardes-hanna-karkur.muni.il/edu/"
+   ],
+   [
+    "הנחיות",
+    "https://www.pardes-hanna-karkur.muni.il/"
+   ],
+   [
+    "רישום לגני ילדים",
+    "https://www.pardes-hanna-karkur.muni.il/edu/registration/"
+   ],
+   [
+    "רישום לחינוך יסודי",
+    "https://www.pardes-hanna-karkur.muni.il/edu/registration/"
+   ],
+   [
+    "רישום לחינוך על יסודי",
+    "https://www.pardes-hanna-karkur.muni.il/edu/registration/"
+   ],
+   [
+    "שירות לתושב",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "מידע בקליק",
+    "https://www.pardes-hanna-karkur.muni.il/click/"
+   ],
+   [
+    "ימי פינוי אשפה וגזם לפי רחוב",
+    "https://www.pardes-hanna-karkur.muni.il/council/council-units/sanitation/removal-of-debris-and-scrap/"
+   ],
+   [
+    "שירותי דת",
+    "https://www.dat.org.il/"
+   ],
+   [
+    "קהילה ושירותים חברתיים",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "המקפצה לתעסוקה",
+    "https://www.pardes-hanna-karkur.muni.il/council/council-units/employment/"
+   ],
+   [
+    "מרכז צעירים",
+    "https://www.pardes-hanna-karkur.muni.il/council/council-units/%D7%94%D7%A4%D7%A8%D7%93%D7%A1-%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%A6%D7%A2%D7%99%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "שי\"ל - פרדס חנה כרכור",
+    "https://www.pardes-hanna-karkur.muni.il/council/council-units/%d7%a9%d7%99%d7%9c-%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94-%d7%9b%d7%a8%d7%9b%d7%95%d7%a8/"
+   ],
+   [
+    "קהילה ושירותים חברתיים",
+    "https://online.anyflip.com/alole/aqaj/mobile/index.html"
+   ],
+   [
+    "תרבות וספורט",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "על הישוב",
+    "https://pardes-hanna-karkur.muni.il/about-us/"
+   ],
+   [
+    "בית הראשונים נפתח בחלון חדש",
+    "https://rishonim.house/"
+   ],
+   [
+    "בית יד לבנים",
+    "https://pardes-hanna-karkur.muni.il/about-us/yad-labaniim/"
+   ],
+   [
+    "גלעד לזכרם נפתח בחלון חדש",
+    "https://pardes-hanna-karkur.gal-ed.co.il/Web/He/Default.aspx"
+   ],
+   [
+    "חדשות ועדכונים",
+    "https://pardes-hanna-karkur.muni.il/about-us/news/"
+   ],
+   [
+    "אירועים במועצה נפתח בחלון חדש",
+    "https://www.coing.co/Pardes_Hanna_Karkur_main"
+   ],
+   [
+    "המקפצה לתעסוקה",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/employment/"
+   ],
+   [
+    "מתחמי ספורט נפתח בחלון חדש",
+    "https://tinyurl.com/y73tu7db?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExZEhiUGlwM2hBUEdZck9oc3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4DTcOVpRlYR81aXNBVcNERzNscJjKmiw_k0-rWUFjnm6gfweILicymxD-P8g_aem_eUdOfAI7m1L0jySt5H92oQ"
+   ],
+   [
+    "הפרדס – מרכז הצעירים",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/%d7%94%d7%a4%d7%a8%d7%93%d7%a1-%d7%9e%d7%a8%d7%9b%d7%96-%d7%94%d7%a6%d7%a2%d7%99%d7%a8%d7%99%d7%9d/"
+   ],
+   [
+    "שי\"ל - פרדס חנה כרכור",
+    "https://www.pardes-hanna-karkur.muni.il/council/council-units/%d7%a9%d7%99%d7%9c-%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94-%d7%9b%d7%a8%d7%9b%d7%95%d7%a8/"
+   ],
+   [
+    "מיפוי תרבות",
+    "https://pardes-hanna-karkur.muni.il/culture-and-leisure/cultural-mapping/"
+   ],
+   [
+    "אומנויות הבמה – מתנ”ס נפתח בחלון חדש",
+    "https://www.mymatnas.org.il/index.php"
+   ],
+   [
+    "ספריות המושבה",
+    "https://www.pardes-hanna-karkur.muni.il/culture-sports-and-leisure/libraries/"
+   ],
+   [
+    "האולם",
+    "https://www.pardes-hanna-karkur.muni.il/culture-sports-and-leisure/the-hall/"
+   ],
+   [
+    "ספורט במושבה",
+    "https://www.pardes-hanna-karkur.muni.il/sport/"
+   ],
+   [
+    "בריאות במושבה",
+    "https://www.pardes-hanna-karkur.muni.il/sport/health-in-the-moshava"
+   ],
+   [
+    "מתחמי כושר",
+    "https://www.pardes-hanna-karkur.muni.il/sport/fitness-complexes/"
+   ],
+   [
+    "מגרשים ואולמות ספורט",
+    "https://www.pardes-hanna-karkur.muni.il/sport/fields-and-halls/"
+   ],
+   [
+    "אירועי ספורט",
+    "https://www.pardes-hanna-karkur.muni.il/sport/sport-events/"
+   ],
+   [
+    "צור קשר",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "",
+    "https://pardes-hanna-karkur.muni.il/service-for-residents/moked-106/"
+   ],
+   [
+    "מוקד 106",
+    "https://pardes-hanna-karkur.muni.il/service-for-residents/moked-106/"
+   ],
+   [
+    "",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/mevaker/"
+   ],
+   [
+    "תלונות הציבור",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/mevaker/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://api.whatsapp.com/send/?phone=972534846176&text&type=phone_nu%20mber&app_absent=0"
+   ],
+   [
+    "ווטצאפ מוקד נפתח בחלון חדש",
+    "https://api.whatsapp.com/send/?phone=972534846176&text&type=phone_nu%20mber&app_absent=0"
+   ],
+   [
+    "",
+    "https://pardes-hanna-karkur.muni.il/service-for-residents/phone/"
+   ],
+   [
+    "איתור בעלי תפקידים",
+    "https://pardes-hanna-karkur.muni.il/service-for-residents/phone/"
+   ],
+   [
+    "",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/"
+   ],
+   [
+    "זמני קבלת קהל",
+    "https://pardes-hanna-karkur.muni.il/council/council-units/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://whatsapp.p-h-k.org.il/"
+   ],
+   [
+    "קבוצות וטצאפ נפתח בחלון חדש",
+    "https://whatsapp.p-h-k.org.il/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "זימון תורים",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "Facebook נפתח בחלון חדש",
+    "https://www.facebook.com/pardes.hanna.karkur?locale=he_IL"
+   ],
+   [
+    "Instagram נפתח בחלון חדש",
+    "https://www.instagram.com/phk.muni/"
+   ],
+   [
+    "Whatsapp נפתח בחלון חדש",
+    "https://whatsapp.p-h-k.org.il/"
+   ],
+   [
+    "מידע בקליק",
+    "https://www.pardes-hanna-karkur.muni.il/click/"
+   ],
+   [
+    "אזור אישי נפתח בחלון חדש",
+    "https://www.pardes-hanna-karkur.muni.il/#"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijg5NSIsInRvZ2dsZSI6ZmFsc2V9"
+   ],
+   [
+    "EN",
+    "https://pardes-hanna-karkur.muni.il/about-us-2/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://whatsapp.p-h-k.org.il/"
+   ],
+   [
+    "",
+    "https://whatsapp.p-h-k.org.il/"
+   ],
+   [
+    "ידיעות ומבזקים",
+    "https://www.pardes-hanna-karkur.muni.il/about-us/news/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%94%d7%99%d7%95%d7%9d-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%a4%d7%a0%d7%95%d7%aa-%d7%9c%d7%9e%d7%97%d7%9c%d7%a7%d7%95%d7%aa-%d7%90%d7%92%d7%a3-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%92%d7%9d/"
+   ],
+   [
+    "מהיום אפשר לפנות למחלקות אגף החינוך גם בוואטסאפ",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%94%d7%99%d7%95%d7%9d-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%a4%d7%a0%d7%95%d7%aa-%d7%9c%d7%9e%d7%97%d7%9c%d7%a7%d7%95%d7%aa-%d7%90%d7%92%d7%a3-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%92%d7%9d/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%99%d7%99%d7%9c%d7%95%d7%98-%d7%97%d7%93%d7%a9-%d7%91%d7%a8%d7%97%d7%91%d7%99-%d7%94%d7%99%d7%99%d7%a9%d7%95%d7%91-%d7%9c%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%aa-%d7%a0/"
+   ],
+   [
+    "פיילוט חדש ברחבי היישוב לקידום תשתית נגישות לכלי רכב חשמליים.",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%99%d7%99%d7%9c%d7%95%d7%98-%d7%97%d7%93%d7%a9-%d7%91%d7%a8%d7%97%d7%91%d7%99-%d7%94%d7%99%d7%99%d7%a9%d7%95%d7%91-%d7%9c%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%aa-%d7%a0/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%94%d7%99%d7%95%d7%9d-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%a4%d7%a0%d7%95%d7%aa-%d7%9c%d7%9e%d7%97%d7%9c%d7%a7%d7%95%d7%aa-%d7%90%d7%92%d7%a3-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%92%d7%9d/"
+   ],
+   [
+    "מהיום אפשר לפנות למחלקות אגף החינוך גם בוואטסאפ",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%94%d7%99%d7%95%d7%9d-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%a4%d7%a0%d7%95%d7%aa-%d7%9c%d7%9e%d7%97%d7%9c%d7%a7%d7%95%d7%aa-%d7%90%d7%92%d7%a3-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%92%d7%9d/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%99%d7%99%d7%9c%d7%95%d7%98-%d7%97%d7%93%d7%a9-%d7%91%d7%a8%d7%97%d7%91%d7%99-%d7%94%d7%99%d7%99%d7%a9%d7%95%d7%91-%d7%9c%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%aa-%d7%a0/"
+   ],
+   [
+    "פיילוט חדש ברחבי היישוב לקידום תשתית נגישות לכלי רכב חשמליים.",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%99%d7%99%d7%9c%d7%95%d7%98-%d7%97%d7%93%d7%a9-%d7%91%d7%a8%d7%97%d7%91%d7%99-%d7%94%d7%99%d7%99%d7%a9%d7%95%d7%91-%d7%9c%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%aa-%d7%a0/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%94%d7%99%d7%95%d7%9d-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%a4%d7%a0%d7%95%d7%aa-%d7%9c%d7%9e%d7%97%d7%9c%d7%a7%d7%95%d7%aa-%d7%90%d7%92%d7%a3-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%92%d7%9d/"
+   ],
+   [
+    "מהיום אפשר לפנות למחלקות אגף החינוך גם בוואטסאפ",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%94%d7%99%d7%95%d7%9d-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%a4%d7%a0%d7%95%d7%aa-%d7%9c%d7%9e%d7%97%d7%9c%d7%a7%d7%95%d7%aa-%d7%90%d7%92%d7%a3-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%92%d7%9d/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%99%d7%99%d7%9c%d7%95%d7%98-%d7%97%d7%93%d7%a9-%d7%91%d7%a8%d7%97%d7%91%d7%99-%d7%94%d7%99%d7%99%d7%a9%d7%95%d7%91-%d7%9c%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%aa-%d7%a0/"
+   ],
+   [
+    "פיילוט חדש ברחבי היישוב לקידום תשתית נגישות לכלי רכב חשמליים.",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%99%d7%99%d7%9c%d7%95%d7%98-%d7%97%d7%93%d7%a9-%d7%91%d7%a8%d7%97%d7%91%d7%99-%d7%94%d7%99%d7%99%d7%a9%d7%95%d7%91-%d7%9c%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%aa-%d7%a0/"
+   ],
+   [
+    "",
+    "https://pardes-hanna-karkur.muni.il/service-for-residents/moked-106/"
+   ],
+   [
+    "מוקד 106",
+    "https://pardes-hanna-karkur.muni.il/service-for-residents/moked-106/"
+   ],
+   [
+    "",
+    "https://whatsapp.p-h-k.org.il/"
+   ],
+   [
+    "עדכוני וואטסאפ",
+    "https://whatsapp.p-h-k.org.il/"
+   ],
+   [
+    "",
+    "https://pardes-hanna-karkur.muni.il/forms/"
+   ],
+   [
+    "טפסים",
+    "https://pardes-hanna-karkur.muni.il/forms/"
+   ],
+   [
+    "",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/tenders-and-jobs/"
+   ],
+   [
+    "מכרזים ודרושים",
+    "https://pardes-hanna-karkur.muni.il/council/transparency/tenders-and-jobs/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://phk.bartech-net.co.il/"
+   ],
+   [
+    "ועדה מקומית נפתח בחלון חדש",
+    "https://phk.bartech-net.co.il/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/tour"
+   ],
+   [
+    "תיירות",
+    "https://www.pardes-hanna-karkur.muni.il/tour"
+   ],
+   [
+    "",
+    "https://pardes-hanna-karkur.muni.il/business-main/"
+   ],
+   [
+    "עסקים",
+    "https://pardes-hanna-karkur.muni.il/business-main/"
+   ],
+   [
+    "",
+    "https://pardes-hanna-karkur.muni.il/emagensy/"
+   ],
+   [
+    "מידע בחירום",
+    "https://pardes-hanna-karkur.muni.il/emagensy/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a9%d7%99%d7%9e%d7%95-%d7%9c%d7%91-%d7%9b%d7%9c%d7%91%d7%aa/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94-%d7%a2%d7%9c-%d7%94%d7%a4%d7%90%d7%a8%d7%a7/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9c%d7%99%d7%92%d7%aa-%d7%94%d7%9b%d7%93%d7%95%d7%a8%d7%a1%d7%9c-%d7%94%d7%a9%d7%9b%d7%95%d7%a0%d7%aa%d7%99%d7%aa-%d7%a9%d7%9c-%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94%d6%be%d7%9b%d7%a8%d7%9b/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/648578-2/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%94%d7%99%d7%95%d7%9d-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%a4%d7%a0%d7%95%d7%aa-%d7%9c%d7%9e%d7%97%d7%9c%d7%a7%d7%95%d7%aa-%d7%90%d7%92%d7%a3-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%92%d7%9d/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%99%d7%99%d7%9c%d7%95%d7%98-%d7%97%d7%93%d7%a9-%d7%91%d7%a8%d7%97%d7%91%d7%99-%d7%94%d7%99%d7%99%d7%a9%d7%95%d7%91-%d7%9c%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%aa-%d7%a0/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a9%d7%99%d7%9e%d7%95-%d7%9c%d7%91-%d7%9b%d7%9c%d7%91%d7%aa/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94-%d7%a2%d7%9c-%d7%94%d7%a4%d7%90%d7%a8%d7%a7/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9c%d7%99%d7%92%d7%aa-%d7%94%d7%9b%d7%93%d7%95%d7%a8%d7%a1%d7%9c-%d7%94%d7%a9%d7%9b%d7%95%d7%a0%d7%aa%d7%99%d7%aa-%d7%a9%d7%9c-%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94%d6%be%d7%9b%d7%a8%d7%9b/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/648578-2/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%94%d7%99%d7%95%d7%9d-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%a4%d7%a0%d7%95%d7%aa-%d7%9c%d7%9e%d7%97%d7%9c%d7%a7%d7%95%d7%aa-%d7%90%d7%92%d7%a3-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%92%d7%9d/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%99%d7%99%d7%9c%d7%95%d7%98-%d7%97%d7%93%d7%a9-%d7%91%d7%a8%d7%97%d7%91%d7%99-%d7%94%d7%99%d7%99%d7%a9%d7%95%d7%91-%d7%9c%d7%a7%d7%99%d7%93%d7%95%d7%9d-%d7%aa%d7%a9%d7%aa%d7%99%d7%aa-%d7%a0/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a9%d7%99%d7%9e%d7%95-%d7%9c%d7%91-%d7%9b%d7%9c%d7%91%d7%aa/"
+   ],
+   [
+    "המשך קריאה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94-%d7%a2%d7%9c-%d7%94%d7%a4%d7%90%d7%a8%d7%a7/"
+   ],
+   [
+    "לכל הכתבות",
+    "https://pardes-hanna-karkur.muni.il/about-us/news/"
+   ],
+   [
+    "לכל הפעילויות",
+    "https://www.pardes-hanna-karkur.muni.il/hanukkah-2026/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%95%d7%93%d7%98%d7%a8%d7%90%d7%a7-%d7%90%d7%95-%d7%a2%d7%92%d7%9c%d7%aa-%d7%a7%d7%a4%d7%94-%d7%91%d7%9e%d7%95%d7%a9%d7%91%d7%94/"
+   ],
+   [
+    "פודטראק או עגלת קפה במושבה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%95%d7%93%d7%98%d7%a8%d7%90%d7%a7-%d7%90%d7%95-%d7%a2%d7%92%d7%9c%d7%aa-%d7%a7%d7%a4%d7%94-%d7%91%d7%9e%d7%95%d7%a9%d7%91%d7%94/"
+   ],
+   [
+    "המשך קריאה »",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%a4%d7%95%d7%93%d7%98%d7%a8%d7%90%d7%a7-%d7%90%d7%95-%d7%a2%d7%92%d7%9c%d7%aa-%d7%a7%d7%a4%d7%94-%d7%91%d7%9e%d7%95%d7%a9%d7%91%d7%94/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%94%d7%99%d7%a2%d7%93-%d7%94%d7%9e%d7%a4%d7%aa%d7%99%d7%a2-%d7%9c%d7%a1%d7%95%d7%a3-%d7%94%d7%a9%d7%91%d7%95%d7%a2-%d7%9e%d7%97%d7%9b%d7%94-%d7%a2%d7%9d-%d7%90%d7%9e%d7%a0%d7%95%d7%aa-%d7%9e%d7%95/"
+   ],
+   [
+    "היעד המפתיע לסוף השבוע מחכה עם אמנות, מוזיקה ויצירה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%94%d7%99%d7%a2%d7%93-%d7%94%d7%9e%d7%a4%d7%aa%d7%99%d7%a2-%d7%9c%d7%a1%d7%95%d7%a3-%d7%94%d7%a9%d7%91%d7%95%d7%a2-%d7%9e%d7%97%d7%9b%d7%94-%d7%a2%d7%9d-%d7%90%d7%9e%d7%a0%d7%95%d7%aa-%d7%9e%d7%95/"
+   ],
+   [
+    "המשך קריאה »",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%94%d7%99%d7%a2%d7%93-%d7%94%d7%9e%d7%a4%d7%aa%d7%99%d7%a2-%d7%9c%d7%a1%d7%95%d7%a3-%d7%94%d7%a9%d7%91%d7%95%d7%a2-%d7%9e%d7%97%d7%9b%d7%94-%d7%a2%d7%9d-%d7%90%d7%9e%d7%a0%d7%95%d7%aa-%d7%9e%d7%95/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%95%d7%94%d7%a4%d7%a2%d7%9d-%d7%98%d7%99%d7%95%d7%9c-%d7%9c%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94-%d7%9b%d7%a8%d7%9b%d7%95%d7%a8/"
+   ],
+   [
+    "והפעם: טיול לפרדס חנה כרכור",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%95%d7%94%d7%a4%d7%a2%d7%9d-%d7%98%d7%99%d7%95%d7%9c-%d7%9c%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94-%d7%9b%d7%a8%d7%9b%d7%95%d7%a8/"
+   ],
+   [
+    "המשך קריאה »",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%95%d7%94%d7%a4%d7%a2%d7%9d-%d7%98%d7%99%d7%95%d7%9c-%d7%9c%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94-%d7%9b%d7%a8%d7%9b%d7%95%d7%a8/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%aa%d7%97%d7%9d-%d7%a7%d7%95%d7%9c%d7%99%d7%a0%d7%a8%d7%99-%d7%97%d7%93%d7%a9-%d7%a0%d7%a4%d7%aa%d7%97-%d7%91%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94/"
+   ],
+   [
+    "מתחם קולינרי חדש נפתח בפרדס חנה",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%aa%d7%97%d7%9d-%d7%a7%d7%95%d7%9c%d7%99%d7%a0%d7%a8%d7%99-%d7%97%d7%93%d7%a9-%d7%a0%d7%a4%d7%aa%d7%97-%d7%91%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94/"
+   ],
+   [
+    "המשך קריאה »",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%9e%d7%aa%d7%97%d7%9d-%d7%a7%d7%95%d7%9c%d7%99%d7%a0%d7%a8%d7%99-%d7%97%d7%93%d7%a9-%d7%a0%d7%a4%d7%aa%d7%97-%d7%91%d7%a4%d7%a8%d7%93%d7%a1-%d7%97%d7%a0%d7%94/"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%94%d7%91%d7%95%d7%a2%d7%94-%d7%a9%d7%9c-%d7%94%d7%a9%d7%a8%d7%95%d7%9f/"
+   ],
+   [
+    "הבועה של השרון",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%94%d7%91%d7%95%d7%a2%d7%94-%d7%a9%d7%9c-%d7%94%d7%a9%d7%a8%d7%95%d7%9f/"
+   ],
+   [
+    "המשך קריאה »",
+    "https://www.pardes-hanna-karkur.muni.il/%d7%94%d7%91%d7%95%d7%a2%d7%94-%d7%a9%d7%9c-%d7%94%d7%a9%d7%a8%d7%95%d7%9f/"
+   ],
+   [
+    "לכל הכתבות",
+    "https://www.pardes-hanna-karkur.muni.il/about-us/whats-new/"
+   ],
+   [
+    "גלו מה קורה עכשיו",
+    "https://www.coing.co/Pardes_Hanna_Karkur_main"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://api.whatsapp.com/send/?phone=972534846176&text&type=phone_nu%20mber&app_absent=0"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://waze.com/ul?q=%D7%A8%D7%97%D7%95%D7%91%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%91%D7%A0%D7%99%D7%9D%20%20%D7%A4%D7%A8%D7%93%D7%A1%20%D7%97%D7%A0%D7%94"
+   ],
+   [
+    "",
+    "https://www.facebook.com/pardes.hanna.karkur/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://www.instagram.com/phk.muni/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://whatsapp.p-h-k.org.il/"
+   ],
+   [
+    "",
+    "https://www.youtube.com/results?search_query=%D7%A4%D7%A8%D7%93%D7%A1+%D7%97%D7%A0%D7%94"
+   ],
+   [
+    "הצהרת נגישות",
+    "https://pardes-hanna-karkur.muni.il/accessibility-statement/"
+   ],
+   [
+    "מפת אתר",
+    "https://pardes-hanna-karkur.muni.il/sitemap/"
+   ],
+   [
+    "נפתח בחלון חדש",
+    "https://www.onecity.co.il/"
+   ],
+   [
+    "ONECityנפתח בחלון חדש",
+    "https://www.onecity.co.il/"
+   ],
+   [
+    "הצהרת נגישותנפתח בחלון חדש",
+    "https://www.pardes-hanna-karkur.muni.il/accessibility-statement/"
+   ]
+  ],
+  "frames": [
+   "https://www.pardes-hanna-karkur.muni.il/",
+   "about:blank"
+  ],
+  "text": "דלג לתוכן מרכזי\nהמועצה\nפתח המועצה\nחינוך\nפתח חינוך\nשירות לתושב\nפתח שירות לתושב\nתרבות וספורט\nפתח תרבות וספורט\nצור קשר\nפתח צור קשר\nFacebook\nנפתח בחלון חדש\n \nYoutube\nנפתח בחלון חדש\n \nInstagram\nנפתח בחלון חדש\n \nWhatsapp\nנפתח בחלון חדש\nמידע בקליק\nEN\nדילוג בוצע\n\nפַּרְדֵּס חַנָּה כַּרְכּוּר • זֶה הַבַּיִת\n\nהצטרפו עכשיו לקבוצת העדכונים האזורית שלנו בוואטסאפ\n\nנפתח בחלון חדש\n\nמוקד 106\nעדכוני וואטסאפ\nטפסים\nמכרזים ודרושים\nנפתח בחלון חדש\nועדה מקומית\nנפתח בחלון חדש\nתיירות\nעסקים\nמידע בחירום\nחֲדָשׁוֹת וְעִדְכּוּנִים\nשימו לב – כלבת\n\nתושבים.ות יקרים.ות, משרד החקלאות דיווח בימים אלו על עלייה במספר מקרי הכלבת שאובחנו\n\nהמשך קריאה\nפרדס חנה על הפארק\n\nמצגת מתוך מפגש שיתוף הציבור שהתקיים בתאריך 10.11.2026\n\nהמשך קריאה\nליגת הכדורסל השכונתית של פרדס חנה־כרכור יוצאת לדרך\n\nאיזו שכונה תיקח את האליפות? ליגת הכדורסל השכונתית של פרדס חנה־כרכור יוצאת לדרך!\n\nהמשך קריאה\nאיך תיראה פרדס חנה־כרכור בעתיד? בואו להשפיע!\n\nאיך תיראה פרדס חנה־כרכור בעתיד? בואו להשפיע! המועצה מקדמת מסמך מדיניות בנושא ציפוף,\n\nהמשך קריאה\nמהיום אפשר לפנות למחלקות אגף החינוך גם בוואטסאפ\n\nמהיום אפשר לפנות למחלקות אגף החינוך גם בוואטסאפ יש לכם.ן שאלה? כתבו ישירות\n\nהמשך קריאה\nפיילוט חדש ברחבי היישוב לקידום תשתית נגישות לכלי רכב חשמליים.\n\nפיילוט חדש ברחבי היישוב לקידום תשתית נגישות לכלי רכב חשמליים. המועצה בשיתוף אשכול\n\nהמשך קריאה\nשימו לב – כלבת\n\nתושבים.ות יקרים.ות, משרד החקלאות דיווח בימים אלו על עלייה במספר מקרי הכלבת שאובחנו\n\nהמשך קריאה\nפרדס חנה על הפארק\n\nמצגת מתוך מפגש שיתוף הציבור שהתקיים בתאריך 10.11.2026\n\nהמשך קריאה\nליגת הכדורסל השכונתית של פרדס חנה־כרכור יוצאת לדרך\n\nאיזו שכונה תיקח את האליפות? ליגת הכדורסל השכונתית של פרדס חנה־כרכור יוצאת לדרך!\n\nהמשך קריאה\nאיך תיראה פרדס חנה־כרכור בעתיד? בואו להשפיע!\n\nאיך תיראה פרדס חנה־כרכור בעתיד? בואו להשפיע! המועצה מקדמת מסמך מדיניות בנושא ציפוף,\n\nהמשך קריאה\nמהיום אפשר לפנות למחלקות אגף החינוך גם בוואטסאפ\n\nמהיום אפשר לפנות למחלקות אגף החינוך גם בוואטסאפ יש לכם.ן שאלה? כתבו ישירות\n\nהמשך קריאה\nפיילוט חדש ברחבי היישוב לקידום תשתית נגישות לכלי רכב חשמליים.\n\nפיילוט חדש ברחבי היישוב לקידום תשתית נגישות לכלי רכב חשמליים. המועצה בשיתוף אשכול\n\nהמשך קריאה\nשימו לב – כלבת\n\nתושבים.ות יקרים.ות, משרד החקלאות דיווח בימים אלו על עלייה במספר מקרי הכלבת שאובחנו\n\nהמשך קריאה\nפרדס חנה על הפארק\n\nמצגת מתוך מפגש שיתוף הציבור שהתקיים בתאריך 10.11.2026\n\nהמשך קריאה\nלכל הכתבות\nמָה קוֹרֶה אֶצְלֵנוּ בַּמּוֹשָׁבָה\nחנוכה של יצירה במושבה\n\nכל הסדנאות, הסיורים והאירועים במקום אחד\n\nלכל הפעילויות\nפודטראק או עגלת קפה במושבה\n03/11/2026\n\nחולמים לפתוח פודטראק או עגלת קפה במושבה? זו ההזדמנות שלכם.ן להביא את הטעמים, הריחות והאווירה הייחודית ליישוב שלנו! המועצה מזמינה אתכם.ן להגיש הצעות במסגרת קול קורא להצבת פודטראקים ועגלות קפה במיקומים נבחרים ברחבי היישוב. למידע נוסף >>> לחצו כאן\n\nהמשך קריאה »\nהיעד המפתיע לסוף השבוע מחכה עם אמנות, מוזיקה ויצירה\n02/09/2026\n\nשעה מהמרכז: היעד המפתיע לסוף השבוע מחכה עם אמנות, מוזיקה ויצירה פרדס חנה כרכור הופכת בסוף השבוע לגלריה אחת גדולה: יותר מ־120 אמנים יפתחו את הסטודיואים שלהם, לצד תערוכות, הופעות, מפגשים והדגמות. הכניסה חופשית, ואפשר גם למצוא מתנות מקוריות לראש השנה   אם נמאס לכם מהקניון, מהחנויות ומהחיפוש אחר עוד\n\nהמשך קריאה »\nוהפעם: טיול לפרדס חנה כרכור\n31/08/2026\n\nפוסט של ‏‎Eco99fm‎‏ והפעם: טיול לפרדס חנה כרכור להאזנה  אורוות האמנים – כ-100 חניות ומסעדות במתחם שהיה עד לפני עשור אורווה. ספרים, תקליטים, תכשיטים, עוצוב לבית ועוד. גלריה בית לים – גלריה מקסימה של אמנות שימושית במבנה יפהפה במושבה, יש גם סדנאות. השוק הישן – ריכוז של כמה נקודות קולינריות שוות – קפה ומעדנייה\n\nהמשך קריאה »\nמתחם קולינרי חדש נפתח בפרדס חנה\n20/07/2026\n\nמבייגל ניו יורקי ועד טאקו שף: מתחם קולינרי חדש נפתח בפרדס חנה מבייגלים בסגנון ניו יורקי וטאקו של השף טוד ארונס ועד פיצות מהטאבון, קוקטיילים ויריד יוצרים שמתקיים מדי חמישי: מתחם פיק”א החדש בפרדס חנה-כרכור מרכז קולינריה, בילוי ואווירה קהילתית במקום אחד סצנת הקולינריה והבילויים של פרדס חנה-כרכור ממשיכה להתפתח,\n\nהמשך קריאה »\nהבועה של השרון\n09/05/2026\n\nיום של שקט, אוכל ואמנות במועצה שמושכת אליה מבקרים מכל הארץ בזמן שאזורים רבים בארץ חיים בין אזעקות למתח מתמשך, פרדס חנה כרכור שומרת על קצב אחר. שוחחנו עם מ\"מ ראש המועצה, בעלי ובעלות עסקים מקומיים, אמנים ואנשי אוכל על התקופה המורכבת, על הקשיים וגם על האווירה הייחודית שממשיכה למשוך\n\nהמשך קריאה »\nלכל הכתבות\nאֵרוּעִים וּפְנַאי אֶצְלֵנוּ בַּמּוֹשָׁבָה\nכל מה שקורה בפרדס חנה כרכור, במקום אחד\nגלו מה קורה עכשיו\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nמועצה מקומית פרדס חנה כרכור, דרך הבנים 20\nהצהרת נגישות\nמפת אתר\nנפתח בחלון חדש\nהצהרת מדיניות פרטיות ותנאי שימוש באתר\nלהצהרה\nאישור",
+  "seconds": 13.0
  },
  {
   "url": "https://www.pardes-hanna-karkur.muni.il/tenders/",
@@ -51,6 +834,10 @@
    [
     "דלג לתוכן מרכזי",
     "https://www.pardes-hanna-karkur.muni.il/tenders/#ACCcontent"
+   ],
+   [
+    "",
+    "https://www.pardes-hanna-karkur.muni.il/cdn-cgi/content?id=zKQugq7q.oE6MCNXCQRT21lZ1AlfsUUvDKrl2Ybr3Qk-1796645545.6500921-1.2.1.1-DuF7bjhGUsxaix1k.tRYizaIMJmgFl4SOqE.3_G2rt0hyfXSfFzyw8cn1W8tkQ9p"
    ],
    [
     "",
@@ -610,10 +1397,9 @@
    ]
   ],
   "frames": [
-   "https://www.pardes-hanna-karkur.muni.il/tenders/",
-   "about:blank"
+   "https://www.pardes-hanna-karkur.muni.il/tenders/"
   ],
   "text": "דלג לתוכן מרכזי\nהמועצה\nפתח המועצה\nחינוך\nפתח חינוך\nשירות לתושב\nפתח שירות לתושב\nתרבות וספורט\nפתח תרבות וספורט\nצור קשר\nפתח צור קשר\nFacebook\nנפתח בחלון חדש\n \nYoutube\nנפתח בחלון חדש\n \nInstagram\nנפתח בחלון חדש\n \nWhatsapp\nנפתח בחלון חדש\nמידע בקליק\nEN\nדילוג בוצע\nאופס...\nהדף לא נמצא, אבל אנחנו כאן.\nחזרה לדף הבית\nמוקד 106\nטפסים\nמכרזים ודרושים\nנפתח בחלון חדש\nוועדה מקומית\nנפתח בחלון חדש\nתיירות ופנאי\nעסקים\nמידע בחירום\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nנפתח בחלון חדש\nמועצה מקומית פרדס חנה כרכור, דרך הבנים 20\nהצהרת נגישות\nמפת אתר\nנפתח בחלון חדש\nהצהרת מדיניות פרטיות ותנאי שימוש באתר\nלהצהרה\nאישור",
-  "seconds": 34.7
+  "seconds": 4.6
  }
 ]
