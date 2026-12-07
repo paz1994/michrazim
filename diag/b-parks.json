@@ -1,7 +1,757 @@
 [
  {
   "url": "https://www.parks.org.il/tenders/",
-  "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.parks.org.il/tenders/\", waiting until \"domcontentloaded\"\n",
-  "seconds": 45.0
+  "status": 200,
+  "final": "https://www.parks.org.il/tenders/",
+  "title": "חיפוש מכרזים - רשות הטבע והגנים",
+  "raw_rows": 0,
+  "raw_sample": [],
+  "items": [],
+  "n_items": 0,
+  "links": [
+   [
+    "",
+    "https://www.parks.org.il/tenders/"
+   ],
+   [
+    "חיפוש באתר",
+    "https://www.parks.org.il/tenders/#search"
+   ],
+   [
+    "Languages",
+    "https://www.parks.org.il/tenders/#"
+   ],
+   [
+    "תשלום עבור מסמכי מכרז",
+    "https://secure.cardcom.solutions/e/wYu/"
+   ],
+   [
+    "תהליכי פטור",
+    "https://www.parks.org.il/exemption-from-a-tender/"
+   ]
+  ],
+  "all_links": [
+   [
+    "",
+    "https://www.parks.org.il/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/tenders/"
+   ],
+   [
+    "",
+    "https://en.parks.org.il/"
+   ],
+   [
+    "",
+    "https://ar.parks.org.il/"
+   ],
+   [
+    "אזור אישי מנויי מטמון",
+    "https://fe.sales.parks.org.il/login"
+   ],
+   [
+    "לקוח עסקי",
+    "https://fe.sales.parks.org.il/business/login"
+   ],
+   [
+    "חיפוש באתר",
+    "https://www.parks.org.il/tenders/#search"
+   ],
+   [
+    "למבזקים >>",
+    "https://www.parks.org.il/category/newsflash/"
+   ],
+   [
+    "מסלולים סגורים מסיבות בטיחות >>",
+    "https://www.parks.org.il/newsflash/maslulim-2/"
+   ],
+   [
+    "דגימות לא תקינות בנחלים, שימו לב למידע המפורט >>",
+    "https://www.parks.org.il/newsflash/%d7%9e%d7%a9%d7%a8%d7%93-%d7%94%d7%91%d7%a8%d7%99%d7%90%d7%95%d7%aa-%d7%95%d7%94%d7%9e%d7%a9%d7%a8%d7%93-%d7%9c%d7%94%d7%92%d7%a0%d7%aa-%d7%94%d7%a1%d7%91%d7%99%d7%91%d7%94-%d7%9e%d7%95%d7%93%d7%99-2/"
+   ],
+   [
+    "עין בוקק: ניתן לטייל רק במסלול הקצר (סימון שבילים שחור) בשל מזג האוויר. >>",
+    "https://www.parks.org.il/newsflash/%d7%a2%d7%99%d7%9f-%d7%91%d7%95%d7%a7%d7%a7-%d7%a0%d7%99%d7%aa%d7%9f-%d7%9c%d7%98%d7%99%d7%99%d7%9c-%d7%a8%d7%a7-%d7%91%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%94%d7%a7%d7%a6%d7%a8-%d7%a1%d7%99%d7%9e/"
+   ],
+   [
+    "חניון נחל אורן בפארק הכרמל סגור לכניסת כלי רכב עקב זרימת מי גשמים בנחל החוצה את ",
+    "https://www.parks.org.il/newsflash/%d7%97%d7%a0%d7%99%d7%95%d7%9f-%d7%a0%d7%97%d7%9c-%d7%90%d7%95%d7%a8%d7%9f-%d7%91%d7%a4%d7%90%d7%a8%d7%a7-%d7%94%d7%9b%d7%a8%d7%9e%d7%9c-%d7%a1%d7%92%d7%95%d7%a8-%d7%9c%d7%9b%d7%a0%d7%99%d7%a1%d7%aa/"
+   ],
+   [
+    "שמורת טבע נחל עמוד: שביל 2317 מבריכות שכווי עד כביש 85 ושביל 2325 מצפה הימים עד ",
+    "https://www.parks.org.il/newsflash/%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%98%d7%91%d7%a2-%d7%a0%d7%97%d7%9c-%d7%a2%d7%9e%d7%95%d7%93-%d7%a9%d7%91%d7%99%d7%9c-2317-%d7%9e%d7%91%d7%a8%d7%99%d7%9b%d7%95%d7%aa-%d7%a9%d7%9b%d7%95%d7%95%d7%99/"
+   ],
+   [
+    "נחל שניר – חצבאני: השביל הבינוני (המסומן בכחול) והשביל הארוך (המסומן בכתום) סגור",
+    "https://www.parks.org.il/newsflash/snir-7-12-newsflash/"
+   ],
+   [
+    "מסלול הנחל (כחול) בשמורת הטבע נחל תנינים סגור בשל הצפה. >>",
+    "https://www.parks.org.il/newsflash/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%94%d7%a0%d7%97%d7%9c-%d7%9b%d7%97%d7%95%d7%9c-%d7%91%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%94%d7%98%d7%91%d7%a2-%d7%a0%d7%97%d7%9c-%d7%aa%d7%a0%d7%99%d7%a0%d7%99%d7%9d-2/"
+   ],
+   [
+    "גן לאומי ושמורת טבע ארבל: מסלולי הארבל סגורים, למעט מסלול התצפיות, בשל מזג האווי",
+    "https://www.parks.org.il/newsflash/%d7%92%d7%9f-%d7%9c%d7%90%d7%95%d7%9e%d7%99-%d7%95%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%98%d7%91%d7%a2-%d7%90%d7%a8%d7%91%d7%9c-%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%94%d7%90%d7%a8%d7%91%d7%9c-%d7%a1/"
+   ],
+   [
+    "גן לאומי ירקון מתחם תל אפק (אנטיפטריס): המייצג במאגר מפעל המים סגור בשל הצפה. >>",
+    "https://www.parks.org.il/newsflash/yarkon-3-12/"
+   ],
+   [
+    "שמורת טבע עין גדי: שימו לב למסלולים הסגורים בשל מזג האוויר >> >>",
+    "https://www.parks.org.il/newsflash/ein-gedi-3-12/"
+   ],
+   [
+    "על פי התחזית של השירות המטאורולוגי בתאריכים 6-7.12, קיים חשש משיטפונות בדגש על נ",
+    "https://www.parks.org.il/newsflash/flood-alert-dec-2/"
+   ],
+   [
+    "שמורת טבע תל דן: המסלול הארוך פתוח מלבד גן עדן ופו הדוב. >>",
+    "https://www.parks.org.il/newsflash/tel-dan-29-11/"
+   ],
+   [
+    "שמורת טבע נחל פרת: שימו לב לשינויים הבאים >> >>",
+    "https://www.parks.org.il/newsflash/nahal-prat-updates/"
+   ],
+   [
+    "הר גריזים: הצפייה בסרט אינה מתאפשרת זמנית בשל בעיית בטיחות במבנה המרכזי, עמכם הס",
+    "https://www.parks.org.il/newsflash/mount-gerizim-film-26-11/"
+   ],
+   [
+    "שמורת טבע חוף גדור: בשל עבודות בטיחות בתל גדור הכניסה לשטח הסמוך ולחוף שמתחת לתל",
+    "https://www.parks.org.il/newsflash/tel-gador-closure/"
+   ],
+   [
+    "פארק המעיינות: באזור הבריכה המשולשת, על גדות הנחל, נעשות עבודות להנגשת האזור. במ",
+    "https://www.parks.org.il/newsflash/%d7%a4%d7%90%d7%a8%d7%a7-%d7%94%d7%9e%d7%a2%d7%99%d7%99%d7%a0%d7%95%d7%aa-%d7%91%d7%90%d7%96%d7%95%d7%a8-%d7%94%d7%91%d7%a8%d7%99%d7%9b%d7%94-%d7%94%d7%9e%d7%a9%d7%95%d7%9c%d7%a9%d7%aa-%d7%a2%d7%9c/"
+   ],
+   [
+    "שמורת טבע גמלא: המסלול לעיר העתיקה בגמלא סגור בשל הגשמים. בנוסף, המסלול למפל בשמ",
+    "https://www.parks.org.il/newsflash/%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%98%d7%91%d7%a2-%d7%92%d7%9e%d7%9c%d7%90-%d7%94%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9c%d7%9e%d7%a4%d7%9c-%d7%91%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%92%d7%9e%d7%9c%d7%90/"
+   ],
+   [
+    "חניון הלילה נחל דרגה יהיה פתוח בהרשמה באתר ללינה בחופשת חנוכה 6-11.12 ראשון עד ש",
+    "https://www.parks.org.il/newsflash/%d7%97%d7%a0%d7%99%d7%95%d7%9f-%d7%94%d7%9c%d7%99%d7%9c%d7%94-%d7%a0%d7%97%d7%9c-%d7%93%d7%a8%d7%92%d7%94-%d7%99%d7%94%d7%99%d7%94-%d7%a4%d7%aa%d7%95%d7%97-%d7%91%d7%94%d7%a8%d7%a9%d7%9e%d7%94-2/"
+   ],
+   [
+    "אזהרה מצלילה עם כרישים בחדרה, שימו לב להנחיות >> >>",
+    "https://www.parks.org.il/newsflash/hadera-shark-diving-warning/"
+   ],
+   [
+    "נחל דרגה: המסלול סגור למטיילים בשל זיהום, וייפתח מחדש לאחר קבלת תוצאות בדיקות תק",
+    "https://www.parks.org.il/newsflash/%d7%a0%d7%97%d7%9c-%d7%93%d7%a8%d7%92%d7%94-%d7%91%d7%a9%d7%9c-%d7%94%d7%a9%d7%99%d7%98%d7%a4%d7%95%d7%9f-%d7%94%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%a1%d7%92%d7%95%d7%a8-%d7%9c%d7%a7%d7%94%d7%9c-%d7%a2/"
+   ],
+   [
+    "גן לאומי גן השלושה (הסחנה): מפלס המים בבריכת בין הגשרים (הבריכה האמצעית) עומד על",
+    "https://www.parks.org.il/newsflash/%d7%92%d7%9f-%d7%94%d7%9c%d7%90%d7%95%d7%9e%d7%99-%d7%92%d7%9f-%d7%94%d7%a9%d7%9c%d7%95%d7%a9%d7%94-%d7%94%d7%a1%d7%97%d7%a0%d7%94-%d7%94%d7%97%d7%9c-%d7%9e%d7%94-23-10-2026-%d7%9e%d7%a4%d7%9c/"
+   ],
+   [
+    "גן לאומי חורשת טל: הבריכות נסגרו עד העונה הבאה, פלגי המים פתוחים >>",
+    "https://www.parks.org.il/newsflash/%d7%92%d7%9f-%d7%9c%d7%90%d7%95%d7%9e%d7%99-%d7%97%d7%95%d7%a8%d7%a9%d7%aa-%d7%98%d7%9c-%d7%91%d7%99%d7%95%d7%9d-%d7%a8%d7%90%d7%a9%d7%95%d7%9f-2-8-%d7%94%d7%91%d7%a8%d7%99%d7%9b%d7%95%d7%aa-%d7%99-4/"
+   ],
+   [
+    "מסלולים סגורים מסיבות בטיחות >>",
+    "https://www.parks.org.il/newsflash/maslulim-2/"
+   ],
+   [
+    "דגימות לא תקינות בנחלים, שימו לב למידע המפורט >>",
+    "https://www.parks.org.il/newsflash/%d7%9e%d7%a9%d7%a8%d7%93-%d7%94%d7%91%d7%a8%d7%99%d7%90%d7%95%d7%aa-%d7%95%d7%94%d7%9e%d7%a9%d7%a8%d7%93-%d7%9c%d7%94%d7%92%d7%a0%d7%aa-%d7%94%d7%a1%d7%91%d7%99%d7%91%d7%94-%d7%9e%d7%95%d7%93%d7%99-2/"
+   ],
+   [
+    "עין בוקק: ניתן לטייל רק במסלול הקצר (סימון שבילים שחור) בשל מזג האוויר. >>",
+    "https://www.parks.org.il/newsflash/%d7%a2%d7%99%d7%9f-%d7%91%d7%95%d7%a7%d7%a7-%d7%a0%d7%99%d7%aa%d7%9f-%d7%9c%d7%98%d7%99%d7%99%d7%9c-%d7%a8%d7%a7-%d7%91%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%94%d7%a7%d7%a6%d7%a8-%d7%a1%d7%99%d7%9e/"
+   ],
+   [
+    "חניון נחל אורן בפארק הכרמל סגור לכניסת כלי רכב עקב זרימת מי גשמים בנחל החוצה את ",
+    "https://www.parks.org.il/newsflash/%d7%97%d7%a0%d7%99%d7%95%d7%9f-%d7%a0%d7%97%d7%9c-%d7%90%d7%95%d7%a8%d7%9f-%d7%91%d7%a4%d7%90%d7%a8%d7%a7-%d7%94%d7%9b%d7%a8%d7%9e%d7%9c-%d7%a1%d7%92%d7%95%d7%a8-%d7%9c%d7%9b%d7%a0%d7%99%d7%a1%d7%aa/"
+   ],
+   [
+    "שמורת טבע נחל עמוד: שביל 2317 מבריכות שכווי עד כביש 85 ושביל 2325 מצפה הימים עד ",
+    "https://www.parks.org.il/newsflash/%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%98%d7%91%d7%a2-%d7%a0%d7%97%d7%9c-%d7%a2%d7%9e%d7%95%d7%93-%d7%a9%d7%91%d7%99%d7%9c-2317-%d7%9e%d7%91%d7%a8%d7%99%d7%9b%d7%95%d7%aa-%d7%a9%d7%9b%d7%95%d7%95%d7%99/"
+   ],
+   [
+    "נחל שניר – חצבאני: השביל הבינוני (המסומן בכחול) והשביל הארוך (המסומן בכתום) סגור",
+    "https://www.parks.org.il/newsflash/snir-7-12-newsflash/"
+   ],
+   [
+    "מסלול הנחל (כחול) בשמורת הטבע נחל תנינים סגור בשל הצפה. >>",
+    "https://www.parks.org.il/newsflash/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%94%d7%a0%d7%97%d7%9c-%d7%9b%d7%97%d7%95%d7%9c-%d7%91%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%94%d7%98%d7%91%d7%a2-%d7%a0%d7%97%d7%9c-%d7%aa%d7%a0%d7%99%d7%a0%d7%99%d7%9d-2/"
+   ],
+   [
+    "גן לאומי ושמורת טבע ארבל: מסלולי הארבל סגורים, למעט מסלול התצפיות, בשל מזג האווי",
+    "https://www.parks.org.il/newsflash/%d7%92%d7%9f-%d7%9c%d7%90%d7%95%d7%9e%d7%99-%d7%95%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%98%d7%91%d7%a2-%d7%90%d7%a8%d7%91%d7%9c-%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%94%d7%90%d7%a8%d7%91%d7%9c-%d7%a1/"
+   ],
+   [
+    "גן לאומי ירקון מתחם תל אפק (אנטיפטריס): המייצג במאגר מפעל המים סגור בשל הצפה. >>",
+    "https://www.parks.org.il/newsflash/yarkon-3-12/"
+   ],
+   [
+    "שמורת טבע עין גדי: שימו לב למסלולים הסגורים בשל מזג האוויר >> >>",
+    "https://www.parks.org.il/newsflash/ein-gedi-3-12/"
+   ],
+   [
+    "על פי התחזית של השירות המטאורולוגי בתאריכים 6-7.12, קיים חשש משיטפונות בדגש על נ",
+    "https://www.parks.org.il/newsflash/flood-alert-dec-2/"
+   ],
+   [
+    "שמורת טבע תל דן: המסלול הארוך פתוח מלבד גן עדן ופו הדוב. >>",
+    "https://www.parks.org.il/newsflash/tel-dan-29-11/"
+   ],
+   [
+    "שמורת טבע נחל פרת: שימו לב לשינויים הבאים >> >>",
+    "https://www.parks.org.il/newsflash/nahal-prat-updates/"
+   ],
+   [
+    "הר גריזים: הצפייה בסרט אינה מתאפשרת זמנית בשל בעיית בטיחות במבנה המרכזי, עמכם הס",
+    "https://www.parks.org.il/newsflash/mount-gerizim-film-26-11/"
+   ],
+   [
+    "שמורת טבע חוף גדור: בשל עבודות בטיחות בתל גדור הכניסה לשטח הסמוך ולחוף שמתחת לתל",
+    "https://www.parks.org.il/newsflash/tel-gador-closure/"
+   ],
+   [
+    "פארק המעיינות: באזור הבריכה המשולשת, על גדות הנחל, נעשות עבודות להנגשת האזור. במ",
+    "https://www.parks.org.il/newsflash/%d7%a4%d7%90%d7%a8%d7%a7-%d7%94%d7%9e%d7%a2%d7%99%d7%99%d7%a0%d7%95%d7%aa-%d7%91%d7%90%d7%96%d7%95%d7%a8-%d7%94%d7%91%d7%a8%d7%99%d7%9b%d7%94-%d7%94%d7%9e%d7%a9%d7%95%d7%9c%d7%a9%d7%aa-%d7%a2%d7%9c/"
+   ],
+   [
+    "שמורת טבע גמלא: המסלול לעיר העתיקה בגמלא סגור בשל הגשמים. בנוסף, המסלול למפל בשמ",
+    "https://www.parks.org.il/newsflash/%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%98%d7%91%d7%a2-%d7%92%d7%9e%d7%9c%d7%90-%d7%94%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9c%d7%9e%d7%a4%d7%9c-%d7%91%d7%a9%d7%9e%d7%95%d7%a8%d7%aa-%d7%92%d7%9e%d7%9c%d7%90/"
+   ],
+   [
+    "חניון הלילה נחל דרגה יהיה פתוח בהרשמה באתר ללינה בחופשת חנוכה 6-11.12 ראשון עד ש",
+    "https://www.parks.org.il/newsflash/%d7%97%d7%a0%d7%99%d7%95%d7%9f-%d7%94%d7%9c%d7%99%d7%9c%d7%94-%d7%a0%d7%97%d7%9c-%d7%93%d7%a8%d7%92%d7%94-%d7%99%d7%94%d7%99%d7%94-%d7%a4%d7%aa%d7%95%d7%97-%d7%91%d7%94%d7%a8%d7%a9%d7%9e%d7%94-2/"
+   ],
+   [
+    "אזהרה מצלילה עם כרישים בחדרה, שימו לב להנחיות >> >>",
+    "https://www.parks.org.il/newsflash/hadera-shark-diving-warning/"
+   ],
+   [
+    "נחל דרגה: המסלול סגור למטיילים בשל זיהום, וייפתח מחדש לאחר קבלת תוצאות בדיקות תק",
+    "https://www.parks.org.il/newsflash/%d7%a0%d7%97%d7%9c-%d7%93%d7%a8%d7%92%d7%94-%d7%91%d7%a9%d7%9c-%d7%94%d7%a9%d7%99%d7%98%d7%a4%d7%95%d7%9f-%d7%94%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%a1%d7%92%d7%95%d7%a8-%d7%9c%d7%a7%d7%94%d7%9c-%d7%a2/"
+   ],
+   [
+    "גן לאומי גן השלושה (הסחנה): מפלס המים בבריכת בין הגשרים (הבריכה האמצעית) עומד על",
+    "https://www.parks.org.il/newsflash/%d7%92%d7%9f-%d7%94%d7%9c%d7%90%d7%95%d7%9e%d7%99-%d7%92%d7%9f-%d7%94%d7%a9%d7%9c%d7%95%d7%a9%d7%94-%d7%94%d7%a1%d7%97%d7%a0%d7%94-%d7%94%d7%97%d7%9c-%d7%9e%d7%94-23-10-2026-%d7%9e%d7%a4%d7%9c/"
+   ],
+   [
+    "גן לאומי חורשת טל: הבריכות נסגרו עד העונה הבאה, פלגי המים פתוחים >>",
+    "https://www.parks.org.il/newsflash/%d7%92%d7%9f-%d7%9c%d7%90%d7%95%d7%9e%d7%99-%d7%97%d7%95%d7%a8%d7%a9%d7%aa-%d7%98%d7%9c-%d7%91%d7%99%d7%95%d7%9d-%d7%a8%d7%90%d7%a9%d7%95%d7%9f-2-8-%d7%94%d7%91%d7%a8%d7%99%d7%9b%d7%95%d7%aa-%d7%99-4/"
+   ],
+   [
+    "לצאת לטייל",
+    "https://www.parks.org.il/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%a9%d7%9e%d7%95%d7%a8%d7%95%d7%aa-%d7%98%d7%91%d7%a2-%d7%95%d7%92%d7%a0%d7%99%d7%9d-%d7%9c%d7%90%d7%95%d7%9e%d7%99%d7%99%d7%9d/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/activities/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c%d7%99-%d7%98%d7%99%d7%95%d7%9c/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%94%d7%96%d7%9e%d7%a0%d7%95%d7%aa-%d7%9c%d7%97%d7%a0%d7%99%d7%95%d7%a0%d7%99-%d7%9c%d7%99%d7%9c%d7%94/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/accessibility-2/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%94%d7%96%d7%9e%d7%a0%d7%95%d7%aa-%d7%9c%d7%90%d7%aa%d7%a8%d7%99%d7%9d/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%97%d7%a0%d7%99%d7%95%d7%a0%d7%99-%d7%9c%d7%99%d7%9c%d7%94-%d7%9c%d7%9c%d7%90-%d7%aa%d7%a9%d7%9c%d7%95%d7%9d/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/article/newsletter-2/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/new/dogs/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/article/price/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/category/main-activities/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/tag/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%9E%D7%98%D7%9E%D7%95%D7%9F/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/category/accessible-route/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/nature-escape-rooms/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/trip-talk/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/open/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%D7%A4%D7%A1%D7%99%D7%A4%D7%A1/"
+   ],
+   [
+    "ידיעת הארץ",
+    "https://www.parks.org.il/know_israel/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/wild-animals/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/plants/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/protecting-nature-challenges/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/sea/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%90%d7%a8%d7%9b%d7%99%d7%90%d7%95%d7%9c%d7%95%d7%92%d7%99%d7%94/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%a6%d7%91%d7%99-%d7%99%d7%9d/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/forest/"
+   ],
+   [
+    "",
+    "https://biogis.huji.ac.il/"
+   ],
+   [
+    "",
+    "https://naturescience.parks.org.il/"
+   ],
+   [
+    "",
+    "https://redlist.parks.org.il/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/new/hescet/"
+   ],
+   [
+    "",
+    "https://www.whatsapp.com/channel/0029VaH9e1i8V0tvJjSEEy0f"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/article/moving-forward/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/category/why-not/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/teva/"
+   ],
+   [
+    "חשוב לדעת",
+    "https://www.parks.org.il/important-information/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%90%d7%9b%d7%99%d7%a4%d7%94/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/public-outreach/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/gis/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/publicly/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/article/snake/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%a6%d7%a8%d7%95-%d7%90%d7%99%d7%aa%d7%a0%d7%95-%d7%a7%d7%a9%d7%a8/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/category/news/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/article/filme/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/brerot-mishpat/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/files/%D7%94%D7%99%D7%AA%D7%A8%D7%99%D7%9D-%D7%98%D7%A4%D7%A1%D7%99%D7%9D-%D7%95%D7%90%D7%99%D7%A9%D7%95%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/new/betichut/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/jobs-page/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/tenders/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/accessibility-2/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/newsflash/%d7%a1%d7%9b%d7%a0%d7%aa-%d7%a0%d7%a4%d7%9c%d7%99%d7%9d-%d7%a9%d7%9e%d7%a8%d7%95-%d7%9e%d7%a8%d7%97%d7%a7-%d7%a1%d7%9b%d7%a0%d7%aa-%d7%97%d7%99%d7%99%d7%9d/"
+   ],
+   [
+    "הקהילה שלנו",
+    "https://www.parks.org.il/our-community/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/matmon/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/news/lobby/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/%d7%94%d7%aa%d7%a0%d7%93%d7%91%d7%95%d7%aa-%d7%91%d7%98%d7%91%d7%a2-%d7%a9%d7%9c%d7%a0%d7%95/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/category/community-programs/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/article/volunteer-business/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/news/lobby/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/category/volunteer-1/"
+   ],
+   [
+    "",
+    "https://inhfo.my.salesforce-sites.com/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/article/%D7%9E%D7%A8%D7%9B%D7%96%D7%99-%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%95%D7%94%D7%A1%D7%91%D7%A8%D7%94/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/social-research/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/tag/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%9E%D7%98%D7%9E%D7%95%D7%9F/"
+   ],
+   [
+    "",
+    "https://fe.sales.parks.org.il/content/page/price-table"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/files/ranger/"
+   ],
+   [
+    "",
+    "https://www.parks.org.il/news/lobby/"
+   ],
+   [
+    "",
+    "https://fe.sales.parks.org.il/subscriptions"
+   ],
+   [
+    "Languages",
+    "https://www.parks.org.il/tenders/#"
+   ],
+   [
+    "עברית",
+    "https://www.parks.org.il/tenders/"
+   ],
+   [
+    "English",
+    "https://en.parks.org.il/"
+   ],
+   [
+    "العربية",
+    "https://ar.parks.org.il/"
+   ],
+   [
+    "לצאת לטייל",
+    "https://www.parks.org.il/tenders/#"
+   ],
+   [
+    "תיאום ביקור",
+    "https://www.parks.org.il/%d7%94%d7%96%d7%9e%d7%a0%d7%95%d7%aa-%d7%9c%d7%90%d7%aa%d7%a8%d7%99%d7%9d/"
+   ],
+   [
+    "כניסת כלבים",
+    "https://www.parks.org.il/new/dogs/"
+   ],
+   [
+    "קבלו עדכונים למייל (ניוזלטר)",
+    "https://www.parks.org.il/article/newsletter-2/"
+   ],
+   [
+    "פודקאסט בדרך לטיול",
+    "https://www.parks.org.il/category/podcast-2/"
+   ],
+   [
+    "נגישות",
+    "https://www.parks.org.il/accessibility-2/"
+   ],
+   [
+    "חניוני לילה ללא תשלום",
+    "https://www.parks.org.il/%d7%97%d7%a0%d7%99%d7%95%d7%a0%d7%99-%d7%9c%d7%99%d7%9c%d7%94-%d7%9c%d7%9c%d7%90-%d7%aa%d7%a9%d7%9c%d7%95%d7%9d/"
+   ],
+   [
+    "ידיעת הארץ",
+    "https://www.parks.org.il/tenders/#"
+   ],
+   [
+    "המרכז הארצי להצלת צבי ים",
+    "https://www.parks.org.il/%d7%a6%d7%91%d7%99-%d7%99%d7%9d/"
+   ],
+   [
+    "סדרת רשת – דוקו טבע",
+    "https://www.parks.org.il/teva/"
+   ],
+   [
+    "פודקאסט – הסכת ארצישראלי מצוי",
+    "https://www.parks.org.il/new/hescet/"
+   ],
+   [
+    "ערוץ ווטס אפ לילדים",
+    "https://www.whatsapp.com/channel/0029VaH9e1i8V0tvJjSEEy0f"
+   ],
+   [
+    "פודקאסט מורשת",
+    "https://www.parks.org.il/category/podcast-moreshet/"
+   ],
+   [
+    "חשוב לדעת",
+    "https://www.parks.org.il/tenders/#"
+   ],
+   [
+    "לוכדי נחשים",
+    "https://www.parks.org.il/article/snake/"
+   ],
+   [
+    "היתרים טפסים ואישורים",
+    "https://www.parks.org.il/files/%D7%94%D7%99%D7%AA%D7%A8%D7%99%D7%9D-%D7%98%D7%A4%D7%A1%D7%99%D7%9D-%D7%95%D7%90%D7%99%D7%A9%D7%95%D7%A8%D7%99%D7%9D/"
+   ],
+   [
+    "היתרי יבוא/יצוא",
+    "https://www.parks.org.il/sabag/"
+   ],
+   [
+    "היתרי צייד",
+    "https://www.parks.org.il/%d7%a6%d7%99%d7%93-%d7%95%d7%9c%d7%9b%d7%99%d7%93%d7%94/"
+   ],
+   [
+    "היתרי סחר ואחזקה",
+    "https://www.parks.org.il/bar/"
+   ],
+   [
+    "פורטל היתרים",
+    "https://permits.parks.org.il/_layouts/15/PermitsPortal/ApplicationPages/Login.aspx?Source=https%3a%2f%2fpermits.parks.org.il%2fPages%2fdefault.aspx"
+   ],
+   [
+    "כללי הטיול הבטוח",
+    "https://www.parks.org.il/new/beticut/"
+   ],
+   [
+    "מפת שכבות של מידע גאוגרפי GIS",
+    "https://www.parks.org.il/govmap/"
+   ],
+   [
+    "הקהילה שלנו",
+    "https://www.parks.org.il/tenders/#"
+   ],
+   [
+    "התנדבות לחברות עסקיות",
+    "https://www.parks.org.il/article/volunteer-business/"
+   ],
+   [
+    "התנדבות ליום אחד",
+    "https://www.parks.org.il/category/volunteer-1/"
+   ],
+   [
+    "מערכי שיעור מתוקשבים",
+    "https://www.parks.org.il/news/lobby/"
+   ],
+   [
+    "מדע חברתי",
+    "https://www.parks.org.il/social-research/"
+   ],
+   [
+    "מיוחד למטמון",
+    "https://www.parks.org.il/tag/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%9E%D7%98%D7%9E%D7%95%D7%9F/"
+   ],
+   [
+    "מחירון מנויים",
+    "https://fe.sales.parks.org.il/content/page/price-table"
+   ],
+   [
+    "צרו קשר",
+    "https://web.whatsapp.com/send/?phone=972549642434&text&app_absent=0"
+   ],
+   [
+    "בית",
+    "https://www.parks.org.il/"
+   ],
+   [
+    "חשוב לדעת",
+    "https://www.parks.org.il/important-information/"
+   ],
+   [
+    "למבזק >>",
+    "https://www.parks.org.il/newsflash/flood-alert-dec-2/"
+   ],
+   [
+    "תשלום עבור מסמכי מכרז",
+    "https://secure.cardcom.solutions/e/wYu/"
+   ],
+   [
+    "פנו אלינו בוואטסאפ",
+    "https://api.whatsapp.com/send/?phone=972549642434&text&app_absent=0"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/IsraelNaturParks"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/parks_il/"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/c/parksorgil"
+   ],
+   [
+    "twitter",
+    "https://twitter.com/rashut_hateva"
+   ],
+   [
+    "TikTok",
+    "https://www.tiktok.com/@parks_il"
+   ],
+   [
+    "מחירון",
+    "https://www.parks.org.il/article/price/"
+   ],
+   [
+    "נגישות",
+    "https://www.parks.org.il/accessibility-2/"
+   ],
+   [
+    "אודות",
+    "https://www.parks.org.il/about/"
+   ],
+   [
+    "דרושים",
+    "https://www.parks.org.il/jobs-page/"
+   ],
+   [
+    "מכרזים",
+    "https://www.parks.org.il/tenders/"
+   ],
+   [
+    "תהליכי פטור",
+    "https://www.parks.org.il/exemption-from-a-tender/"
+   ],
+   [
+    "פניות הציבור",
+    "https://permits.parks.org.il/_layouts/15/PermitsPortal/ApplicationPages/ContactUs.aspx"
+   ],
+   [
+    "יצירת קשר",
+    "https://www.parks.org.il/%d7%a6%d7%a8%d7%95-%d7%90%d7%99%d7%aa%d7%a0%d7%95-%d7%a7%d7%a9%d7%a8/"
+   ],
+   [
+    "תשלום קנס חוף הים",
+    "https://permits.parks.org.il/Pages/payment.aspx"
+   ],
+   [
+    "שקיפות ציבורית",
+    "https://www.parks.org.il/publicly/"
+   ],
+   [
+    "בקשה לאישור צילום",
+    "https://www.parks.org.il/article/filme/"
+   ],
+   [
+    "תנאי שימוש באתר",
+    "https://www.parks.org.il/article/%D7%AA%D7%A0%D7%90%D7%99-%D7%92%D7%99%D7%A9%D7%94-%D7%95%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%91%D7%90%D7%AA%D7%A8/"
+   ],
+   [
+    "מדיניות פרטיות",
+    "https://www.parks.org.il/article/privacy-policy/"
+   ],
+   [
+    "פיתוח : signature-it",
+    "https://signature-it.co.il/"
+   ],
+   [
+    "UI-UX & SEO-EWISE",
+    "https://www.ewise.co.il/"
+   ],
+   [
+    "במדיניות הפרטיות",
+    "https://www.parks.org.il/article/privacy-policy/"
+   ]
+  ],
+  "frames": [
+   "https://www.parks.org.il/tenders/",
+   "https://www.parks.org.il/tenders_app.html?lang=he&app=tenders",
+   "about:blank",
+   "about:blank",
+   "about:blank"
+  ],
+  "text": " Languages \n  אזור אישי מנויי מטמון  לקוח עסקי  חיפוש באתר\nלמבזקים >>\nמסלולים סגורים מסיבות בטיחות   >>דגימות לא תקינות בנחלים, שימו לב למידע המפורט   >>עין בוקק: ניתן לטייל רק במסלול הקצר (סימון שבילים שחור) בשל מזג האוויר.   >>חניון נחל אורן בפארק הכרמל סגור לכניסת כלי רכב עקב זרימת מי גשמים בנחל החוצה את החניון   >>שמורת טבע נחל עמוד: שביל 2317 מבריכות שכווי עד כביש 85 ושביל 2325 מצפה הימים עד עין סתר ושביל 2313 עין כובס עד נחל עמוד סגורים עד ליום שישי.   >>נחל שניר – חצבאני: השביל הבינוני (המסומן בכחול) והשביל הארוך (המסומן בכתום) סגורים למטיילים עד להודעה חדשה בשל זרימה חזקה.   >>מסלול הנחל (כחול) בשמורת הטבע נחל תנינים סגור בשל הצפה.   >>גן לאומי ושמורת טבע ארבל: מסלולי הארבל סגורים, למעט מסלול התצפיות, בשל מזג האוויר הגשום.   >>גן לאומי ירקון מתחם תל אפק (אנטיפטריס): המייצג במאגר מפעל המים סגור בשל הצפה.   >>שמורת טבע עין גדי: שימו לב למסלולים הסגורים בשל מזג האוויר >>   >>על פי התחזית של השירות המטאורולוגי בתאריכים 6-7.12, קיים חשש משיטפונות בדגש על נחלי ים המלח ומדבר יהודה. בנוסף, לאורך השבוע קיים חשש להצפות בפרט בערי החוף והשפלה . יש לשים לב ארצית לסיכוני הגשמים, הרוחות הערות – חלק מהמסלולים ייסגרו באזורים השונים.   >>שמורת טבע תל דן: המסלול הארוך פתוח מלבד גן עדן ופו הדוב.   >>שמורת טבע נחל פרת: שימו לב לשינויים הבאים >>   >>הר גריזים: הצפייה בסרט אינה מתאפשרת זמנית בשל בעיית בטיחות במבנה המרכזי, עמכם הסליחה.   >>שמורת טבע חוף גדור: בשל עבודות בטיחות בתל גדור הכניסה לשטח הסמוך ולחוף שמתחת לתל אסורה. לפרטים והנחיות נוספות >>   >>פארק המעיינות: באזור הבריכה המשולשת, על גדות הנחל, נעשות עבודות להנגשת האזור. במסגרת העבודות מסומן שטח מגודר אליו לא ניתן להיכנס. ניתן להיכנס לנחל ולבריכה המשולשת. תודה על הסבלנות   >>שמורת טבע גמלא: המסלול לעיר העתיקה בגמלא סגור בשל הגשמים. בנוסף, המסלול למפל בשמורת גמלא 1532, סגור חלקית. ניתן להגיע עד הגשר.   >>חניון הלילה נחל דרגה יהיה פתוח בהרשמה באתר ללינה בחופשת חנוכה 6-11.12 ראשון עד שישי (כולל)   >>אזהרה מצלילה עם כרישים בחדרה, שימו לב להנחיות >>   >>נחל דרגה: המסלול סגור למטיילים בשל זיהום, וייפתח מחדש לאחר קבלת תוצאות בדיקות תקינות.   >>גן לאומי גן השלושה (הסחנה): מפלס המים בבריכת בין הגשרים (הבריכה האמצעית) עומד על כ-60 סנטימטרים. בריכת המעיין וערוץ הנחל פתוחים כרגיל, ללא שינוי.   >>גן לאומי חורשת טל: הבריכות נסגרו עד העונה הבאה, פלגי המים פתוחים   >> מסלולים סגורים מסיבות בטיחות   >>דגימות לא תקינות בנחלים, שימו לב למידע המפורט   >>עין בוקק: ניתן לטייל רק במסלול הקצר (סימון שבילים שחור) בשל מזג האוויר.   >>חניון נחל אורן בפארק הכרמל סגור לכניסת כלי רכב עקב זרימת מי גשמים בנחל החוצה את החניון   >>שמורת טבע נחל עמוד: שביל 2317 מבריכות שכווי עד כביש 85 ושביל 2325 מצפה הימים עד עין סתר ושביל 2313 עין כובס עד נחל עמוד סגורים עד ליום שישי.   >>נחל שניר – חצבאני: השביל הבינוני (המסומן בכחול) והשביל הארוך (המסומן בכתום) סגורים למטיילים עד להודעה חדשה בשל זרימה חזקה.   >>מסלול הנחל (כחול) בשמורת הטבע נחל תנינים סגור בשל הצפה.   >>גן לאומי ושמורת טבע ארבל: מסלולי הארבל סגורים, למעט מסלול התצפיות, בשל מזג האוויר הגשום.   >>גן לאומי ירקון מתחם תל אפק (אנטיפטריס): המייצג במאגר מפעל המים סגור בשל הצפה.   >>שמורת טבע עין גדי: שימו לב למסלולים הסגורים בשל מזג האוויר >>   >>על פי התחזית של השירות המטאורולוגי בתאריכים 6-7.12, קיים חשש משיטפונות בדגש על נחלי ים המלח ומדבר יהודה. בנוסף, לאורך השבוע קיים חשש להצפות בפרט בערי החוף והשפלה . יש לשים לב ארצית לסיכוני הגשמים, הרוחות הערות – חלק מהמסלולים ייסגרו באזורים השונים.   >>שמורת טבע תל דן: המסלול הארוך פתוח מלבד גן עדן ופו הדוב.   >>שמורת טבע נחל פרת: שימו לב לשינויים הבאים >>   >>הר גריזים: הצפייה בסרט אינה מתאפשרת זמנית בשל בעיית בטיחות במבנה המרכזי, עמכם הסליחה.   >>שמורת טבע חוף גדור: בשל עבודות בטיחות בתל גדור הכניסה לשטח הסמוך ולחוף שמתחת לתל אסורה. לפרטים והנחיות נוספות >>   >>פארק המעיינות: באזור הבריכה המשולשת, על גדות הנחל, נעשות עבודות להנגשת האזור. במסגרת העבודות מסומן שטח מגודר אליו לא ניתן להיכנס. ניתן להיכנס לנחל ולבריכה המשולשת. תודה על הסבלנות   >>שמורת טבע גמלא: המסלול לעיר העתיקה בגמלא סגור בשל הגשמים. בנוסף, המסלול למפל בשמורת גמלא 1532, סגור חלקית. ניתן להגיע עד הגשר.   >>חניון הלילה נחל דרגה יהיה פתוח בהרשמה באתר ללינה בחופשת חנוכה 6-11.12 ראשון עד שישי (כולל)   >>אזהרה מצלילה עם כרישים בחדרה, שימו לב להנחיות >>   >>נחל דרגה: המסלול סגור למטיילים בשל זיהום, וייפתח מחדש לאחר קבלת תוצאות בדיקות תקינות.   >>גן לאומי גן השלושה (הסחנה): מפלס המים בבריכת בין הגשרים (הבריכה האמצעית) עומד על כ-60 סנטימטרים. בריכת המעיין וערוץ הנחל פתוחים כרגיל, ללא שינוי.   >>גן לאומי חורשת טל: הבריכות נסגרו עד העונה הבאה, פלגי המים פתוחים   >>\nלצאת לטייל\nידיעת הארץ\nחשוב לדעת\nהקהילה שלנו\nצרו קשר\nנגישות\n\nבית > חשוב לדעת > חיפוש מכרזים\n\nחיפוש מכרזים\nעל פי התחזית של השירות המטאורולוגי בתאריכים 6-7.12, קיים חשש משיטפונות בדגש על נחלי ים המלח ומדבר יהודה. בנוסף, לאורך השבוע קיים חשש להצפות בפרט בערי החוף והשפלה . יש לשים לב ארצית לסיכוני הגשמים, הרוחות הערות – חלק מהמסלולים ייסגרו באזורים השונים.\nלמבזק >>\nתשלום עבור מסמכי מכרז\nרוצה לקבל מידי חודש המלצות,\nמסלולי טיול ותוכן מגוון ועשיר מהטבע?\nשם\nדוא\"ל *\n*אני מאשר/ת קבלת מידע ועדכונים מרשות הטבע והגנים\nהירשמו עכשיו >>\nלכל שאלה חייגו אלינו 3639* או פנו אלינו בוואטסאפ\nהצטרפו אלינו גם ברשתות החברתיות:\nfacebook\ninstagram\nyoutube\ntwitter\nTikTok\nמחירון\nנגישות\nאודות\nדרושים\nמכרזים\nתהליכי פטור\nפניות הציבור\nיצירת קשר\nתשלום קנס חוף הים\nשקיפות ציבורית\nבקשה לאישור צילום\nתנאי שימוש באתר מדיניות פרטיות \n\nכל הזכויות שמורות, רשות הטבע והגנים\n\n פיתוח : signature-it UI-UX & SEO-EWISE\n\nאנחנו משתמשים בעוגיות (קבצי Cookies) וכלים דומים לשיפור חוויית הגלישה, ניתוח שימוש באתר והתאמת תוכן ושיווק. פרטים נוספים מופיעים במדיניות הפרטיות שלנו. גלישה נעימה!\n\n \n\nהבנתי",
+  "seconds": 20.2
  }
 ]
