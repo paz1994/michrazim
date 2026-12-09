@@ -4,84 +4,9 @@
  "tried": [
   {
    "url": "https://www.raanana.muni.il/",
-   "status": 200
+   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.raanana.muni.il/\", waiting until \"domcontentloaded\"\n"
   }
  ],
- "pages": [
-  {
-   "n": 0,
-   "url": "https://www.raanana.muni.il/",
-   "title": "דף הבית - עיריית רעננה",
-   "text_len": 6165,
-   "html_len": 1899362,
-   "date_count": 4,
-   "michraz_count": 2
-  },
-  {
-   "n": 1,
-   "url": "https://www.raanana.muni.il/cityhall/tender-and-jobs/urbanengagements/",
-   "title": "מכרזים משותפים - עיריית רעננה",
-   "text_len": 4268,
-   "html_len": 1836609,
-   "date_count": 0,
-   "michraz_count": 13,
-   "from_link": "מכרזים משותפים"
-  },
-  {
-   "n": 2,
-   "url": "https://www.raanana.muni.il/#",
-   "title": "דף הבית - עיריית רעננה",
-   "text_len": 6165,
-   "html_len": 1897871,
-   "date_count": 4,
-   "michraz_count": 2,
-   "from_link": "מכרזים עירוניים"
-  },
-  {
-   "n": 3,
-   "url": "https://www.raanana.muni.il/cityhall/tender-and-jobs/bids_summary_committee/",
-   "title": "סיכומי ישיבות ועדת מכרזים - עיריית רעננה",
-   "text_len": 7867,
-   "html_len": 1926929,
-   "date_count": 60,
-   "michraz_count": 69,
-   "from_link": "סיכומי ישיבות ועדת מכרזים"
-  }
- ],
- "links": [
-  {
-   "text": "מכרזים משותפים",
-   "href": "https://www.raanana.muni.il/cityhall/tender-and-jobs/urbanengagements/"
-  },
-  {
-   "text": "מכרזים עירוניים",
-   "href": "https://www.raanana.muni.il/#"
-  },
-  {
-   "text": "סיכומי ישיבות ועדת מכרזים",
-   "href": "https://www.raanana.muni.il/cityhall/tender-and-jobs/bids_summary_committee/"
-  },
-  {
-   "text": "מכרזים והתקשרויות עירוניות",
-   "href": "https://www.raanana.muni.il/cityhall/tender-and-jobs/tenders/"
-  },
-  {
-   "text": "ספק יחיד",
-   "href": "https://www.raanana.muni.il/cityhall/tender-and-jobs/single-provider/"
-  },
-  {
-   "text": "קולות קוראים עירוניים",
-   "href": "https://www.raanana.muni.il/cityhall/tender-and-jobs/voice-call/"
-  }
- ],
- "deeper_links": [
-  {
-   "text": "",
-   "href": "https://www.raanana.muni.il/cityhall/tender-and-jobs/urbanengagements/#"
-  },
-  {
-   "text": "פעולות נפוצות",
-   "href": "https://www.raanana.muni.il/cityhall/tender-and-jobs/urbanengagements/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijg4IiwidG9nZ2xlIjpmYWxzZX0%3D"
-  }
- ]
+ "pages": [],
+ "links": []
 }
