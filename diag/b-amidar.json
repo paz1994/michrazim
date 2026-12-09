@@ -42,6 +42,10 @@
     "https://www.amidar.co.il/wps/portal/amidar/applications/tenders"
    ],
    [
+    "מכרזים",
+    "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
+   ],
+   [
     "נווט בעזרת Waze",
     "https://www.amidar.co.il/wps/portal/amidar/applications/tenders/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDQ0szQydvA183YODnA0cjc2CzMJCDI0MTIz0w1EV-Dsbmhs4unh6-oQEGBkZOJvqRxGj3wAHcDQgTj8eBVH4jQ_Xj0K1wsLE0M3AMcQyNMzVxR-kCF0BFi8SsqQgNzQ0wiDTEwCKZBqD/"
    ]
@@ -456,6 +460,62 @@
     "https://www.amidar.co.il/wps/portal/amidar/general/accessibility-statement"
    ],
    [
+    "מחיר למשתכן",
+    "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%9E%D7%A9%D7%AA%D7%9B%D7%9F"
+   ],
+   [
+    "סיוע בשכר דירה",
+    "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%A1%D7%99%D7%95%D7%A2%20%D7%91%D7%A9%D7%9B%D7%A8%20%D7%93%D7%99%D7%A8%D7%94"
+   ],
+   [
+    "זימון תורים",
+    "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%96%D7%99%D7%9E%D7%95%D7%9F%20%D7%AA%D7%95%D7%A8%D7%99%D7%9D"
+   ],
+   [
+    "מכרזים",
+    "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D"
+   ],
+   [
+    "מוקד",
+    "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%9E%D7%95%D7%A7%D7%93"
+   ],
+   [
+    "שירות לקוחות",
+    "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%A9%D7%99%D7%A8%D7%95%D7%AA%20%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA"
+   ],
+   [
+    "רכישת דירות",
+    "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%A8%D7%9B%D7%99%D7%A9%D7%AA%20%D7%93%D7%99%D7%A8%D7%95%D7%AA"
+   ],
+   [
+    "נכסים",
+    "https://www.amidar.co.il/wps/portal/amidar/service/search?query=%D7%A0%D7%9B%D7%A1%D7%99%D7%9D"
+   ],
+   [
+    "טופס השתתפות בהוצאות ועדי בתים",
+    "https://www.amidar.co.il/wps/wcm/connect/27ab3cb6-b14f-4cd4-b8a4-4c06ffbc47e4/%D7%98%D7%95%D7%A4%D7%A1%2B%D7%9E%D7%A1%2B240-27%2B-%2B%D7%A4%D7%A0%D7%99%D7%99%D7%94%2B%D7%9C%D7%A6%D7%95%D7%A8%D7%9A%2B%D7%90%D7%99%D7%A9%D7%95%D7%A8%2B%D7%94%D7%A9%D7%AA%D7%AA%D7%A4%D7%95%D7%AA%D7%9B%D7%9D%2B%D7%91%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA%2B%D7%90%D7%97%D7%96%D7%A7%D7%94%2B%D7%90%D7%95%2B%D7%A9%D7%99%D7%A4%D7%95%D7%A6%D7%99%D7%9D%2B%D7%A9%D7%A0%D7%A2%D7%A9%D7%95%2B%D7%A2%D7%9C%2B%D7%99%D7%93%D7%99%2B%D7%95%D7%A2%D7%93-%D7%91%D7%99%D7%AA%2B%D7%91%D7%A8%D7%95%D7%91%2B%D7%A8%D7%95%D7%9B%D7%A9%D7%99%D7%9D.pdf?MOD=AJPERES&amp;CVID="
+   ],
+   [
+    "מסמכים הנדרשים בעת מילוי טופס בקשה להנחה בשכר-דירה",
+    "https://www.amidar.co.il/wps/wcm/connect/28dd5b40-ee21-4001-a434-732d3bc65f6f/%D7%94%D7%9B%D7%A0%D7%AA_%D7%A9%D7%90%D7%9C%D7%95%D7%9F_%D7%9E%D7%93%D7%A8%D7%95%D7%92.pdf?MOD=AJPERES&amp;CVID="
+   ],
+   [
+    "יפוי כח והרשאה מיוחד ובלתי חוזר לנכסי ר\"פ",
+    "https://www.amidar.co.il/wps/wcm/connect/abf97c37-8cdc-4946-9100-481b90319911/%D7%98%D7%95%D7%A4%D7%A1_%D7%9E%D7%A1_280-92_-_%D7%99%D7%A4%D7%95%D7%99_%D7%9B%D7%97_%D7%95%D7%94%D7%A8%D7%A9%D7%90%D7%94_%D7%9E%D7%99%D7%95%D7%97%D7%93_%D7%95%D7%91%D7%9C%D7%AA%D7%99_%D7%97%D7%95%D7%96%D7%A8_%D7%9C%D7%A0%D7%9B%D7%A1%D7%99_%D7%A8-%D7%A4.pdf?MOD=AJPERES&amp;CVID="
+   ],
+   [
+    "בקשה לקבלת הסכמה להעברת זכויות והתחייבויות ביחידה בחכירה מהוונת",
+    "https://www.amidar.co.il/wps/wcm/connect/3eb04541-4786-4492-a858-3be4bbc5a0b3/250-71%D7%90+W++-+%D7%91%D7%A7%D7%A9%D7%94+%D7%9C%D7%A7%D7%91%D7%9C%D7%AA+%D7%94%D7%A1%D7%9B%D7%9E%D7%94+%D7%9C%D7%94%D7%A2%D7%91%D7%A8%D7%AA+%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA+%D7%95%D7%94%D7%AA%D7%97%D7%99%D7%99%D7%91%D7%95%D7%99%D7%95%D7%AA+%D7%91%D7%99%D7%97%D7%99%D7%93%D7%94+%D7%91%D7%97%D7%9B%D7%99%D7%A8%D7%94+%D7%9E%D7%94%D7%95%D7%95%D7%A0%D7%AA.docx?MOD=AJPERES&amp;CVID="
+   ],
+   [
+    "הגשת מסמכים לחתימת חוזה אכלוס",
+    "https://www.amidar.co.il/wps/portal/amidar/general/documents-for-occupancy-contract"
+   ],
+   [
+    "הגשת טופס תמ\"א 38 / פינוי בינוי",
+    "https://www.amidar.co.il/wps/portal/amidar/general/feb-viewer?token=ea518ac2-20a9-4b35-9b51-3ef1b1a13f96"
+   ],
+   [
     "לרשימת כל הטפסים >>",
     "https://www.amidar.co.il/wps/portal/amidar/general/forms"
    ],
@@ -469,17 +529,17 @@
    ],
    [
     "",
-    "https://www.amidar.co.il/wps/contenthandler/!ut/p/digest!rdU-Kkd8nvEAiK96t1ddIQ/mashup/ra:collection?themeID=ZJ_10961BK0MOTE10AD96SMFB3006&locale=he&locale=en&mime-type=text%2Fjavascript&lm=1795170929000&entry=wp_portal_ui_utils__0.0%3Aconfig_js&entry=wp_federated_documents_picker__0.0%3Aconfig_js&entry=wp_liveobject_framework_core__0.0%3Aconfig_js&entry=wp_skin_cam__0.0%3Aconfig_js&entry=wp_dnd_main__0.0%3Aconfig_js&entry=wp_contextmenu_config_lof__0.0%3Aconfig_js&entry=wp_contextmenu_js__0.0%3Aconfig_js&entry=wp_content_targeting_cam__0.0%3Aconfig_js&entry=wp_analytics_tags__0.0%3Aconfig_js&entry=wp_movecontrols__0.0%3Aconfig_js&entry=wp_toolbar_controlactions__0.0%3Aconfig_js&deferred=true"
+    "https://www.amidar.co.il/wps/contenthandler/!ut/p/digest!Teg4zD_ICffmUrf80xJvSg/mashup/ra:collection?themeID=ZJ_10961BK0MOTE10AD96SMFB3006&locale=he&locale=en&mime-type=text%2Fjavascript&lm=1795171123000&entry=wp_portal_ui_utils__0.0%3Aconfig_js&entry=wp_federated_documents_picker__0.0%3Aconfig_js&entry=wp_liveobject_framework_core__0.0%3Aconfig_js&entry=wp_skin_cam__0.0%3Aconfig_js&entry=wp_dnd_main__0.0%3Aconfig_js&entry=wp_contextmenu_config_lof__0.0%3Aconfig_js&entry=wp_contextmenu_js__0.0%3Aconfig_js&entry=wp_content_targeting_cam__0.0%3Aconfig_js&entry=wp_analytics_tags__0.0%3Aconfig_js&entry=wp_movecontrols__0.0%3Aconfig_js&entry=wp_toolbar_controlactions__0.0%3Aconfig_js&deferred=true"
    ],
    [
     "",
-    "https://www.amidar.co.il/wps/contenthandler/!ut/p/digest!sfXTMLRmviFkpoNzJ-gZSA/mashup/ra:collection?themeID=ZJ_10961BK0MOTE10AD96SMFB3006&locale=he&locale=en&mime-type=text%2Fplain&entry=wp_skin_cam__0.0%3Aconfig_markup&entry=wp_dnd_main__0.0%3Aconfig_markup&entry=wp_contextmenu_templates__0.0%3Aconfig_markup&deferred=true"
+    "https://www.amidar.co.il/wps/contenthandler/!ut/p/digest!wW31tEtcZqpQyJjv765-8Q/mashup/ra:collection?themeID=ZJ_10961BK0MOTE10AD96SMFB3006&locale=he&locale=en&mime-type=text%2Fplain&entry=wp_skin_cam__0.0%3Aconfig_markup&entry=wp_dnd_main__0.0%3Aconfig_markup&entry=wp_contextmenu_templates__0.0%3Aconfig_markup&deferred=true"
    ]
   ],
   "frames": [
    "https://www.amidar.co.il/wps/portal/amidar/applications/tenders"
   ],
   "text": "איזור אישי\nניווט מרכזי\nתוכן ראשי\nניווט תחתון\nשירות לקוחות 6266*\n חיפוש  טפסים  איתור מרכזי שירות\nדיור ציבורי התחדשות עירונית משימות לאומיות אודות צור קשר\nדף הבית\nמכרזים\nמכרזים\n\nבהתאם לתקנה 15(ה), לתקנות חובת המכרזים, מונגשת היסטורית המכרזים והמכרזים החדשים המוצעים. באחריות המציעים להתעדכן בכל שינוי ו/או הבהרה ו/או עדכון במכרז באתר עמידר עד למועד האחרון להגשת הצעות.\n\nנכסים\nשירותים\nדרושים והליכי איתור כ\"א\nהודעות והחלטות\nהחלטות פטור\nרישום מנויים\nהסטורית מכרזים\nמידע בקליק\nדיור ציבורי\nרשות הפיתוח\nמקבצי דיור\nרכישת דירות\nעמידר בקהילה\nהתחדשות עירונית\nשירותים בקליק\nפתיחת קריאה למוקד\nטפסים להורדה\nאחזקה\nבתי דיור גיל הזהב\nאודות עמידר\nהגשת טופס תמ\"א 38 / פינוי בינוי\nהליכים משפטיים\nכלים מקוונים\nתשלום למחזיקי שובר\nתשלומי אגרות להעברת זכויות\nזימון תורים לשירותי עמידר\nמכרזים\nלשירותכם\n  \n \n\nנתקלת בבעיה? יש לך שאלה?\nתמיכת האתר: 03-6935500\n\nמניעת הטרדה מינית  זכויות יוצרים  מפת אתר  תנאי שימוש  מדיניות הפרטיות  טופס עיון ותיקון  הצהרת נגישות  \nרח' הרוקמים 26 חולון, מיקוד 5885849, מרכז עזריאלי חולון בנין D\nעוגיות (Cookies)\n\nאתר זה משתמש בעוגיות (Cookies) כדי לשפר את חווית המשתמש ולנתח את השימוש באתר. המשך הגלישה באתר מהווה הסכמה לשימוש זה.\n\nלמידע נוסף והתאמה אישית של הגדרות הפרטיות, ניתן ללחוץ על 'התאמה אישית'.\n\nלמידע נוסף, ניתן לעיין במדיניות הפרטיות של האתר.\n\nאשר הכל\nדחה הכל\nהתאמה אישית\n${loading}",
-  "seconds": 20.2
+  "seconds": 8.7
  }
 ]
