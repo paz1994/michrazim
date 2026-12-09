@@ -3,9 +3,9 @@
   {
    "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
    "status": 200,
-   "rows": 11,
-   "items": 10,
-   "links": 27,
+   "rows": 16,
+   "items": 13,
+   "links": 32,
    "error": null
   }
  ],
@@ -13,9 +13,9 @@
   {
    "url": "https://www.holon.muni.il/CityHall/Bids",
    "status": 200,
-   "rows": 64,
-   "items": 28,
-   "links": 84,
+   "rows": 71,
+   "items": 32,
+   "links": 91,
    "error": null
   }
  ],
@@ -23,17 +23,17 @@
   {
    "url": "https://www.kfar-saba.muni.il/bids/",
    "status": 200,
-   "rows": 10,
-   "items": 10,
-   "links": 50,
+   "rows": 13,
+   "items": 12,
+   "links": 53,
    "error": null
   },
   {
    "url": "https://kfar-saba.metropolinet.co.il/",
    "status": 200,
-   "rows": 0,
+   "rows": 1,
    "items": 0,
-   "links": 6,
+   "links": 7,
    "error": null
   }
  ],
@@ -71,9 +71,9 @@
   {
    "url": "https://www.tel-mond.muni.il/bids/",
    "status": 200,
-   "rows": 4,
-   "items": 1,
-   "links": 20,
+   "rows": 6,
+   "items": 3,
+   "links": 22,
    "error": null
   },
   {
@@ -109,9 +109,9 @@
   {
    "url": "https://www.rehovot.muni.il/bids/?categoryId=3",
    "status": 200,
-   "rows": 5,
+   "rows": 4,
    "items": 0,
-   "links": 19,
+   "links": 18,
    "error": null
   },
   {
@@ -145,8 +145,8 @@
   {
    "url": "https://www.nzc.org.il/",
    "status": 200,
-   "rows": 0,
-   "items": 0,
+   "rows": 1,
+   "items": 1,
    "links": 9,
    "error": null
   }
@@ -239,7 +239,7 @@
    "status": 200,
    "rows": 0,
    "items": 0,
-   "links": 9,
+   "links": 10,
    "error": null
   }
  ],
@@ -289,7 +289,7 @@
    "status": 200,
    "rows": 10,
    "items": 0,
-   "links": 60,
+   "links": 59,
    "error": null
   }
  ],
@@ -316,11 +316,11 @@
  "b-parks": [
   {
    "url": "https://www.parks.org.il/tenders/",
-   "status": 200,
-   "rows": 0,
-   "items": 0,
-   "links": 5,
-   "error": null
+   "status": null,
+   "rows": null,
+   "items": null,
+   "links": 0,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.parks.org.il/tenders/\", waiting until \"domcontentloaded\"\n"
   }
  ]
 }
