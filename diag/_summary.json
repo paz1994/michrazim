@@ -13,9 +13,9 @@
   {
    "url": "https://www.holon.muni.il/CityHall/Bids",
    "status": 200,
-   "rows": 71,
-   "items": 32,
-   "links": 91,
+   "rows": 73,
+   "items": 34,
+   "links": 93,
    "error": null
   }
  ],
@@ -277,8 +277,8 @@
   {
    "url": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
    "status": 200,
-   "rows": 556,
-   "items": 556,
+   "rows": 557,
+   "items": 557,
    "links": 200,
    "error": null
   }
@@ -316,11 +316,11 @@
  "b-parks": [
   {
    "url": "https://www.parks.org.il/tenders/",
-   "status": null,
-   "rows": null,
-   "items": null,
-   "links": 0,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.parks.org.il/tenders/\", waiting until \"domcontentloaded\"\n"
+   "status": 200,
+   "rows": 0,
+   "items": 0,
+   "links": 5,
+   "error": null
   }
  ]
 }
