@@ -3,9 +3,9 @@
   {
    "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
    "status": 200,
-   "rows": 16,
-   "items": 13,
-   "links": 32,
+   "rows": 12,
+   "items": 10,
+   "links": 28,
    "error": null
   }
  ],
@@ -13,9 +13,9 @@
   {
    "url": "https://www.holon.muni.il/CityHall/Bids",
    "status": 200,
-   "rows": 73,
-   "items": 34,
-   "links": 93,
+   "rows": 81,
+   "items": 37,
+   "links": 101,
    "error": null
   }
  ],
@@ -31,9 +31,9 @@
   {
    "url": "https://kfar-saba.metropolinet.co.il/",
    "status": 200,
-   "rows": 1,
-   "items": 0,
-   "links": 7,
+   "rows": 2,
+   "items": 1,
+   "links": 8,
    "error": null
   }
  ],
@@ -109,9 +109,9 @@
   {
    "url": "https://www.rehovot.muni.il/bids/?categoryId=3",
    "status": 200,
-   "rows": 4,
+   "rows": 5,
    "items": 0,
-   "links": 18,
+   "links": 19,
    "error": null
   },
   {
@@ -155,9 +155,9 @@
   {
    "url": "https://www.ramle.org.il/bids/",
    "status": 200,
-   "rows": 6,
-   "items": 3,
-   "links": 26,
+   "rows": 1,
+   "items": 0,
+   "links": 21,
    "error": null
   },
   {
