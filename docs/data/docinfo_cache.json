@@ -619,5 +619,210 @@
     }
    ]
   }
+ },
+ "53b71df0bd53": {
+  "license": null,
+  "tour": {
+   "none": false,
+   "date": "2026-11-30",
+   "time": "12:00",
+   "mandatory": false,
+   "snippet": "מפגש מציעים (לא חובה) בתאריך 30.11.2026 בשעה 12:00 ברחוב חבצלת השרון, יש לתאם מראש את ההגעה בדוא\"ל:merav.habahil@orakiva.muni.il"
+  },
+  "debug": {
+   "page_len": 1728,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "8c54b036e244": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 656,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "95cd5dd5d65b": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 194,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "3fe9af755613": {
+  "license": null,
+  "tour": null,
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=3655\", waiting"
+ },
+ "27bfb84848df": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 690,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "6a09ba588396": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 51,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "a391a689ce73": {
+  "license": null,
+  "tour": null,
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List/CustomDispForm.aspx?ID=1"
+ },
+ "034f0e3d270e": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 193,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "3f1d3edb7afb": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 193,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "851aaab6659c": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 193,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "9b85995d484a": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 693,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "d83e703dd788": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "09c5d6fd3914": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "9b5b0734ef6d": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "04453ab830aa": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "486d2fedfc0b": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "48828544adcd": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "62afcabf1da3": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "be0d5d6f20a2": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "8910fcd853fa": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "bde5cf3ac8b5": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "94ec73876476": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "a2aeb25d601a": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
  }
 }
