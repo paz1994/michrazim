@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:56+02:00",
+ "updated": "2026-12-14T20:32+02:00",
  "tenders": [
   {
    "title": "מכרז פנימי/חיצוני 18/26 – תומך/ת כיתתי/ת בחינוך המיוחד בינוני/קשה",
@@ -5592,6 +5592,17 @@
    "publisher": "מקורות",
    "location": "מקורות",
    "note": "לא נמצא מועד הגשה – לבדוק באתר"
+  },
+  {
+   "title": "מכרז מסגרת פומבי מס' 110/26 למתן שירותי חפירות ארכיאולוגיות, עבור נתיבי ישראל – החברה הלאומית לתשתיות תחבורה בע\"מ",
+   "number": "110/26",
+   "url": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%A4%D7%99%D7%AA%D7%95%D7%97/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%A4%D7%95%D7%9E%D7%91%D7%99-%D7%9E%D7%A1-11026-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%97%D7%A4%D7%99%D7%A8%D7%95%D7%AA-%D7%90%D7%A8%D7%9B%D7%99%D7%90%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%A8-%D7%A0%D7%AA%D7%99%D7%91%D7%99-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA-%D7%9C%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%91%D7%A2%D7%9E/",
+   "deadline": "2027-01-04",
+   "deadline_time": "",
+   "source": "muni-b-iroads",
+   "source_name": "נתיבי ישראל",
+   "publisher": "נתיבי ישראל",
+   "location": "נתיבי ישראל"
   },
   {
    "title": "מכרז פומבי מס' 174/26 להתקשרות בהסכם מסגרת למתן שירותי ייעוץ משפטי בתחום מטה ורגולציה , עבור נתיבי ישראל - החברה הלאומית לתשתיות תחבורה בע\"מ",
@@ -11697,7 +11708,7 @@
    "name": "עיריית אבן יהודה",
    "ok": true,
    "found": 15,
-   "seconds": 5.6,
+   "seconds": 16.0,
    "via": "local"
   },
   {
@@ -11705,7 +11716,7 @@
    "name": "עיריית אור יהודה",
    "ok": true,
    "found": 1,
-   "seconds": 3.0,
+   "seconds": 3.2,
    "via": "local"
   },
   {
@@ -11713,7 +11724,7 @@
    "name": "עיריית אור עקיבא",
    "ok": true,
    "found": 2,
-   "seconds": 17.0,
+   "seconds": 19.0,
    "via": "local"
   },
   {
@@ -11721,7 +11732,7 @@
    "name": "עיריית אלעד",
    "ok": true,
    "found": 1,
-   "seconds": 27.7,
+   "seconds": 28.6,
    "via": "local"
   },
   {
@@ -11729,7 +11740,7 @@
    "name": "עיריית באר יעקב",
    "ok": true,
    "found": 158,
-   "seconds": 4.7,
+   "seconds": 4.8,
    "via": "local"
   },
   {
@@ -11745,7 +11756,7 @@
    "name": "עיריית בת ים",
    "ok": true,
    "found": 40,
-   "seconds": 5.7,
+   "seconds": 5.4,
    "via": "local"
   },
   {
@@ -11753,7 +11764,7 @@
    "name": "עיריית גבעת שמואל",
    "ok": true,
    "found": 2,
-   "seconds": 4.8,
+   "seconds": 5.4,
    "via": "local"
   },
   {
@@ -11761,7 +11772,7 @@
    "name": "עיריית גבעתיים",
    "ok": true,
    "found": 5,
-   "seconds": 6.9,
+   "seconds": 7.5,
    "via": "local"
   },
   {
@@ -11769,7 +11780,7 @@
    "name": "עיריית גדרה",
    "ok": true,
    "found": 19,
-   "seconds": 3.8,
+   "seconds": 4.0,
    "via": "local"
   },
   {
@@ -11777,7 +11788,7 @@
    "name": "עיריית גן יבנה",
    "ok": true,
    "found": 60,
-   "seconds": 6.0,
+   "seconds": 5.3,
    "via": "local"
   },
   {
@@ -11785,7 +11796,7 @@
    "name": "עיריית הוד השרון",
    "ok": true,
    "found": 0,
-   "seconds": 4.8,
+   "seconds": 4.4,
    "via": "local"
   },
   {
@@ -11793,7 +11804,7 @@
    "name": "עיריית הרצליה",
    "ok": true,
    "found": 0,
-   "seconds": 9.0,
+   "seconds": 6.6,
    "via": "local"
   },
   {
@@ -11801,7 +11812,7 @@
    "name": "עיריית חדרה",
    "ok": true,
    "found": 13,
-   "seconds": 5.4,
+   "seconds": 7.2,
    "via": "local"
   },
   {
@@ -11809,7 +11820,7 @@
    "name": "עיריית חולון",
    "ok": true,
    "found": 28,
-   "seconds": 54.5,
+   "seconds": 55.9,
    "via": "local"
   },
   {
@@ -11817,7 +11828,7 @@
    "name": "עיריית יבנה",
    "ok": true,
    "found": 2,
-   "seconds": 7.7,
+   "seconds": 6.9,
    "via": "local"
   },
   {
@@ -11825,7 +11836,7 @@
    "name": "עיריית כפר יונה",
    "ok": true,
    "found": 23,
-   "seconds": 3.8,
+   "seconds": 4.1,
    "via": "local"
   },
   {
@@ -11833,7 +11844,7 @@
    "name": "עיריית כפר סבא",
    "ok": true,
    "found": 13,
-   "seconds": 10.5,
+   "seconds": 9.8,
    "via": "local"
   },
   {
@@ -11841,7 +11852,7 @@
    "name": "עיריית לוד",
    "ok": true,
    "found": 1,
-   "seconds": 4.6,
+   "seconds": 4.3,
    "via": "local"
   },
   {
@@ -11849,7 +11860,7 @@
    "name": "עיריית מזכרת בתיה",
    "ok": true,
    "found": 5,
-   "seconds": 5.2,
+   "seconds": 5.5,
    "via": "local"
   },
   {
@@ -11857,7 +11868,7 @@
    "name": "עיריית נס ציונה",
    "ok": true,
    "found": 9,
-   "seconds": 5.6,
+   "seconds": 5.9,
    "via": "local"
   },
   {
@@ -11865,7 +11876,7 @@
    "name": "עיריית נתניה",
    "ok": true,
    "found": 31,
-   "seconds": 24.5,
+   "seconds": 25.3,
    "via": "local"
   },
   {
@@ -11873,7 +11884,7 @@
    "name": "עיריית פתח תקווה",
    "ok": true,
    "found": 0,
-   "seconds": 2.1,
+   "seconds": 2.3,
    "via": "local"
   },
   {
@@ -11881,7 +11892,7 @@
    "name": "עיריית קריית אונו",
    "ok": true,
    "found": 6,
-   "seconds": 5.0,
+   "seconds": 4.9,
    "via": "local"
   },
   {
@@ -11889,7 +11900,7 @@
    "name": "עיריית ראש העין",
    "ok": true,
    "found": 12,
-   "seconds": 3.0,
+   "seconds": 3.1,
    "via": "local"
   },
   {
@@ -11897,7 +11908,7 @@
    "name": "עיריית ראשון לציון",
    "ok": true,
    "found": 16,
-   "seconds": 4.9,
+   "seconds": 4.6,
    "via": "local"
   },
   {
@@ -11905,7 +11916,7 @@
    "name": "עיריית רחובות",
    "ok": true,
    "found": 0,
-   "seconds": 4.7,
+   "seconds": 4.9,
    "via": "local"
   },
   {
@@ -11913,7 +11924,7 @@
    "name": "עיריית רמלה",
    "ok": true,
    "found": 0,
-   "seconds": 4.7,
+   "seconds": 5.0,
    "via": "local"
   },
   {
@@ -11921,7 +11932,7 @@
    "name": "עיריית רמת גן",
    "ok": true,
    "found": 0,
-   "seconds": 12.1,
+   "seconds": 11.1,
    "via": "local"
   },
   {
@@ -11929,7 +11940,7 @@
    "name": "עיריית שוהם",
    "ok": true,
    "found": 14,
-   "seconds": 4.0,
+   "seconds": 3.7,
    "via": "local"
   },
   {
@@ -11937,7 +11948,7 @@
    "name": "עיריית תל מונד",
    "ok": true,
    "found": 3,
-   "seconds": 8.9,
+   "seconds": 6.7,
    "via": "local"
   },
   {
@@ -11945,7 +11956,7 @@
    "name": "דואר ישראל",
    "ok": true,
    "found": 0,
-   "seconds": 2.5,
+   "seconds": 2.4,
    "via": "local"
   },
   {
@@ -11953,15 +11964,15 @@
    "name": "מקורות",
    "ok": true,
    "found": 11,
-   "seconds": 4.5,
+   "seconds": 4.6,
    "via": "local"
   },
   {
    "key": "muni-b-iroads",
    "name": "נתיבי ישראל",
    "ok": true,
-   "found": 549,
-   "seconds": 84.2,
+   "found": 550,
+   "seconds": 74.9,
    "via": "local"
   },
   {
@@ -11969,7 +11980,7 @@
    "name": "עמידר",
    "ok": true,
    "found": 0,
-   "seconds": 15.9,
+   "seconds": 16.9,
    "via": "local"
   }
  ]
