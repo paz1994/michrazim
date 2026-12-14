@@ -3,9 +3,9 @@
   {
    "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
    "status": 200,
-   "rows": 12,
-   "items": 10,
-   "links": 28,
+   "rows": 19,
+   "items": 13,
+   "links": 35,
    "error": null
   }
  ],
@@ -137,9 +137,9 @@
   {
    "url": "https://www.nzc.org.il/bids/",
    "status": 200,
-   "rows": 10,
-   "items": 8,
-   "links": 26,
+   "rows": 11,
+   "items": 9,
+   "links": 27,
    "error": null
   },
   {
@@ -173,9 +173,9 @@
   {
    "url": "https://www.kyair.org.il/bids/",
    "status": 200,
-   "rows": 0,
-   "items": 0,
-   "links": 11,
+   "rows": 1,
+   "items": 1,
+   "links": 12,
    "error": null
   },
   {
@@ -217,8 +217,8 @@
   {
    "url": "https://www.raanana.muni.il/bids/",
    "status": 200,
-   "rows": 11,
-   "items": 11,
+   "rows": 12,
+   "items": 12,
    "links": 47,
    "error": null
   }
@@ -289,7 +289,7 @@
    "status": 200,
    "rows": 10,
    "items": 0,
-   "links": 59,
+   "links": 61,
    "error": null
   }
  ],
