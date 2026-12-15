@@ -577,21 +577,6 @@
    ]
   }
  },
- "53b71df0bd53": {
-  "license": null,
-  "tour": {
-   "none": false,
-   "date": "2026-11-30",
-   "time": "12:00",
-   "mandatory": false,
-   "snippet": "מפגש מציעים (לא חובה) בתאריך 30.11.2026 בשעה 12:00 ברחוב חבצלת השרון, יש לתאם מראש את ההגעה בדוא\"ל:merav.habahil@orakiva.muni.il"
-  },
-  "debug": {
-   "page_len": 1728,
-   "links": 0,
-   "docs": []
-  }
- },
  "8c54b036e244": {
   "license": null,
   "tour": null,
@@ -624,11 +609,6 @@
    "docs": []
   }
  },
- "a391a689ce73": {
-  "license": null,
-  "tour": null,
-  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List/CustomDispForm.aspx?ID=1"
- },
  "034f0e3d270e": {
   "license": null,
   "tour": null,
@@ -652,15 +632,6 @@
   "tour": null,
   "debug": {
    "page_len": 193,
-   "links": 0,
-   "docs": []
-  }
- },
- "9b85995d484a": {
-  "license": null,
-  "tour": null,
-  "debug": {
-   "page_len": 693,
    "links": 0,
    "docs": []
   }
@@ -780,6 +751,24 @@
    "page_len": 0,
    "links": 0,
    "docs": []
+  }
+ },
+ "98331a9ba834": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 1581,
+   "links": 1,
+   "docs": [
+    {
+     "name": "15/12/2026 15:31",
+     "status": 200,
+     "size": 854406,
+     "pdf": true,
+     "text_len": 14,
+     "ctx": []
+    }
+   ]
   }
  }
 }
