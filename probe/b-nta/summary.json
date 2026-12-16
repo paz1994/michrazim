@@ -4,7 +4,7 @@
  "tried": [
   {
    "url": "https://www.nta.co.il/",
-   "status": 403
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.nta.co.il/\nCall log:\nnavigating to \"https://www.nta.co.il/\", waiting until \"domcontentloaded\"\n"
   }
  ],
  "pages": [],
