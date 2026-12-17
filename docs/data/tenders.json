@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T12:01+02:00",
- "count": 387,
+ "updated": "2026-12-17T12:48+02:00",
+ "count": 394,
  "tenders": [
   {
    "source": "gov",
@@ -241,38 +241,6 @@
    "first_seen": "2026-12-13T11:53+02:00"
   },
   {
-   "title": "מכרז פומבי מס' 34/2026 לאספקת סדנאות חווייתיות לחרשים עבור עיריית לוד",
-   "number": "34/2026",
-   "url": "https://www.lod.muni.il/he/bids/397/",
-   "deadline": "2026-12-17",
-   "deadline_time": "",
-   "source": "muni-lod",
-   "source_name": "עיריית לוד",
-   "publisher": "לוד",
-   "location": "לוד",
-   "id": "a25568955a27",
-   "kind": "אחר",
-   "area": "לוד",
-   "in_area": true,
-   "first_seen": "2026-12-13T11:53+02:00"
-  },
-  {
-   "title": "מכרז פומבי 101/2026 –ראש צוות - נוער צעירים והתמכרויות באגף לשירותים חברתיים.",
-   "number": "",
-   "url": "https://www.kiryatono.muni.il/bids/1028/",
-   "deadline": "2026-12-17",
-   "deadline_time": "",
-   "source": "muni-kiryat-ono",
-   "source_name": "עיריית קריית אונו",
-   "publisher": "קריית אונו",
-   "location": "קריית אונו",
-   "id": "1e5af011596e",
-   "kind": "אחר",
-   "area": "קריית אונו",
-   "in_area": true,
-   "first_seen": "2026-12-13T11:53+02:00"
-  },
-  {
    "title": "מכרז פומבי מספר 41/26 דרושים/ות 4 סיירי בטחון אכיפה ושיטור המשולב",
    "number": "41/26",
    "url": "https://www.shoham.muni.il/bids/752/",
@@ -492,22 +460,6 @@
    "area": "נתב\"ג",
    "in_area": true,
    "first_seen": "2026-12-02T15:11+02:00"
-  },
-  {
-   "title": "מכרז פומבי מס' 21/26 מכרז פומבי לאספקה, הטמעה ותחזוקה של מערכת מידע גאוגרפית (GIS) למועצה מקומית מזכרת בתיה",
-   "number": "21/26",
-   "url": "https://mazkeret-batya.muni.il/wp-content/uploads/2026/11/tender_file_1795346471_805.pdf",
-   "deadline": "2026-12-20",
-   "deadline_time": "",
-   "source": "muni-mazkeret-batya",
-   "source_name": "עיריית מזכרת בתיה",
-   "publisher": "מזכרת בתיה",
-   "location": "מזכרת בתיה",
-   "id": "f2b6d0752a37",
-   "kind": "אחר",
-   "area": "מזכרת בתיה",
-   "in_area": true,
-   "first_seen": "2026-12-13T11:53+02:00"
   },
   {
    "title": "מכרז מס' 22/2026 למתן שירותי יועץ מיצוי הכנסות בתחום החינוך",
@@ -1895,6 +1847,22 @@
    "first_seen": "2026-12-01T16:38+02:00"
   },
   {
+   "title": "מכרז פומבי מס' 21/26 מכרז פומבי לאספקה, הטמעה ותחזוקה של מערכת מידע גאוגרפית (GIS) למועצה מקומית מזכרת בתיה",
+   "number": "21/26",
+   "url": "https://mazkeret-batya.muni.il/wp-content/uploads/2026/11/tender_file_1795346471_805.pdf",
+   "deadline": "2026-12-27",
+   "deadline_time": "",
+   "source": "muni-mazkeret-batya",
+   "source_name": "עיריית מזכרת בתיה",
+   "publisher": "מזכרת בתיה",
+   "location": "מזכרת בתיה",
+   "id": "f2b6d0752a37",
+   "kind": "אחר",
+   "area": "מזכרת בתיה",
+   "in_area": true,
+   "first_seen": "2026-12-13T11:53+02:00"
+  },
+  {
    "title": "מכרז פומבי מס' 24/2026 למתן שרותי ניהול ותפעול של גבייה כוללים עבור מועצה מקומית מזכרת בתיה",
    "number": "24/2026",
    "url": "https://mazkeret-batya.muni.il/wp-content/uploads/2026/12/tender_file_1796902049_905.pdf",
@@ -2363,6 +2331,22 @@
    "first_seen": "2026-12-13T11:53+02:00"
   },
   {
+   "title": "מכרז פומבי לקבלת שירותי ניהול צוות חדשנות עבור עיריית חדרה מספר 87/26",
+   "number": "87/26",
+   "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=172038",
+   "deadline": "2026-12-29",
+   "deadline_time": "",
+   "source": "muni-hadera",
+   "source_name": "עיריית חדרה",
+   "publisher": "חדרה",
+   "location": "חדרה",
+   "id": "e3082f639207",
+   "kind": "אחר",
+   "area": "חדרה",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
+  },
+  {
    "title": "מכרז פומבי לביצוע אספקה והתקנה של מתקני חצר במוסדות חינוך עבור עיריית חדרה בהתקשרות מסגרת מספר 81/26",
    "number": "81/26",
    "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=171773",
@@ -2811,6 +2795,22 @@
    "first_seen": "2026-12-02T13:50+02:00"
   },
   {
+   "title": "משרת עוזר מנכ\"ל בעיריית באר יעקב (משרת אמון פטורה ממכרז)",
+   "number": "",
+   "url": "https://www.b-y.org.il/bids/1160/",
+   "deadline": "2026-12-31",
+   "deadline_time": "",
+   "source": "muni-beer-yaakov",
+   "source_name": "עיריית באר יעקב",
+   "publisher": "באר יעקב",
+   "location": "באר יעקב",
+   "id": "b1a82037d226",
+   "kind": "אחר",
+   "area": "באר יעקב",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
+  },
+  {
    "title": "מכרז פומבי מס' 59/2026 להקמת חניון תת-קרקעי ופיתוח פארק ציבורי מעליו בגבעת שמואל",
    "number": "59/2026",
    "url": "https://www.givat-shmuel.muni.il/bids/?id=792",
@@ -2843,6 +2843,22 @@
    "first_seen": "2026-12-14T17:15+02:00"
   },
   {
+   "title": "מכרז פומבי לחכירת מקרקעין למטרת הקמת והפעלת מרכז ספורט, נופש ומסחר במערב העיר חדרה מס' 55/26",
+   "number": "55/26",
+   "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=170019",
+   "deadline": "2026-12-31",
+   "deadline_time": "",
+   "source": "muni-hadera",
+   "source_name": "עיריית חדרה",
+   "publisher": "חדרה",
+   "location": "חדרה",
+   "id": "a30e9bfd2a38",
+   "kind": "אחר",
+   "area": "חדרה",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
+  },
+  {
    "title": "מכרז להפעלת תוכנית \"קהילה תומכת חיים עצמאיים\" לבעלי מוגבלויות בעיר חולון",
    "number": "55/2026",
    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4706",
@@ -2873,6 +2889,22 @@
    "area": "מזכרת בתיה",
    "in_area": true,
    "first_seen": "2026-12-13T11:53+02:00"
+  },
+  {
+   "title": "קול קורא - בתים פתוחים 2027",
+   "number": "",
+   "url": "https://www.kfar-saba.muni.il/bids/?id=694",
+   "deadline": "2027-01-01",
+   "deadline_time": "",
+   "source": "muni-kfar-saba",
+   "source_name": "עיריית כפר סבא",
+   "publisher": "כפר סבא",
+   "location": "כפר סבא",
+   "id": "d54ccb870096",
+   "kind": "אחר",
+   "area": "כפר סבא",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
   },
   {
    "title": "קול קורא יוזמות בקהילה",
@@ -3328,6 +3360,40 @@
    "area": "תל אביב-יפו",
    "in_area": true,
    "first_seen": "2026-12-16T12:26+02:00"
+  },
+  {
+   "title": "מכרז 164/26 למתן שירותי ניהול ובקרה , בתחום ניקיון העיר",
+   "number": "",
+   "url": "https://www.bnei-brak.muni.il/bids/category/mikhrazim/",
+   "deadline": "2027-01-06",
+   "deadline_time": "12:00",
+   "source": "muni-bnei-brak",
+   "source_name": "עיריית בני ברק",
+   "publisher": "בני ברק",
+   "location": "בני ברק",
+   "id": "2e921262c830",
+   "kind": "אחר",
+   "area": "בני ברק",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
+  },
+  {
+   "source": "gov",
+   "source_name": "מערכת המכרזים הממשלתית",
+   "publisher": "משרד הבריאות - המרכז הרפואי תל אביב ע\"ש סוראסקי, איכילוב",
+   "title": "אספקת חיתולי טטרה",
+   "number": "265792",
+   "url": "https://mr.gov.il/ilgstorefront/he/p/4000626465",
+   "published": "2026-12-17",
+   "deadline": "2027-01-07",
+   "deadline_time": "12:00",
+   "status": "פורסם",
+   "type": "מכרז פומבי",
+   "id": "2f0fc52c0e1d",
+   "kind": "אחר",
+   "area": "תל אביב-יפו",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
   },
   {
    "source": "gov",
@@ -4010,6 +4076,22 @@
    "first_seen": "2026-12-01T16:31+02:00"
   },
   {
+   "title": "מכרז 42/2026- ביצוע עבודות תחזוקת מערכות אלקטרו-מכניות בהיכל התרבות",
+   "number": "",
+   "url": "https://www.yavne.muni.il/bids/?id=183",
+   "deadline": "2027-01-14",
+   "deadline_time": "",
+   "source": "muni-yavne",
+   "source_name": "עיריית יבנה",
+   "publisher": "יבנה",
+   "location": "יבנה",
+   "id": "50591cbdfa99",
+   "kind": "אחר",
+   "area": "יבנה",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
+  },
+  {
    "title": "מכרז פומבי מס' 52/2026 לניהול ותכנון (תב\"ע) מפורטת למתחם התחדשות עירונית תואם תמ\"א 70",
    "number": "52/2026",
    "url": "https://www.kiryatono.muni.il/bids/1021/",
@@ -4270,6 +4352,38 @@
    "first_seen": "2026-12-16T16:33+02:00"
   },
   {
+   "title": "מכרז פומבי מס' 19/26 לאספקת חומרי ניקיון ואביזרי ניקיון עבור עיריית נס ציונה",
+   "number": "19/26",
+   "url": "https://www.nzc.org.il/bids/?id=259",
+   "deadline": "2027-01-18",
+   "deadline_time": "",
+   "source": "muni-ness-ziona",
+   "source_name": "עיריית נס ציונה",
+   "publisher": "נס ציונה",
+   "location": "נס ציונה",
+   "id": "4ae9abd2f083",
+   "kind": "אחר",
+   "area": "נס ציונה",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
+  },
+  {
+   "title": "מכרז פומבי מס' 20/26 לאספקת חומרי אחזקה, כלי עבודה, צבעים, חומרי אינסטלציה, מוצרי חשמל וטובין אחרים עבור עיריית נס ציונה",
+   "number": "20/26",
+   "url": "https://www.nzc.org.il/bids/?id=260",
+   "deadline": "2027-01-18",
+   "deadline_time": "",
+   "source": "muni-ness-ziona",
+   "source_name": "עיריית נס ציונה",
+   "publisher": "נס ציונה",
+   "location": "נס ציונה",
+   "id": "ccbb816ed28c",
+   "kind": "ביצוע",
+   "area": "נס ציונה",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
+  },
+  {
    "source": "gov",
    "source_name": "מערכת המכרזים הממשלתית",
    "publisher": "משרד הבריאות",
@@ -4466,6 +4580,22 @@
    "area": "ארצי / לא צוין",
    "in_area": null,
    "first_seen": "2026-12-01T16:31+02:00"
+  },
+  {
+   "title": "מכרז פומבי מס' 90/2026 - לתכנון, הקמה ותחזוקה של מתקנים פוטו וולטאיים ומתקני אגירה עבור עיריית גבעת שמואל",
+   "number": "90/2026",
+   "url": "https://www.givat-shmuel.muni.il/bids/?id=800",
+   "deadline": "2027-01-20",
+   "deadline_time": "",
+   "source": "muni-givat-shmuel",
+   "source_name": "עיריית גבעת שמואל",
+   "publisher": "גבעת שמואל",
+   "location": "גבעת שמואל",
+   "id": "685f5ab50fbb",
+   "kind": "תכנון ופיקוח",
+   "area": "גבעת שמואל",
+   "in_area": true,
+   "first_seen": "2026-12-17T12:48+02:00"
   },
   {
    "source": "gov",
@@ -4946,6 +5076,24 @@
    "area": "ארצי / לא צוין",
    "in_area": null,
    "first_seen": "2026-12-14T17:15+02:00"
+  },
+  {
+   "source": "gov",
+   "source_name": "מערכת המכרזים הממשלתית",
+   "publisher": "לשכת הפרסום הממשלתית (לפ\"מ)",
+   "title": "מכרז פומבי מס' 20/26 למתן שירותי ניהול רכש מדיה פרוגרמטית לקהל יעד בחו\"ל",
+   "number": "20/26",
+   "url": "https://mr.gov.il/ilgstorefront/he/p/4000626466",
+   "published": "2026-12-17",
+   "deadline": "2027-02-18",
+   "deadline_time": "16:00",
+   "status": "פורסם",
+   "type": "מכרז פומבי",
+   "id": "52a07275c600",
+   "kind": "אחר",
+   "area": "ארצי / לא צוין",
+   "in_area": null,
+   "first_seen": "2026-12-17T12:48+02:00"
   },
   {
    "title": "קול קורא 3/2026 למכירת רכב דגם טרקטורון קוואסאקי-מיול SX",
@@ -6283,23 +6431,6 @@
    "first_seen": "2026-12-13T11:53+02:00"
   },
   {
-   "title": "מכרז למתן שירותים בתחום ה -SAP ושירותי מחשוב נלווים",
-   "number": "",
-   "url": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%91%D7%AA%D7%97%D7%95%D7%9D-%D7%94-sap-%D7%95%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9E%D7%97%D7%A9%D7%95%D7%91-%D7%A0%D7%9C%D7%95%D7%95%D7%99%D7%9D/",
-   "deadline": null,
-   "deadline_time": "",
-   "source": "muni-b-iroads",
-   "source_name": "נתיבי ישראל",
-   "publisher": "נתיבי ישראל",
-   "location": "נתיבי ישראל",
-   "note": "לא נמצא מועד הגשה – לבדוק באתר",
-   "id": "7028c1bd5b73",
-   "kind": "אחר",
-   "area": "ארצי / לא צוין",
-   "in_area": null,
-   "first_seen": "2026-12-13T11:53+02:00"
-  },
-  {
    "title": "מכרז לאספקה והפעלת ניידות שירות",
    "number": "",
    "url": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%97%D7%98%D7%99%D7%91%D7%AA-%D7%9E%D7%A9%D7%90%D7%91%D7%99%D7%9D-%D7%95%D7%9E%D7%A0%D7%94%D7%9C/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9C%D7%90%D7%A1%D7%A4%D7%A7%D7%94-%D7%95%D7%94%D7%A4%D7%A2%D7%9C%D7%AA-%D7%A0%D7%99%D7%99%D7%93%D7%95%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/",
@@ -6363,23 +6494,6 @@
    "note": "לא נמצא מועד הגשה – לבדוק באתר",
    "id": "bde5cf3ac8b5",
    "kind": "ביצוע",
-   "area": "ארצי / לא צוין",
-   "in_area": null,
-   "first_seen": "2026-12-13T11:53+02:00"
-  },
-  {
-   "title": "מכרז מסגרת לביצוע עבודות הטלאות במרחב צפון, מרכז-יו\"ש ודרום",
-   "number": "",
-   "url": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%90%D7%97%D7%96%D7%A7%D7%94/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%9C%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%98%D7%9C%D7%90%D7%95%D7%AA-%D7%91%D7%9E%D7%A8%D7%97%D7%91-%D7%A6%D7%A4%D7%95%D7%9F-%D7%9E%D7%A8%D7%9B%D7%96-%D7%99%D7%95%D7%A9-%D7%95%D7%93%D7%A8%D7%95%D7%9D/",
-   "deadline": null,
-   "deadline_time": "",
-   "source": "muni-b-iroads",
-   "source_name": "נתיבי ישראל",
-   "publisher": "נתיבי ישראל",
-   "location": "נתיבי ישראל",
-   "note": "לא נמצא מועד הגשה – לבדוק באתר",
-   "id": "7e5c8283471e",
-   "kind": "אחר",
    "area": "ארצי / לא צוין",
    "in_area": null,
    "first_seen": "2026-12-13T11:53+02:00"
