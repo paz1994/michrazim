@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T10:58+02:00",
- "count": 382,
+ "updated": "2026-12-20T11:32+02:00",
+ "count": 381,
  "tenders": [
   {
    "source": "gov",
@@ -2447,22 +2447,6 @@
    "first_seen": "2026-12-01T16:31+02:00"
   },
   {
-   "title": "מכרז פומבי מס' 09/26 להפעלת פרויקט רכב שיתופי ברחבי ראש העין",
-   "number": "09/26",
-   "url": "https://www.rosh-haayin.com/wp-content/uploads/2026/10/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9E%D7%A1-9.26-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A8%D7%9B%D7%91-%D7%A9%D7%99%D7%AA%D7%95%D7%A4%D7%99.pdf",
-   "deadline": "2026-12-31",
-   "deadline_time": "12:00",
-   "source": "muni-rosh-haayin-ec",
-   "source_name": "החברה הכלכלית ראש העין",
-   "publisher": "החברה הכלכלית ראש העין",
-   "location": "החברה הכלכלית ראש העין",
-   "id": "432cfabb8185",
-   "kind": "אחר",
-   "area": "ראש העין",
-   "in_area": true,
-   "first_seen": "2026-12-14T20:43+02:00"
-  },
-  {
    "title": "קול קורא למיזמים ירוקים",
    "number": "",
    "url": "https://ramat-hasharon.muni.il/all-tenders/#accor_3_1",
@@ -2698,22 +2682,6 @@
    "area": "ארצי / לא צוין",
    "in_area": null,
    "first_seen": "2026-12-01T16:31+02:00"
-  },
-  {
-   "title": "מכרז פומבי מס' 27/26 - להשכרת מבנה לטובת הפעלה כמעון",
-   "number": "27/26",
-   "url": "javascript:PopSite ('GetPdfFile.ashx?FileID=021020261216114406.pdf%27)",
-   "deadline": "2027-01-03",
-   "deadline_time": "12:00",
-   "source": "muni-modiin",
-   "source_name": "עיריית מודיעין-מכבים-רעות",
-   "publisher": "מודיעין-מכבים-רעות",
-   "location": "מודיעין-מכבים-רעות",
-   "id": "f489472291cc",
-   "kind": "אחר",
-   "area": "מודיעין",
-   "in_area": true,
-   "first_seen": "2026-12-16T12:26+02:00"
   },
   {
    "title": "מכרז פומבי מס' 174/26 להתקשרות בהסכם מסגרת למתן שירותי ייעוץ משפטי בתחום מטה ורגולציה , עבור נתיבי ישראל - החברה הלאומית לתשתיות תחבורה בע\"מ",
@@ -3089,7 +3057,7 @@
    "published": "2026-12-17",
    "deadline": "2027-01-07",
    "deadline_time": "12:00",
-   "status": "פורסם",
+   "status": "עודכן",
    "type": "מכרז פומבי",
    "id": "2f0fc52c0e1d",
    "kind": "אחר",
@@ -4796,6 +4764,24 @@
    "area": "ארצי / לא צוין",
    "in_area": null,
    "first_seen": "2026-12-20T10:58+02:00"
+  },
+  {
+   "source": "gov",
+   "source_name": "מערכת המכרזים הממשלתית",
+   "publisher": "משרד הכלכלה",
+   "title": "מכרז 15/2026 לרכישת שירותי אחסון ורענון מלאי סוכר המצוי בבעלות נותן השירותים, לשימוש המדינה בעיתות חירום",
+   "number": "15/2026",
+   "url": "https://mr.gov.il/ilgstorefront/he/p/4000626547",
+   "published": "2026-12-20",
+   "deadline": "2027-02-17",
+   "deadline_time": "12:00",
+   "status": "פורסם",
+   "type": "מכרז פומבי",
+   "id": "9c9bcd6b30b8",
+   "kind": "אחר",
+   "area": "ארצי / לא צוין",
+   "in_area": null,
+   "first_seen": "2026-12-20T11:32+02:00"
   },
   {
    "source": "gov",
