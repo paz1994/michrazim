@@ -3,9 +3,9 @@
   {
    "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
    "status": 200,
-   "rows": 23,
+   "rows": 21,
    "items": 16,
-   "links": 39,
+   "links": 37,
    "error": null
   }
  ],
@@ -13,9 +13,9 @@
   {
    "url": "https://www.holon.muni.il/CityHall/Bids",
    "status": 200,
-   "rows": 58,
-   "items": 28,
-   "links": 78,
+   "rows": 51,
+   "items": 27,
+   "links": 71,
    "error": null
   }
  ],
@@ -109,9 +109,9 @@
   {
    "url": "https://www.rehovot.muni.il/bids/?categoryId=3",
    "status": 200,
-   "rows": 6,
+   "rows": 7,
    "items": 0,
-   "links": 20,
+   "links": 21,
    "error": null
   },
   {
@@ -137,9 +137,9 @@
   {
    "url": "https://www.nzc.org.il/bids/",
    "status": 200,
-   "rows": 13,
-   "items": 11,
-   "links": 29,
+   "rows": 10,
+   "items": 8,
+   "links": 26,
    "error": null
   },
   {
@@ -201,7 +201,7 @@
    "status": 404,
    "rows": 0,
    "items": 0,
-   "links": 8,
+   "links": 7,
    "error": null
   }
  ],
@@ -289,7 +289,7 @@
    "status": 200,
    "rows": 10,
    "items": 0,
-   "links": 61,
+   "links": 62,
    "error": null
   }
  ],
