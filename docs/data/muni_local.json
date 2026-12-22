@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:15+02:00",
+ "updated": "2026-12-22T11:49+02:00",
  "tenders": [
   {
    "title": "מכרז פומבי מס' פ/15/2026 - לביצוע עבודות אחזקה והקמת גינון בשטחי ובמוסדות חינוך וציבור",
@@ -165,6 +165,17 @@
    "source_name": "עיריית אבן יהודה",
    "publisher": "אבן יהודה",
    "location": "אבן יהודה"
+  },
+  {
+   "title": "מכרז פומבי מס' 16/2026- לאספקת כיבוד לישיבות ואירועים של העירייה",
+   "number": "16/2026",
+   "url": "https://www.oryehuda.muni.il/bids/?id=525",
+   "deadline": "2027-01-14",
+   "deadline_time": "",
+   "source": "muni-or-yehuda",
+   "source_name": "עיריית אור יהודה",
+   "publisher": "אור יהודה",
+   "location": "אור יהודה"
   },
   {
    "title": "מכרז מס' 15/2026 - לביצוע סקר שילוט ומדידת שלטים עבור עיריית אור יהודה",
@@ -2609,6 +2620,17 @@
    "location": "גבעתיים"
   },
   {
+   "title": "קול קורא ל\"פעילות קהילתית בגינות הקהילתיות\" 2027",
+   "number": "",
+   "url": "https://www.givatayim.muni.il/bids/1388/",
+   "deadline": "2027-01-30",
+   "deadline_time": "",
+   "source": "muni-givatayim",
+   "source_name": "עיריית גבעתיים",
+   "publisher": "גבעתיים",
+   "location": "גבעתיים"
+  },
+  {
    "title": "הגשת בקשה להיכלל במאגר יועצים",
    "number": "",
    "url": "https://www.givatayim.muni.il/bids/84/",
@@ -2696,6 +2718,17 @@
    "source_name": "עיריית גדרה",
    "publisher": "גדרה",
    "location": "גדרה"
+  },
+  {
+   "title": "מכרז 45 לשנת 26 למתן שירותים משפטיים לגביית חובות המועצה",
+   "number": "",
+   "url": "https://www.ganyavne.muni.il/gd_bids/%d7%9e%d7%9b%d7%a8%d7%96-45-%d7%9c%d7%a9%d7%a0%d7%aa-26-%d7%9c%d7%9e%d7%aa%d7%9f-%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d-%d7%9e%d7%a9%d7%a4%d7%98%d7%99%d7%99%d7%9d-%d7%9c%d7%92%d7%91%d7%99%d7%99/",
+   "deadline": "2027-01-10",
+   "deadline_time": "",
+   "source": "muni-gan-yavne",
+   "source_name": "עיריית גן יבנה",
+   "publisher": "גן יבנה",
+   "location": "גן יבנה"
   },
   {
    "title": "מכרז 33 לשנת 2026 להקמת אספקה והתקנה של מרכזי מחזור",
@@ -3343,17 +3376,6 @@
    "number": "7",
    "url": "https://www.ganyavne.muni.il/gd_bids/%d7%9e%d7%9b%d7%a8%d7%96-%d7%9e%d7%a1%d7%a4%d7%a8-7-%d7%9c%d7%a9%d7%a0%d7%aa-2025-%d7%9c%d7%a9%d7%99%d7%a4%d7%95%d7%a5-%d7%97%d7%93%d7%a8-%d7%9b%d7%95%d7%a9%d7%a8/",
    "deadline": "2025-03-26",
-   "deadline_time": "",
-   "source": "muni-gan-yavne",
-   "source_name": "עיריית גן יבנה",
-   "publisher": "גן יבנה",
-   "location": "גן יבנה"
-  },
-  {
-   "title": "מכרז פנימי חיצוני מספר 11 לשנת 2025 אחראי פרויקטים",
-   "number": "11",
-   "url": "https://www.ganyavne.muni.il/gd_bids/%d7%9e%d7%9b%d7%a8%d7%96-%d7%a4%d7%a0%d7%99%d7%9e%d7%99-%d7%97%d7%99%d7%a6%d7%95%d7%a0%d7%99-%d7%9e%d7%a1%d7%a4%d7%a8-11-%d7%9c%d7%a9%d7%a0%d7%aa-2025-%d7%90%d7%97%d7%a8%d7%90%d7%99-%d7%a4%d7%a8%d7%95/",
-   "deadline": "2025-03-13",
    "deadline_time": "",
    "source": "muni-gan-yavne",
    "source_name": "עיריית גן יבנה",
@@ -4359,6 +4381,28 @@
    "location": "נתניה"
   },
   {
+   "title": "מכרז פנימי מס 207/26 מנהל משמרת בשיטור העירוני",
+   "number": "207/26",
+   "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/20726.pdf",
+   "deadline": "2027-01-03",
+   "deadline_time": "",
+   "source": "muni-netanya",
+   "source_name": "עיריית נתניה",
+   "publisher": "נתניה",
+   "location": "נתניה"
+  },
+  {
+   "title": "מכרז פנימי מס 209/26 מנהל/ת מדור חוזים אישים ביחידה לגיוס עובדים",
+   "number": "209/26",
+   "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/20926.pdf",
+   "deadline": "2027-01-04",
+   "deadline_time": "",
+   "source": "muni-netanya",
+   "source_name": "עיריית נתניה",
+   "publisher": "נתניה",
+   "location": "נתניה"
+  },
+  {
    "title": "מכרז חיצוני 1256/26 מזכירה בלשכה המשפטית",
    "number": "1256/26",
    "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/125626.pdf",
@@ -4373,6 +4417,17 @@
    "title": "הארכה מכרז חיצוני סגן/נית מנהלת וממונה על החטיבה העליונה בבית הספר \"חיים גורי\"",
    "number": "1207/26",
    "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/12072026.pdf",
+   "deadline": "2027-01-05",
+   "deadline_time": "",
+   "source": "muni-netanya",
+   "source_name": "עיריית נתניה",
+   "publisher": "נתניה",
+   "location": "נתניה"
+  },
+  {
+   "title": "מכרז פנימי מס' 163/26 מנהל/ת מחלקת שכר",
+   "number": "163/26",
+   "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/16326.pdf",
    "deadline": "2027-01-05",
    "deadline_time": "",
    "source": "muni-netanya",
@@ -5080,7 +5135,7 @@
    "title": "מכרז מסגרת פומבי מס' 110/26 למתן שירותי חפירות ארכיאולוגיות, עבור נתיבי ישראל – החברה הלאומית לתשתיות תחבורה בע\"מ",
    "number": "110/26",
    "url": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%A4%D7%99%D7%AA%D7%95%D7%97/%D7%9E%D7%9B%D7%A8%D7%96-%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%A4%D7%95%D7%9E%D7%91%D7%99-%D7%9E%D7%A1-11026-%D7%9C%D7%9E%D7%AA%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%97%D7%A4%D7%99%D7%A8%D7%95%D7%AA-%D7%90%D7%A8%D7%9B%D7%99%D7%90%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%A8-%D7%A0%D7%AA%D7%99%D7%91%D7%99-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA-%D7%9C%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%91%D7%A2%D7%9E/",
-   "deadline": "2027-01-04",
+   "deadline": "2027-01-07",
    "deadline_time": "",
    "source": "muni-b-iroads",
    "source_name": "נתיבי ישראל",
@@ -11189,15 +11244,15 @@
    "name": "עיריית אבן יהודה",
    "ok": true,
    "found": 15,
-   "seconds": 5.7,
+   "seconds": 5.0,
    "via": "local"
   },
   {
    "key": "muni-or-yehuda",
    "name": "עיריית אור יהודה",
    "ok": true,
-   "found": 1,
-   "seconds": 3.4,
+   "found": 2,
+   "seconds": 3.3,
    "via": "local"
   },
   {
@@ -11205,7 +11260,7 @@
    "name": "עיריית אור עקיבא",
    "ok": true,
    "found": 2,
-   "seconds": 7.9,
+   "seconds": 17.0,
    "via": "local"
   },
   {
@@ -11213,7 +11268,7 @@
    "name": "עיריית אלעד",
    "ok": true,
    "found": 1,
-   "seconds": 18.7,
+   "seconds": 29.3,
    "via": "local"
   },
   {
@@ -11221,7 +11276,7 @@
    "name": "עיריית באר יעקב",
    "ok": true,
    "found": 155,
-   "seconds": 4.9,
+   "seconds": 4.8,
    "via": "local"
   },
   {
@@ -11229,7 +11284,7 @@
    "name": "עיריית בני ברק",
    "ok": true,
    "found": 17,
-   "seconds": 6.0,
+   "seconds": 4.5,
    "via": "local"
   },
   {
@@ -11237,7 +11292,7 @@
    "name": "עיריית בת ים",
    "ok": true,
    "found": 41,
-   "seconds": 5.2,
+   "seconds": 4.7,
    "via": "local"
   },
   {
@@ -11245,15 +11300,15 @@
    "name": "עיריית גבעת שמואל",
    "ok": true,
    "found": 4,
-   "seconds": 4.9,
+   "seconds": 5.0,
    "via": "local"
   },
   {
    "key": "muni-givatayim",
    "name": "עיריית גבעתיים",
    "ok": true,
-   "found": 5,
-   "seconds": 6.4,
+   "found": 6,
+   "seconds": 6.7,
    "via": "local"
   },
   {
@@ -11261,7 +11316,7 @@
    "name": "עיריית גדרה",
    "ok": true,
    "found": 4,
-   "seconds": 4.2,
+   "seconds": 4.6,
    "via": "local"
   },
   {
@@ -11269,7 +11324,7 @@
    "name": "עיריית גן יבנה",
    "ok": true,
    "found": 60,
-   "seconds": 15.5,
+   "seconds": 5.1,
    "via": "local"
   },
   {
@@ -11277,7 +11332,7 @@
    "name": "עיריית הוד השרון",
    "ok": true,
    "found": 0,
-   "seconds": 5.3,
+   "seconds": 5.2,
    "via": "local"
   },
   {
@@ -11285,7 +11340,7 @@
    "name": "עיריית הרצליה",
    "ok": true,
    "found": 0,
-   "seconds": 6.2,
+   "seconds": 6.3,
    "via": "local"
   },
   {
@@ -11293,7 +11348,7 @@
    "name": "עיריית חדרה",
    "ok": true,
    "found": 16,
-   "seconds": 6.1,
+   "seconds": 5.0,
    "via": "local"
   },
   {
@@ -11301,7 +11356,7 @@
    "name": "עיריית חולון",
    "ok": true,
    "found": 18,
-   "seconds": 67.2,
+   "seconds": 72.1,
    "via": "local"
   },
   {
@@ -11309,7 +11364,7 @@
    "name": "עיריית יבנה",
    "ok": true,
    "found": 3,
-   "seconds": 7.5,
+   "seconds": 7.6,
    "via": "local"
   },
   {
@@ -11325,7 +11380,7 @@
    "name": "עיריית כפר סבא",
    "ok": true,
    "found": 5,
-   "seconds": 10.9,
+   "seconds": 9.8,
    "via": "local"
   },
   {
@@ -11341,7 +11396,7 @@
    "name": "עיריית מזכרת בתיה",
    "ok": true,
    "found": 4,
-   "seconds": 6.4,
+   "seconds": 4.3,
    "via": "local"
   },
   {
@@ -11349,15 +11404,15 @@
    "name": "עיריית נס ציונה",
    "ok": true,
    "found": 8,
-   "seconds": 5.7,
+   "seconds": 6.4,
    "via": "local"
   },
   {
    "key": "muni-netanya",
    "name": "עיריית נתניה",
    "ok": true,
-   "found": 18,
-   "seconds": 21.8,
+   "found": 21,
+   "seconds": 22.7,
    "via": "local"
   },
   {
@@ -11373,7 +11428,7 @@
    "name": "עיריית קריית אונו",
    "ok": true,
    "found": 11,
-   "seconds": 5.4,
+   "seconds": 5.3,
    "via": "local"
   },
   {
@@ -11381,7 +11436,7 @@
    "name": "עיריית ראש העין",
    "ok": true,
    "found": 10,
-   "seconds": 3.2,
+   "seconds": 3.1,
    "via": "local"
   },
   {
@@ -11389,7 +11444,7 @@
    "name": "עיריית ראשון לציון",
    "ok": true,
    "found": 13,
-   "seconds": 5.6,
+   "seconds": 6.9,
    "via": "local"
   },
   {
@@ -11397,7 +11452,7 @@
    "name": "עיריית רחובות",
    "ok": true,
    "found": 0,
-   "seconds": 6.1,
+   "seconds": 4.9,
    "via": "local"
   },
   {
@@ -11405,7 +11460,7 @@
    "name": "עיריית רמלה",
    "ok": true,
    "found": 0,
-   "seconds": 6.0,
+   "seconds": 5.2,
    "via": "local"
   },
   {
@@ -11413,7 +11468,7 @@
    "name": "עיריית רמת גן",
    "ok": true,
    "found": 0,
-   "seconds": 17.9,
+   "seconds": 12.7,
    "via": "local"
   },
   {
@@ -11421,7 +11476,7 @@
    "name": "עיריית שוהם",
    "ok": true,
    "found": 14,
-   "seconds": 4.1,
+   "seconds": 3.6,
    "via": "local"
   },
   {
@@ -11429,7 +11484,7 @@
    "name": "עיריית תל מונד",
    "ok": true,
    "found": 2,
-   "seconds": 7.1,
+   "seconds": 8.1,
    "via": "local"
   },
   {
@@ -11445,7 +11500,7 @@
    "name": "מקורות",
    "ok": true,
    "found": 10,
-   "seconds": 4.9,
+   "seconds": 4.7,
    "via": "local"
   },
   {
@@ -11453,7 +11508,7 @@
    "name": "נתיבי ישראל",
    "ok": true,
    "found": 550,
-   "seconds": 80.1,
+   "seconds": 79.4,
    "via": "local"
   },
   {
@@ -11461,7 +11516,7 @@
    "name": "עמידר",
    "ok": true,
    "found": 0,
-   "seconds": 16.7,
+   "seconds": 16.9,
    "via": "local"
   }
  ]
