@@ -237,11 +237,6 @@
    ]
   }
  },
- "3de9601fa72b": {
-  "license": null,
-  "tour": null,
-  "error": "Page.goto: net::ERR_ABORTED at mailto:guy@mstlv.com\nCall log:\nnavigating to \"mailto:guy@mstlv.com\", waiting until \"domcontentloaded\"\n"
- },
  "9f3d459d227e": {
   "license": null,
   "tour": {
@@ -836,6 +831,36 @@
    "page_len": 1289,
    "links": 0,
    "docs": []
+  }
+ },
+ "ab1df46ea1f4": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 1827,
+   "links": 3,
+   "docs": [
+    {
+     "name": "22/12/2026 12:28",
+     "status": 200,
+     "size": 412310,
+     "pdf": false
+    },
+    {
+     "name": "22/12/2026 12:28",
+     "status": 200,
+     "size": 118174,
+     "pdf": false
+    },
+    {
+     "name": "22/12/2026 12:28",
+     "status": 200,
+     "size": 163007,
+     "pdf": true,
+     "text_len": 403,
+     "ctx": []
+    }
+   ]
   }
  }
 }
