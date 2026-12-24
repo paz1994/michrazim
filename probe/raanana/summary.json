@@ -12,17 +12,17 @@
    "n": 0,
    "url": "https://www.raanana.muni.il/",
    "title": "דף הבית - עיריית רעננה",
-   "text_len": 3599,
-   "html_len": 966573,
-   "date_count": 4,
-   "michraz_count": 4
+   "text_len": 5765,
+   "html_len": 1875574,
+   "date_count": 12,
+   "michraz_count": 2
   },
   {
    "n": 1,
    "url": "https://www.raanana.muni.il/cityhall/tender-and-jobs/urbanengagements/",
    "title": "מכרזים משותפים - עיריית רעננה",
-   "text_len": 4676,
-   "html_len": 1827562,
+   "text_len": 4392,
+   "html_len": 1823931,
    "date_count": 8,
    "michraz_count": 13,
    "from_link": "מכרזים משותפים"
@@ -31,8 +31,8 @@
    "n": 2,
    "url": "https://www.raanana.muni.il/#",
    "title": "דף הבית - עיריית רעננה",
-   "text_len": 6140,
-   "html_len": 1877686,
+   "text_len": 5765,
+   "html_len": 1874512,
    "date_count": 12,
    "michraz_count": 2,
    "from_link": "מכרזים עירוניים"
@@ -41,8 +41,8 @@
    "n": 3,
    "url": "https://www.raanana.muni.il/cityhall/tender-and-jobs/bids_summary_committee/",
    "title": "סיכומי ישיבות ועדת מכרזים - עיריית רעננה",
-   "text_len": 8275,
-   "html_len": 1916119,
+   "text_len": 7991,
+   "html_len": 1913966,
    "date_count": 68,
    "michraz_count": 69,
    "from_link": "סיכומי ישיבות ועדת מכרזים"
