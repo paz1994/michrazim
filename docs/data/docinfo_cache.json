@@ -773,5 +773,10 @@
     }
    ]
   }
+ },
+ "f37d5ed261a2": {
+  "license": null,
+  "tour": null,
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%"
  }
 }
