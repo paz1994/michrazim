@@ -728,5 +728,37 @@
   "license": null,
   "tour": null,
   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%"
+ },
+ "51532282d9e3": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 194,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "c1654ab2b3d8": {
+  "license": null,
+  "tour": null,
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%"
+ },
+ "387531b9c5a3": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 692,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "a46f75a7bb60": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
  }
 }
