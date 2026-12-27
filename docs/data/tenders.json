@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T11:39+02:00",
- "count": 374,
+ "updated": "2026-12-27T12:26+02:00",
+ "count": 375,
  "tenders": [
   {
    "source": "gov",
@@ -4102,6 +4102,24 @@
    "area": "קריית עקרון",
    "in_area": true,
    "first_seen": "2026-12-08T16:36+02:00"
+  },
+  {
+   "source": "gov",
+   "source_name": "מערכת המכרזים הממשלתית",
+   "publisher": "מנהל התכנון",
+   "title": "מכרז פומבי מס' 21/2026 למתן שירותי ייעוץ לקידום וליווי תכנון ללשכת תכנון מחוז חיפה",
+   "number": "21/2026",
+   "url": "https://mr.gov.il/ilgstorefront/he/p/4000627098",
+   "published": "2026-12-27",
+   "deadline": "2027-01-27",
+   "deadline_time": "14:00",
+   "status": "פורסם",
+   "type": "מכרז פומבי",
+   "id": "eec0bd98f39b",
+   "kind": "אחר",
+   "area": "מחוז חיפה",
+   "in_area": false,
+   "first_seen": "2026-12-27T12:26+02:00"
   },
   {
    "source": "gov",
