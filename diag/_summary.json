@@ -3,9 +3,9 @@
   {
    "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
    "status": 200,
-   "rows": 29,
-   "items": 18,
-   "links": 45,
+   "rows": 31,
+   "items": 21,
+   "links": 47,
    "error": null
   }
  ],
@@ -13,9 +13,9 @@
   {
    "url": "https://www.holon.muni.il/CityHall/Bids",
    "status": 200,
-   "rows": 45,
-   "items": 22,
-   "links": 65,
+   "rows": 41,
+   "items": 19,
+   "links": 61,
    "error": null
   }
  ],
@@ -23,9 +23,9 @@
   {
    "url": "https://www.kfar-saba.muni.il/bids/",
    "status": 200,
-   "rows": 8,
-   "items": 8,
-   "links": 48,
+   "rows": 6,
+   "items": 6,
+   "links": 46,
    "error": null
   },
   {
@@ -109,9 +109,9 @@
   {
    "url": "https://www.rehovot.muni.il/bids/?categoryId=3",
    "status": 200,
-   "rows": 7,
+   "rows": 6,
    "items": 0,
-   "links": 21,
+   "links": 20,
    "error": null
   },
   {
@@ -137,9 +137,9 @@
   {
    "url": "https://www.nzc.org.il/bids/",
    "status": 200,
-   "rows": 10,
-   "items": 8,
-   "links": 26,
+   "rows": 9,
+   "items": 7,
+   "links": 25,
    "error": null
   },
   {
@@ -173,9 +173,9 @@
   {
    "url": "https://www.kyair.org.il/bids/",
    "status": 200,
-   "rows": 1,
-   "items": 1,
-   "links": 12,
+   "rows": 0,
+   "items": 0,
+   "links": 11,
    "error": null
   },
   {
@@ -277,8 +277,8 @@
   {
    "url": "https://www.iroads.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
    "status": 200,
-   "rows": 558,
-   "items": 558,
+   "rows": 559,
+   "items": 559,
    "links": 200,
    "error": null
   }
@@ -289,7 +289,7 @@
    "status": 200,
    "rows": 10,
    "items": 0,
-   "links": 62,
+   "links": 63,
    "error": null
   }
  ],
@@ -299,7 +299,7 @@
    "status": 200,
    "rows": 0,
    "items": 0,
-   "links": 17,
+   "links": 16,
    "error": null
   }
  ],
