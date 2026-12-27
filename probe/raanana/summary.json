@@ -12,8 +12,8 @@
    "n": 0,
    "url": "https://www.raanana.muni.il/",
    "title": "דף הבית - עיריית רעננה",
-   "text_len": 5765,
-   "html_len": 1875574,
+   "text_len": 6372,
+   "html_len": 1878700,
    "date_count": 12,
    "michraz_count": 2
   },
@@ -21,8 +21,8 @@
    "n": 1,
    "url": "https://www.raanana.muni.il/cityhall/tender-and-jobs/urbanengagements/",
    "title": "מכרזים משותפים - עיריית רעננה",
-   "text_len": 4392,
-   "html_len": 1823931,
+   "text_len": 4836,
+   "html_len": 1826533,
    "date_count": 8,
    "michraz_count": 13,
    "from_link": "מכרזים משותפים"
@@ -31,8 +31,8 @@
    "n": 2,
    "url": "https://www.raanana.muni.il/#",
    "title": "דף הבית - עיריית רעננה",
-   "text_len": 5765,
-   "html_len": 1874512,
+   "text_len": 6372,
+   "html_len": 1877770,
    "date_count": 12,
    "michraz_count": 2,
    "from_link": "מכרזים עירוניים"
@@ -40,12 +40,7 @@
   {
    "n": 3,
    "url": "https://www.raanana.muni.il/cityhall/tender-and-jobs/bids_summary_committee/",
-   "title": "סיכומי ישיבות ועדת מכרזים - עיריית רעננה",
-   "text_len": 7991,
-   "html_len": 1913966,
-   "date_count": 68,
-   "michraz_count": 69,
-   "from_link": "סיכומי ישיבות ועדת מכרזים"
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.raanana.muni.il/cityhall/tender-and-jobs/bids_summary_committee/\nCall log:\nnavigating to \"https://www.raanana.muni.il/cityhall/tender-and-jobs/bids"
   }
  ],
  "links": [
