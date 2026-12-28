@@ -160,42 +160,6 @@
    ]
   }
  },
- "1369f7e26f83": {
-  "license": null,
-  "tour": null,
-  "debug": {
-   "page_len": 1714,
-   "links": 6,
-   "docs": [
-    {
-     "name": "16/11/2026 12:55",
-     "status": 200,
-     "size": 602551,
-     "pdf": false
-    },
-    {
-     "name": "16/11/2026 11:24",
-     "status": 200,
-     "size": 609422,
-     "pdf": false
-    },
-    {
-     "name": "16/11/2026 11:24",
-     "status": 200,
-     "size": 23070,
-     "pdf": false
-    },
-    {
-     "name": "16/11/2026 11:24",
-     "status": 200,
-     "size": 4499318,
-     "pdf": true,
-     "text_len": 672,
-     "ctx": []
-    }
-   ]
-  }
- },
  "9f3d459d227e": {
   "license": null,
   "tour": {
@@ -757,6 +721,20 @@
   "tour": null,
   "debug": {
    "page_len": 0,
+   "links": 0,
+   "docs": []
+  }
+ },
+ "c4f498bec92b": {
+  "license": null,
+  "tour": null,
+  "error": "Page.goto: net::ERR_ABORTED at javascript:PopSite ('GetPdfFile.ashx?FileID=021020261228075825.pdf%27)\nCall log:\nnavigating to \"javascript:PopSite ('Ge"
+ },
+ "f1aa01d3de77": {
+  "license": null,
+  "tour": null,
+  "debug": {
+   "page_len": 697,
    "links": 0,
    "docs": []
   }
