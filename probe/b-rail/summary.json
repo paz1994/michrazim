@@ -4,7 +4,7 @@
  "tried": [
   {
    "url": "https://www.rail.co.il/",
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.rail.co.il/\nCall log:\nnavigating to \"https://www.rail.co.il/\", waiting until \"domcontentloaded\"\n"
+   "status": 403
   }
  ],
  "pages": [],
