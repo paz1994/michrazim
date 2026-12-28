@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T13:25+02:00",
- "count": 396,
+ "updated": "2026-12-28T13:40+02:00",
+ "count": 395,
  "tenders": [
   {
    "source": "gov",
@@ -213,23 +213,6 @@
    "publisher": "מכבי שירותי בריאות",
    "url": "https://www.maccabi4u.co.il/bids/",
    "id": "1a4e94d4208d",
-   "area": "ארצי / לא צוין",
-   "in_area": null,
-   "first_seen": "2026-12-27T11:39+02:00"
-  },
-  {
-   "title": "מכרז פומבי רגיל 172/2026 לאספקת מדפסות בר-קוד, קוראים, מתכלים ושירותי תחזוקה למדפסות",
-   "number": "172/2026",
-   "contact": "",
-   "published": "2026-11-23",
-   "deadline": "2026-12-28",
-   "deadline_time": "12:00",
-   "kind": "אחר",
-   "source": "maccabi",
-   "source_name": "מכבי – מכרזים ורכש",
-   "publisher": "מכבי שירותי בריאות",
-   "url": "https://www.maccabi4u.co.il/bids/",
-   "id": "23acb4566bac",
    "area": "ארצי / לא צוין",
    "in_area": null,
    "first_seen": "2026-12-27T11:39+02:00"
@@ -2596,6 +2579,24 @@
   {
    "source": "gov",
    "source_name": "מערכת המכרזים הממשלתית",
+   "publisher": "משרד התיירות",
+   "title": "למתן שירותי התקנה, שירות ואחריות למערכות מתח נמוך ואבטחה במתקני משרד התיירות",
+   "number": "1-2026",
+   "url": "https://mr.gov.il/ilgstorefront/he/p/4000626228",
+   "published": "2026-12-15",
+   "deadline": "2027-01-12",
+   "deadline_time": "12:00",
+   "status": "עודכן",
+   "type": "מכרז פומבי",
+   "id": "2ac2748491fe",
+   "kind": "אחר",
+   "area": "ארצי / לא צוין",
+   "in_area": null,
+   "first_seen": "2026-12-16T01:17+02:00"
+  },
+  {
+   "source": "gov",
+   "source_name": "מערכת המכרזים הממשלתית",
    "publisher": "משרד הבריאות - הקריה הרפואית לבריאות האדם, ביה\"ח רמב\"ם",
    "title": "ביצוע עבודות הוספת נתיב במרכז הרפואי רמב\"ם בחיפה",
    "number": "2330/2025",
@@ -4226,24 +4227,6 @@
    "area": "אזור",
    "in_area": true,
    "first_seen": "2026-12-13T11:53+02:00"
-  },
-  {
-   "source": "gov",
-   "source_name": "מערכת המכרזים הממשלתית",
-   "publisher": "משרד התיירות",
-   "title": "למתן שירותי התקנה, שירות ואחריות למערכות מתח נמוך ואבטחה במתקני משרד התיירות",
-   "number": "1-2026",
-   "url": "https://mr.gov.il/ilgstorefront/he/p/4000626228",
-   "published": "2026-12-15",
-   "deadline": "2027-01-26",
-   "deadline_time": "12:00",
-   "status": "עודכן",
-   "type": "מכרז פומבי",
-   "id": "2ac2748491fe",
-   "kind": "אחר",
-   "area": "ארצי / לא צוין",
-   "in_area": null,
-   "first_seen": "2026-12-16T01:17+02:00"
   },
   {
    "source": "gov",
