@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:14+02:00",
+ "updated": "2026-12-29T12:18+02:00",
  "tenders": [
   {
    "title": "מכרז פנימי/חיצוני מס' 26.26 – מנהל/ת מחלקת אחזקה",
@@ -176,28 +176,6 @@
    "source_name": "עיריית אור יהודה",
    "publisher": "אור יהודה",
    "location": "אור יהודה"
-  },
-  {
-   "title": "מכרז פומבי 18/2026 לביצוע עבודות לבניית מקווה טהרה לנשים באור עקיבא",
-   "number": "",
-   "url": "https://www.orakiva.muni.il/?post_type=product&p=21044&preview=true",
-   "deadline": "2026-12-14",
-   "deadline_time": "12:00",
-   "source": "muni-or-akiva",
-   "source_name": "עיריית אור עקיבא",
-   "publisher": "אור עקיבא",
-   "location": "אור עקיבא"
-  },
-  {
-   "title": "מכרז פומבי 17/2026 לביצוע עבודות שיפוצים, אחזקה ובינוי מבני ציבור וחינוך באור עקיבא",
-   "number": "",
-   "url": "https://www.orakiva.muni.il/product/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A4%D7%95%D7%9E%D7%91%D7%99-17-2026-%D7%9C%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA-%D7%A9%D7%99%D7%A4%D7%95%D7%A6%D7%99%D7%9D-%D7%90%D7%97%D7%96/",
-   "deadline": "2026-12-21",
-   "deadline_time": "12:00",
-   "source": "muni-or-akiva",
-   "source_name": "עיריית אור עקיבא",
-   "publisher": "אור עקיבא",
-   "location": "אור עקיבא"
   },
   {
    "title": "מכרז 18.26 למתן שירותי הסעות תלמידים ו/או עובדי הוראה",
@@ -2841,17 +2819,6 @@
    "location": "גדרה"
   },
   {
-   "title": "מכרז פומבי 28/2026 לקליטת פסולת גזם וגושית - עדכון מועד הגשה אחרון",
-   "number": "",
-   "url": "https://www.gedera.muni.il/bids/731/",
-   "deadline": "2026-12-29",
-   "deadline_time": "",
-   "source": "muni-gedera",
-   "source_name": "עיריית גדרה",
-   "publisher": "גדרה",
-   "location": "גדרה"
-  },
-  {
    "title": "מכרז פומבי 4/2026 להפעלת מרכז יום טיפולי שיקומי לבוגרים בעלי מוגבלות שכלית התפתחותית - הודעת ביטול מכרז",
    "number": "",
    "url": "https://www.gedera.muni.il/bids/559/",
@@ -2900,6 +2867,17 @@
    "number": "",
    "url": "https://www.ganyavne.muni.il/gd_bids/%d7%9e%d7%9b%d7%a8%d7%96-45-%d7%9c%d7%a9%d7%a0%d7%aa-26-%d7%9c%d7%9e%d7%aa%d7%9f-%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d-%d7%9e%d7%a9%d7%a4%d7%98%d7%99%d7%99%d7%9d-%d7%9c%d7%92%d7%91%d7%99%d7%99/",
    "deadline": "2027-01-10",
+   "deadline_time": "",
+   "source": "muni-gan-yavne",
+   "source_name": "עיריית גן יבנה",
+   "publisher": "גן יבנה",
+   "location": "גן יבנה"
+  },
+  {
+   "title": "מכרז 49 לשנת 26 עוס לפי חוק הנוער",
+   "number": "",
+   "url": "https://www.ganyavne.muni.il/gd_bids/%d7%9e%d7%9b%d7%a8%d7%96-49-%d7%9c%d7%a9%d7%a0%d7%aa-26-%d7%a2%d7%95%d7%a1-%d7%9c%d7%a4%d7%99-%d7%97%d7%95%d7%a7-%d7%94%d7%a0%d7%95%d7%a2%d7%a8/",
+   "deadline": "2027-01-07",
    "deadline_time": "",
    "source": "muni-gan-yavne",
    "source_name": "עיריית גן יבנה",
@@ -3548,54 +3526,10 @@
    "location": "גן יבנה"
   },
   {
-   "title": "מכרז פומבי לקבלת שירותי ניהול צוות חדשנות עבור עיריית חדרה מספר 87/26",
-   "number": "87/26",
-   "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=172038",
-   "deadline": "2026-12-29",
-   "deadline_time": "",
-   "source": "muni-hadera",
-   "source_name": "עיריית חדרה",
-   "publisher": "חדרה",
-   "location": "חדרה"
-  },
-  {
-   "title": "מכרז פומבי לביצוע אספקה והתקנה של מתקני חצר במוסדות חינוך עבור עיריית חדרה בהתקשרות מסגרת מספר 81/26",
-   "number": "81/26",
-   "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=171773",
-   "deadline": "2026-12-29",
-   "deadline_time": "",
-   "source": "muni-hadera",
-   "source_name": "עיריית חדרה",
-   "publisher": "חדרה",
-   "location": "חדרה"
-  },
-  {
-   "title": "מכרז פומבי למתן שירותי ניקיון וטיאוט רחובות ושטחים פתוחים בשטח השיפוט של עיריית חדרה מס' 73/26",
-   "number": "73/26",
-   "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=171217",
-   "deadline": "2026-12-29",
-   "deadline_time": "",
-   "source": "muni-hadera",
-   "source_name": "עיריית חדרה",
-   "publisher": "חדרה",
-   "location": "חדרה"
-  },
-  {
    "title": "מכרז פומבי לביצוע עבודות אחזקת שבר שיפוצים ושדרוגים במוסדות חינוך ובמבני ציבור בהתקשרות מסגרת עבור עיריית חדרה מספר 85/26",
    "number": "85/26",
    "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=172196",
    "deadline": "2027-01-19",
-   "deadline_time": "",
-   "source": "muni-hadera",
-   "source_name": "עיריית חדרה",
-   "publisher": "חדרה",
-   "location": "חדרה"
-  },
-  {
-   "title": "קול קורא להשכרת רכבים שיתופיים על בסיס שעתי/יומי בחניה ציבורית בחדרה",
-   "number": "קול קורא",
-   "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=168764",
-   "deadline": "2026-12-29",
    "deadline_time": "",
    "source": "muni-hadera",
    "source_name": "עיריית חדרה",
@@ -3768,6 +3702,17 @@
    "location": "חדרה"
   },
   {
+   "title": "מכרז פנימי/חיצוני לעמותת פנאי העיר חדרה דרוש/ה רכז/ת תוכניות ותרבות מס' 35/26",
+   "number": "35/26",
+   "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=172276",
+   "deadline": "2027-01-11",
+   "deadline_time": "",
+   "source": "muni-hadera",
+   "source_name": "עיריית חדרה",
+   "publisher": "חדרה",
+   "location": "חדרה"
+  },
+  {
    "title": "הזמנה להגשת בקשה להיכלל במאגר הקבלנים/הספקים הדיגיטלי לצורך השתתפות במכרזי זוטא של עיריית חדרה לשנת 2027",
    "number": "הודעה",
    "url": "https://hadera.metropolinet.co.il/he-il/%D7%90%D7%AA%D7%A8-%D7%94%D7%A2%D7%99%D7%A8/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96/?Id=171505",
@@ -3812,6 +3757,39 @@
    "location": "חולון"
   },
   {
+   "title": "עו\"ס לפרויקט סביבה תומכת לתחום מוגבלות שכלית התפתחותית - ללא מכרז",
+   "number": "819/2026",
+   "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4742",
+   "deadline": "2027-01-11",
+   "deadline_time": "",
+   "source": "muni-holon",
+   "source_name": "עיריית חולון",
+   "publisher": "חולון",
+   "location": "חולון"
+  },
+  {
+   "title": "עו\"ס לטיפול בנפגעי הנובה - ללא מכרז",
+   "number": "823/2026",
+   "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4746",
+   "deadline": "2027-01-11",
+   "deadline_time": "",
+   "source": "muni-holon",
+   "source_name": "עיריית חולון",
+   "publisher": "חולון",
+   "location": "חולון"
+  },
+  {
+   "title": "מכרז לאספקת שירותי מסרונים, סקרים, דפי נחיתה, הודעות קוליות, המרה אוטומטית של מסרונים להודעה קולית בטלפונים כשרים, וואטסאפ, טופס הרשמה ודיוור אלקטרוני",
+   "number": "50/2026",
+   "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4655",
+   "deadline": "2027-01-10",
+   "deadline_time": "",
+   "source": "muni-holon",
+   "source_name": "עיריית חולון",
+   "publisher": "חולון",
+   "location": "חולון"
+  },
+  {
    "title": "מכרז להפעלת מרכז קש\"ת - מרכז תעסוקה, הכשרה לתעסוקה וכישורי חיים ומרכז יום",
    "number": "56/2026",
    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4707",
@@ -3849,17 +3827,6 @@
    "number": "קול קורא מס' 49/2026",
    "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4729",
    "deadline": "2026-12-31",
-   "deadline_time": "",
-   "source": "muni-holon",
-   "source_name": "עיריית חולון",
-   "publisher": "חולון",
-   "location": "חולון"
-  },
-  {
-   "title": "מכרז לאספקת שירותי מסרונים, סקרים, דפי נחיתה, הודעות קוליות, המרה אוטומטית של מסרונים להודעה קולית בטלפונים כשרים, וואטסאפ, טופס הרשמה ודיוור אלקטרוני",
-   "number": "50/2026",
-   "url": "https://www.holon.muni.il/CityHall/Bids/Lists/List/CustomDispForm.aspx?ID=4655",
-   "deadline": "2026-12-29",
    "deadline_time": "",
    "source": "muni-holon",
    "source_name": "עיריית חולון",
@@ -3950,6 +3917,17 @@
    "note": "לא נמצא מועד הגשה – לבדוק באתר"
   },
   {
+   "title": "מכרז מס' 558/26 לתפקיד עו\"ד ממונה תחום בכיר חוזים, מכרזים והתקשרויות בלשכה המשפטית",
+   "number": "558/26",
+   "url": "https://www.kfar-yona.muni.il/bids/800/",
+   "deadline": "2027-01-13",
+   "deadline_time": "",
+   "source": "muni-kfar-yona",
+   "source_name": "עיריית כפר יונה",
+   "publisher": "כפר יונה",
+   "location": "כפר יונה"
+  },
+  {
    "title": "מכרז מס' 557/26 לתפקיד רכז/ת תברואה ותפעול",
    "number": "557/26",
    "url": "https://www.kfar-yona.muni.il/bids/799/",
@@ -3997,7 +3975,7 @@
    "title": "מכרז מס' 554/26 לתפקיד רופא/ה וטרינר/ית רשותי/ת",
    "number": "554/26",
    "url": "https://www.kfar-yona.muni.il/bids/795/",
-   "deadline": "2027-01-07",
+   "deadline": "2027-01-13",
    "deadline_time": "",
    "source": "muni-kfar-yona",
    "source_name": "עיריית כפר יונה",
@@ -4414,28 +4392,6 @@
    "note": "לא נמצא מועד הגשה – לבדוק באתר"
   },
   {
-   "title": "קול קורא לספקים עבור החכרה תפעולית של משאית חשמלית המצויידת במערכת חשמלית משולבת להשקיה ולשטיפת מדרכות",
-   "number": "קול קורא",
-   "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/kolkorecar.docx",
-   "deadline": "2026-12-28",
-   "deadline_time": "",
-   "source": "muni-netanya",
-   "source_name": "עיריית נתניה",
-   "publisher": "נתניה",
-   "location": "נתניה"
-  },
-  {
-   "title": "מכרז חיצוני מס 1255/26 ממונה תחום מחזור - סגן מנהל מח' חינוך סביבתי",
-   "number": "1255/26",
-   "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/125526.pdf",
-   "deadline": "2026-12-28",
-   "deadline_time": "",
-   "source": "muni-netanya",
-   "source_name": "עיריית נתניה",
-   "publisher": "נתניה",
-   "location": "נתניה"
-  },
-  {
    "title": "מכרז פנימי מס 206/26 מזכירת רכזת דיור ציבורי במינהל הרווחה",
    "number": "206/26",
    "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/20626.pdf",
@@ -4513,6 +4469,28 @@
    "location": "נתניה"
   },
   {
+   "title": "מכרז חיצוני 1232/26 מנהל אגף פיקוח והחניה",
+   "number": "1232/26",
+   "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/123226.pdf",
+   "deadline": "2027-01-11",
+   "deadline_time": "",
+   "source": "muni-netanya",
+   "source_name": "עיריית נתניה",
+   "publisher": "נתניה",
+   "location": "נתניה"
+  },
+  {
+   "title": "מכרז פנימי 195/26 מנהל אגף פיקוח והחניה",
+   "number": "195/26",
+   "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/19526.pdf",
+   "deadline": "2027-01-11",
+   "deadline_time": "",
+   "source": "muni-netanya",
+   "source_name": "עיריית נתניה",
+   "publisher": "נתניה",
+   "location": "נתניה"
+  },
+  {
    "title": "מכרז חיצוני מס 1262/26 ממונה תחום מחזור - סגן מנהל מח' חינוך סביבתי",
    "number": "1262/26",
    "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/126226.pdf",
@@ -4539,6 +4517,28 @@
    "number": "1263/26",
    "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/126326.pdf",
    "deadline": "2027-01-12",
+   "deadline_time": "",
+   "source": "muni-netanya",
+   "source_name": "עיריית נתניה",
+   "publisher": "נתניה",
+   "location": "נתניה"
+  },
+  {
+   "title": "מכרז חיצוני 1260/26 עובד/ת קידום נוער",
+   "number": "1260/26",
+   "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/126026.pdf",
+   "deadline": "2027-01-12",
+   "deadline_time": "",
+   "source": "muni-netanya",
+   "source_name": "עיריית נתניה",
+   "publisher": "נתניה",
+   "location": "נתניה"
+  },
+  {
+   "title": "קול קורא לרישום למאגר היועצים של עיריית נתניה לביצוע עבודה מקצועית הדורשת ידע ומומחיות מיוחדים",
+   "number": "קול קורא",
+   "url": "https://www.netanya.muni.il/Lists/TendersAndJobsList/KOLKORE26121.pdf",
+   "deadline": "2027-01-24",
    "deadline_time": "",
    "source": "muni-netanya",
    "source_name": "עיריית נתניה",
@@ -4578,6 +4578,28 @@
    "source_name": "עיריית נתניה",
    "publisher": "נתניה",
    "location": "נתניה"
+  },
+  {
+   "title": "מכרז פומבי 105/2026 –מנהל/ת מדור מחזור והדרכה באיכות הסביבה",
+   "number": "",
+   "url": "https://www.kiryatono.muni.il/bids/1044/",
+   "deadline": "2027-01-11",
+   "deadline_time": "",
+   "source": "muni-kiryat-ono",
+   "source_name": "עיריית קריית אונו",
+   "publisher": "קריית אונו",
+   "location": "קריית אונו"
+  },
+  {
+   "title": "מכרז פומבי 106/2026 –מנהל/ת מחלקת תכנון ופרוייקטים באגף אסטרטגיה",
+   "number": "",
+   "url": "https://www.kiryatono.muni.il/bids/1046/",
+   "deadline": "2027-01-11",
+   "deadline_time": "",
+   "source": "muni-kiryat-ono",
+   "source_name": "עיריית קריית אונו",
+   "publisher": "קריית אונו",
+   "location": "קריית אונו"
   },
   {
    "title": "מכרז פומבי מס' 50/2026 למתן שירותי ייעוץ אסטרטגי, תקשורתי, פרסום, הסברה וניו מדיה עבור אגף דוברות עיריית קריית אונו",
@@ -4998,15 +5020,26 @@
    "location": "ראשון לציון"
   },
   {
-   "title": "מכרז פומבי מס' _86/26_ למתן שירותי ייעוץ בתחום וועדת תכנון והערכה",
-   "number": "86.26",
-   "url": "https://www.rishonlezion.muni.il/Activities/Tenders//Lists/List/CustomDispForm.aspx?ID=1068",
-   "deadline": "2026-12-28",
-   "deadline_time": "00:00",
-   "source": "muni-rishon",
-   "source_name": "עיריית ראשון לציון",
-   "publisher": "ראשון לציון",
-   "location": "ראשון לציון"
+   "title": "החברה הכלכלית שוהם - מכרז פומבי מספר 13/2026 - להשכרת מבנה מעל גני ילדים בשכונת הדרים בשוהם",
+   "number": "13/2026",
+   "url": "https://www.shoham.muni.il/bids/755/",
+   "deadline": "2027-01-25",
+   "deadline_time": "",
+   "source": "muni-shoham",
+   "source_name": "עיריית שוהם",
+   "publisher": "שוהם",
+   "location": "שוהם"
+  },
+  {
+   "title": "החברה הכלכלית שוהם - מכרז פומבי מספר 12/2026 - לביצוע עבודות אחזקת שטחי גינון בתחומי המועצה המקומית שֹהם",
+   "number": "12/2026",
+   "url": "https://www.shoham.muni.il/bids/756/",
+   "deadline": "2027-01-25",
+   "deadline_time": "",
+   "source": "muni-shoham",
+   "source_name": "עיריית שוהם",
+   "publisher": "שוהם",
+   "location": "שוהם"
   },
   {
    "title": "מכרז פומבי מספר 42/26 - דרוש/ה עו\"ס לפי חוק סדרי דין באגף לשירותים חברתיים",
@@ -5150,6 +5183,17 @@
    "source_name": "עיריית שוהם",
    "publisher": "שוהם",
    "location": "שוהם"
+  },
+  {
+   "title": "הודעה על פטור ממכרז – התקשרות עם חברת בינת יישום מערכות בע\"מ",
+   "number": "",
+   "url": "https://www.mekorot.co.il/wp-content/uploads/2026/12/%D7%94%D7%95%D7%93%D7%A2%D7%94-%D7%A2%D7%9C-%D7%A4%D7%98%D7%95%D7%A8-%D7%9E%D7%9E%D7%9B%D7%A8%D7%96-%D7%91%D7%99%D7%A0%D7%AA-%D7%99%D7%99%D7%A9%D7%95%D7%9D-%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA__%D7%97%D7%AA%D7%95%D7%9D-%D7%A0%D7%92%D7%99%D7%A9.pdf",
+   "deadline": "2026-12-28",
+   "deadline_time": "",
+   "source": "muni-b-mekorot",
+   "source_name": "מקורות",
+   "publisher": "מקורות",
+   "location": "מקורות"
   },
   {
    "title": "מקורות פיתוח וייזום מכרז פומבי מס' 01/2026 – שירותי ניהול ופיקוח בפרויקט שדרוג והרחבת מט\"ש אשקלון",
@@ -11387,7 +11431,7 @@
    "name": "עיריית אבן יהודה",
    "ok": true,
    "found": 15,
-   "seconds": 8.2,
+   "seconds": 16.1,
    "via": "local"
   },
   {
@@ -11395,15 +11439,15 @@
    "name": "עיריית אור יהודה",
    "ok": true,
    "found": 1,
-   "seconds": 4.6,
+   "seconds": 3.2,
    "via": "local"
   },
   {
    "key": "muni-or-akiva",
    "name": "עיריית אור עקיבא",
    "ok": true,
-   "found": 2,
-   "seconds": 16.7,
+   "found": 0,
+   "seconds": 22.2,
    "via": "local"
   },
   {
@@ -11411,7 +11455,7 @@
    "name": "עיריית אלעד",
    "ok": true,
    "found": 1,
-   "seconds": 24.8,
+   "seconds": 28.5,
    "via": "local"
   },
   {
@@ -11419,7 +11463,7 @@
    "name": "עיריית באר יעקב",
    "ok": true,
    "found": 155,
-   "seconds": 6.0,
+   "seconds": 5.9,
    "via": "local"
   },
   {
@@ -11427,7 +11471,7 @@
    "name": "עיריית בני ברק",
    "ok": true,
    "found": 17,
-   "seconds": 8.0,
+   "seconds": 4.7,
    "via": "local"
   },
   {
@@ -11435,7 +11479,7 @@
    "name": "עיריית בת ים",
    "ok": true,
    "found": 45,
-   "seconds": 9.5,
+   "seconds": 4.6,
    "via": "local"
   },
   {
@@ -11443,7 +11487,7 @@
    "name": "עיריית גבעת שמואל",
    "ok": true,
    "found": 5,
-   "seconds": 6.4,
+   "seconds": 4.4,
    "via": "local"
   },
   {
@@ -11451,23 +11495,23 @@
    "name": "עיריית גבעתיים",
    "ok": true,
    "found": 7,
-   "seconds": 8.1,
+   "seconds": 7.2,
    "via": "local"
   },
   {
    "key": "muni-gedera",
    "name": "עיריית גדרה",
    "ok": true,
-   "found": 14,
-   "seconds": 4.5,
+   "found": 13,
+   "seconds": 3.9,
    "via": "local"
   },
   {
    "key": "muni-gan-yavne",
    "name": "עיריית גן יבנה",
    "ok": true,
-   "found": 60,
-   "seconds": 7.7,
+   "found": 61,
+   "seconds": 4.9,
    "via": "local"
   },
   {
@@ -11475,7 +11519,7 @@
    "name": "עיריית הוד השרון",
    "ok": true,
    "found": 0,
-   "seconds": 8.0,
+   "seconds": 4.9,
    "via": "local"
   },
   {
@@ -11483,23 +11527,23 @@
    "name": "עיריית הרצליה",
    "ok": true,
    "found": 0,
-   "seconds": 7.5,
+   "seconds": 6.5,
    "via": "local"
   },
   {
    "key": "muni-hadera",
    "name": "עיריית חדרה",
    "ok": true,
-   "found": 21,
-   "seconds": 8.3,
+   "found": 18,
+   "seconds": 6.2,
    "via": "local"
   },
   {
    "key": "muni-holon",
    "name": "עיריית חולון",
    "ok": true,
-   "found": 13,
-   "seconds": 68.1,
+   "found": 15,
+   "seconds": 56.9,
    "via": "local"
   },
   {
@@ -11507,15 +11551,15 @@
    "name": "עיריית יבנה",
    "ok": true,
    "found": 2,
-   "seconds": 10.0,
+   "seconds": 7.1,
    "via": "local"
   },
   {
    "key": "muni-kfar-yona",
    "name": "עיריית כפר יונה",
    "ok": true,
-   "found": 23,
-   "seconds": 6.0,
+   "found": 24,
+   "seconds": 3.7,
    "via": "local"
   },
   {
@@ -11523,7 +11567,7 @@
    "name": "עיריית כפר סבא",
    "ok": true,
    "found": 7,
-   "seconds": 18.2,
+   "seconds": 10.5,
    "via": "local"
   },
   {
@@ -11531,7 +11575,7 @@
    "name": "עיריית לוד",
    "ok": true,
    "found": 1,
-   "seconds": 7.0,
+   "seconds": 4.2,
    "via": "local"
   },
   {
@@ -11539,7 +11583,7 @@
    "name": "עיריית מזכרת בתיה",
    "ok": true,
    "found": 3,
-   "seconds": 7.9,
+   "seconds": 5.4,
    "via": "local"
   },
   {
@@ -11547,15 +11591,15 @@
    "name": "עיריית נס ציונה",
    "ok": true,
    "found": 7,
-   "seconds": 9.0,
+   "seconds": 5.6,
    "via": "local"
   },
   {
    "key": "muni-netanya",
    "name": "עיריית נתניה",
    "ok": true,
-   "found": 16,
-   "seconds": 22.2,
+   "found": 18,
+   "seconds": 22.9,
    "via": "local"
   },
   {
@@ -11570,8 +11614,8 @@
    "key": "muni-kiryat-ono",
    "name": "עיריית קריית אונו",
    "ok": true,
-   "found": 11,
-   "seconds": 15.9,
+   "found": 13,
+   "seconds": 8.5,
    "via": "local"
   },
   {
@@ -11579,15 +11623,15 @@
    "name": "עיריית ראש העין",
    "ok": true,
    "found": 10,
-   "seconds": 6.6,
+   "seconds": 3.1,
    "via": "local"
   },
   {
    "key": "muni-rishon",
    "name": "עיריית ראשון לציון",
    "ok": true,
-   "found": 18,
-   "seconds": 9.7,
+   "found": 17,
+   "seconds": 5.1,
    "via": "local"
   },
   {
@@ -11595,7 +11639,7 @@
    "name": "עיריית רחובות",
    "ok": true,
    "found": 0,
-   "seconds": 5.3,
+   "seconds": 4.8,
    "via": "local"
   },
   {
@@ -11603,7 +11647,7 @@
    "name": "עיריית רמלה",
    "ok": true,
    "found": 0,
-   "seconds": 7.1,
+   "seconds": 4.7,
    "via": "local"
   },
   {
@@ -11611,15 +11655,15 @@
    "name": "עיריית רמת גן",
    "ok": true,
    "found": 0,
-   "seconds": 20.0,
+   "seconds": 11.2,
    "via": "local"
   },
   {
    "key": "muni-shoham",
    "name": "עיריית שוהם",
    "ok": true,
-   "found": 13,
-   "seconds": 3.8,
+   "found": 15,
+   "seconds": 3.9,
    "via": "local"
   },
   {
@@ -11627,7 +11671,7 @@
    "name": "עיריית תל מונד",
    "ok": true,
    "found": 0,
-   "seconds": 9.1,
+   "seconds": 9.0,
    "via": "local"
   },
   {
@@ -11642,8 +11686,8 @@
    "key": "muni-b-mekorot",
    "name": "מקורות",
    "ok": true,
-   "found": 10,
-   "seconds": 19.8,
+   "found": 11,
+   "seconds": 4.5,
    "via": "local"
   },
   {
@@ -11651,7 +11695,7 @@
    "name": "נתיבי ישראל",
    "ok": true,
    "found": 551,
-   "seconds": 84.5,
+   "seconds": 79.3,
    "via": "local"
   },
   {
@@ -11659,7 +11703,7 @@
    "name": "עמידר",
    "ok": true,
    "found": 0,
-   "seconds": 62.8,
+   "seconds": 16.1,
    "via": "local"
   }
  ]
