@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T12:01+02:00",
- "count": 379,
+ "updated": "2027-01-01T13:14+02:00",
+ "count": 380,
  "tenders": [
   {
    "title": "קול קורא - בתים פתוחים 2027",
@@ -2281,6 +2281,22 @@
    "first_seen": "2026-12-09T14:32+02:00"
   },
   {
+   "title": "מכרז פומבי מס׳ 28/26 - פקח חנייה וחוקי עזר ברשות המקומית",
+   "number": "28/26",
+   "url": "https://www.azor.muni.il/bids/?id=199",
+   "deadline": "2027-01-17",
+   "deadline_time": "",
+   "source": "muni-azor",
+   "source_name": "עיריית אזור",
+   "publisher": "אזור",
+   "location": "אזור",
+   "id": "db10c6bab44e",
+   "kind": "אחר",
+   "area": "אזור",
+   "in_area": true,
+   "first_seen": "2027-01-01T13:14+02:00"
+  },
+  {
    "title": "מכרז פומבי מס' 125/2026 – ראש מדור רישום חשבונות",
    "number": "125/2026",
    "url": "https://yehud-monosson.muni.il/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A4%D7%95%D7%9E%D7%91%D7%99-125.2026-%D7%A8%D7%90%D7%A9-%D7%9E%D7%93%D7%95%D7%A8-%D7%A8%D7%99%D7%A9%D7%95%D7%9D-%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%95%D7%AA.pdf",
@@ -2614,22 +2630,6 @@
    "area": "רמת גן",
    "in_area": true,
    "first_seen": "2026-12-16T16:33+02:00"
-  },
-  {
-   "title": "מכרז פומבי מס' 26/26 - מכרז לביצוע אחזקת גינון במוסדות חינוך וציבור",
-   "number": "26/26",
-   "url": "javascript:PopSite ('GetPdfFile.ashx?FileID=021020261228075825.pdf%27)",
-   "deadline": "2027-01-18",
-   "deadline_time": "12:00",
-   "source": "muni-modiin",
-   "source_name": "עיריית מודיעין-מכבים-רעות",
-   "publisher": "מודיעין-מכבים-רעות",
-   "location": "מודיעין-מכבים-רעות",
-   "id": "f4a106c32680",
-   "kind": "ביצוע",
-   "area": "מודיעין",
-   "in_area": true,
-   "first_seen": "2026-12-29T12:29+02:00"
   },
   {
    "title": "מכרז 46 לשנת 2026 שירות ייעוץ ותחזוקת מחשבים ותקשורת",
@@ -3146,22 +3146,6 @@
    "area": "ארצי / לא צוין",
    "in_area": null,
    "first_seen": "2026-12-01T16:31+02:00"
-  },
-  {
-   "title": "מכרז פומבי מס' 28/26 - לאספקת חומרי אחזקה וציוד",
-   "number": "28/26",
-   "url": "javascript:PopSite ('GetPdfFile.ashx?FileID=021020261228140016.pdf%27)",
-   "deadline": "2027-01-21",
-   "deadline_time": "12:00",
-   "source": "muni-modiin",
-   "source_name": "עיריית מודיעין-מכבים-רעות",
-   "publisher": "מודיעין-מכבים-רעות",
-   "location": "מודיעין-מכבים-רעות",
-   "id": "78daca4ffa6e",
-   "kind": "אחר",
-   "area": "מודיעין",
-   "in_area": true,
-   "first_seen": "2026-12-29T12:29+02:00"
   },
   {
    "title": "מכרז לאספקת כלי רכב למערך הפסולת עבור עיריית חולון",
@@ -5489,6 +5473,40 @@
    "area": "חדרה",
    "in_area": true,
    "first_seen": "2026-12-01T16:31+02:00"
+  },
+  {
+   "title": "קול קורא להגשת בקשה להיכלל במאגר ספקים",
+   "number": "",
+   "url": "https://www.azor.muni.il/bids/?id=50",
+   "deadline": null,
+   "deadline_time": "",
+   "source": "muni-azor",
+   "source_name": "עיריית אזור",
+   "publisher": "אזור",
+   "location": "אזור",
+   "note": "לא נמצא מועד הגשה – לבדוק באתר",
+   "id": "f9065b5012be",
+   "kind": "אחר",
+   "area": "אזור",
+   "in_area": true,
+   "first_seen": "2027-01-01T13:14+02:00"
+  },
+  {
+   "title": "קול קורא להגשת בקשה להיכלל במאגר יועצים",
+   "number": "",
+   "url": "https://www.azor.muni.il/bids/?id=51",
+   "deadline": null,
+   "deadline_time": "",
+   "source": "muni-azor",
+   "source_name": "עיריית אזור",
+   "publisher": "אזור",
+   "location": "אזור",
+   "note": "לא נמצא מועד הגשה – לבדוק באתר",
+   "id": "1ed0ea8e8208",
+   "kind": "אחר",
+   "area": "אזור",
+   "in_area": true,
+   "first_seen": "2027-01-01T13:14+02:00"
   },
   {
    "title": "\"קול קורא\" - פנייה לקבלת הצעות – לשיתוף פעולה בתחום הצעירים בגבעתיים",
