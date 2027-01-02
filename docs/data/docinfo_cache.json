@@ -54,48 +54,6 @@
    ]
   }
  },
- "2a0075632aec": {
-  "license": null,
-  "tour": null,
-  "debug": {
-   "page_len": 20646,
-   "links": 4,
-   "docs": [
-    {
-     "name": "מסמכי המכרז",
-     "status": 200,
-     "size": 750928,
-     "pdf": true,
-     "text_len": 38011,
-     "ctx": []
-    },
-    {
-     "name": "הודעה על פרסום מכרז",
-     "status": 200,
-     "size": 304171,
-     "pdf": true,
-     "text_len": 10172,
-     "ctx": []
-    },
-    {
-     "name": "מודעה בעיתונות בעברית",
-     "status": 200,
-     "size": 1956867,
-     "pdf": true,
-     "text_len": 4327,
-     "ctx": []
-    },
-    {
-     "name": "מודעה בעיתונות בערבית",
-     "status": 200,
-     "size": 1634563,
-     "pdf": true,
-     "text_len": 14499,
-     "ctx": []
-    }
-   ]
-  }
- },
  "3fe9af755613": {
   "license": null,
   "tour": null,
